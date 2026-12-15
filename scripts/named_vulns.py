@@ -51,12 +51,12 @@ CVE_BUNDLE_FIELDS = (
     "exploitation_status", "threat_actors",
     "malware_or_tools", "campaigns", "first_seen_exploitation", "exploitation_sources",
     "cve_link_relation", "cve_link_sources", "cve_id_as_written_in_source",
-    "unconfirmed_candidate_cves", "cve_record_affects", "cwe",
+    "unconfirmed_candidate_cves", "cve_record_affects", "cwe", "feed_listed_date",
 )
 NO_CVE_BUNDLE_FIELDS = (
     "alias", "reference_url", "exploitation_status", "threat_actors", "malware_or_tools",
     "campaigns", "first_seen_exploitation", "exploitation_sources", "exploitation_note",
-    "cwe",
+    "cwe", "feed_listed_date",
 )
 
 
