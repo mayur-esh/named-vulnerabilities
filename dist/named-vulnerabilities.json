@@ -40540,7 +40540,9 @@
       "cve_link_relation": null,
       "cve_link_sources": [],
       "unconfirmed_candidate_cves": [],
-      "cwe": [],
+      "cwe": [
+        "CWE-73"
+      ],
       "feed_listed_date": "2026-12-03",
       "date_added": null
     },
@@ -41067,16 +41069,21 @@
       "in_kev": false,
       "kev_date_added": null,
       "kev_ransomware": null,
-      "exploitation_status": null,
+      "exploitation_status": "no_report_found",
       "threat_actors": [],
       "malware_or_tools": [],
       "campaigns": [],
       "first_seen_exploitation": null,
-      "exploitation_sources": [],
+      "exploitation_sources": [
+        "https://watchtowr.com/intelligence/vbulletin2shell-vbulletin-cve-2026-137330-faq/",
+        "https://cveawg.mitre.org/api/cve/CVE-2026-137330"
+      ],
       "cve_link_relation": null,
       "cve_link_sources": [],
       "unconfirmed_candidate_cves": [],
-      "cwe": [],
+      "cwe": [
+        "CWE-502"
+      ],
       "feed_listed_date": "2026-12-03",
       "date_added": null
     },
