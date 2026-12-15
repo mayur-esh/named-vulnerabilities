@@ -41382,7 +41382,8 @@
         "CWE-347"
       ],
       "feed_listed_date": null,
-      "date_added": "2026-12-15"
+      "date_added": "2026-12-15",
+      "added_at": "2026-12-15T21:46:43Z"
     },
     {
       "cve": "CVE-2026-97149",
@@ -41414,7 +41415,8 @@
         "CWE-184"
       ],
       "feed_listed_date": null,
-      "date_added": "2026-12-15"
+      "date_added": "2026-12-15",
+      "added_at": "2026-12-15T21:46:43Z"
     },
     {
       "cve": "CVE-2026-94368",
@@ -41445,7 +41447,8 @@
         "CWE-347"
       ],
       "feed_listed_date": null,
-      "date_added": "2026-12-15"
+      "date_added": "2026-12-15",
+      "added_at": "2026-12-15T21:46:43Z"
     },
     {
       "cve": "CVE-2026-115374",
@@ -41476,7 +41479,8 @@
         "CWE-347"
       ],
       "feed_listed_date": null,
-      "date_added": "2026-12-15"
+      "date_added": "2026-12-15",
+      "added_at": "2026-12-15T21:46:43Z"
     },
     {
       "cve": "CVE-2026-122267",
@@ -41507,7 +41511,8 @@
         "CWE-347"
       ],
       "feed_listed_date": null,
-      "date_added": "2026-12-15"
+      "date_added": "2026-12-15",
+      "added_at": "2026-12-15T21:46:43Z"
     }
   ],
   "no_cve_entries": [
