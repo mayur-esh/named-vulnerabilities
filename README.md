@@ -2,7 +2,7 @@
 
 Named security vulnerabilities (Heartbleed, Log4Shell, Certifried and so on) mapped to their CVE IDs, with CISA Known Exploited Vulnerabilities (KEV) status, known ransomware use and sourced evidence of real-world use. Names that have no CVE yet are listed separately, grouped by the evidence of real-world use.
 
-The tables and statistics are published on PenTestIT.com. The page reads `dist/named-vulnerabilities.json` from this repository through the Named Vulnerabilities Dataset WordPress plugin.
+The tables and statistics are published at [PenTestIT.com](https://pentestit.com/named-vulnerabilities/). The page reads `dist/named-vulnerabilities.json` from this repository through the Named Vulnerabilities Dataset WordPress plugin.
 
 ## Layout
 
