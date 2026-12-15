@@ -1,0 +1,18 @@
+{
+  "data_as_of": "2026-12-15",
+  "kev_catalog_version": "2026.12.11",
+  "kev_date_released": "2026-12-11T20:18:40.5654Z",
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "attribution": [
+    {
+      "title": "Vulnerability Garden",
+      "author": "Shellsharks",
+      "url": "https://vulnerability.garden",
+      "license_name": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  ]
+}

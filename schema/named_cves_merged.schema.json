@@ -1,0 +1,299 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "named_cves_merged.schema.json",
+  "title": "Named vulnerabilities with a CVE",
+  "description": "One row per name and CVE pair. A name can map to several CVEs, and a CVE can carry several names.",
+  "type": "array",
+  "maxItems": 50000,
+  "items": {
+    "type": "object",
+    "required": [
+      "cve",
+      "alias",
+      "reference_url",
+      "real_world_attack",
+      "attack_notes",
+      "in_kev",
+      "kev_date_added",
+      "kev_ransomware",
+      "cve_link_basis",
+      "cve_link_relation",
+      "cve_link_sources",
+      "moved_from_no_cve_file",
+      "unconfirmed_candidate_cves",
+      "exploitation_status",
+      "threat_actors",
+      "malware_or_tools",
+      "campaigns",
+      "first_seen_exploitation",
+      "exploitation_sources",
+      "cwe"
+    ],
+    "properties": {
+      "alias": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 300
+      },
+      "reference_url": {
+        "type": "string",
+        "pattern": "^https?://[^\\s]+$",
+        "maxLength": 2048
+      },
+      "real_world_attack": {
+        "enum": [
+          null,
+          "Yes",
+          "No",
+          "No*"
+        ]
+      },
+      "attack_notes": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "real_world_attack_source": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "discoverer": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "discoverer_source": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "feed_listed_date": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+      },
+      "feed_listed_date_note": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "threat_actors": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "malware_or_tools": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "campaigns": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "first_seen_exploitation": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "exploitation_sources": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "pattern": "^https?://[^\\s]+$",
+          "maxLength": 2048
+        }
+      },
+      "exploitation_note": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "cwe": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "pattern": "^CWE-[0-9]+$"
+        }
+      },
+      "cwe_source": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "checked_by": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "cve": {
+        "type": "string",
+        "pattern": "^CVE-[0-9]{4}-[0-9]{4,}$"
+      },
+      "in_kev": {
+        "type": "boolean"
+      },
+      "kev_date_added": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+      },
+      "kev_ransomware": {
+        "enum": [
+          null,
+          "Known",
+          "Unknown"
+        ]
+      },
+      "name_cve_sources": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "cve_link_basis": {
+        "enum": [
+          "stated_by_source",
+          "assigned_later_cve_record",
+          "cve_record_names_it"
+        ]
+      },
+      "cve_link_relation": {
+        "enum": [
+          null,
+          "same_issue",
+          "instance_of_technique",
+          "researcher_credit_match",
+          "same_issue_one_product",
+          "same_issue_one_vendor",
+          "mitigation_for_technique"
+        ]
+      },
+      "cve_link_sources": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "pattern": "^https?://[^\\s]+$",
+          "maxLength": 2048
+        }
+      },
+      "cve_link_note": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "moved_from_no_cve_file": {
+        "type": "boolean"
+      },
+      "unconfirmed_candidate_cves": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "pattern": "^CVE-[0-9]{4}-[0-9]{4,}$"
+        }
+      },
+      "other_names_same_cve": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "exploitation_status": {
+        "enum": [
+          null,
+          "exploited_in_wild",
+          "exploited_in_wild_via_linked_cves",
+          "reported_exploited_unverified",
+          "exploitation_attempts_seen",
+          "no_evidence_found",
+          "no_report_found",
+          "not_stated_on_reference_page",
+          "not_checked",
+          "not_checked_page_unreachable",
+          "not_applicable_bug_not_attack"
+        ]
+      },
+      "cve_record_affects": {
+        "type": "string"
+      },
+      "cve_record_excerpt": {
+        "type": "string"
+      },
+      "cve_record_source": {
+        "type": "string"
+      },
+      "name_is_technique_note": {
+        "type": "string"
+      },
+      "cve_id_as_written_in_source": {
+        "type": "string"
+      },
+      "reference_url_used_instead": {
+        "type": "string",
+        "pattern": "^https?://[^\\s]+$",
+        "maxLength": 2048
+      },
+      "reference_url_note": {
+        "type": "string"
+      }
+    },
+    "allOf": [
+      {
+        "if": {
+          "properties": {
+            "in_kev": {
+              "const": true
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "kev_date_added": {
+              "type": "string"
+            },
+            "kev_ransomware": {
+              "enum": [
+                "Known",
+                "Unknown"
+              ]
+            }
+          }
+        },
+        "else": {
+          "properties": {
+            "kev_date_added": {
+              "type": "null"
+            },
+            "kev_ransomware": {
+              "type": "null"
+            }
+          }
+        }
+      }
+    ]
+  }
+}

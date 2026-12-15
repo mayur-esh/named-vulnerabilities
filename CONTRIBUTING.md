@@ -1,0 +1,49 @@
+# Contributing
+
+Thank you for helping keep this dataset accurate. Every entry is a claim that someone will rely on, so every claim needs a source that a reader can open.
+
+## What every entry needs
+
+1. **A source for the name.** `reference_url` must point to a page that uses the name: the researcher's write-up, the vendor advisory, a conference talk or the CVE record.
+2. **A source for the name and CVE pairing.**
+   - If the reference page itself gives the CVE, set `cve_link_basis` to `stated_by_source`.
+   - If the CVE was assigned after the name was published, set `cve_link_basis` to `assigned_later_cve_record`, list the pages that make the link in `cve_link_sources`, and set `cve_link_relation` (for example `same_issue` or `instance_of_technique`).
+   - If you only suspect a CVE, do not put it in `cve`. Put it in `unconfirmed_candidate_cves` (rows with a CVE) or `later_cve_unconfirmed_candidates` (rows with no CVE).
+3. **A source for every real-world use claim.** Set `exploitation_status` to what the source says, and list the pages in `exploitation_sources`. "Exploited in the wild" needs a report of an actual attack, not a proof of concept or a vendor statement that exploitation is possible.
+4. **Exact names.** Write the name as the original researchers wrote it, including capital letters and punctuation.
+
+## Sources this dataset does not accept
+
+- thehackernews.com, including its posts on X. The validator rejects links to it.
+- Pages that only repeat another page. Link the original instead.
+
+## Fields you should not edit by hand
+
+`in_kev`, `kev_date_added` and `kev_ransomware` come from the CISA Known Exploited Vulnerabilities catalog. The maintainer refreshes them with:
+
+```
+python3 scripts/named_vulns.py kev
+```
+
+## Where entries go
+
+- A name with a CVE goes in `data/named_cves_merged.json`, one row per name and CVE pair. A name that covers three CVEs takes three rows.
+- A name with no CVE goes in `data/named_vulns_no_cve.json`, with `cve` set to `null`.
+- When a no-CVE entry gets a CVE, move it to `data/named_cves_merged.json` and remove it from the no-CVE file.
+- Tools, malware families and generic attack techniques without a product flaw are out of scope.
+
+The JSON schemas in `schema/` list every field and the values each one accepts.
+
+## Before you open a pull request
+
+```
+python3 -m pip install -r requirements.txt
+python3 scripts/named_vulns.py validate
+python3 scripts/named_vulns.py build
+```
+
+`validate` checks CVE ID format (and can rewrite look-alike dashes with `--fix`), duplicate rows, required fields, source rules and KEV consistency. `build` writes `dist/named-vulnerabilities.json`, the file the website reads. Commit it with your change; the pull request check fails when it is out of date.
+
+## Licence
+
+By contributing, you agree that your contribution is published under the Creative Commons Attribution-ShareAlike 4.0 International licence (CC BY-SA 4.0), the same licence as the rest of the data. See `LICENSE-DATA.md`.

@@ -1,0 +1,178 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "named_vulns_no_cve.schema.json",
+  "title": "Named vulnerabilities with no CVE",
+  "description": "One row per name that has no CVE yet.",
+  "type": "array",
+  "maxItems": 50000,
+  "items": {
+    "type": "object",
+    "required": [
+      "cve",
+      "alias",
+      "reference_url",
+      "exploitation_status",
+      "threat_actors",
+      "malware_or_tools",
+      "campaigns",
+      "first_seen_exploitation",
+      "exploitation_sources",
+      "exploitation_note",
+      "later_cve_unconfirmed_candidates",
+      "cwe"
+    ],
+    "properties": {
+      "alias": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 300
+      },
+      "reference_url": {
+        "type": "string",
+        "pattern": "^https?://[^\\s]+$",
+        "maxLength": 2048
+      },
+      "real_world_attack": {
+        "enum": [
+          null,
+          "Yes",
+          "No",
+          "No*"
+        ]
+      },
+      "attack_notes": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "real_world_attack_source": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "discoverer": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "discoverer_source": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "feed_listed_date": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+      },
+      "feed_listed_date_note": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "threat_actors": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "malware_or_tools": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "campaigns": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "first_seen_exploitation": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "exploitation_sources": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "pattern": "^https?://[^\\s]+$",
+          "maxLength": 2048
+        }
+      },
+      "exploitation_note": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "cwe": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "pattern": "^CWE-[0-9]+$"
+        }
+      },
+      "cwe_source": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "checked_by": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "cve": {
+        "type": "null"
+      },
+      "exploitation_status": {
+        "enum": [
+          "exploited_in_wild",
+          "exploited_in_wild_via_linked_cves",
+          "reported_exploited_unverified",
+          "exploitation_attempts_seen",
+          "no_evidence_found",
+          "no_report_found",
+          "not_stated_on_reference_page",
+          "not_checked",
+          "not_checked_page_unreachable",
+          "not_applicable_bug_not_attack"
+        ]
+      },
+      "later_cve_unconfirmed_candidates": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "pattern": "^CVE-[0-9]{4}-[0-9]{4,}$"
+        }
+      },
+      "later_cve_unconfirmed_note": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "enriched_on": {
+        "type": [
+          "string",
+          "null"
+        ]
+      }
+    }
+  }
+}
