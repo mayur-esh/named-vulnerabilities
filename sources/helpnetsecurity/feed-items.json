@@ -7,6 +7,131 @@
   "note": "Title, link, date, categories and a short excerpt of each post from the last 30 days, from the feeds listed. Read the article on helpnetsecurity.com for the full text.",
   "items": [
     {
+      "title": "Attackers use FortiWeb flaw to steal configs, break into internal apps (CVE-2026-142383)",
+      "link": "https://www.helpnetsecurity.com/2026/12/16/attackers-use-fortiweb-flaw-cve-2026-142383/",
+      "published": "2026-12-16T16:36:21Z",
+      "categories": [
+        "Don't miss",
+        "Hot stuff",
+        "News",
+        "attack",
+        "CVE",
+        "cybersecurity",
+        "firewall",
+        "Fortinet",
+        "threats",
+        "vulnerability"
+      ],
+      "excerpt": "Attackers are accessing Fortinet FortiWeb instances via a recently patched authentication bypass vulnerability (CVE-2026-142383) and are trying to reach and take over internal servers, cybersecurity startup Lava Security warned today. The company detected the attacks on a FortiWeb honeypot they put online on December 15, and documented what they’ve seen from this vantage point. A bypass of a previous fix FortiWeb is Fortinet’s web application firewall (WAF), used for shielding internet-facing we"
+    },
+    {
+      "title": "Exploited SAP NetWeaver SAML vulnerability hands attackers super user access (CVE-2026-120017)",
+      "link": "https://www.helpnetsecurity.com/2026/12/16/exploiting-cve-2026-120017-sap-netweaver-saml-vulnerability/",
+      "published": "2026-12-16T15:05:35Z",
+      "categories": [
+        "Don't miss",
+        "Hot stuff",
+        "News",
+        "CVE",
+        "enterprise",
+        "Onapsis",
+        "SAP",
+        "SAP security",
+        "vulnerability"
+      ],
+      "excerpt": "Attackers are exploiting CVE-2026-120017, a maximum-severity SAML 2.0 authentication bypass in SAP NetWeaver AS ABAP, Onapsis has warned. Exploitable by remote, unauthenticated attackers, the vulnerability allows them to forge a SAML authentication response and log on as any user of this platform for running business applications. The attackers are using the vulnerability to log in as SAP*, the SAP system super user, and DDIC, the ABAP Dictionary and software logistics super user, according to O"
+    },
+    {
+      "title": "Broadcom expands TrueSource Data Services with risk-based vulnerability management",
+      "link": "https://www.helpnetsecurity.com/2026/12/16/broadcom-truesource-data-services/",
+      "published": "2026-12-16T14:33:20Z",
+      "categories": [
+        "Industry news",
+        "Broadcom"
+      ],
+      "excerpt": "Broadcom has announced new continuous security capabilities for TrueSource Data Services, which provides curated, enterprise-grade distributions of Postgres, DocumentDB, MySQL, Valkey, and RabbitMQ, backed by 24×7 engine support from Broadcom engineers. TrueSource Data Services is part of the TrueSource portfolio, offerings from Broadcom designed to increase the security of the open source ecosystem that enterprise applications are built with and run on. The new capabilities help IT and security"
+    },
+    {
+      "title": "Aurascape extends security policies to shadow AI and autonomous agents",
+      "link": "https://www.helpnetsecurity.com/2026/12/16/aurascape-zero-bypass-ai-security-platform/",
+      "published": "2026-12-16T11:46:15Z",
+      "categories": [
+        "Industry news"
+      ],
+      "excerpt": "Aurascape has unveiled the Zero Bypass AI Security Platform, built so that no user or AI agent can evade enterprise AI security policy. The platform secures the AI applications and agents enterprises use and build. The company also announced $55 million in Series B funding co-led by new investor Seligman Ventures and existing investor Mayfield, with continued participation from Menlo Ventures, Celesta and CrossPoint Capital. The new round brings Aurascape’s total funding to more than … More → Th"
+    },
+    {
+      "title": "Two more Acronis Backup plugin vulnerabilities exploited in targeted attacks",
+      "link": "https://www.helpnetsecurity.com/2026/12/16/acronis-backup-plugin-cpanel-vulnerabilities-exploited/",
+      "published": "2026-12-16T11:40:32Z",
+      "categories": [
+        "Don't miss",
+        "Hot stuff",
+        "News",
+        "Acronis",
+        "CISA",
+        "exploit",
+        "vulnerability"
+      ],
+      "excerpt": "Less than two weeks after CISA flagged one Acronis Backup plugin flaw as exploited, attackers have gone after two more vulnerabilities in the same software. Web hosts and server administrators use cPanel & WHM, a control panel, to manage Linux servers and websites. Acronis’ plugin connects it to the company’s cloud platform so that admins can back up their servers and restore individual sites, databases and mailboxes. “Exploitation of SEC-12765 and SEC-12778 has been detected … More → The post T"
+    },
+    {
+      "title": "HarborMind launches self-hosted platform to trace attack paths to sensitive data",
+      "link": "https://www.helpnetsecurity.com/2026/12/16/harbormind-private-console/",
+      "published": "2026-12-16T11:36:03Z",
+      "categories": [
+        "Industry news"
+      ],
+      "excerpt": "HarborMind has announced the release of its patent-pending Private Console and Neural Fleet. Together they let security teams find their sensitive data, see who has access to it, and trace the attack paths that lead to it, across AWS, Azure, Microsoft 365, GitHub and Google Workspace. Every component runs inside the customer’s own environment, so no vendor ever holds a map of the routes to their most sensitive data. AI has changed the speed of … More → The post HarborMind launches self-hosted pl"
+    },
+    {
+      "title": "Airia automates routine AI assessments and flags overdue reviews",
+      "link": "https://www.helpnetsecurity.com/2026/12/16/airia-governance-action-center/",
+      "published": "2026-12-16T11:26:25Z",
+      "categories": [
+        "Industry news"
+      ],
+      "excerpt": "Airia has launched its Governance Action Center, a single inbox that ranks outstanding governance items by risk, explains why they require attention, and identifies the steps to resolve them. Teams address their most pressing risks first while automating routine assessments. AI inventories are growing faster than governance teams can review them. Teams must register AI assets, assess risks, assign ownership, and meet review deadlines. Disconnected tools, spreadsheets, and manual processes slow t"
+    },
+    {
+      "title": "NemesIIS hits Trend Micro; self-spreading worm hunts for vulnerable IIS servers",
+      "link": "https://www.helpnetsecurity.com/2026/12/16/nemesiis-trend-micro-breach-autohunt-worm/",
+      "published": "2026-12-16T11:04:57Z",
+      "categories": [
+        "Don't miss",
+        "Hot stuff",
+        "News",
+        "data breach",
+        "ESET",
+        "Microsoft",
+        "Trend Micro",
+        "worms"
+      ],
+      "excerpt": "Attackers exploited the NemesIIS vulnerability (CVE-2026-142748) to breach one of Trend Micro’s IIS servers and steal partner portal login data, the security company has confirmed. The compromised data includes partners’ first and last names, company names, email addresses, usernames, and partner portal login passwords. The disclosure was published on Tuesday on Trend Micro’s Japanese website. The notice doesn’t say how the passwords were stored or whether they were hashed or encrypted. Trend Mi"
+    },
+    {
+      "title": "Allstate blames AI-driven cyberattacks for widespread system outages",
+      "link": "https://www.helpnetsecurity.com/2026/12/16/allstate-ai-driven-cyberattacks-outage/",
+      "published": "2026-12-16T09:45:54Z",
+      "categories": [
+        "Don't miss",
+        "Hot stuff",
+        "News",
+        "AI",
+        "cyberattack"
+      ],
+      "excerpt": "The system disruptions that cut Allstate customers and agents off from email, payments and quoting tools in November followed what the insurer believes were AI-driven cyberattacks. Allstate is a personal lines insurer headquartered in Northbrook, Illinois. Its shares trade on the New York Stock Exchange, and besides property and liability policies, it sells protection services to customers. In an 8-K filing with the US Securities and Exchange Commission (SEC), Allstate says it identified “period"
+    },
+    {
+      "title": "Askeal Starter brings AI and curated OSINT to security teams",
+      "link": "https://www.helpnetsecurity.com/2026/12/16/askeal-starter/",
+      "published": "2026-12-16T09:08:17Z",
+      "categories": [
+        "Industry news"
+      ],
+      "excerpt": "As artificial intelligence becomes increasingly integrated into the daily workflows of IT and cybersecurity professionals, the relevance, technical accuracy and traceability of its outputs remain critical. In cybersecurity, understanding the origin of information is essential to making informed operational decisions. To address this challenge, Askeal has developed a platform that combines artificial intelligence with the expertise of its community of cybersecurity researchers, practitioners and "
+    },
+    {
       "title": "How to secure employee-built AI apps without banning them",
       "link": "https://www.helpnetsecurity.com/2026/12/16/employee-built-ai-apps-video/",
       "published": "2026-12-16T06:00:47Z",
@@ -106,6 +231,7 @@
         "News",
         "CISA",
         "Cloud Security Alliance",
+        "CVE",
         "Lupovis",
         "Palo Alto Networks",
         "VulnCheck",
@@ -151,6 +277,7 @@
         "News",
         "Censys",
         "CISA",
+        "CVE",
         "exploit",
         "Microsoft",
         "vulnerability"
