@@ -7457,7 +7457,7 @@
     "exploitation_sources": [
       "https://www.bleepingcomputer.com/news/microsoft/microsoft-exchange-year-2022-bug-in-fip-fs-breaks-email-delivery/"
     ],
-    "exploitation_note": "The reference reddit page is blocked here. BleepingComputer says the Exchange FIP-FS date bug came from storing the date in a signed int32 value and quotes Microsoft that it \"is not a security-related issue.\" No exploitation reported.",
+    "exploitation_note": null,
     "later_cve_unconfirmed_candidates": [],
     "later_cve_unconfirmed_note": null,
     "cwe": [],

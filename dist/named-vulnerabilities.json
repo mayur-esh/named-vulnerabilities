@@ -2,8 +2,8 @@
   "schema_version": 1,
   "metadata": {
     "data_as_of": "2026-12-16",
-    "kev_catalog_version": "2026.12.15",
-    "kev_date_released": "2026-12-15T17:48:53.3599Z",
+    "kev_catalog_version": "2026.12.16",
+    "kev_date_released": "2026-12-16T17:50:52.8355Z",
     "license": {
       "name": "CC BY-SA 4.0",
       "url": "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -30938,9 +30938,9 @@
       "reference_url": "https://www.ox.security/confirmed-critical-the-grafana-ghost-exposes-36-of-public-facing-instances-to-malicious-account-takeover/",
       "real_world_attack": null,
       "attack_notes": null,
-      "in_kev": false,
-      "kev_date_added": null,
-      "kev_ransomware": null,
+      "in_kev": true,
+      "kev_date_added": "2026-12-16",
+      "kev_ransomware": "Unknown",
       "exploitation_status": "exploitation_attempts_seen",
       "threat_actors": [],
       "malware_or_tools": [],
@@ -45851,7 +45851,7 @@
       "exploitation_sources": [
         "https://www.bleepingcomputer.com/news/microsoft/microsoft-exchange-year-2022-bug-in-fip-fs-breaks-email-delivery/"
       ],
-      "exploitation_note": "The reference reddit page is blocked here. BleepingComputer says the Exchange FIP-FS date bug came from storing the date in a signed int32 value and quotes Microsoft that it \"is not a security-related issue.\" No exploitation reported.",
+      "exploitation_note": null,
       "cwe": [],
       "feed_listed_date": "2022-01-01",
       "date_added": null
