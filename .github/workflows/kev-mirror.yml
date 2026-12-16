@@ -1,0 +1,94 @@
+name: Mirror CISA KEV catalog
+
+# Keeps a copy of CISA's Known Exploited Vulnerabilities catalog in this repository,
+# so tools that can read raw.githubusercontent.com but not www.cisa.gov can use it.
+# Commits only when the downloaded catalog differs from the stored copy.
+
+on:
+  schedule:
+    # Every 4 hours. CISA adds entries on weekdays at varying times.
+    - cron: "23 */4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: kev-mirror
+  cancel-in-progress: false
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      KEV_URL: https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json
+      KEV_PATH: sources/cisa-kev/known_exploited_vulnerabilities.json
+      MAX_DROP: "10"
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download the catalog
+        run: |
+          set -euo pipefail
+          curl --fail --silent --show-error --location --proto '=https' --proto-redir '=https' \
+            --tlsv1.2 --retry 4 --retry-delay 30 --retry-all-errors --max-time 120 \
+            --max-filesize 52428800 \
+            --user-agent "named-vulnerabilities-data (+https://github.com/${GITHUB_REPOSITORY})" \
+            --output "$RUNNER_TEMP/kev.json" "$KEV_URL"
+
+      - name: Check the download is a complete KEV catalog
+        run: |
+          set -euo pipefail
+          new="$RUNNER_TEMP/kev.json"
+          if ! jq -e '
+              (.catalogVersion | type == "string" and test("^[0-9]{4}\\.[0-9]{2}\\.[0-9]{2}$"))
+              and (.dateReleased | type == "string")
+              and (.vulnerabilities | type == "array" and length > 1000)
+              and (.count == (.vulnerabilities | length))
+              and all(.vulnerabilities[]; .cveID | type == "string" and test("^CVE-[0-9]{4}-[0-9]{4,}$"))
+            ' "$new" > /dev/null; then
+            echo "::error::The download is not a complete CISA KEV catalog. Nothing was saved."
+            exit 1
+          fi
+          new_version=$(jq -r .catalogVersion "$new")
+          new_count=$(jq -r .count "$new")
+          echo "Downloaded catalog $new_version with $new_count entries."
+          if [ -f "$KEV_PATH" ]; then
+            old_version=$(jq -r .catalogVersion "$KEV_PATH")
+            old_count=$(jq -r .count "$KEV_PATH")
+            # Catalog versions are YYYY.MM.DD, so text order is date order.
+            if [[ "$new_version" < "$old_version" ]]; then
+              echo "::error::Downloaded catalog $new_version is older than the stored $old_version. Nothing was saved."
+              exit 1
+            fi
+            if (( new_count < old_count - MAX_DROP )); then
+              echo "::error::Entries fell from $old_count to $new_count. Nothing was saved; check the catalog by hand."
+              exit 1
+            fi
+          fi
+
+      - name: Save and commit when the catalog changed
+        run: |
+          set -euo pipefail
+          new="$RUNNER_TEMP/kev.json"
+          if [ -f "$KEV_PATH" ] && cmp -s "$new" "$KEV_PATH"; then
+            echo "Stored catalog is already current."
+            exit 0
+          fi
+          mkdir -p "$(dirname "$KEV_PATH")"
+          cp "$new" "$KEV_PATH"
+          version=$(jq -r .catalogVersion "$KEV_PATH")
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add "$KEV_PATH"
+          git commit -m "CISA KEV catalog $version"
+          for attempt in 1 2 3; do
+            if git pull --rebase origin "$GITHUB_REF_NAME" && git push origin "HEAD:$GITHUB_REF_NAME"; then
+              echo "Saved catalog $version."
+              exit 0
+            fi
+            sleep $((attempt * 10))
+          done
+          echo "::error::Could not push the catalog after 3 tries."
+          exit 1
