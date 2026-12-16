@@ -75,14 +75,6 @@ Each release is named after the data date, `data_as_of` in `data/metadata.json`.
 
 `build` keeps `version` and `date-released` in `CITATION.cff`, and `version` and `publication_date` in `.zenodo.json`, in step with the data date. A release number you add by hand, such as `.1`, is kept. `build --check` fails, locally and in the workflow, when either file does not match, and `validate` refuses a `doi` line that is not a bare DOI in quotes.
 
-To release:
-
-1. Run `validate`, then `build`, and commit the result.
-2. On GitHub, draft a new release with the tag `v` plus the version in `CITATION.cff`, for example `v2026.12.15`, on the `main` branch.
-3. Publish the release. When the repository is switched on in Zenodo, Zenodo archives the release and gives it a DOI.
-
-If the repository holds both `.zenodo.json` and `CITATION.cff`, Zenodo uses only `.zenodo.json`, so a change to the title, author, description or licence goes into both files.
-
 ## Statistics definitions
 
 Counts are per unique CVE, because one CVE can carry several names.
@@ -92,16 +84,6 @@ Counts are per unique CVE, because one CVE can carry several names.
 - **Real-world use recorded from a source:** any row for the CVE has the classification table marked Yes, or an exploitation status of exploited in the wild (directly or through linked CVEs). A flag set for a whole family of names does not count; each CVE needs a source of its own. Rows that no one has checked for exploitation count as not recorded, so this figure is a lower bound.
 
 The two measures are kept apart and never combined into one "exploited" figure.
-
-## Protecting the main branch
-
-Outside contributors work through pull requests. In the repository settings, add a branch protection rule (or ruleset) for `main` that:
-
-1. Requires a pull request before merging, with at least one approving review.
-2. Requires the `validate` status check to pass, with the branch up to date before merging.
-3. Blocks force pushes and branch deletion.
-
-The workflow runs with read-only permissions and does not use `pull_request_target`, so code in a pull request from a fork never runs with write access or secrets.
 
 ## Licence
 
