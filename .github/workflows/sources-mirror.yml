@@ -1,6 +1,6 @@
-name: Mirror Vulnerability Garden and Help Net Security
+name: Mirror Vulnerability Garden and security news feeds
 
-# Keeps copies of two sources in this repository, so tools that can read
+# Keeps copies of these sources in this repository, so tools that can read
 # raw.githubusercontent.com but not these sites can use them.
 # Each job commits only when its copy changed.
 
@@ -101,14 +101,34 @@ jobs:
           echo "::error::Could not push after 3 tries."
           exit 1
 
-  helpnetsecurity:
+  feeds:
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    strategy:
+      # One blocked site must not stop the other feeds from being saved.
+      fail-fast: false
+      matrix:
+        include:
+          # Each site's main feed holds only its newest posts; the topic feed reaches
+          # further back for vulnerability posts. Items are merged by link.
+          - id: helpnetsecurity
+            source: Help Net Security
+            site: www.helpnetsecurity.com
+            urls: "https://www.helpnetsecurity.com/feed/ https://www.helpnetsecurity.com/tag/vulnerability/feed/"
+          - id: bleepingcomputer
+            source: BleepingComputer
+            site: www.bleepingcomputer.com
+            urls: "https://www.bleepingcomputer.com/feed/"
+          - id: securityweek
+            source: SecurityWeek
+            site: www.securityweek.com
+            urls: "https://www.securityweek.com/feed/ https://www.securityweek.com/category/vulnerabilities/feed/"
+    name: feed (${{ matrix.id }})
     env:
-      # The main feed holds only the 10 newest posts; the vulnerability tag feed
-      # reaches further back for vulnerability posts. Items are merged by link.
-      SRC_URLS: "https://www.helpnetsecurity.com/feed/ https://www.helpnetsecurity.com/tag/vulnerability/feed/"
-      DST_PATH: sources/helpnetsecurity/feed-items.json
+      SOURCE_NAME: ${{ matrix.source }}
+      SITE: ${{ matrix.site }}
+      SRC_URLS: ${{ matrix.urls }}
+      DST_PATH: sources/${{ matrix.id }}/feed-items.json
       KEEP_DAYS: "30"
     steps:
       - uses: actions/checkout@v4
@@ -149,7 +169,8 @@ jobs:
           from pathlib import Path
 
           dst, keep_days, sources = Path(sys.argv[1]), int(sys.argv[2]), sys.argv[3:]
-          prefix = "https://www.helpnetsecurity.com/"
+          source_name, site = os.environ["SOURCE_NAME"], os.environ["SITE"]
+          prefix = f"https://{site}/"
 
           def fail(msg):
               print(f"::error::{msg} Nothing was saved.")
@@ -158,7 +179,7 @@ jobs:
           def excerpt(raw):
               text = html.unescape(re.sub(r"<[^>]+>", " ", raw or ""))
               text = " ".join(text.split())
-              text = re.sub(r"\s*The post .* appeared first on Help Net Security\.?$", "", text)
+              text = re.sub(r"\s*The post .* appeared first on .*?\.?$", "", text)
               return text[:500]
 
           roots = []
@@ -192,7 +213,7 @@ jobs:
                   "excerpt": excerpt(it.findtext("description")),
               }
           if skipped:
-              print(f"::warning::Skipped {skipped} item(s) without a title, a Help Net Security link or a date.")
+              print(f"::warning::Skipped {skipped} item(s) without a title, a {source_name} link or a date.")
           if not new_items:
               fail("The feeds have no usable items.")
           print(f"Feeds have {len(new_items)} usable item(s).")
@@ -207,9 +228,9 @@ jobs:
                   if datetime.fromisoformat(i["published"].replace("Z", "+00:00")) >= cutoff]
           kept.sort(key=lambda i: (i["published"], i["link"]), reverse=True)
           out = {
-              "source": "Help Net Security",
+              "source": source_name,
               "feed_urls": os.environ["SRC_URLS"].split(),
-              "note": f"Title, link, date, categories and a short excerpt of each post from the last {keep_days} days, from the feeds listed. Read the article on helpnetsecurity.com for the full text.",
+              "note": f"Title, link, date, categories and a short excerpt of each post from the last {keep_days} days, from the feeds listed. Read the article on {site.removeprefix('www.')} for the full text.",
               "items": kept,
           }
           dst.parent.mkdir(parents=True, exist_ok=True)
@@ -230,7 +251,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
           git add "$DST_PATH"
-          git commit -m "Help Net Security feed items, $count stored"
+          git commit -m "$SOURCE_NAME feed items, $count stored"
           for attempt in 1 2 3; do
             if git pull --rebase origin "$GITHUB_REF_NAME" && git push origin "HEAD:$GITHUB_REF_NAME"; then
               echo "Saved feed items."
