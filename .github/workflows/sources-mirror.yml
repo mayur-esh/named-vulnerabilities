@@ -1,0 +1,221 @@
+name: Mirror Vulnerability Garden and Help Net Security
+
+# Keeps copies of two sources in this repository, so tools that can read
+# raw.githubusercontent.com but not these sites can use them.
+# Each job commits only when its copy changed.
+
+on:
+  schedule:
+    # Every 2 hours.
+    - cron: "37 */2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sources-mirror
+  cancel-in-progress: false
+
+jobs:
+  garden:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      SRC_URL: https://vulnerability.garden/vulns.json
+      DST_PATH: sources/vulnerability-garden/vulns.json
+      MIN_ENTRIES: "500"
+      MAX_DROP_PERCENT: "5"
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download vulns.json
+        run: |
+          set -euo pipefail
+          curl --fail --silent --show-error --location --proto '=https' --proto-redir '=https' \
+            --tlsv1.2 --retry 4 --retry-delay 30 --retry-all-errors --max-time 120 \
+            --max-filesize 20971520 \
+            --user-agent "named-vulnerabilities-data (+https://github.com/${GITHUB_REPOSITORY})" \
+            --output "$RUNNER_TEMP/vulns.json" "$SRC_URL"
+
+      - name: Check the download looks like the full Garden list
+        # The Garden file is not strict JSON (it has unescaped quotes and tabs in some
+        # values), so it is stored byte for byte and checked by shape, not parsed.
+        run: |
+          set -euo pipefail
+          new="$RUNNER_TEMP/vulns.json"
+          # No pipes here: with pipefail, a reader that stops early would end the step silently.
+          first=$(awk 'match($0, /[^ \t\r]/) { print substr($0, RSTART, 1); exit }' "$new")
+          head -c 2048 "$new" > "$RUNNER_TEMP/start.txt"
+          if [ "$first" != "[" ] || grep -qi '<html' "$RUNNER_TEMP/start.txt"; then
+            echo "::error::The download does not look like vulns.json. Nothing was saved."
+            exit 1
+          fi
+          new_count=$(grep -c '"canonical-link"' "$new" || true)
+          echo "Downloaded vulns.json with $new_count entries."
+          if (( new_count < MIN_ENTRIES )); then
+            echo "::error::Only $new_count entries, fewer than $MIN_ENTRIES. Nothing was saved."
+            exit 1
+          fi
+          if [ -f "$DST_PATH" ]; then
+            old_count=$(grep -c '"canonical-link"' "$DST_PATH" || true)
+            if (( new_count * 100 < old_count * (100 - MAX_DROP_PERCENT) )); then
+              echo "::error::Entries fell from $old_count to $new_count. Nothing was saved; check the Garden by hand."
+              exit 1
+            fi
+          fi
+
+      - name: Save and commit when vulns.json or its credit changed
+        run: |
+          set -euo pipefail
+          new="$RUNNER_TEMP/vulns.json"
+          dir="$(dirname "$DST_PATH")"
+          mkdir -p "$dir"
+          cmp -s "$new" "$DST_PATH" 2>/dev/null || cp "$new" "$DST_PATH"
+          # Credit and licence, as CC BY-SA 4.0 asks for in a redistributed copy.
+          cat > "$dir/README.md" <<'MD'
+          # Vulnerability Garden copy
+
+          This folder holds an unchanged copy of `vulns.json` from [Vulnerability Garden](https://vulnerability.garden), © 2026 by [Shellsharks](https://shellsharks.com/about), licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+          Source repository: <https://codeberg.org/shellsharks/vulnerability-garden>
+
+          The workflow `.github/workflows/sources-mirror.yml` refreshes the file every 2 hours and does not change its contents.
+          MD
+          git add "$DST_PATH" "$dir/README.md"
+          if git diff --cached --quiet; then
+            echo "Stored copy is already current."
+            exit 0
+          fi
+          count=$(grep -c '"canonical-link"' "$DST_PATH" || true)
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Vulnerability Garden vulns.json, $count entries"
+          for attempt in 1 2 3; do
+            if git pull --rebase origin "$GITHUB_REF_NAME" && git push origin "HEAD:$GITHUB_REF_NAME"; then
+              echo "Saved vulns.json."
+              exit 0
+            fi
+            sleep $((attempt * 10))
+          done
+          echo "::error::Could not push after 3 tries."
+          exit 1
+
+  helpnetsecurity:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      SRC_URL: https://www.helpnetsecurity.com/feed/
+      DST_PATH: sources/helpnetsecurity/feed-items.json
+      KEEP_DAYS: "30"
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download the feed
+        run: |
+          set -euo pipefail
+          curl --fail --silent --show-error --location --proto '=https' --proto-redir '=https' \
+            --tlsv1.2 --retry 4 --retry-delay 30 --retry-all-errors --max-time 120 \
+            --max-filesize 10485760 \
+            --user-agent "named-vulnerabilities-data (+https://github.com/${GITHUB_REPOSITORY})" \
+            --output "$RUNNER_TEMP/feed.xml" "$SRC_URL"
+
+      - name: Add new feed items to the stored list
+        # Keeps title, link, date, categories and a short plain-text excerpt for each
+        # post from the last KEEP_DAYS days. Full article text is not stored.
+        run: |
+          set -euo pipefail
+          python3 -I - "$RUNNER_TEMP/feed.xml" "$DST_PATH" "$KEEP_DAYS" <<'PY'
+          import html, json, re, sys
+          import xml.etree.ElementTree as ET
+          from datetime import datetime, timedelta, timezone
+          from email.utils import parsedate_to_datetime
+          from pathlib import Path
+
+          src, dst, keep_days = sys.argv[1], Path(sys.argv[2]), int(sys.argv[3])
+          prefix = "https://www.helpnetsecurity.com/"
+
+          def fail(msg):
+              print(f"::error::{msg} Nothing was saved.")
+              sys.exit(1)
+
+          try:
+              root = ET.parse(src).getroot()
+          except ET.ParseError as e:
+              fail(f"The feed is not valid XML ({e}).")
+          if root.tag != "rss" or root.find("channel") is None:
+              fail("The download is not an RSS feed.")
+
+          def excerpt(raw):
+              text = html.unescape(re.sub(r"<[^>]+>", " ", raw or ""))
+              text = " ".join(text.split())
+              text = re.sub(r"\s*The post .* appeared first on Help Net Security\.?$", "", text)
+              return text[:500]
+
+          new_items, skipped = {}, 0
+          for it in root.iter("item"):
+              title = " ".join((it.findtext("title") or "").split())
+              link = (it.findtext("link") or "").strip()
+              try:
+                  published = parsedate_to_datetime(it.findtext("pubDate") or "").astimezone(timezone.utc)
+              except (TypeError, ValueError):
+                  published = None
+              if not title or not link.startswith(prefix) or published is None:
+                  skipped += 1
+                  continue
+              new_items[link] = {
+                  "title": html.unescape(title),
+                  "link": link,
+                  "published": published.isoformat(timespec="seconds").replace("+00:00", "Z"),
+                  "categories": [c.text.strip() for c in it.findall("category") if c.text and c.text.strip()],
+                  "excerpt": excerpt(it.findtext("description")),
+              }
+          if skipped:
+              print(f"::warning::Skipped {skipped} item(s) without a title, a Help Net Security link or a date.")
+          if not new_items:
+              fail("The feed has no usable items.")
+          print(f"Feed has {len(new_items)} usable item(s).")
+
+          items = {}
+          if dst.exists():
+              for item in json.loads(dst.read_text(encoding="utf-8")).get("items", []):
+                  items[item["link"]] = item
+          items.update(new_items)
+          cutoff = datetime.now(timezone.utc) - timedelta(days=keep_days)
+          kept = [i for i in items.values()
+                  if datetime.fromisoformat(i["published"].replace("Z", "+00:00")) >= cutoff]
+          kept.sort(key=lambda i: (i["published"], i["link"]), reverse=True)
+          out = {
+              "source": "Help Net Security",
+              "feed_url": "https://www.helpnetsecurity.com/feed/",
+              "note": f"Title, link, date, categories and a short excerpt of each post from the last {keep_days} days. Read the article on helpnetsecurity.com for the full text.",
+              "items": kept,
+          }
+          dst.parent.mkdir(parents=True, exist_ok=True)
+          tmp = dst.with_suffix(".tmp")
+          tmp.write_text(json.dumps(out, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+          tmp.replace(dst)
+          print(f"Stored list has {len(kept)} item(s).")
+          PY
+
+      - name: Commit when the stored list changed
+        run: |
+          set -euo pipefail
+          if git diff --quiet -- "$DST_PATH" && git ls-files --error-unmatch "$DST_PATH" >/dev/null 2>&1; then
+            echo "Stored list is already current."
+            exit 0
+          fi
+          count=$(python3 -I -c 'import json,sys; print(len(json.load(open(sys.argv[1]))["items"]))' "$DST_PATH")
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add "$DST_PATH"
+          git commit -m "Help Net Security feed items, $count stored"
+          for attempt in 1 2 3; do
+            if git pull --rebase origin "$GITHUB_REF_NAME" && git push origin "HEAD:$GITHUB_REF_NAME"; then
+              echo "Saved feed items."
+              exit 0
+            fi
+            sleep $((attempt * 10))
+          done
+          echo "::error::Could not push after 3 tries."
+          exit 1
