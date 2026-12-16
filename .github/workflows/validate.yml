@@ -1,0 +1,51 @@
+name: Validate dataset
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    # Weekly check of the KEV fields against the live CISA catalog (Monday 14:00 UTC).
+    - cron: "0 14 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: validate-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install jsonschema
+        run: python -m pip install --require-hashes --no-deps -r requirements.lock
+      - name: Validate data files
+        run: python scripts/named_vulns.py validate
+      - name: Check the plugin bundle is current
+        run: python scripts/named_vulns.py build --check
+
+  kev-drift:
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install jsonschema
+        run: python -m pip install --require-hashes --no-deps -r requirements.lock
+      - name: Compare KEV fields with the live CISA catalog
+        run: python scripts/named_vulns.py kev --check
