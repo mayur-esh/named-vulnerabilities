@@ -105,46 +105,55 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     env:
-      SRC_URL: https://www.helpnetsecurity.com/feed/
+      # The main feed holds only the 10 newest posts; the vulnerability tag feed
+      # reaches further back for vulnerability posts. Items are merged by link.
+      SRC_URLS: "https://www.helpnetsecurity.com/feed/ https://www.helpnetsecurity.com/tag/vulnerability/feed/"
       DST_PATH: sources/helpnetsecurity/feed-items.json
       KEEP_DAYS: "30"
     steps:
       - uses: actions/checkout@v4
 
-      - name: Download the feed
+      - name: Download the feeds
         run: |
-          set -euo pipefail
-          curl --fail --silent --show-error --location --proto '=https' --proto-redir '=https' \
-            --tlsv1.2 --retry 4 --retry-delay 30 --retry-all-errors --max-time 120 \
-            --max-filesize 10485760 \
-            --user-agent "named-vulnerabilities-data (+https://github.com/${GITHUB_REPOSITORY})" \
-            --output "$RUNNER_TEMP/feed.xml" "$SRC_URL"
+          set -uo pipefail
+          got=0
+          i=0
+          for url in $SRC_URLS; do
+            i=$((i + 1))
+            if curl --fail --silent --show-error --location --proto '=https' --proto-redir '=https' \
+                --tlsv1.2 --retry 4 --retry-delay 30 --retry-all-errors --max-time 120 \
+                --max-filesize 10485760 \
+                --user-agent "named-vulnerabilities-data (+https://github.com/${GITHUB_REPOSITORY})" \
+                --output "$RUNNER_TEMP/feed-$i.xml" "$url"; then
+              got=$((got + 1))
+            else
+              echo "::warning::Could not download $url."
+              rm -f "$RUNNER_TEMP/feed-$i.xml"
+            fi
+          done
+          if (( got == 0 )); then
+            echo "::error::No feed could be downloaded. Nothing was saved."
+            exit 1
+          fi
 
       - name: Add new feed items to the stored list
         # Keeps title, link, date, categories and a short plain-text excerpt for each
         # post from the last KEEP_DAYS days. Full article text is not stored.
         run: |
           set -euo pipefail
-          python3 -I - "$RUNNER_TEMP/feed.xml" "$DST_PATH" "$KEEP_DAYS" <<'PY'
-          import html, json, re, sys
+          python3 -I - "$DST_PATH" "$KEEP_DAYS" "$RUNNER_TEMP"/feed-*.xml <<'PY'
+          import html, json, os, re, sys
           import xml.etree.ElementTree as ET
           from datetime import datetime, timedelta, timezone
           from email.utils import parsedate_to_datetime
           from pathlib import Path
 
-          src, dst, keep_days = sys.argv[1], Path(sys.argv[2]), int(sys.argv[3])
+          dst, keep_days, sources = Path(sys.argv[1]), int(sys.argv[2]), sys.argv[3:]
           prefix = "https://www.helpnetsecurity.com/"
 
           def fail(msg):
               print(f"::error::{msg} Nothing was saved.")
               sys.exit(1)
-
-          try:
-              root = ET.parse(src).getroot()
-          except ET.ParseError as e:
-              fail(f"The feed is not valid XML ({e}).")
-          if root.tag != "rss" or root.find("channel") is None:
-              fail("The download is not an RSS feed.")
 
           def excerpt(raw):
               text = html.unescape(re.sub(r"<[^>]+>", " ", raw or ""))
@@ -152,8 +161,20 @@ jobs:
               text = re.sub(r"\s*The post .* appeared first on Help Net Security\.?$", "", text)
               return text[:500]
 
+          roots = []
+          for src in sources:
+              try:
+                  root = ET.parse(src).getroot()
+              except (ET.ParseError, OSError) as e:
+                  print(f"::warning::{Path(src).name} could not be read as XML ({e}); skipped.")
+                  continue
+              if root.tag != "rss" or root.find("channel") is None:
+                  print(f"::warning::{Path(src).name} is not an RSS feed; skipped.")
+                  continue
+              roots.append(root)
+
           new_items, skipped = {}, 0
-          for it in root.iter("item"):
+          for it in (item for root in roots for item in root.iter("item")):
               title = " ".join((it.findtext("title") or "").split())
               link = (it.findtext("link") or "").strip()
               try:
@@ -173,8 +194,8 @@ jobs:
           if skipped:
               print(f"::warning::Skipped {skipped} item(s) without a title, a Help Net Security link or a date.")
           if not new_items:
-              fail("The feed has no usable items.")
-          print(f"Feed has {len(new_items)} usable item(s).")
+              fail("The feeds have no usable items.")
+          print(f"Feeds have {len(new_items)} usable item(s).")
 
           items = {}
           if dst.exists():
@@ -187,8 +208,8 @@ jobs:
           kept.sort(key=lambda i: (i["published"], i["link"]), reverse=True)
           out = {
               "source": "Help Net Security",
-              "feed_url": "https://www.helpnetsecurity.com/feed/",
-              "note": f"Title, link, date, categories and a short excerpt of each post from the last {keep_days} days. Read the article on helpnetsecurity.com for the full text.",
+              "feed_urls": os.environ["SRC_URLS"].split(),
+              "note": f"Title, link, date, categories and a short excerpt of each post from the last {keep_days} days, from the feeds listed. Read the article on helpnetsecurity.com for the full text.",
               "items": kept,
           }
           dst.parent.mkdir(parents=True, exist_ok=True)
