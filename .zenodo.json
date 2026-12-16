@@ -1,0 +1,35 @@
+{
+  "upload_type": "dataset",
+  "title": "Named Vulnerabilities Dataset",
+  "creators": [
+    {
+      "name": "PenTestIT.com"
+    }
+  ],
+  "description": "<p>Named security vulnerabilities (Heartbleed, Log4Shell, Certifried and so on) mapped to their CVE IDs, with CISA Known Exploited Vulnerabilities (KEV) status, known ransomware use and sourced evidence of real-world use. Names that have no CVE yet are listed separately, grouped by the evidence of real-world use.</p><p>Source repository: <a href=\"https://github.com/mayur-esh/named-vulnerabilities\">https://github.com/mayur-esh/named-vulnerabilities</a></p>",
+  "version": "2026.12.16",
+  "publication_date": "2026-12-16",
+  "access_right": "open",
+  "license": "cc-by-sa-4.0",
+  "keywords": [
+    "named vulnerabilities",
+    "CVE",
+    "CISA KEV",
+    "known exploited vulnerabilities",
+    "ransomware",
+    "vulnerability names"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://vulnerability.garden",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    }
+  ],
+  "notes": "Builds on Vulnerability Garden by Shellsharks (https://vulnerability.garden), licensed under CC BY-SA 4.0. KEV fields come from the CISA Known Exploited Vulnerabilities catalog (https://www.cisa.gov/known-exploited-vulnerabilities-catalog). The KEV catalog version used is recorded in data/metadata.json."
+}
