@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "metadata": {
-    "data_as_of": "2026-12-15",
+    "data_as_of": "2026-12-16",
     "kev_catalog_version": "2026.12.15",
     "kev_date_released": "2026-12-15T17:48:53.3599Z",
     "license": {
@@ -41381,7 +41381,7 @@
       "cwe": [
         "CWE-347"
       ],
-      "feed_listed_date": null,
+      "feed_listed_date": "2026-12-16",
       "date_added": "2026-12-15",
       "added_at": "2026-12-15T21:46:43Z"
     },
@@ -41414,7 +41414,7 @@
       "cwe": [
         "CWE-184"
       ],
-      "feed_listed_date": null,
+      "feed_listed_date": "2026-12-16",
       "date_added": "2026-12-15",
       "added_at": "2026-12-15T21:46:43Z"
     },
@@ -41446,7 +41446,7 @@
       "cwe": [
         "CWE-347"
       ],
-      "feed_listed_date": null,
+      "feed_listed_date": "2026-12-16",
       "date_added": "2026-12-15",
       "added_at": "2026-12-15T21:46:43Z"
     },
@@ -41478,7 +41478,7 @@
       "cwe": [
         "CWE-347"
       ],
-      "feed_listed_date": null,
+      "feed_listed_date": "2026-12-16",
       "date_added": "2026-12-15",
       "added_at": "2026-12-15T21:46:43Z"
     },
@@ -41510,9 +41510,43 @@
       "cwe": [
         "CWE-347"
       ],
-      "feed_listed_date": null,
+      "feed_listed_date": "2026-12-16",
       "date_added": "2026-12-15",
       "added_at": "2026-12-15T21:46:43Z"
+    },
+    {
+      "cve": "CVE-2026-127507",
+      "alias": "Oracle24Shell",
+      "reference_url": "https://www.oracle24shell.com/",
+      "real_world_attack": null,
+      "attack_notes": null,
+      "in_kev": false,
+      "kev_date_added": null,
+      "kev_ransomware": null,
+      "exploitation_status": "no_report_found",
+      "threat_actors": [],
+      "malware_or_tools": [],
+      "campaigns": [],
+      "first_seen_exploitation": null,
+      "exploitation_sources": [
+        "https://www.oracle24shell.com/",
+        "https://xint.io/blog/oracle24shell-remote-code-execution",
+        "https://cveawg.mitre.org/api/cve/CVE-2026-127507"
+      ],
+      "cve_link_relation": "same_issue",
+      "cve_link_sources": [
+        "https://www.oracle24shell.com/",
+        "https://xint.io/blog/oracle24shell-remote-code-execution",
+        "https://cveawg.mitre.org/api/cve/CVE-2026-127507"
+      ],
+      "unconfirmed_candidate_cves": [],
+      "cve_record_affects": "Oracle Corporation Oracle Database Server (XML Database component) 19.3 to 19.32, 21.3 to 21.24, 23.4.0 to 23.26.3; fixed in 19.33 and 23.26.4, and for 21.x in the December 2026 Critical Security Patch Update (per Xint). Xint says the flaw dates to 9.2.0.1 (2002). CWE-284 is from the CISA ADP container; Xint describes an out-of-bounds write.",
+      "cwe": [
+        "CWE-284"
+      ],
+      "feed_listed_date": "2026-12-16",
+      "date_added": "2026-12-16",
+      "added_at": "2026-12-16T17:13:09Z"
     }
   ],
   "no_cve_entries": [

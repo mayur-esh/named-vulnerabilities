@@ -66784,9 +66784,11 @@
     "first_seen_exploitation": null,
     "exploitation_sources": [],
     "exploitation_note": null,
-    "cwe": [],
-    "cwe_source": null,
-    "checked_by": null
+    "cwe": [
+      "CWE-73"
+    ],
+    "cwe_source": "https://cveawg.mitre.org/api/cve/CVE-2026-124827",
+    "checked_by": "CVE record read 2026-12-15 (CWE only; exploitation left unset)"
   },
   {
     "cve": "CVE-2026-125396",
@@ -67670,16 +67672,21 @@
     "unconfirmed_candidate_cves": [],
     "other_names_same_cve": [],
     "discoverer_source": "https://vbulletin2shell.com",
-    "exploitation_status": null,
+    "exploitation_status": "no_report_found",
     "threat_actors": [],
     "malware_or_tools": [],
     "campaigns": [],
     "first_seen_exploitation": null,
-    "exploitation_sources": [],
-    "exploitation_note": null,
-    "cwe": [],
-    "cwe_source": null,
-    "checked_by": null
+    "exploitation_sources": [
+      "https://watchtowr.com/intelligence/vbulletin2shell-vbulletin-cve-2026-137330-faq/",
+      "https://cveawg.mitre.org/api/cve/CVE-2026-137330"
+    ],
+    "exploitation_note": "watchTowr FAQ (published 3 December 2026, updated 4 December 2026): no exploitation in the wild reported as of 3 December 2026, no public attribution, CISA reports a public proof of concept. CISA ADP on the CVE record (4 December 2026): Exploitation poc. Not in CISA KEV 2026.12.15.",
+    "cwe": [
+      "CWE-502"
+    ],
+    "cwe_source": "https://cveawg.mitre.org/api/cve/CVE-2026-137330",
+    "checked_by": "watchTowr FAQ and CVE record read 2026-12-15"
   },
   {
     "cve": "CVE-2026-142748",
@@ -68069,9 +68076,10 @@
     "kev_date_added": null,
     "kev_ransomware": null,
     "discoverer": "Oren Yomtov (Act Security)",
-    "feed_listed_date": null,
-    "feed_listed_date_note": "not listed in the Vulnerability Garden feed or x2shell.dev as of 2026-12-15",
+    "feed_listed_date": "2026-12-16",
+    "feed_listed_date_note": "date added to the Vulnerability Garden feed, not the disclosure date",
     "date_added": "2026-12-15",
+    "added_at": "2026-12-15T21:46:43Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "researcher_page"
@@ -68115,9 +68123,10 @@
     "kev_date_added": null,
     "kev_ransomware": null,
     "discoverer": "Oren Yomtov (Act Security)",
-    "feed_listed_date": null,
-    "feed_listed_date_note": "not listed in the Vulnerability Garden feed or x2shell.dev as of 2026-12-15",
+    "feed_listed_date": "2026-12-16",
+    "feed_listed_date_note": "date added to the Vulnerability Garden feed, not the disclosure date",
     "date_added": "2026-12-15",
+    "added_at": "2026-12-15T21:46:43Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "researcher_page"
@@ -68161,9 +68170,10 @@
     "kev_date_added": null,
     "kev_ransomware": null,
     "discoverer": "Oren Yomtov (Act Security)",
-    "feed_listed_date": null,
-    "feed_listed_date_note": "not listed in the Vulnerability Garden feed or x2shell.dev as of 2026-12-15",
+    "feed_listed_date": "2026-12-16",
+    "feed_listed_date_note": "date added to the Vulnerability Garden feed, not the disclosure date",
     "date_added": "2026-12-15",
+    "added_at": "2026-12-15T21:46:43Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "researcher_page"
@@ -68206,9 +68216,10 @@
     "kev_date_added": null,
     "kev_ransomware": null,
     "discoverer": "Oren Yomtov (Act Security)",
-    "feed_listed_date": null,
-    "feed_listed_date_note": "not listed in the Vulnerability Garden feed or x2shell.dev as of 2026-12-15",
+    "feed_listed_date": "2026-12-16",
+    "feed_listed_date_note": "date added to the Vulnerability Garden feed, not the disclosure date",
     "date_added": "2026-12-15",
+    "added_at": "2026-12-15T21:46:43Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "researcher_page"
@@ -68251,9 +68262,10 @@
     "kev_date_added": null,
     "kev_ransomware": null,
     "discoverer": "Oren Yomtov (Act Security)",
-    "feed_listed_date": null,
-    "feed_listed_date_note": "not listed in the Vulnerability Garden feed or x2shell.dev as of 2026-12-15",
+    "feed_listed_date": "2026-12-16",
+    "feed_listed_date_note": "date added to the Vulnerability Garden feed, not the disclosure date",
     "date_added": "2026-12-15",
+    "added_at": "2026-12-15T21:46:43Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "researcher_page"
@@ -68285,5 +68297,53 @@
     ],
     "cwe_source": "https://cveawg.mitre.org/api/cve/CVE-2026-122267",
     "checked_by": "Act Security page and CVE record read 2026-12-15"
+  },
+  {
+    "cve": "CVE-2026-127507",
+    "alias": "Oracle24Shell",
+    "reference_url": "https://www.oracle24shell.com/",
+    "real_world_attack": null,
+    "attack_notes": null,
+    "in_kev": false,
+    "kev_date_added": null,
+    "kev_ransomware": null,
+    "discoverer": "Taisic Yun (Xint)",
+    "feed_listed_date": "2026-12-16",
+    "feed_listed_date_note": "date added to the Vulnerability Garden feed, not the disclosure date",
+    "date_added": "2026-12-16",
+    "added_at": "2026-12-16T17:13:09Z",
+    "name_cve_sources": [
+      "researcher_page"
+    ],
+    "cve_link_basis": "stated_by_source",
+    "cve_link_relation": "same_issue",
+    "cve_link_sources": [
+      "https://www.oracle24shell.com/",
+      "https://xint.io/blog/oracle24shell-remote-code-execution",
+      "https://cveawg.mitre.org/api/cve/CVE-2026-127507"
+    ],
+    "cve_link_note": "The Oracle24Shell site (Xint, published by Theori) and the Xint write-up (16 December 2026) name CVE-2026-127507. CVE record published 2026-12-15 by Oracle; it does not use the name. Oracle Critical Security Patch Update, December 2026 (released 2026-12-15) credits Taisic Yun of Xint working with Trend Micro Zero Day Initiative for CVE-2026-127505 and CVE-2026-127507; no source read ties CVE-2026-127505 to the name.",
+    "moved_from_no_cve_file": false,
+    "unconfirmed_candidate_cves": [],
+    "other_names_same_cve": [],
+    "discoverer_source": "https://www.oracle.com/security-alerts/cspudec2026.html",
+    "exploitation_status": "no_report_found",
+    "threat_actors": [],
+    "malware_or_tools": [],
+    "campaigns": [],
+    "first_seen_exploitation": null,
+    "exploitation_sources": [
+      "https://www.oracle24shell.com/",
+      "https://xint.io/blog/oracle24shell-remote-code-execution",
+      "https://cveawg.mitre.org/api/cve/CVE-2026-127507"
+    ],
+    "exploitation_note": "Oracle24Shell site: \"We do not know whether anyone has exploited the flaw in the wild.\" Xint write-up names no exploitation or threat actors. CVE record CISA ADP SSVC (2026-12-15): exploitation none, automatable yes, technical impact total. Not in CISA KEV 2026.12.15. No public exploit code: the site and write-up give a demo video only; a web search found no proof of concept repository (search results only, unconfirmed).",
+    "cwe": [
+      "CWE-284"
+    ],
+    "cwe_source": "https://cveawg.mitre.org/api/cve/CVE-2026-127507",
+    "checked_by": "Oracle24Shell site, Xint write-up, Oracle advisory and CVE record read 2026-12-16",
+    "cve_record_affects": "Oracle Corporation Oracle Database Server (XML Database component) 19.3 to 19.32, 21.3 to 21.24, 23.4.0 to 23.26.3; fixed in 19.33 and 23.26.4, and for 21.x in the December 2026 Critical Security Patch Update (per Xint). Xint says the flaw dates to 9.2.0.1 (2002). CWE-284 is from the CISA ADP container; Xint describes an out-of-bounds write.",
+    "cve_record_source": "https://cveawg.mitre.org/api/cve/CVE-2026-127507"
   }
 ]
