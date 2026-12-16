@@ -15,9 +15,7 @@ authors:
   - name: "PenTestIT.com"
 version: "2026.12.15"
 date-released: "2026-12-15"
-# DOI: after the first Zenodo release, put the concept DOI (the one that stands for
-# all versions) on the next line and remove the "# " in front of it.
-# doi: "10.5281/zenodo.XXXXXXX"
+doi: "10.5281/zenodo.25266176"
 license: CC-BY-SA-4.0
 repository-code: "https://github.com/mayur-esh/named-vulnerabilities"
 keywords:
