@@ -1,7 +1,10 @@
 {
   "source": "Help Net Security",
-  "feed_url": "https://www.helpnetsecurity.com/feed/",
-  "note": "Title, link, date, categories and a short excerpt of each post from the last 30 days. Read the article on helpnetsecurity.com for the full text.",
+  "feed_urls": [
+    "https://www.helpnetsecurity.com/feed/",
+    "https://www.helpnetsecurity.com/tag/vulnerability/feed/"
+  ],
+  "note": "Title, link, date, categories and a short excerpt of each post from the last 30 days, from the feeds listed. Read the article on helpnetsecurity.com for the full text.",
   "items": [
     {
       "title": "How to secure employee-built AI apps without banning them",
@@ -137,6 +140,161 @@
         "phishing"
       ],
       "excerpt": "For about two months, attackers abused standard Microsoft 365 features to send phishing emails that impersonated over 100 top-tier brands and passed the email authentication checks meant to catch them, Guardio Labs found. SoftSeal attack chain ( Source: Guardio) Guardio, which has named the technique SoftSeal, notes that every one of those brands had properly configured its email authentication. “The attacker’s setup includes a free Microsoft 365 account, maliciously configured, and a batch of d"
+    },
+    {
+      "title": "Microsoft rushes out emergency patch for new exploited IIS vulnerability (CVE-2026-105519)",
+      "link": "https://www.helpnetsecurity.com/2026/12/11/microsoft-iis-cve-2026-105519-exploitation/",
+      "published": "2026-12-11T10:30:49Z",
+      "categories": [
+        "Don't miss",
+        "Hot stuff",
+        "News",
+        "Censys",
+        "CISA",
+        "exploit",
+        "Microsoft",
+        "vulnerability"
+      ],
+      "excerpt": "Admins who patched their Internet Information Services (IIS) servers against NemesIIS this week have another urgent update to install, because attackers are exploiting a separate IIS flaw that got an out-of-band fix on Thursday, Microsoft has warned. The vulnerability, CVE-2026-105519 (CVSS score 8.1), is a path equivalence bug that lets an unauthenticated attacker get around application access restrictions by sending a specially crafted request. “Depending on how an application is configured, e"
+    },
+    {
+      "title": "Fortinet, F5 and Palo Alto Networks confirm attacks on their products",
+      "link": "https://www.helpnetsecurity.com/2026/12/10/fortinet-f5-palo-alto-attacks-confirmed/",
+      "published": "2026-12-10T14:50:46Z",
+      "categories": [
+        "Don't miss",
+        "Hot stuff",
+        "News",
+        "access management",
+        "attack",
+        "enterprise",
+        "F5 Networks",
+        "firewall",
+        "Fortinet",
+        "Palo Alto Networks",
+        "vulnerability"
+      ],
+      "excerpt": "NemesIIS isn’t the only vulnerability attackers are exploiting this week: Fortinet, F5, and Palo Alto Networks have all confirmed in-the-wild attacks on their products. Fortinet has flagged exploitation of CVE-2026-147577 in FortiManager. F5 has warned that its BIG-IP APM and AI Guardrails are under attack, and Palo Alto are trying to exploit an improper signature validation in PAN-OS. FortiManager targeted CVE-2026-147577 is an improper authentication vulnerability in FortiManager and FortiAnal"
+    },
+    {
+      "title": "Attackers hit IIS servers via NemesIIS, steal keys that outlast the patch (CVE-2026-142748)",
+      "link": "https://www.helpnetsecurity.com/2026/12/10/nemesiis-cve-2026-142748-exploitation/",
+      "published": "2026-12-10T12:24:19Z",
+      "categories": [
+        "Don't miss",
+        "Hot stuff",
+        "News",
+        "Arctic Wolf Networks",
+        "attack tools",
+        "CISA",
+        "CVE",
+        "Cynet",
+        "exploit",
+        "GreyNoise",
+        "Huntress",
+        "Microsoft",
+        "Palo Alto Networks",
+        "Searchlight Cyber",
+        "vulnerability"
+      ],
+      "excerpt": "As predicted, it didn’t take long for opportunistic attackers to start probing and lobbing NemesIIS (CVE-2026-142748) exploits at vulnerable internet-facing hosts. Exploitation attempts began less than a day after Microsoft released fixes for the critical ASP.NET flaw, with some attackers going after machine keys and other secrets that will let them return even after the servers are patched. About NemesIIS (CVE-2026-142748) CVE-2026-142748 chains three logic flaws to achieve remote code executio"
+    },
+    {
+      "title": "Attackers exploit Cisco Secure Email Gateway flaw that enables root access (CVE-2026-131530)",
+      "link": "https://www.helpnetsecurity.com/2026/12/10/cve-2026-131530-cisco-email-gateway-exploitation/",
+      "published": "2026-12-10T10:33:53Z",
+      "categories": [
+        "Don't miss",
+        "Hot stuff",
+        "News",
+        "Cisco",
+        "CVE",
+        "email",
+        "vulnerability"
+      ],
+      "excerpt": "Attackers are exploiting a vulnerability (CVE-2026-131530) in Cisco Secure Email Gateway that lets them run commands as root by sending a specially crafted email through the appliance, Cisco has warned. CVE-2026-131530 stems from weak safeguards in the code that the Anti-Spam engine of Cisco AsyncOS, the software that powers Secure Email Gateway, uses to parse email headers. “This vulnerability is due to insufficient protections in the email headers parsing logic. An attacker could exploit this "
+    },
+    {
+      "title": "AI vulnerability discovery runs inside the Windows build pipeline",
+      "link": "https://www.helpnetsecurity.com/2026/12/08/microsoft-ai-finds-windows-vulnerabilities/",
+      "published": "2026-12-08T07:30:59Z",
+      "categories": [
+        "Don't miss",
+        "Features",
+        "Hot stuff",
+        "News",
+        "AI",
+        "CVE",
+        "Microsoft",
+        "research",
+        "threat modeling",
+        "vulnerability"
+      ],
+      "excerpt": "Microsoft researchers wired a team of AI agents into the pipeline that builds and tests Windows, and the agents found 225 previously unknown Windows vulnerabilities that now carry CVE numbers. One of them, CVE-2026-33827, is a use-after-free in tcpip.sys, in the kernel’s handling of IPv4 source routes, that could allow unauthenticated remote code execution. A use-after-free happens when code keeps using memory after releasing it, and an attacker can sometimes turn that into control of … More → T"
+    },
+    {
+      "title": "Attackers exploit new Acronis backup plugin vulnerability (CVE-2026-87887)",
+      "link": "https://www.helpnetsecurity.com/2026/12/04/acronis-backup-plugin-vulnerability-exploited-cve-2026-87887/",
+      "published": "2026-12-04T10:56:23Z",
+      "categories": [
+        "Don't miss",
+        "Hot stuff",
+        "News",
+        "Acronis",
+        "CVE",
+        "vulnerability"
+      ],
+      "excerpt": "Attackers have exploited an incorrect authorization vulnerability (CVE-2026-87887) in Acronis’ backup add-ons for cPanel, WebHost Manager (WHM) and Plesk, the company warns. “Exploitation of this vulnerability has been detected in the wild in limited, targeted attacks against Acronis Backup plugin for cPanel & WHM deployments,” Acronis wrote in its security advisory. CVE-2026-87887, with a CVSS score of 7.5, stems from improper authorization and allows unauthenticated attackers to remotely acces"
+    },
+    {
+      "title": "Critical TeamCity flaw lets unauthenticated attackers pose as build agents, grab secrets (CVE-2026-136858)",
+      "link": "https://www.helpnetsecurity.com/2026/12/03/teamcity-vulnerability-cve-2026-136858-fixed/",
+      "published": "2026-12-03T14:44:24Z",
+      "categories": [
+        "Don't miss",
+        "Hot stuff",
+        "News",
+        "continuous integration",
+        "JetBrains",
+        "security update",
+        "vulnerability"
+      ],
+      "excerpt": "JetBrains has fixed a critical authentication bypass vulnerability (CVE-2026-136858) in TeamCity On-Premises that allows unauthenticated attackers to impersonate legitimate build agents. Successful exploitation could allow them to intercept builds, access the secrets passed to them, and tamper with build results and artifacts, the company warned on Wednesday. About TeamCity TeamCity is JetBrains’ continuous integration and continuous delivery (CI/CD) server, i.e., the software that automatically"
+    },
+    {
+      "title": "Critical Drupal installer flaw under active attack (CVE-2026-132165)",
+      "link": "https://www.helpnetsecurity.com/2026/11/25/drupal-installer-rce-cve-2026-132165-exploited/",
+      "published": "2026-11-25T13:37:28Z",
+      "categories": [
+        "Don't miss",
+        "Hot stuff",
+        "News",
+        "CISA",
+        "CVE",
+        "Drupal",
+        "enterprise",
+        "Searchlight Cyber",
+        "vulnerability"
+      ],
+      "excerpt": "Attackers have been exploiting CVE-2026-132165, a flaw that lets them take over unpatched Drupal sites without logging in, since at least November 19, the Drupal Security Team has warned. Drupal is a free and open-source web content management system used by government agencies, universities, media outlets and large enterprises. The vulnerability is one of three that the US Cybersecurity and Infrastructure Security Agency (CISA) added to its Known Exploited Vulnerabilities catalog on Tuesday, an"
+    },
+    {
+      "title": "Azure API Management vulnerability exploited to steal customers’ secrets",
+      "link": "https://www.helpnetsecurity.com/2026/11/24/azure-apim-vulnerability-credential-theft/",
+      "published": "2026-11-24T12:04:37Z",
+      "categories": [
+        "Don't miss",
+        "Hot stuff",
+        "News",
+        "API security",
+        "credentials",
+        "data theft",
+        "energy sector",
+        "Microsoft Azure",
+        "Norway",
+        "vulnerability"
+      ],
+      "excerpt": "Attackers have exploited a vulnerability in Azure API Management (APIM) to steal credentials stored in customers’ instances, Microsoft has warned. Among the victims are several Norwegian organizations, including energy companies Equinor and Skagerak Energi, and organizations in other sectors and outside Norway, the country’s National Security Authority (NSM) confirmed. APIM Classic tiers affected APIM is a gateway that sits in front of an organization’s APIs and handles authentication, routing a"
     }
   ]
 }
