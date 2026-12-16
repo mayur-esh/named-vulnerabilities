@@ -8,8 +8,10 @@ Commands:
       [--check]             CISA KEV JSON catalog. --check writes nothing and exits 1
                             when the data would change.
   build [--check]           Write dist/named-vulnerabilities.json, the file the
-                            WordPress plugin reads. --check exits 1 when the committed
-                            bundle is out of date.
+                            WordPress plugin reads, and keep the version and date in
+                            CITATION.cff and .zenodo.json in step with data_as_of.
+                            --check exits 1 when the committed bundle or a citation
+                            file is out of date.
 
 Only the Python standard library and jsonschema are used.
 """
@@ -36,6 +38,8 @@ NO_CVE_FILE = DATA / "named_vulns_no_cve.json"
 META_FILE = DATA / "metadata.json"
 BUNDLE_FILE = ROOT / "dist" / "named-vulnerabilities.json"
 BUNDLE_SCHEMA_VERSION = 1
+CITATION_FILE = ROOT / "CITATION.cff"
+ZENODO_FILE = ROOT / ".zenodo.json"
 
 KEV_DEFAULT_URL = "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
 MAX_DOWNLOAD_BYTES = 50 * 1024 * 1024
@@ -51,12 +55,12 @@ CVE_BUNDLE_FIELDS = (
     "exploitation_status", "threat_actors",
     "malware_or_tools", "campaigns", "first_seen_exploitation", "exploitation_sources",
     "cve_link_relation", "cve_link_sources", "cve_id_as_written_in_source",
-    "unconfirmed_candidate_cves", "cve_record_affects", "cwe", "feed_listed_date",
+    "unconfirmed_candidate_cves", "cve_record_affects", "cwe", "feed_listed_date", "date_added", "added_at",
 )
 NO_CVE_BUNDLE_FIELDS = (
     "alias", "reference_url", "exploitation_status", "threat_actors", "malware_or_tools",
     "campaigns", "first_seen_exploitation", "exploitation_sources", "exploitation_note",
-    "cwe", "feed_listed_date",
+    "cwe", "feed_listed_date", "date_added", "added_at",
 )
 
 
@@ -65,6 +69,25 @@ URL_FIELDS = ("reference_url", "reference_url_used_instead", "exploitation_sourc
 CLAIM_STATUSES = {"exploited_in_wild", "exploited_in_wild_via_linked_cves", "reported_exploited_unverified",
                   "exploitation_attempts_seen"}
 BANNED_HOSTS = ("thehackernews.com",)
+DATE_FIELDS = ("feed_listed_date", "date_added")
+# date_added may be one day ahead of the UTC date, for a contributor whose local date is already tomorrow.
+DATE_ADDED_LEEWAY = dt.timedelta(days=1)
+# date_added is recorded from this day on. Rows that entered the dataset earlier keep it null.
+DATE_ADDED_START = dt.date(2026, 12, 14)
+# added_at, the UTC time a row entered the dataset, is recorded from this day on. Optional; rows that
+# entered earlier, or whose time is not on record, leave it out or null. Never guessed.
+ADDED_AT_START = dt.date(2026, 12, 15)
+# Allowed clock difference between the machine that set added_at and the one that checks it.
+ADDED_AT_SKEW = dt.timedelta(minutes=5)
+
+
+# A release version is the data date with dots, such as 2026.12.15. A second release with the same
+# data adds a number: 2026.12.15.1, 2026.12.15.2 and so on.
+RELEASE_VERSION_RE = re.compile(r"^(\d{4}\.\d{2}\.\d{2})(\.[1-9]\d*)?$")
+CFF_VERSION_RE = re.compile(r'^version: "([^"\n]*)"[ \t]*$', re.M)
+CFF_DATE_RE = re.compile(r'^date-released: "([^"\n]*)"[ \t]*$', re.M)
+CFF_DOI_RE = re.compile(r'^doi:[ \t]*(.*?)[ \t]*$', re.M)
+DOI_RE = re.compile(r"^10\.\d{4,9}/[^\s\"<>]+$")
 
 
 def is_banned_source(url: str) -> bool:
@@ -86,6 +109,59 @@ def dump(path: Path, obj) -> None:
 
 def normalize_cve(value: str) -> str:
     return unicodedata.normalize("NFKC", value).translate(DASHES).strip().upper()
+
+
+def parse_date(value) -> dt.date | None:
+    """A real calendar date written as YYYY-MM-DD, or None."""
+    if not isinstance(value, str) or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", value):
+        return None
+    try:
+        return dt.date.fromisoformat(value)
+    except ValueError:
+        return None
+
+
+def parse_time(value) -> dt.datetime | None:
+    """A real UTC time written as YYYY-MM-DDTHH:MM:SSZ, or None."""
+    if not isinstance(value, str) or not re.fullmatch(r"\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z", value):
+        return None
+    try:
+        return dt.datetime.strptime(value, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=dt.timezone.utc)
+    except ValueError:
+        return None
+
+
+def date_errors(label: str, i: int, r: dict, latest: dt.date, now: dt.datetime | None = None) -> list[str]:
+    """Rules for feed_listed_date, date_added and added_at (see CONTRIBUTING.md, "How date_added is set")."""
+    name = r.get("alias")
+    out = []
+    for key in DATE_FIELDS:
+        value = r.get(key)
+        if value is not None and parse_date(value) is None:
+            out.append(f"{label}[{i}] {name}: {key} {value!r} is not a real YYYY-MM-DD date")
+    added = parse_date(r.get("date_added"))
+    if added is not None and added > latest:
+        out.append(f"{label}[{i}] {name}: date_added {r['date_added']} is in the future")
+    if added is not None and added < DATE_ADDED_START:
+        out.append(f"{label}[{i}] {name}: date_added {r['date_added']} is before {DATE_ADDED_START}, "
+                   f"when recording starts; leave it null for a row that entered earlier, and keep the "
+                   f"Vulnerability Garden listing date in feed_listed_date")
+    value = r.get("added_at")
+    if value is not None:
+        at = parse_time(value)
+        now = now or dt.datetime.now(dt.timezone.utc)
+        if at is None:
+            out.append(f"{label}[{i}] {name}: added_at {value!r} is not a real UTC time written as "
+                       f"YYYY-MM-DDTHH:MM:SSZ")
+        elif at > now + ADDED_AT_SKEW:
+            out.append(f"{label}[{i}] {name}: added_at {value} is in the future")
+        elif at.date() < ADDED_AT_START:
+            out.append(f"{label}[{i}] {name}: added_at {value} is before {ADDED_AT_START}, when recording "
+                       f"starts; leave it out or null")
+        elif r.get("date_added") != at.date().isoformat():
+            out.append(f"{label}[{i}] {name}: added_at {value} needs date_added {at.date().isoformat()} "
+                       f"(the same UTC day), not {r.get('date_added')}")
+    return out
 
 
 def schema_errors(name: str, instance) -> list[str]:
@@ -131,6 +207,7 @@ def check(fix: bool) -> int:
     errors += schema_errors("named_cves_merged", cves)
     errors += schema_errors("named_vulns_no_cve", no_cves)
     errors += schema_errors("metadata", meta)
+    errors += citation_errors()
 
     pairs = Counter((r.get("cve"), (r.get("alias") or "").casefold()) for r in cves)
     errors += [f"named_cves_merged: duplicate pair {c} / {a}" for (c, a), n in pairs.items() if n > 1]
@@ -140,9 +217,11 @@ def check(fix: bool) -> int:
     errors += [f"named_vulns_no_cve: {r['alias']} also has a CVE row" for r in no_cves
                if (r.get("alias") or "").casefold() in with_cve]
 
+    latest = dt.datetime.now(dt.timezone.utc).date() + DATE_ADDED_LEEWAY
     for label, rows in (("named_cves_merged", cves), ("named_vulns_no_cve", no_cves)):
         for i, r in enumerate(rows):
             name = r.get("alias")
+            errors += date_errors(label, i, r, latest)
             for key in URL_FIELDS:
                 if key == "reference_url" and r.get("reference_url_used_instead"):
                     continue  # the feed's own link, kept for the record; the page shows the replacement
@@ -221,13 +300,92 @@ def bundle(meta: dict) -> dict:
     }
 
 
+def release_version(data_as_of: str) -> str:
+    return data_as_of.replace("-", ".")
+
+
+def version_in_step(version, data_as_of: str) -> bool:
+    m = RELEASE_VERSION_RE.match(version) if isinstance(version, str) else None
+    return bool(m) and m.group(1) == release_version(data_as_of)
+
+
+def citation_updates(meta: dict) -> tuple[dict[Path, str], list[str]]:
+    """New text for each citation file whose version or date differs from data_as_of, and any errors.
+
+    A file that is not there is skipped. A version that already starts with the data date, such as
+    2026.12.15.1, is kept.
+    """
+    date = meta["data_as_of"]
+    version = release_version(date)
+    updates: dict[Path, str] = {}
+    errors: list[str] = []
+    if CITATION_FILE.exists():
+        text = CITATION_FILE.read_text(encoding="utf-8")
+        new = text
+        v, d = CFF_VERSION_RE.findall(text), CFF_DATE_RE.findall(text)
+        if len(v) != 1 or len(d) != 1:
+            errors.append('CITATION.cff needs exactly one top-level line of each form: version: "YYYY.MM.DD" '
+                          'and date-released: "YYYY-MM-DD"')
+        else:
+            if not version_in_step(v[0], date):
+                new = CFF_VERSION_RE.sub(f'version: "{version}"', new)
+            if d[0] != date:
+                new = CFF_DATE_RE.sub(f'date-released: "{date}"', new)
+            if new != text:
+                updates[CITATION_FILE] = new
+    if ZENODO_FILE.exists():
+        try:
+            zen = load(ZENODO_FILE)
+        except json.JSONDecodeError as exc:
+            errors.append(f".zenodo.json is not valid JSON: {exc}")
+            zen = None
+        if isinstance(zen, dict):
+            changed = False
+            if not version_in_step(zen.get("version"), date):
+                zen["version"], changed = version, True
+            if zen.get("publication_date") != date:
+                zen["publication_date"], changed = date, True
+            if changed:
+                updates[ZENODO_FILE] = json.dumps(zen, ensure_ascii=False, indent=2)
+        elif zen is not None:
+            errors.append(".zenodo.json must hold one JSON object")
+    return updates, errors
+
+
+def citation_errors() -> list[str]:
+    """The DOI line in CITATION.cff, once it is filled in, must be a bare DOI in quotes."""
+    if not CITATION_FILE.exists():
+        return []
+    out = []
+    for value in CFF_DOI_RE.findall(CITATION_FILE.read_text(encoding="utf-8")):
+        doi = value[1:-1] if len(value) > 1 and value[0] == value[-1] == '"' else None
+        if doi is None or not DOI_RE.match(doi):
+            out.append(f'CITATION.cff: doi {value} must be a bare DOI in quotes, such as "10.5281/zenodo.1234567"')
+    return out
+
+
+def write_text(path: Path, text: str) -> None:
+    tmp = path.with_suffix(path.suffix + ".tmp")
+    with tmp.open("w", encoding="utf-8", newline="\n") as fh:
+        fh.write(text)
+    tmp.replace(path)
+
+
 def build(check_only: bool) -> int:
     meta = load(META_FILE)
     current = load(BUNDLE_FILE) if BUNDLE_FILE.exists() else None
     fresh = bundle(meta)
     if check_only:
+        updates, errors = citation_updates(meta)
+        for e in errors:
+            print("ERROR", e)
+        for path in updates:
+            print(f"{path.name} does not match data_as_of {meta['data_as_of']}. "
+                  f"Run: python3 scripts/named_vulns.py build")
         if current != fresh:
             print("dist/named-vulnerabilities.json is out of date. Run: python3 scripts/named_vulns.py build")
+            return 1
+        if errors or updates:
             return 1
         print("Bundle is current.")
         return 0
@@ -237,8 +395,16 @@ def build(check_only: bool) -> int:
         meta["data_as_of"] = dt.datetime.now(dt.timezone.utc).date().isoformat()
         dump(META_FILE, meta)
         fresh["metadata"] = meta
+    updates, errors = citation_updates(meta)
+    for e in errors:
+        print("ERROR", e)
+    if errors:
+        return 1
     BUNDLE_FILE.parent.mkdir(exist_ok=True)
     dump(BUNDLE_FILE, fresh)
+    for path, text in updates.items():
+        write_text(path, text)
+        print(f"Updated {path.name} to version {release_version(meta['data_as_of'])}, dated {meta['data_as_of']}.")
     print(f"Wrote {BUNDLE_FILE.relative_to(ROOT)}: {len(fresh['cve_entries'])} CVE rows, "
           f"{len(fresh['no_cve_entries'])} no-CVE rows, data as of {fresh['metadata']['data_as_of']}.")
     return 0
