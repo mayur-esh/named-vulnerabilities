@@ -46,7 +46,8 @@ The website picks up the change when its cache expires, or straight away with Re
 
 Cite the version you used. GitHub shows a "Cite this repository" link in the sidebar of this repository, built from `CITATION.cff`, with APA and BibTeX forms ready to copy.
 
-**DOI:** not assigned yet. After the first release is archived on Zenodo, the concept DOI (the one that stands for all versions) goes here and on the `doi` line of `CITATION.cff`.
+**DOI:**  
+DOI: 10.5281/zenodo.25266176
 
 Plain text, for version 2026.12.15:
 
