@@ -1,0 +1,142 @@
+{
+  "source": "Help Net Security",
+  "feed_url": "https://www.helpnetsecurity.com/feed/",
+  "note": "Title, link, date, categories and a short excerpt of each post from the last 30 days. Read the article on helpnetsecurity.com for the full text.",
+  "items": [
+    {
+      "title": "How to secure employee-built AI apps without banning them",
+      "link": "https://www.helpnetsecurity.com/2026/12/16/employee-built-ai-apps-video/",
+      "published": "2026-12-16T06:00:47Z",
+      "categories": [
+        "Don't miss",
+        "News",
+        "Video",
+        "AI",
+        "CISO",
+        "cybersecurity",
+        "data security",
+        "PhishFirewall",
+        "shadow IT",
+        "strategy",
+        "tips",
+        "video"
+      ],
+      "excerpt": "In this Help Net Security video, Joshua Crumbaugh, CEO of PhishFirewall, discusses how to secure employee-built AI apps. He starts with an app made by a vice president who was not a software developer. People across the company used it, and it connected to almost every company data source. It had no threat model, security assessment, or penetration test. Crumbaugh says banning employee-built apps is the wrong lesson. Crumbaugh worries less about the code than … More → The post How to secure empl"
+    },
+    {
+      "title": "Cyberattack attribution has a consistency problem",
+      "link": "https://www.helpnetsecurity.com/2026/12/16/cyber-threat-alliance-report-cyber-threat-attribution/",
+      "published": "2026-12-16T05:30:47Z",
+      "categories": [
+        "News",
+        "cybersecurity",
+        "Palo Alto Networks",
+        "Rapid7",
+        "report",
+        "Sophos",
+        "survey"
+      ],
+      "excerpt": "Companies that investigate who is behind cyberattacks have settled on similar rules for weighing evidence, while their labels, scoring methods and frameworks still differ enough to make one vendor’s attribution hard to line up with another’s, according to a joint report by the Cyber Threat Alliance (CTA) and the Stimson Center. The CTA is a group of cybersecurity companies that share threat information with each other. Four of its members (Palo Alto Networks Unit 42, … More → The post Cyberattac"
+    },
+    {
+      "title": "Unapproved AI commands wipe directories, drop databases and overwrite shared code",
+      "link": "https://www.helpnetsecurity.com/2026/12/16/bloom-unauthorized-ai-commands-report/",
+      "published": "2026-12-16T05:00:17Z",
+      "categories": [
+        "News",
+        "agentic AI",
+        "AI",
+        "code",
+        "code review",
+        "credentials",
+        "cybersecurity",
+        "endpoint security",
+        "report"
+      ],
+      "excerpt": "AI agents deleted directories, dropped databases or overwrote shared code without human approval on one in 14 corporate computers running the technology, according to Bloom’s Atlas 2026: A Guide to the Uncharted Workspace. The software also issued more than half of all shell commands across the monitored enterprise endpoints, performing tasks ranging from software installation and file management to cloud administration. The company analyzed anonymized data collected throughout 2026 from more th"
+    },
+    {
+      "title": "RADCOM Neura automates network troubleshooting with packet-level analysis",
+      "link": "https://www.helpnetsecurity.com/2026/12/15/radcom-neura-rca/",
+      "published": "2026-12-15T14:24:40Z",
+      "categories": [
+        "Industry news"
+      ],
+      "excerpt": "RADCOM hasn announced that RADCOM Neura, its agentic AI suite for telecom operators, is introducing Automated End-to-End Root Cause Analysis (RCA), helping operators cut investigation time, turn a flood of alarms into one investigation per real issue, and give every engineer packet-level expertise once limited to a few specialists. Neura’s AI agents investigate network issues in progressive layers, from key performance indicators (KPIs) and network elements, to subscriber events and call detail "
+    },
+    {
+      "title": "PKWARE offers free data exposure map to guide post-quantum migration",
+      "link": "https://www.helpnetsecurity.com/2026/12/15/pkware-data-exposure-map/",
+      "published": "2026-12-15T14:10:50Z",
+      "categories": [
+        "Industry news",
+        "PKWARE"
+      ],
+      "excerpt": "PKWARE has announced a clear path to quantum-safe encryption for any organization. PKWARE finds the sensitive data that matters most, then its crypto agility architecture protects it with post-quantum algorithms through automated policy across endpoints, file servers, SharePoint and the mainframe. Most quantum-readiness tools stop at an inventory of certificates and keys and leave the rest to the customer. PKWARE protects the file itself, wherever it travels, and moves the keys that lock it to …"
+    },
+    {
+      "title": "Aviatrix makes post-quantum encryption the default for cloud connections",
+      "link": "https://www.helpnetsecurity.com/2026/12/15/viatrix-cloud-native-security-fabric-10-2/",
+      "published": "2026-12-15T14:03:46Z",
+      "categories": [
+        "Industry news",
+        "Aviatrix"
+      ],
+      "excerpt": "Aviatrix has announced Aviatrix Cloud Native Security Fabric 10.2, which protects connections inside a cloud, between clouds, and out to the edge with hybrid post-quantum key exchange, on by default. The Cloud Native Security Fabric controls what leaves a workload, controls what a workload can reach, encrypts every connection, and gives customers crypto agility, which is the ability to change that encryption from one place. With 10.2, the encryption is post-quantum. Because workloads have no … M"
+    },
+    {
+      "title": "Act Security uncovers PickBucket flaw in 30+ S3-compatible storage products",
+      "link": "https://www.helpnetsecurity.com/2026/12/15/act-security-pickbucket-flaw/",
+      "published": "2026-12-15T14:00:18Z",
+      "categories": [
+        "Industry news"
+      ],
+      "excerpt": "Think of an upload link as a drop slot: a customer can slide a single document into a company’s storage, but should never be able to reach in and pull anything out. Cybersecurity company Act Security, which maps what is actually reachable inside an organization’s cloud and helps remove access that goes too far, has shown that on many storage systems, that slot worked in both directions. The company’s researchers named the problem PickBucket and … More → The post Act Security uncovers PickBucket "
+    },
+    {
+      "title": "Exploited: Vite dev server vulnerability used to plant backdoors, grab AI and cloud credentials (CVE-2026-140097)",
+      "link": "https://www.helpnetsecurity.com/2026/12/15/cve-2026-140097-vite-dev-server-vulnerability-exploited/",
+      "published": "2026-12-15T13:14:58Z",
+      "categories": [
+        "Don't miss",
+        "Hot stuff",
+        "News",
+        "CISA",
+        "Cloud Security Alliance",
+        "Lupovis",
+        "Palo Alto Networks",
+        "VulnCheck",
+        "vulnerability",
+        "WatchTowr",
+        "web development"
+      ],
+      "excerpt": "Attackers are looking for publicly-accessible Vite development server instances and exploiting a new(ish) vulnerability (CVE-2026-140097) to deploy implants and steal credentials, threat intelligence firm Lupovis warns. Actively xploited weeks before CISA’s warning CVE-2026-140097, an Improper Encoding or Escaping of Output vulnerability that allows unauthenticated attackers to achieve code execution by sending a specially crafted HTTP request to vulnerable internet-facing Vite development serve"
+    },
+    {
+      "title": "Cloudflare lands $8.6+ billion deal as AI agents drive up CPU demand",
+      "link": "https://www.helpnetsecurity.com/2026/12/15/cloudflare-8-6-billion-agreement/",
+      "published": "2026-12-15T12:33:13Z",
+      "categories": [
+        "Industry news",
+        "Cloudflare"
+      ],
+      "excerpt": "Cloudflare has announced it is entering a seven-year agreement for more than $8.6 billion with a leading U.S.-based AI company. The deal consists of a $7.9 billion contract for CPU compute infrastructure and an expansion of the customer’s commitment with a pool-of-funds agreement for more than $750 million in cloud services. CPUs are the general-purpose processors found in most servers, and they handle the constant, high-volume work of executing AI-powered workflows at scale. Cloudflare estimate"
+    },
+    {
+      "title": "Attackers got Microsoft’s own servers to vouch for phishing emails spoofing over 100 brands",
+      "link": "https://www.helpnetsecurity.com/2026/12/15/microsoft-365-softseal-spoofing-phishing/",
+      "published": "2026-12-15T12:31:29Z",
+      "categories": [
+        "Don't miss",
+        "Hot stuff",
+        "News",
+        "cybercrime",
+        "email security",
+        "Guardio",
+        "Microsoft 365",
+        "phishing"
+      ],
+      "excerpt": "For about two months, attackers abused standard Microsoft 365 features to send phishing emails that impersonated over 100 top-tier brands and passed the email authentication checks meant to catch them, Guardio Labs found. SoftSeal attack chain ( Source: Guardio) Guardio, which has named the technique SoftSeal, notes that every one of those brands had properly configured its email authentication. “The attacker’s setup includes a free Microsoft 365 account, maliciously configured, and a batch of d"
+    }
+  ]
+}
