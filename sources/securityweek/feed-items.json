@@ -7,6 +7,29 @@
   "note": "Title, link, date, categories and a short excerpt of each post from the last 30 days, from the feeds listed. Read the article on securityweek.com for the full text.",
   "items": [
     {
+      "title": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
+      "link": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
+      "published": "2026-12-17T18:35:51Z",
+      "categories": [
+        "Vulnerabilities",
+        "Patch",
+        "PHP",
+        "vulnerability"
+      ],
+      "excerpt": "The new PHP releases resolve five critical security defects, three high-severity issues, and seven moderate-severity flaws."
+    },
+    {
+      "title": "Redis Development Systems Hacked, Customer Data Exposed",
+      "link": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
+      "published": "2026-12-17T14:41:17Z",
+      "categories": [
+        "Data Breaches",
+        "data breach",
+        "Redis"
+      ],
+      "excerpt": "A threat actor compromised Redis credentials and used them to push malicious workflows to internal and public repositories."
+    },
+    {
       "title": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
       "link": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/",
       "published": "2026-12-17T12:34:51Z",
