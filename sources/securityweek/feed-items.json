@@ -7,6 +7,19 @@
   "note": "Title, link, date, categories and a short excerpt of each post from the last 30 days, from the feeds listed. Read the article on securityweek.com for the full text.",
   "items": [
     {
+      "title": "Irregular Bags $200 Million at $1.5 Billion Valuation",
+      "link": "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/",
+      "published": "2026-12-17T05:31:30Z",
+      "categories": [
+        "Artificial Intelligence",
+        "Cybersecurity Funding",
+        "AI",
+        "funding",
+        "Irregular"
+      ],
+      "excerpt": "The company will invest in more talent across its research and engineering teams, and in compute and training infrastructure."
+    },
+    {
       "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
       "link": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
       "published": "2026-12-16T14:22:28Z",
