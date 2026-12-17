@@ -61037,16 +61037,22 @@
       "Dirty Frag"
     ],
     "discoverer_source": "https://github.com/0xdeadbeefnetwork/Copy_Fail2-Electric_Boogaloo",
-    "exploitation_status": null,
+    "exploitation_status": "exploited_in_wild",
     "threat_actors": [],
-    "malware_or_tools": [],
-    "campaigns": [],
-    "first_seen_exploitation": null,
-    "exploitation_sources": [],
-    "exploitation_note": null,
+    "malware_or_tools": [
+      "GhostBroker Android malware (ESET)"
+    ],
+    "campaigns": [
+      "AuroraEx fraudulent investment platform distributing GhostBroker (ESET; operators unnamed)"
+    ],
+    "first_seen_exploitation": "2026-10-30",
+    "exploitation_sources": [
+      "http://www.eset.com/blog/en/research/trading-trouble-ghostbroker-roots-android-devices-darkswordbroker-targets-ios/"
+    ],
+    "exploitation_note": "Same CVE as the Dirty Frag row; ESET names it under the Dirty Frag name only: \"CVE-2026-43284, one of the vulnerabilities collectively referred to as Dirty Frag\", exploited by GhostBroker (fallback backend dfroot). ESET (Lukas Stefanko and Lukas Kolaja, report dated 17 December 2026) found GhostBroker, Android malware spread through a fraudulent investment platform (AuroraEx) that bundles local privilege escalation exploits to root devices. The sample was first submitted to VirusTotal on 30 October 2026; ESET assesses with medium confidence that distribution began at the end of October 2026. ESET reports \"the limited number of detections in our telemetry\" and says it was unable to establish the number of victims. No threat actor group is named; the operators are unnamed. Not in CISA KEV catalog 2026.12.17.",
     "cwe": [],
     "cwe_source": null,
-    "checked_by": null
+    "checked_by": "ESET GhostBroker report read 2026-12-17"
   },
   {
     "cve": "CVE-2026-43284",
@@ -61076,16 +61082,22 @@
       "Copy Fail 2"
     ],
     "discoverer_source": "https://dirtyfrag.io",
-    "exploitation_status": null,
+    "exploitation_status": "exploited_in_wild",
     "threat_actors": [],
-    "malware_or_tools": [],
-    "campaigns": [],
-    "first_seen_exploitation": null,
-    "exploitation_sources": [],
-    "exploitation_note": null,
+    "malware_or_tools": [
+      "GhostBroker Android malware (ESET)"
+    ],
+    "campaigns": [
+      "AuroraEx fraudulent investment platform distributing GhostBroker (ESET; operators unnamed)"
+    ],
+    "first_seen_exploitation": "2026-10-30",
+    "exploitation_sources": [
+      "http://www.eset.com/blog/en/research/trading-trouble-ghostbroker-roots-android-devices-darkswordbroker-targets-ios/"
+    ],
+    "exploitation_note": "ESET names \"CVE-2026-43284, one of the vulnerabilities collectively referred to as Dirty Frag\" among the exploits in GhostBroker (fallback backend dfroot, the XFRM/IpSecManager-based DirtyFrag exploit). ESET does not mention CVE-2026-43500. ESET (Lukas Stefanko and Lukas Kolaja, report dated 17 December 2026) found GhostBroker, Android malware spread through a fraudulent investment platform (AuroraEx) that bundles local privilege escalation exploits to root devices. The sample was first submitted to VirusTotal on 30 October 2026; ESET assesses with medium confidence that distribution began at the end of October 2026. ESET reports \"the limited number of detections in our telemetry\" and says it was unable to establish the number of victims. No threat actor group is named; the operators are unnamed. Not in CISA KEV catalog 2026.12.17.",
     "cwe": [],
     "cwe_source": null,
-    "checked_by": null
+    "checked_by": "ESET GhostBroker report read 2026-12-17"
   },
   {
     "cve": "CVE-2026-43499",
@@ -61113,16 +61125,22 @@
     "unconfirmed_candidate_cves": [],
     "other_names_same_cve": [],
     "discoverer_source": "https://nebusec.ai/research/ionstack-part-2/",
-    "exploitation_status": null,
+    "exploitation_status": "exploited_in_wild",
     "threat_actors": [],
-    "malware_or_tools": [],
-    "campaigns": [],
-    "first_seen_exploitation": null,
-    "exploitation_sources": [],
-    "exploitation_note": null,
+    "malware_or_tools": [
+      "GhostBroker Android malware (ESET)"
+    ],
+    "campaigns": [
+      "AuroraEx fraudulent investment platform distributing GhostBroker (ESET; operators unnamed)"
+    ],
+    "first_seen_exploitation": "2026-10-30",
+    "exploitation_sources": [
+      "http://www.eset.com/blog/en/research/trading-trouble-ghostbroker-roots-android-devices-darkswordbroker-targets-ios/"
+    ],
+    "exploitation_note": "ESET: \"GhostBroker is the first publicly documented Android malware observed in the wild to incorporate a GhostLock exploit.\" ESET (Lukas Stefanko and Lukas Kolaja, report dated 17 December 2026) found GhostBroker, Android malware spread through a fraudulent investment platform (AuroraEx) that bundles local privilege escalation exploits to root devices. The sample was first submitted to VirusTotal on 30 October 2026; ESET assesses with medium confidence that distribution began at the end of October 2026. ESET reports \"the limited number of detections in our telemetry\" and says it was unable to establish the number of victims. No threat actor group is named; the operators are unnamed. Not in CISA KEV catalog 2026.12.17.",
     "cwe": [],
     "cwe_source": null,
-    "checked_by": null
+    "checked_by": "ESET GhostBroker report read 2026-12-17"
   },
   {
     "cve": "CVE-2026-43500",
@@ -67756,9 +67774,9 @@
     "reference_url": "https://iis2bleed.com",
     "real_world_attack": null,
     "attack_notes": null,
-    "in_kev": false,
-    "kev_date_added": null,
-    "kev_ransomware": null,
+    "in_kev": true,
+    "kev_date_added": "2026-12-16",
+    "kev_ransomware": "Unknown",
     "discoverer": "Pietro Foroni (HWG Sababa)",
     "feed_listed_date": "2026-12-08",
     "feed_listed_date_note": "date added to the Vulnerability Garden feed, not the disclosure date",
@@ -67775,21 +67793,23 @@
     "unconfirmed_candidate_cves": [],
     "other_names_same_cve": [],
     "discoverer_source": "https://iis2bleed.com",
-    "exploitation_status": "no_report_found",
+    "exploitation_status": "exploited_in_wild",
     "threat_actors": [],
     "malware_or_tools": [],
     "campaigns": [],
     "first_seen_exploitation": null,
     "exploitation_sources": [
       "https://www.cve.org/CVERecord?id=CVE-2026-145705",
-      "https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet"
+      "https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet",
+      "https://github.com/cisagov/kev-data/blob/develop/known_exploited_vulnerabilities.json",
+      "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/"
     ],
-    "exploitation_note": "Out-of-bounds read in Windows HTTP.sys that discloses memory. The CISA entry on the CVE record (10 December 2026) gives exploitation as none, Huntress says it did not see this flaw in the NemesIIS activity, and the CVE is not in KEV catalog 2026.12.11.",
+    "exploitation_note": "Out-of-bounds read in Windows HTTP.sys that discloses memory. The CISA entry on the CVE record (10 December 2026) gives exploitation as none, Huntress says it did not see this flaw in the NemesIIS activity, and the CVE is not in KEV catalog 2026.12.11. CISA added it to its KEV catalog on 16 December 2026 (catalog 2026.12.16 reissued at 2026-12-16T20:17:57Z; still listed in 2026.12.17), known ransomware use Unknown. Microsoft updated its Security Update Guide entry to say \"as of 12/16/2026, Microsoft has reliable evidence of exploitation of this vulnerability\" (quoted by SecurityWeek, 17 December 2026; the Microsoft page itself could not be read). SecurityWeek also cites an unnamed Health-ISAC member report of exploitation and ConnectWise seeing probing from 11 December 2026. ENISA EU KEV listing first seen 2026-12-17. No threat actor named.",
     "cwe": [
       "CWE-125"
     ],
     "cwe_source": "https://www.cve.org/CVERecord?id=CVE-2026-145705",
-    "checked_by": "CVE record and Huntress page read 2026-12-14"
+    "checked_by": "CVE record and Huntress page read 2026-12-14; CISA KEV 2026.12.17 and SecurityWeek read 2026-12-17"
   },
   {
     "cve": "CVE-2026-143204",
@@ -68351,5 +68371,49 @@
     "checked_by": "Oracle24Shell site, Xint write-up, Oracle advisory and CVE record read 2026-12-16",
     "cve_record_affects": "Oracle Corporation Oracle Database Server (XML Database component) 19.3 to 19.32, 21.3 to 21.24, 23.4.0 to 23.26.3; fixed in 19.33 and 23.26.4, and for 21.x in the December 2026 Critical Security Patch Update (per Xint). Xint says the flaw dates to 9.2.0.1 (2002). CWE-284 is from the CISA ADP container; Xint describes an out-of-bounds write.",
     "cve_record_source": "https://cveawg.mitre.org/api/cve/CVE-2026-127507"
+  },
+  {
+    "cve": "CVE-2026-145930",
+    "alias": "Dirty Wrap",
+    "reference_url": "https://agus.red/DirtyWrap",
+    "real_world_attack": null,
+    "attack_notes": null,
+    "in_kev": false,
+    "kev_date_added": null,
+    "kev_ransomware": null,
+    "discoverer": "Juan Agustin Niccolini (co-discoverers Kyle Zeng and Eddy Tsalolikhin)",
+    "feed_listed_date": null,
+    "feed_listed_date_note": "not listed in the Vulnerability Garden feed as of 2026-12-17",
+    "date_added": "2026-12-17",
+    "real_world_attack_source": null,
+    "name_cve_sources": [
+      "researcher_page",
+      "oss_security"
+    ],
+    "cve_link_basis": "stated_by_source",
+    "cve_link_relation": null,
+    "cve_link_sources": [
+      "https://agus.red/DirtyWrap",
+      "https://www.openwall.com/lists/oss-security/2026/12/16/3",
+      "https://www.cve.org/CVERecord?id=CVE-2026-145930"
+    ],
+    "cve_link_note": "The researcher names it in his write-up and in his oss-security post of 16 December 2026 (subject: CVE-2026-145930 \"Dirty Wrap\": Linux privilege escalation on every kernel from v4.20 (2018) to v7.4-rc6). The CVE record (Linux CNA, published 2026-12-16, title \"tls: set the copy cursor before cloning plaintext\") does not use the name. Fixed in mainline v7.4-rc6 and stable 6.1.195, 6.6.165, 6.12.122, 6.18.68 and 7.3.9.",
+    "moved_from_no_cve_file": false,
+    "unconfirmed_candidate_cves": [],
+    "other_names_same_cve": [],
+    "discoverer_source": "https://agus.red/DirtyWrap",
+    "exploitation_status": "no_report_found",
+    "threat_actors": [],
+    "malware_or_tools": [],
+    "campaigns": [],
+    "first_seen_exploitation": null,
+    "exploitation_sources": [
+      "https://agus.red/DirtyWrap",
+      "https://www.openwall.com/lists/oss-security/2026/12/16/3"
+    ],
+    "exploitation_note": "Linux kernel kTLS flaw that lets an unprivileged local user write to page-cache pages of read-only files and gain root. Neither the write-up nor the oss-security post reports exploitation in the wild. The researcher released public exploit code (https://github.com/agusnicco/DirtyWrap). Not in CISA KEV catalog 2026.12.17.",
+    "cwe": [],
+    "cwe_source": "https://www.cve.org/CVERecord?id=CVE-2026-145930",
+    "checked_by": "Write-up, oss-security post and CVE record read 2026-12-17"
   }
 ]
