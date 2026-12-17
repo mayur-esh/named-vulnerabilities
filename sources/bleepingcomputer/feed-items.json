@@ -6,6 +6,24 @@
   "note": "Title, link, date, categories and a short excerpt of each post from the last 30 days, from the feeds listed. Read the article on bleepingcomputer.com for the full text.",
   "items": [
     {
+      "title": "Booking.com warns of third-party breach exposing ID verification data",
+      "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+      "published": "2026-12-17T20:19:23Z",
+      "categories": [
+        "Security"
+      ],
+      "excerpt": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]"
+    },
+    {
+      "title": "Redis suffers security breach exposing customer database backups",
+      "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+      "published": "2026-12-17T19:24:00Z",
+      "categories": [
+        "Security"
+      ],
+      "excerpt": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]"
+    },
+    {
       "title": "Germany sends Android device alerts to Keenadu malware victims",
       "link": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
       "published": "2026-12-17T17:32:37Z",
