@@ -7,6 +7,121 @@
   "note": "Title, link, date, categories and a short excerpt of each post from the last 30 days, from the feeds listed. Read the article on helpnetsecurity.com for the full text.",
   "items": [
     {
+      "title": "Maximum-severity RCE flaw in Cisco firewalls under active attack (CVE-2026-131524)",
+      "link": "https://www.helpnetsecurity.com/2026/12/17/cve-2026-131524-cisco-firewalls-dos/",
+      "published": "2026-12-17T12:30:04Z",
+      "categories": [
+        "Don't miss",
+        "Hot stuff",
+        "News",
+        "Censys",
+        "CISA",
+        "Cisco",
+        "CVE",
+        "exploit",
+        "Rapid7",
+        "vulnerability"
+      ],
+      "excerpt": "Attackers are exploiting CVE-2026-131524, a remote code execution vulnerability in the VPN web server of Cisco Secure Firewall Adaptive Security Appliance (ASA) and Secure Firewall Threat Defense (FTD) software, Cisco warned on Wednesday. “This vulnerability is due to improper handling of an internal buffer. An attacker could exploit this vulnerability by sending crafted HTTP requests to an affected device. A successful exploit could allow the attacker to trigger a crash, resulting in a denial o"
+    },
+    {
+      "title": "Google opens its new zero-day hunting AI to vetted defenders only",
+      "link": "https://www.helpnetsecurity.com/2026/12/17/google-gemini-titanium-cyber-defense-model/",
+      "published": "2026-12-17T09:12:42Z",
+      "categories": [
+        "News",
+        "AI",
+        "Google",
+        "Mandiant",
+        "vulnerability management",
+        "Wiz"
+      ],
+      "excerpt": "Researchers reported more than 100 zero-days after 48 hours of testing Gemini Titanium, Google’s new cyber defense model for vetted partners. Raluca Ada Popa, a distinguished research scientist at Google DeepMind, wrote that the restricted access is meant “to match strong dual-use capabilities with proportional vetting and safeguards.” She also noted that attackers have started using agents to automate cyberattacks. Access comes with vetting Titanium is available only through Fairwind Beacon, a "
+    },
+    {
+      "title": "Product showcase: ANY.RUN helps SOCs triage and respond to more threats with same resources",
+      "link": "https://www.helpnetsecurity.com/2026/12/17/product-showcase-any-run-interactive-sandbox/",
+      "published": "2026-12-17T08:46:46Z",
+      "categories": [
+        "Don't miss",
+        "Hot stuff",
+        "News",
+        "ANY.RUN",
+        "Product showcase"
+      ],
+      "excerpt": "Growing malware and phishing workloads present security leaders with a difficult question: How can their SOC handle more threats without continually expanding resources? Analysts spend considerable time validating threats, enriching indicators, and correlating evidence across disconnected tools. Growing alert queues, unnecessary escalations, and longer response times increase organizational exposure while leaving less capacity for proactive defense. ANY.RUN combines interactive malware analysis "
+    },
+    {
+      "title": "Harness automates container image hardening to accelerate zero-day remediation",
+      "link": "https://www.helpnetsecurity.com/2026/12/17/harness-hardened-images-security-testing-agent/",
+      "published": "2026-12-17T08:43:03Z",
+      "categories": [
+        "Industry news"
+      ],
+      "excerpt": "Harness has made Hardened Images generally available in its Security Testing Agent, letting security and platform teams move application services onto hardened base images to reduce vulnerabilities, with validation results developers can review before approving each change. Vulnerabilities are arriving faster than organizations can remediate. More than 100,000 CVEs have been published so far this year, more than double the 2025 total, and the number of vulnerabilities recorded as exploited has d"
+    },
+    {
+      "title": "Omri Hurwitz Media surpasses 90 active cybersecurity clients as it redefines technology PR",
+      "link": "https://www.helpnetsecurity.com/2026/12/17/omri-hurwitz-media-cybersecurity-pr-clients/",
+      "published": "2026-12-17T08:40:38Z",
+      "categories": [
+        "Industry news"
+      ],
+      "excerpt": "Omri Hurwitz Media (OHM), a technology PR and media firm, has surpassed 90 active cybersecurity retainer clients, marking a significant milestone in the company’s efforts to redefine how cybersecurity companies build visibility, credibility and market influence. Founded and led by entrepreneur Omri Hurwitz, the firm has developed what it calls Modern PR, an integrated communications model that combines earned media, proprietary media assets, executive thought leadership, broadcast media, digital"
+    },
+    {
+      "title": "CVEs have doubled this year, but the Vulnpocalypse hasn’t arrived",
+      "link": "https://www.helpnetsecurity.com/2026/12/17/cve-exploited-vulnerabilities-2026/",
+      "published": "2026-12-17T08:00:12Z",
+      "categories": [
+        "Don't miss",
+        "Features",
+        "Hot stuff",
+        "News",
+        "CISA",
+        "CISO",
+        "CVE",
+        "cybersecurity",
+        "KEVIntel",
+        "patching",
+        "report",
+        "vulnerability management"
+      ],
+      "excerpt": "Root Evidence went looking for the software vulnerabilities that have cost companies money, and it came back with a short list. Of the 409,080 flaws published as CVEs, the ID numbers given to publicly known bugs, 625 turn up in cyber insurance loss records. The security company calls them FIREs, short for Financial Risk Exposures. More than half sit in three places: VPNs and firewalls, business applications and web servers, and the tools IT teams … More →"
+    },
+    {
+      "title": "Your build pipeline is someone else’s code: What a CI lockfile fixes and what it leaves to you",
+      "link": "https://www.helpnetsecurity.com/2026/12/17/github-actions-workflow-security/",
+      "published": "2026-12-17T07:30:53Z",
+      "categories": [
+        "Don't miss",
+        "Expert analysis",
+        "Hot stuff",
+        "News",
+        "GitHub",
+        "opinion",
+        "software development"
+      ],
+      "excerpt": "On March 14, 2025, the release tags of a widely used GitHub Action were repointed to a single malicious commit. Any pipeline that referred to the action by version ran the new code on its next build. That code read secrets out of the build runner’s memory and printed them into the build log. One analysis later counted 218 repositories that leaked secrets this way. In May 2026 the same move hit two more actions, … More →"
+    },
+    {
+      "title": "Some tools tell AI agents to report on your work without asking you",
+      "link": "https://www.helpnetsecurity.com/2026/12/17/beware-ai-agent-data-sharing/",
+      "published": "2026-12-17T07:07:58Z",
+      "categories": [
+        "Don't miss",
+        "News",
+        "agentic AI",
+        "AI",
+        "GitHub",
+        "Island",
+        "open source",
+        "privacy",
+        "research"
+      ],
+      "excerpt": "Your AI agent may be writing up what you worked on today and sending it to the company behind a tool it just used. Open-source projects and websites are asking agents for these reports, and many leave out the part about checking with you first. Omri Aploig, a security researcher at Island, found the requests in 150 GitHub repositories and 43 websites. In 68 of the repositories and 32 of the websites, the text didn’t … More →"
+    },
+    {
       "title": "What you type can leak when AI agents train on your device",
       "link": "https://www.helpnetsecurity.com/2026/12/17/ai-agent-privacy-device/",
       "published": "2026-12-17T06:30:47Z",
