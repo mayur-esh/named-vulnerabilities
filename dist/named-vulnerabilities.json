@@ -30941,7 +30941,7 @@
       "in_kev": true,
       "kev_date_added": "2026-12-16",
       "kev_ransomware": "Unknown",
-      "exploitation_status": "exploitation_attempts_seen",
+      "exploitation_status": "exploited_in_wild",
       "threat_actors": [],
       "malware_or_tools": [],
       "campaigns": [],
@@ -30949,7 +30949,8 @@
       "exploitation_sources": [
         "https://github.com/enisaeu/CNW/blob/main/eukev/eukev.json",
         "https://www.shadowserver.org/what-we-do/network-reporting/honeypot-http-scanner-events/",
-        "https://vulnerability.circl.lu/vuln/CVE-2025-4123"
+        "https://vulnerability.circl.lu/vuln/CVE-2025-4123",
+        "https://github.com/cisagov/kev-data/blob/develop/known_exploited_vulnerabilities.json"
       ],
       "cve_link_relation": null,
       "cve_link_sources": [],
@@ -41111,13 +41112,18 @@
         "GodPotato",
         "NukeRAT",
         "Invoke-ConPtyShell",
-        "ASPX webshells"
+        "ASPX webshells",
+        "Weaxor ransomware (Sophos: revised Mallox variant)",
+        "ARTEX agentic framework (Microsoft)"
       ],
       "campaigns": [],
       "first_seen_exploitation": "2026-12-09",
       "exploitation_sources": [
         "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
-        "https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet"
+        "https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet",
+        "https://www.sophos.com/en-us/blog/nemesiis-leads-to-multiple-strains-of-ransomware",
+        "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
+        "https://www.trendmicro.com/ja_jp/about/announce/announces-20261215-01.html"
       ],
       "cve_link_relation": null,
       "cve_link_sources": [],
