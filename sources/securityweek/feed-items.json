@@ -7,6 +7,60 @@
   "note": "Title, link, date, categories and a short excerpt of each post from the last 30 days, from the feeds listed. Read the article on securityweek.com for the full text.",
   "items": [
     {
+      "title": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
+      "link": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/",
+      "published": "2026-12-17T12:34:51Z",
+      "categories": [
+        "Government",
+        "Vulnerabilities",
+        "data breach",
+        "DOJ",
+        "Featured",
+        "Justice Department"
+      ],
+      "excerpt": "Hackers reportedly exploited NemesIIS to breach a DOJ crisis communications system and steal backups of eight of its databases."
+    },
+    {
+      "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
+      "link": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/",
+      "published": "2026-12-17T11:53:15Z",
+      "categories": [
+        "Vulnerabilities",
+        "exploited",
+        "IIS",
+        "IIS2Bleed",
+        "Microsoft",
+        "vulnerability"
+      ],
+      "excerpt": "Tracked as CVE-2026-145705, the HTTP.sys driver flaw allows remote, unauthenticated attackers to view memory from a privileged process."
+    },
+    {
+      "title": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
+      "link": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
+      "published": "2026-12-17T10:54:33Z",
+      "categories": [
+        "Data Breaches",
+        "Abbott",
+        "data breach",
+        "Featured"
+      ],
+      "excerpt": "Abbott has started notifying people affected by the cyberattack on its Cancer Diagnostics business, formerly Exact Sciences."
+    },
+    {
+      "title": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks",
+      "link": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/",
+      "published": "2026-12-17T10:37:49Z",
+      "categories": [
+        "Vulnerabilities",
+        "Cisco",
+        "exploited",
+        "Featured",
+        "firewall",
+        "vulnerability"
+      ],
+      "excerpt": "CVE-2026-131524 allows remote attackers to execute code with root privileges on ASA and FTD firewall appliances."
+    },
+    {
       "title": "Irregular Bags $200 Million at $1.5 Billion Valuation",
       "link": "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/",
       "published": "2026-12-17T05:31:30Z",
