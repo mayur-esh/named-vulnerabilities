@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "metadata": {
-    "data_as_of": "2026-12-16",
-    "kev_catalog_version": "2026.12.16",
-    "kev_date_released": "2026-12-16T17:50:52.8355Z",
+    "data_as_of": "2026-12-17",
+    "kev_catalog_version": "2026.12.17",
+    "kev_date_released": "2026-12-17T17:42:53.4767Z",
     "license": {
       "name": "CC BY-SA 4.0",
       "url": "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -37080,12 +37080,18 @@
       "in_kev": false,
       "kev_date_added": null,
       "kev_ransomware": null,
-      "exploitation_status": null,
+      "exploitation_status": "exploited_in_wild",
       "threat_actors": [],
-      "malware_or_tools": [],
-      "campaigns": [],
-      "first_seen_exploitation": null,
-      "exploitation_sources": [],
+      "malware_or_tools": [
+        "GhostBroker Android malware (ESET)"
+      ],
+      "campaigns": [
+        "AuroraEx fraudulent investment platform distributing GhostBroker (ESET; operators unnamed)"
+      ],
+      "first_seen_exploitation": "2026-10-30",
+      "exploitation_sources": [
+        "http://www.eset.com/blog/en/research/trading-trouble-ghostbroker-roots-android-devices-darkswordbroker-targets-ios/"
+      ],
       "cve_link_relation": null,
       "cve_link_sources": [],
       "unconfirmed_candidate_cves": [],
@@ -37102,12 +37108,18 @@
       "in_kev": false,
       "kev_date_added": null,
       "kev_ransomware": null,
-      "exploitation_status": null,
+      "exploitation_status": "exploited_in_wild",
       "threat_actors": [],
-      "malware_or_tools": [],
-      "campaigns": [],
-      "first_seen_exploitation": null,
-      "exploitation_sources": [],
+      "malware_or_tools": [
+        "GhostBroker Android malware (ESET)"
+      ],
+      "campaigns": [
+        "AuroraEx fraudulent investment platform distributing GhostBroker (ESET; operators unnamed)"
+      ],
+      "first_seen_exploitation": "2026-10-30",
+      "exploitation_sources": [
+        "http://www.eset.com/blog/en/research/trading-trouble-ghostbroker-roots-android-devices-darkswordbroker-targets-ios/"
+      ],
       "cve_link_relation": null,
       "cve_link_sources": [],
       "unconfirmed_candidate_cves": [],
@@ -37124,12 +37136,18 @@
       "in_kev": false,
       "kev_date_added": null,
       "kev_ransomware": null,
-      "exploitation_status": null,
+      "exploitation_status": "exploited_in_wild",
       "threat_actors": [],
-      "malware_or_tools": [],
-      "campaigns": [],
-      "first_seen_exploitation": null,
-      "exploitation_sources": [],
+      "malware_or_tools": [
+        "GhostBroker Android malware (ESET)"
+      ],
+      "campaigns": [
+        "AuroraEx fraudulent investment platform distributing GhostBroker (ESET; operators unnamed)"
+      ],
+      "first_seen_exploitation": "2026-10-30",
+      "exploitation_sources": [
+        "http://www.eset.com/blog/en/research/trading-trouble-ghostbroker-roots-android-devices-darkswordbroker-targets-ios/"
+      ],
       "cve_link_relation": null,
       "cve_link_sources": [],
       "unconfirmed_candidate_cves": [],
@@ -41140,17 +41158,19 @@
       "reference_url": "https://iis2bleed.com",
       "real_world_attack": null,
       "attack_notes": null,
-      "in_kev": false,
-      "kev_date_added": null,
-      "kev_ransomware": null,
-      "exploitation_status": "no_report_found",
+      "in_kev": true,
+      "kev_date_added": "2026-12-16",
+      "kev_ransomware": "Unknown",
+      "exploitation_status": "exploited_in_wild",
       "threat_actors": [],
       "malware_or_tools": [],
       "campaigns": [],
       "first_seen_exploitation": null,
       "exploitation_sources": [
         "https://www.cve.org/CVERecord?id=CVE-2026-145705",
-        "https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet"
+        "https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet",
+        "https://github.com/cisagov/kev-data/blob/develop/known_exploited_vulnerabilities.json",
+        "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/"
       ],
       "cve_link_relation": null,
       "cve_link_sources": [],
@@ -41553,6 +41573,35 @@
       "feed_listed_date": "2026-12-16",
       "date_added": "2026-12-16",
       "added_at": "2026-12-16T17:13:09Z"
+    },
+    {
+      "cve": "CVE-2026-145930",
+      "alias": "Dirty Wrap",
+      "reference_url": "https://agus.red/DirtyWrap",
+      "real_world_attack": null,
+      "attack_notes": null,
+      "in_kev": false,
+      "kev_date_added": null,
+      "kev_ransomware": null,
+      "exploitation_status": "no_report_found",
+      "threat_actors": [],
+      "malware_or_tools": [],
+      "campaigns": [],
+      "first_seen_exploitation": null,
+      "exploitation_sources": [
+        "https://agus.red/DirtyWrap",
+        "https://www.openwall.com/lists/oss-security/2026/12/16/3"
+      ],
+      "cve_link_relation": null,
+      "cve_link_sources": [
+        "https://agus.red/DirtyWrap",
+        "https://www.openwall.com/lists/oss-security/2026/12/16/3",
+        "https://www.cve.org/CVERecord?id=CVE-2026-145930"
+      ],
+      "unconfirmed_candidate_cves": [],
+      "cwe": [],
+      "feed_listed_date": null,
+      "date_added": "2026-12-17"
     }
   ],
   "no_cve_entries": [
