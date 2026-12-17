@@ -7,6 +7,82 @@
   "note": "Title, link, date, categories and a short excerpt of each post from the last 30 days, from the feeds listed. Read the article on helpnetsecurity.com for the full text.",
   "items": [
     {
+      "title": "What you type can leak when AI agents train on your device",
+      "link": "https://www.helpnetsecurity.com/2026/12/17/ai-agent-privacy-device/",
+      "published": "2026-12-17T06:30:47Z",
+      "categories": [
+        "Don't miss",
+        "News",
+        "agentic AI",
+        "privacy",
+        "research"
+      ],
+      "excerpt": "AI agents that learn from people’s clicks and typing can memorize what those users enter, even when the raw data stays on the device. Qijia Chen of the University of Helsinki and five colleagues planted secrets in the training data for these agents, then went looking for them. Typed secrets the models couldn’t predict stuck. Secrets shown only on a screen did not. The agents were trained with federated learning, a method proposed to protect … More →"
+    },
+    {
+      "title": "The real challenge isn’t the deadline, it’s knowing your exposure",
+      "link": "https://www.helpnetsecurity.com/2026/12/17/rapidfort-kev-exposure-management/",
+      "published": "2026-12-17T06:00:44Z",
+      "categories": [
+        "Don't miss",
+        "Expert analysis",
+        "Hot stuff",
+        "News",
+        "CVE",
+        "cybersecurity",
+        "opinion",
+        "remediation",
+        "vulnerability management"
+      ],
+      "excerpt": "When CISA’s Known Exploited Vulnerabilities (KEV) Catalog launched in 2021 under Binding Operational Directive 22-01, it contained roughly 290 vulnerabilities. Today, there are more than 1,800 vulnerabilities and that number continues to grow. The remediation deadline is not the hard part. The real challenge is knowing whether a vulnerability actually exists, is running, and is reachable in your environment. The KEV Catalog has become one of the most important sources of vulnerability intelligen"
+    },
+    {
+      "title": "Security advisories aren’t always the starting gun for exploitation",
+      "link": "https://www.helpnetsecurity.com/2026/12/17/fastly-vulnerability-exploitation-attempts-report/",
+      "published": "2026-12-17T05:30:41Z",
+      "categories": [
+        "News",
+        "agentic AI",
+        "AI",
+        "attack",
+        "cybersecurity",
+        "Fastly",
+        "report",
+        "vulnerability disclosure",
+        "vulnerability management"
+      ],
+      "excerpt": "Exploitation attempts targeting newly disclosed vulnerabilities can begin within hours of vendors publishing security advisories, according to Fastly’s 2026 Threat Insights Report. In one case, widespread probing began within 40 minutes of researchers publishing technical details about an Atlassian vulnerability. Share of organizations probed per month, top 15 vulnerabilities, Q3 2026 (Source: Fastly) Researchers examined six web application vulnerabilities disclosed between late August and late"
+    },
+    {
+      "title": "You may be paying for a small business’s last hack",
+      "link": "https://www.helpnetsecurity.com/2026/12/17/itrc-small-business-cyberattacks/",
+      "published": "2026-12-17T05:00:26Z",
+      "categories": [
+        "News",
+        "cybersecurity",
+        "deepfakes",
+        "fraud",
+        "Identity Theft Resource Center",
+        "report",
+        "scams",
+        "Social engineering",
+        "survey",
+        "threats"
+      ],
+      "excerpt": "Small businesses that get hacked often pass part of the bill to their customers. Of those breached in the past year, 44% raised prices to help cover the cost, the same share as the year before. The Identity Theft Resource Center (ITRC), a U.S. nonprofit that helps victims of identity crime, calls this a “cyber tax.” This fall it surveyed 556 owners and leaders of businesses with fewer than 500 employees, and seven in 10 … More →"
+    },
+    {
+      "title": "Google’s new test for AI agents: Don’t take their word for it",
+      "link": "https://www.helpnetsecurity.com/2026/12/17/google-ai-agent-testing/",
+      "published": "2026-12-17T04:40:24Z",
+      "categories": [
+        "News",
+        "agentic AI",
+        "Google"
+      ],
+      "excerpt": "Ask an AI agent to audit an expense report and it might tell you everything checks out. But did it get the total right? That’s the problem Google is tackling with a new feature on its Gemini platform. Now in public preview, it lets companies run AI agents in isolated environments, then check both how they worked and what they left behind. Checking the end result is important because agents do hands-on work: they edit … More →"
+    },
+    {
       "title": "Attackers use FortiWeb flaw to steal configs, break into internal apps (CVE-2026-142383)",
       "link": "https://www.helpnetsecurity.com/2026/12/16/attackers-use-fortiweb-flaw-cve-2026-142383/",
       "published": "2026-12-16T16:36:21Z",
