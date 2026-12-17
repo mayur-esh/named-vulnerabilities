@@ -6,6 +6,15 @@
   "note": "Title, link, date, categories and a short excerpt of each post from the last 30 days, from the feeds listed. Read the article on bleepingcomputer.com for the full text.",
   "items": [
     {
+      "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+      "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+      "published": "2026-12-17T01:34:34Z",
+      "categories": [
+        "Security"
+      ],
+      "excerpt": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]"
+    },
+    {
       "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
       "link": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
       "published": "2026-12-16T22:32:21Z",
