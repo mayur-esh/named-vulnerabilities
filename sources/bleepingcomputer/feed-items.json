@@ -6,6 +6,15 @@
   "note": "Title, link, date, categories and a short excerpt of each post from the last 30 days, from the feeds listed. Read the article on bleepingcomputer.com for the full text.",
   "items": [
     {
+      "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+      "link": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+      "published": "2026-12-16T22:32:21Z",
+      "categories": [
+        "Security"
+      ],
+      "excerpt": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]"
+    },
+    {
       "title": "Hostelworld data breach exposes guest bookings, contact details",
       "link": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
       "published": "2026-12-16T21:37:40Z",
