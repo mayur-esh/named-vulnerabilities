@@ -7,6 +7,39 @@
   "note": "Title, link, date, categories and a short excerpt of each post from the last 30 days, from the feeds listed. Read the article on helpnetsecurity.com for the full text.",
   "items": [
     {
+      "title": "Ironscales Agentic Shield quarantines emails carrying prompt injection",
+      "link": "https://www.helpnetsecurity.com/2026/12/17/ironscales-agentic-shield-prompt-injection-email/",
+      "published": "2026-12-17T14:39:18Z",
+      "categories": [
+        "Industry news",
+        "Ironscales"
+      ],
+      "excerpt": "Ironscales announced Agentic Shield, which finds instructions hidden in email for AI assistants such as Microsoft 365 Copilot and Gemini and quarantines the message before the assistant reads it. Three more releases protect other paths attackers exploit because the inbox trusts them: employees’ own accounts, long-time vendors and outbound mail. AI assistants now read, summarize and act on employees’ email, and attackers have started writing email for them: hidden text a person never sees, tellin"
+    },
+    {
+      "title": "Iran-aligned hackers use destructive UEFI malware on Israeli firm with military ties",
+      "link": "https://www.helpnetsecurity.com/2026/12/17/randreaper-uefi-wiper-israeli-firm/",
+      "published": "2026-12-17T14:14:07Z",
+      "categories": [
+        "News",
+        "cyber espionage",
+        "ESET",
+        "Iran",
+        "Israel",
+        "malware"
+      ],
+      "excerpt": "A suspected Iran-aligned threat actor tried to destroy computers at an Israeli construction and device manufacturing company with a Rust-based UEFI wiper, according to ESET. The malware, dubbed RandReaper, goes after UEFI, the firmware that boots a computer and hands control to the operating system. The group behind it, tracked as Rusty Boots, first came onto the researchers’ radar in mid-March 2026, when it hit the same organization with an earlier bootkit-style tool meant to … More →"
+    },
+    {
+      "title": "Rein Security partners with E2B to bring runtime protection to sandboxed AI agents",
+      "link": "https://www.helpnetsecurity.com/2026/12/17/rein-security-e2b-partnership-runtime-protection-ai-agents/",
+      "published": "2026-12-17T14:00:05Z",
+      "categories": [
+        "Industry news"
+      ],
+      "excerpt": "Organizations are moving quickly to build sandboxed AI agents, and for the security teams asked to approve them, the appeal is clear. Running an agent inside its own isolated environment offers a level of control that few deployment models can match, which has made sandboxing one of the hottest trends in AI agent security. Approval at deployment, however, settles only part of the risk. The harder question is what that agent does once it is … More →"
+    },
+    {
       "title": "Maximum-severity RCE flaw in Cisco firewalls under active attack (CVE-2026-131524)",
       "link": "https://www.helpnetsecurity.com/2026/12/17/cve-2026-131524-cisco-firewalls-dos/",
       "published": "2026-12-17T12:30:04Z",
