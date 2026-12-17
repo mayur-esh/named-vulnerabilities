@@ -50933,7 +50933,7 @@
     "unconfirmed_candidate_cves": [],
     "other_names_same_cve": [],
     "discoverer_source": "https://www.ox.security/blog/confirmed-critical-the-grafana-ghost-exposes-36-of-public-facing-instances-to-malicious-account-takeover/",
-    "exploitation_status": "exploitation_attempts_seen",
+    "exploitation_status": "exploited_in_wild",
     "threat_actors": [],
     "malware_or_tools": [],
     "campaigns": [],
@@ -50941,12 +50941,13 @@
     "exploitation_sources": [
       "https://github.com/enisaeu/CNW/blob/main/eukev/eukev.json",
       "https://www.shadowserver.org/what-we-do/network-reporting/honeypot-http-scanner-events/",
-      "https://vulnerability.circl.lu/vuln/CVE-2025-4123"
+      "https://vulnerability.circl.lu/vuln/CVE-2025-4123",
+      "https://github.com/cisagov/kev-data/blob/develop/known_exploited_vulnerabilities.json"
     ],
-    "exploitation_note": "Listed in ENISA EU KEV (CSIRT-ITA, 2026-11-23): exploitation seen in campaigns using red team AI frameworks. The ACN source page could not be reached on 2026-12-15. Not in CISA KEV. Shadowserver lists it as exploited in the CIRCL KEV catalogs from honeypot HTTP scanner observations (exploitation attempts, not confirmed compromise); first seen date in that entry: 2025-07-21. Not in CISA KEV.",
+    "exploitation_note": "CISA added CVE-2025-4123 to its KEV catalog on 16 December 2026 (catalogVersion 2026.12.16, dateReleased 2026-12-16T17:50:53Z, read from CISA's kev-data GitHub repository, develop branch); known ransomware use Unknown. Earlier listings: ENISA EU KEV (CSIRT-ITA, 2026-11-23): exploitation seen in campaigns using red team AI frameworks. Shadowserver lists it as exploited in the CIRCL KEV catalogs from honeypot HTTP scanner observations (exploitation attempts, not confirmed compromise); first seen date in that entry: 2025-07-21. No threat actor named by any source read.",
     "cwe": [],
     "cwe_source": null,
-    "checked_by": "ENISA EU KEV and source pages read 2026-12-15 (KEV catalog comparison); Shadowserver entries in CIRCL KEV catalogs read 2026-12-15 (KEV catalog comparison)"
+    "checked_by": "ENISA EU KEV and source pages read 2026-12-15 (KEV catalog comparison); Shadowserver entries in CIRCL KEV catalogs read 2026-12-15 (KEV catalog comparison); CISA KEV 2026.12.16 read 2026-12-16 by the scheduled sweep"
   },
   {
     "cve": "CVE-2025-4275",
@@ -67729,20 +67730,25 @@
       "GodPotato",
       "NukeRAT",
       "Invoke-ConPtyShell",
-      "ASPX webshells"
+      "ASPX webshells",
+      "Weaxor ransomware (Sophos: revised Mallox variant)",
+      "ARTEX agentic framework (Microsoft)"
     ],
     "campaigns": [],
     "first_seen_exploitation": "2026-12-09",
     "exploitation_sources": [
       "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
-      "https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet"
+      "https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet",
+      "https://www.sophos.com/en-us/blog/nemesiis-leads-to-multiple-strains-of-ransomware",
+      "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
+      "https://www.trendmicro.com/ja_jp/about/announce/announces-20261215-01.html"
     ],
-    "exploitation_note": "Unit 42 has tracked exploitation since 9 December 2026, one day after disclosure, including mass scanning with a modified public proof of concept, machineKey theft, cryptominers and Sorry ransomware on an Exchange server on 12 and 13 December. Huntress also observed exploitation and ransomware with a .sorry extension; its page gives both 8 and 9 December as the start. KEV catalog 2026.12.11 lists known ransomware use.",
+    "exploitation_note": "Unit 42 has tracked exploitation since 9 December 2026, one day after disclosure, including mass scanning with a modified public proof of concept, machineKey theft, cryptominers and Sorry ransomware on an Exchange server on 12 and 13 December. Huntress also observed exploitation and ransomware with a .sorry extension; its page gives both 8 and 9 December as the start. KEV catalog 2026.12.11 lists known ransomware use. Sophos (blog, undated, covers 8 to 13 December 2026) saw Weaxor ransomware, which it links to Mallox, run on 10 December 2026 (22 servers by 11 December) and the .sorry chain on 27 servers at 25 organizations; Sophos names no threat actor. Microsoft (11 December 2026) says it directly observed attackers using the ARTEX agentic framework to exploit NemesIIS and names no threat actor. Trend Micro (notice dated 15 December 2026, Japanese site) says attacks exploiting NemesIIS affected one of its IIS servers and leaked partner portal data (names, company names, email addresses, usernames and partner portal passwords); it names no threat actor and gives no CVE number or intrusion date. Lead not confirmed from a primary source: ESET Research reported a self-spreading worm it calls NemesIIS Autohunt (X post, which could not be read; news reports date it 14 or 15 December 2026).",
     "cwe": [
       "CWE-94"
     ],
     "cwe_source": "https://www.cve.org/CVERecord?id=CVE-2026-142748",
-    "checked_by": "Unit 42 and Huntress pages and CVE record read 2026-12-14"
+    "checked_by": "Unit 42 and Huntress pages and CVE record read 2026-12-14; Trend Micro notice read 2026-12-16 by the scheduled sweep"
   },
   {
     "cve": "CVE-2026-145705",
