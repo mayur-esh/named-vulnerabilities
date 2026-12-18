@@ -7,12 +7,39 @@
   "note": "Title, link, date, categories and a short excerpt of each post from the last 30 days, from the feeds listed. Read the article on securityweek.com for the full text.",
   "items": [
     {
+      "title": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
+      "link": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
+      "published": "2026-12-18T14:36:17Z",
+      "categories": [
+        "Artificial Intelligence",
+        "Data Breaches",
+        "In Other News"
+      ],
+      "excerpt": "Noteworthy stories that might have slipped under the radar: NemesIIS worm, Barnes & Noble cybersecurity incident, critical VMware Kubernetes flaw."
+    },
+    {
+      "title": "Fake Job Interview Led to 1Password Data Breach",
+      "link": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
+      "published": "2026-12-18T14:31:09Z",
+      "categories": [
+        "Data Breaches",
+        "Incident Response",
+        "1Password",
+        "data breach",
+        "Featured",
+        "Incident response"
+      ],
+      "excerpt": "A threat actor targeted a 1Password developer, stole their GitHub CLI OAuth token, and used it to download data and push malicious code."
+    },
+    {
       "title": "Microsoft Security Scan Triggered Major Azure Outage",
       "link": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/",
       "published": "2026-12-18T12:53:57Z",
       "categories": [
+        "Cloud Security",
         "Incident Response",
         "Azure",
+        "Featured",
         "Microsoft",
         "outage"
       ],
