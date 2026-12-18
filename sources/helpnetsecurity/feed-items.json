@@ -7,6 +7,131 @@
   "note": "Title, link, date, categories and a short excerpt of each post from the last 30 days, from the feeds listed. Read the article on helpnetsecurity.com for the full text.",
   "items": [
     {
+      "title": "Attackers exploit Barracuda ESG flaw to gain root access, delete log entries (CVE-2026-151754)",
+      "link": "https://www.helpnetsecurity.com/2026/12/18/barracuda-esg-flaw-exploited-cve-2026-151754/",
+      "published": "2026-12-18T13:02:58Z",
+      "categories": [
+        "Don't miss",
+        "Hot stuff",
+        "News",
+        "Barracuda Networks",
+        "email security",
+        "exploit",
+        "Mandiant",
+        "vulnerability"
+      ],
+      "excerpt": "A flaw (CVE-2026-151754) that lets unauthenticated attackers run commands on Barracuda Email Security Gateway (ESG) appliances through the devices’ own log files has been exploited in the wild, Barracuda confirmed in a security advisory. The fix for the flaw, which has a CVSS score of 9.2, arrived on Wednesday. The company has “identified exploitation activity affecting a limited number of ESG appliances,” but did not say how many customers were compromised or who might be … More →"
+    },
+    {
+      "title": "Persona introduces spoken authorization to defend against phishing and injection attacks",
+      "link": "https://www.helpnetsecurity.com/2026/12/18/persona-voice-attestation/",
+      "published": "2026-12-18T11:05:52Z",
+      "categories": [
+        "Industry news"
+      ],
+      "excerpt": "Persona has introduced automated Voice Attestation, a new capability built on its existing identity verification and liveness detection. In a short video selfie, users read randomized digits aloud and say what they’re authorizing, such as opening an account or approving a transfer. This helps businesses confirm that the person they verified is present and explicitly approves the action while giving users a chance to spot a scam before proceeding. “Businesses need to know whether the … More →"
+    },
+    {
+      "title": "Red Hat offers free readiness review to kick-start post-quantum migration",
+      "link": "https://www.helpnetsecurity.com/2026/12/18/red-hat-pqc-readiness-review/",
+      "published": "2026-12-18T10:56:09Z",
+      "categories": [
+        "Industry news",
+        "Red Hat"
+      ],
+      "excerpt": "Red Hat has announced the global availability of the Post-Quantum Cryptography (PQC) Readiness Review from Red Hat Consulting. This no-cost, expert-led engagement is designed to help organizations evaluate current Red Hat infrastructure and establish a practical path to quantum readiness. While fault-tolerant quantum computers are still emerging, the risk to enterprise data is already active with “harvest now, decrypt later” activities. Through this attack vector, adversaries can intercept and s"
+    },
+    {
+      "title": "Russian cybercriminal who funded SCADA attacks on oil and gas sites gets 100 months behind bars",
+      "link": "https://www.helpnetsecurity.com/2026/12/18/russian-cybercriminal-scada-attacks/",
+      "published": "2026-12-18T10:55:29Z",
+      "categories": [
+        "News",
+        "cybercrime",
+        "FBI",
+        "law enforcement",
+        "US DoJ"
+      ],
+      "excerpt": "A Russian cybercriminal who paid a state-backed hacking group to break into the control systems of oil and gas facilities, and then tried to sell one of its attacks to buyers that included the Russian government, will spend 100 months in a US federal prison. Artem Vladimirovich Revenskii, 31, of Moscow, also known as “Digit” and “Digits,” has been in US custody since November 2025 and pleaded guilty in May to conspiracy to commit wire … More →"
+    },
+    {
+      "title": "Fiorano AI Shield detects malicious requests before they reach critical business systems",
+      "link": "https://www.helpnetsecurity.com/2026/12/18/fiorano-ai-shield/",
+      "published": "2026-12-18T10:49:58Z",
+      "categories": [
+        "Industry news"
+      ],
+      "excerpt": "Fiorano Software has announced Fiorano AI Shield, an on-premise AI cybersecurity threat protection product that can sit beside API gateways, AI agents and applications. Enterprises are adopting agentic digital transformation faster than they can secure it. Prompt injection, jailbreaks, data leakage and suspicious logins now sit alongside traditional application risks that most existing cybersecurity products are not built to address. Fiorano AI Shield covers: Application and API attacks: the ful"
+    },
+    {
+      "title": "GitLab 19.7 adds safeguards for agent-driven software development",
+      "link": "https://www.helpnetsecurity.com/2026/12/18/gitlab-19-7-new-capabilities/",
+      "published": "2026-12-18T10:40:22Z",
+      "categories": [
+        "Industry news",
+        "GitLab"
+      ],
+      "excerpt": "GitLab has announced GitLab 19.7, which delivers more than 270 new capabilities that improve how teams build, secure, and release software at agent scale. New capabilities let teams govern the skills coding agents follow, catch breaking changes before they merge, find more leaked secrets with a new detection engine, and control daily agent spend. Agents write a growing share of enterprise code, and that speed only lasts when review, security checks, and spend limits keep … More →"
+    },
+    {
+      "title": "Cloaked phishing kit built for live vishing calls targets customers of some 40 banks",
+      "link": "https://www.helpnetsecurity.com/2026/12/18/vishing-phishing-kit-us-uk-banks/",
+      "published": "2026-12-18T10:12:36Z",
+      "categories": [
+        "Don't miss",
+        "Hot stuff",
+        "News",
+        "online banking",
+        "phishing",
+        "Social engineering",
+        "UK",
+        "urlscan",
+        "USA",
+        "vishing"
+      ],
+      "excerpt": "Customers of some 40 US and UK banks are being targeted by a phishing kit that serves its pages only when a human operator approves the visitor. The kit has been spotted impersonating Chase, Wells Fargo, Bank of America, USAA, Navy Federal Credit Union, Charles Schwab, TD Bank, Barclays, Santander and others, the urlscan Threat Research Team has found. The researchers assess with high confidence that it is designed to be used during live voice … More →"
+    },
+    {
+      "title": "NIST wants forensic labs’ deepfake findings to stand up in court",
+      "link": "https://www.helpnetsecurity.com/2026/12/18/nist-deepfake-detection-framework/",
+      "published": "2026-12-18T10:01:21Z",
+      "categories": [
+        "News",
+        "AI",
+        "cybersecurity",
+        "deepfakes",
+        "digital forensics",
+        "NIST"
+      ],
+      "excerpt": "The U.S. National Institute of Standards and Technology (NIST) has announced a new effort to strengthen deepfake detection in digital forensics, addressing growing concerns over the authenticity of digital evidence. Through its Guardians of Forensic Evidence initiative, the agency aims to develop an evaluation framework and best practices for identifying manipulated images, videos and audio recordings. Addressing deepfake detection challenges The project aims to help forensic examiners and law e"
+    },
+    {
+      "title": "Upwind positions itself for the next phase of AI security as the market consolidates",
+      "link": "https://www.helpnetsecurity.com/2026/12/18/upwind-ai-security/",
+      "published": "2026-12-18T09:50:34Z",
+      "categories": [
+        "Industry news",
+        "Upwind"
+      ],
+      "excerpt": "The proposed acquisitions of Zenity and Noma are raising an important question for CISOs: As AI security becomes a priority for enterprises, which platforms can keep pace with the technology’s rapid development? While established technology companies are acquiring specialized vendors to strengthen their AI security capabilities, Upwind is pursuing a different strategy: building AI security into its existing cloud security platform. The distinction matters as organizations move beyond experimenti"
+    },
+    {
+      "title": "Booking.com discloses second breach this year, customers’ ID verification data exposed",
+      "link": "https://www.helpnetsecurity.com/2026/12/18/booking-com-identity-verification-data-breach/",
+      "published": "2026-12-18T09:46:05Z",
+      "categories": [
+        "Don't miss",
+        "Hot stuff",
+        "News",
+        "breach",
+        "data breach",
+        "data leak",
+        "phishing",
+        "travel industry"
+      ],
+      "excerpt": "Data that Booking.com customers handed over to verify their identity may have been accessed by unauthorized third parties, the travel platform has warned some users. The incident happened at “an independent identity verification service provider used by Booking.com,” the company said in a data breach notification shared by a Reddit user. Booking.com didn’t name the provider or disclose when the unauthorized access took place, how the attackers got in, or how many customers are affected. … More →"
+    },
+    {
       "title": "The scam invoice that got almost everything right",
       "link": "https://www.helpnetsecurity.com/2026/12/18/ben-skean-360-privacy-family-office-scam/",
       "published": "2026-12-18T06:30:04Z",
