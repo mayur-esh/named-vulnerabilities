@@ -7,6 +7,35 @@
   "note": "Title, link, date, categories and a short excerpt of each post from the last 30 days, from the feeds listed. Read the article on helpnetsecurity.com for the full text.",
   "items": [
     {
+      "title": "Old OT vulnerabilities can stay dangerous for years",
+      "link": "https://www.helpnetsecurity.com/2026/12/18/patch-ot-vulnerabilities/",
+      "published": "2026-12-18T05:30:07Z",
+      "categories": [
+        "News",
+        "CISA",
+        "critical infrastructure",
+        "Cyolo",
+        "government",
+        "report"
+      ],
+      "excerpt": "Industrial companies are running out of time to patch operational technology (OT), the equipment that runs factories, utilities and even supermarket refrigeration. Cyolo went through three years of U.S. government data and found new flaws being exploited within days of disclosure, while others were flagged years after they became public. Researchers worked from the records of CISA, the federal cybersecurity agency, which keeps a catalog of vulnerabilities known to have been exploited. The catalo"
+    },
+    {
+      "title": "Steal a session and many ZTNA setups won’t ask who you are again",
+      "link": "https://www.helpnetsecurity.com/2026/12/18/vpn-to-ztna-survey/",
+      "published": "2026-12-18T05:00:58Z",
+      "categories": [
+        "News",
+        "Adva Network Security",
+        "cybersecurity",
+        "report",
+        "survey",
+        "Versa Networks",
+        "zero trust"
+      ],
+      "excerpt": "Many companies that have moved to zero trust network access, or ZTNA, still run it a lot like the VPN it was meant to replace. They check who you are at the door, then leave you alone for the rest of the visit. A thief who steals your session gets the same courtesy. Versa surveyed 293 security and IT leaders whose organizations have at least some ZTNA in place. The idea behind the technology is … More →"
+    },
+    {
       "title": "Ironscales Agentic Shield quarantines emails carrying prompt injection",
       "link": "https://www.helpnetsecurity.com/2026/12/17/ironscales-agentic-shield-prompt-injection-email/",
       "published": "2026-12-17T14:39:18Z",
