@@ -7,6 +7,42 @@
   "note": "Title, link, date, categories and a short excerpt of each post from the last 30 days, from the feeds listed. Read the article on helpnetsecurity.com for the full text.",
   "items": [
     {
+      "title": "The scam invoice that got almost everything right",
+      "link": "https://www.helpnetsecurity.com/2026/12/18/ben-skean-360-privacy-family-office-scam/",
+      "published": "2026-12-18T06:30:04Z",
+      "categories": [
+        "Don't miss",
+        "Features",
+        "Hot stuff",
+        "News",
+        "CISO",
+        "cybercrime",
+        "cybersecurity",
+        "opinion",
+        "scams",
+        "Social engineering",
+        "strategy",
+        "threats",
+        "tips"
+      ],
+      "excerpt": "In this interview with Help Net Security, Ben Skean, Director of Cyber Threat Intelligence at 360 Privacy, walks through a recent scam aimed at the family office of an ultra-high-net-worth family. The attacker sent fake permit invoices tied to a real renovation, using real municipal names, addresses and letterhead. Skean explains how the attacker likely pieced together the details from a networking profile, business filings, permit records and a licensing directory. He ranks where scammers … Mor"
+    },
+    {
+      "title": "Three controls to consider for third-party vendor risk",
+      "link": "https://www.helpnetsecurity.com/2026/12/18/third-party-vendor-risk-video/",
+      "published": "2026-12-18T06:00:16Z",
+      "categories": [
+        "Don't miss",
+        "News",
+        "Video",
+        "cyber risk",
+        "cybersecurity",
+        "risk management",
+        "video"
+      ],
+      "excerpt": "In this Help Net Security video, Phil Greenwood, founder of CodeIntero, looks at three incidents and what they show about third-party vendor risk. Greenwood says a questionnaire records what a vendor says on one day, but the software keeps changing after that. He covers three controls. The first is monitoring, which means asking what changed and checking what you download. The second is contract clauses that set deadlines for incident notices. The third is access … More →"
+    },
+    {
       "title": "Old OT vulnerabilities can stay dangerous for years",
       "link": "https://www.helpnetsecurity.com/2026/12/18/patch-ot-vulnerabilities/",
       "published": "2026-12-18T05:30:07Z",
