@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "metadata": {
-    "data_as_of": "2026-12-17",
-    "kev_catalog_version": "2026.12.17",
-    "kev_date_released": "2026-12-17T17:42:53.4767Z",
+    "data_as_of": "2026-12-19",
+    "kev_catalog_version": "2026.12.18",
+    "kev_date_released": "2026-12-18T19:46:51.5617Z",
     "license": {
       "name": "CC BY-SA 4.0",
       "url": "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -41600,8 +41600,40 @@
       ],
       "unconfirmed_candidate_cves": [],
       "cwe": [],
-      "feed_listed_date": null,
+      "feed_listed_date": "2026-12-16",
       "date_added": "2026-12-17"
+    },
+    {
+      "cve": "CVE-2026-51936",
+      "alias": "BADFRIEND",
+      "reference_url": "https://citizenlab.ca/research/candirus-zero-click-exploit-against-android-wechat-users/",
+      "real_world_attack": null,
+      "attack_notes": null,
+      "in_kev": false,
+      "kev_date_added": null,
+      "kev_ransomware": null,
+      "exploitation_status": "exploited_in_wild",
+      "threat_actors": [
+        "Candiru (Citizen Lab: appears to have produced the exploit; the server found was likely not used by a Candiru customer)"
+      ],
+      "malware_or_tools": [],
+      "campaigns": [],
+      "first_seen_exploitation": null,
+      "exploitation_sources": [
+        "https://citizenlab.ca/research/candirus-zero-click-exploit-against-android-wechat-users/"
+      ],
+      "cve_link_relation": null,
+      "cve_link_sources": [
+        "https://citizenlab.ca/research/candirus-zero-click-exploit-against-android-wechat-users/",
+        "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/51xxx/CVE-2026-51936.json"
+      ],
+      "unconfirmed_candidate_cves": [],
+      "cwe": [
+        "CWE-89"
+      ],
+      "feed_listed_date": "2026-12-17",
+      "date_added": "2026-12-19",
+      "added_at": "2026-12-19T07:11:49Z"
     }
   ],
   "no_cve_entries": [
@@ -46152,6 +46184,22 @@
       "cwe": [],
       "feed_listed_date": "2026-12-14",
       "date_added": "2026-12-15"
+    },
+    {
+      "alias": "1Leak",
+      "reference_url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+      "exploitation_status": "not_stated_on_reference_page",
+      "threat_actors": [],
+      "malware_or_tools": [],
+      "campaigns": [],
+      "first_seen_exploitation": null,
+      "exploitation_sources": [
+        "https://www.terra.security/blog/1leak-1password-autofill-leak"
+      ],
+      "exploitation_note": "Terra Security write-up (Oren Yomtov, 17 December 2026): a web page could infer the name, email and card digits saved in the 1Password browser extension (reported against 8.12.41.1, default settings) from its inline autofill suggestions without autofilling. 1Password confirmed the behavior; card digits fixed in 8.12.48.25 (1 December 2026), names in 8.12.50.20 (15 December 2026); emails still leak on default settings because 1Password chose to accept that exposure. No CVE and no vendor advisory found in the write-up. No exploitation stated. Demonstration page and video only, no code. The name 1Leak appears in the page metadata description, not the body text.",
+      "cwe": [],
+      "feed_listed_date": "2026-12-18",
+      "date_added": "2026-12-19"
     }
   ]
 }
