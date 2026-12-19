@@ -7888,5 +7888,33 @@
     "checked_by": "repository README read 2026-12-15",
     "real_world_attack_source": null,
     "discoverer_source": "https://github.com/lostfnm/hotd0g"
+  },
+  {
+    "cve": null,
+    "alias": "1Leak",
+    "reference_url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+    "real_world_attack": null,
+    "attack_notes": null,
+    "discoverer": "Oren Yomtov (Terra Security)",
+    "feed_listed_date": "2026-12-18",
+    "feed_listed_date_note": "date added to the Vulnerability Garden feed, not the disclosure date",
+    "date_added": null,
+    "exploitation_status": "not_stated_on_reference_page",
+    "threat_actors": [],
+    "malware_or_tools": [],
+    "campaigns": [],
+    "first_seen_exploitation": null,
+    "exploitation_sources": [
+      "https://www.terra.security/blog/1leak-1password-autofill-leak"
+    ],
+    "exploitation_note": "Terra Security write-up (Oren Yomtov, 17 December 2026): a web page could infer the name, email and card digits saved in the 1Password browser extension (reported against 8.12.41.1, default settings) from its inline autofill suggestions without autofilling. 1Password confirmed the behavior; card digits fixed in 8.12.48.25 (1 December 2026), names in 8.12.50.20 (15 December 2026); emails still leak on default settings because 1Password chose to accept that exposure. No CVE and no vendor advisory found in the write-up. No exploitation stated. Demonstration page and video only, no code. The name 1Leak appears in the page metadata description, not the body text.",
+    "later_cve_unconfirmed_candidates": [],
+    "later_cve_unconfirmed_note": null,
+    "cwe": [],
+    "cwe_source": null,
+    "checked_by": "Terra Security page (stored copy 2026-12-18 21:48 UTC) read 2026-12-19 06:50 UTC by the scheduled evening sweep; no-CVE file column format",
+    "enriched_on": "2026-12-18",
+    "real_world_attack_source": null,
+    "discoverer_source": "https://www.terra.security/blog/1leak-1password-autofill-leak"
   }
 ]

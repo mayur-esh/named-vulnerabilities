@@ -68382,8 +68382,8 @@
     "kev_date_added": null,
     "kev_ransomware": null,
     "discoverer": "Juan Agustin Niccolini (co-discoverers Kyle Zeng and Eddy Tsalolikhin)",
-    "feed_listed_date": null,
-    "feed_listed_date_note": "not listed in the Vulnerability Garden feed as of 2026-12-17",
+    "feed_listed_date": "2026-12-16",
+    "feed_listed_date_note": "date added to the Vulnerability Garden feed, not the disclosure date",
     "date_added": "2026-12-17",
     "real_world_attack_source": null,
     "name_cve_sources": [
@@ -68414,6 +68414,52 @@
     "exploitation_note": "Linux kernel kTLS flaw that lets an unprivileged local user write to page-cache pages of read-only files and gain root. Neither the write-up nor the oss-security post reports exploitation in the wild. The researcher released public exploit code (https://github.com/agusnicco/DirtyWrap). Not in CISA KEV catalog 2026.12.17.",
     "cwe": [],
     "cwe_source": "https://www.cve.org/CVERecord?id=CVE-2026-145930",
-    "checked_by": "Write-up, oss-security post and CVE record read 2026-12-17"
+    "checked_by": "Write-up, oss-security post and CVE record read 2026-12-17; Garden date-added 12/16/26 seen in mirror commit ae19880 on 2026-12-18"
+  },
+  {
+    "cve": "CVE-2026-51936",
+    "alias": "BADFRIEND",
+    "reference_url": "https://citizenlab.ca/research/candirus-zero-click-exploit-against-android-wechat-users/",
+    "real_world_attack": null,
+    "attack_notes": null,
+    "in_kev": false,
+    "kev_date_added": null,
+    "kev_ransomware": null,
+    "discoverer": "Bill Marczak, John Scott-Railton and Samantha Caplan (pseudonym), Citizen Lab",
+    "feed_listed_date": "2026-12-17",
+    "feed_listed_date_note": "date added to the Vulnerability Garden feed, not the disclosure date",
+    "date_added": null,
+    "real_world_attack_source": null,
+    "name_cve_sources": [
+      "garden_feed",
+      "researcher_page"
+    ],
+    "cve_link_basis": "stated_by_source",
+    "cve_link_relation": null,
+    "cve_link_sources": [
+      "https://citizenlab.ca/research/candirus-zero-click-exploit-against-android-wechat-users/",
+      "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/51xxx/CVE-2026-51936.json"
+    ],
+    "cve_link_note": "Citizen Lab report (17 December 2026) calls BADFRIEND an exploit chain against WeChat for Android: two server-side bugs (URL validation, XML attribute injection) and four client bugs (SQL injection in the friend request flow, SQL injection in the bundled SQLCipher library, path traversal in download code, logic bug in download hash verification). Only the SQLCipher injection has a CVE: CVE-2026-51936 (SQLCipher before 4.15.0, fixed 28 April 2026; WeChat bundled an outdated copy). The other five components have no CVE identified in the report. CVE record (MITRE, published 2026-09-30) does not use the name BADFRIEND and describes SQLCipher only. Tencent server-side fixes 8 October 2026; client fixes in WeChat 8.0.80 (28 October 2026). Same precedent as FORCEDENTRY and BLASTPASS (exploit chain names in the dataset).",
+    "moved_from_no_cve_file": false,
+    "unconfirmed_candidate_cves": [],
+    "other_names_same_cve": [],
+    "discoverer_source": "https://citizenlab.ca/research/candirus-zero-click-exploit-against-android-wechat-users/",
+    "exploitation_status": "exploited_in_wild",
+    "threat_actors": [
+      "Candiru (Citizen Lab: appears to have produced the exploit; the server found was likely not used by a Candiru customer)"
+    ],
+    "malware_or_tools": [],
+    "campaigns": [],
+    "first_seen_exploitation": null,
+    "exploitation_sources": [
+      "https://citizenlab.ca/research/candirus-zero-click-exploit-against-android-wechat-users/"
+    ],
+    "exploitation_note": "Citizen Lab told Tencent on 1 and 6 October 2026 that it had evidence of active exploitation in the wild. Logs on an apparently Candiru-operated server show the exploit fired at phone numbers in Israel, Finland, China and Yemen; Citizen Lab assesses that server was likely for development, testing or demonstrations, and names no confirmed victim. CVE record SSVC (CISA ADP, 2 October 2026): exploitation none, automatable yes, technical impact total; this predates the Citizen Lab disclosure. Not in CISA KEV 2026.12.18; not in the CIRCL KEV catalogs feed copy of 18 December 2026 19:29 UTC. No public proof of concept: the report shows partial payloads only. Page read through the page reader (stored copy 12:46 UTC 18 December 2026); quotes were paraphrased by the reader, so M should confirm wording.",
+    "cwe": [
+      "CWE-89"
+    ],
+    "cwe_source": "https://www.cve.org/CVERecord?id=CVE-2026-51936",
+    "checked_by": "Citizen Lab report (stored copy 2026-12-18 12:46 UTC) and CVE record (cvelistV5 GitHub) read 2026-12-19 06:50 UTC by the scheduled evening sweep"
   }
 ]
