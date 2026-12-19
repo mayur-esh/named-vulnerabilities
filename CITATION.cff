@@ -13,8 +13,8 @@ abstract: >-
   CVE yet are listed separately, grouped by the evidence of real-world use.
 authors:
   - name: "PenTestIT.com"
-version: "2026.12.17"
-date-released: "2026-12-17"
+version: "2026.12.19"
+date-released: "2026-12-19"
 # DOI: after the first Zenodo release, put the concept DOI (the one that stands for
 # all versions) on the next line and remove the "# " in front of it.
 # doi: "10.5281/zenodo.XXXXXXX"
