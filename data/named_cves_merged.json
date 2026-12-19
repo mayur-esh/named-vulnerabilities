@@ -68428,7 +68428,8 @@
     "discoverer": "Bill Marczak, John Scott-Railton and Samantha Caplan (pseudonym), Citizen Lab",
     "feed_listed_date": "2026-12-17",
     "feed_listed_date_note": "date added to the Vulnerability Garden feed, not the disclosure date",
-    "date_added": null,
+    "date_added": "2026-12-19",
+    "added_at": "2026-12-19T07:11:49Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "garden_feed",
@@ -68455,11 +68456,11 @@
     "exploitation_sources": [
       "https://citizenlab.ca/research/candirus-zero-click-exploit-against-android-wechat-users/"
     ],
-    "exploitation_note": "Citizen Lab told Tencent on 1 and 6 October 2026 that it had evidence of active exploitation in the wild. Logs on an apparently Candiru-operated server show the exploit fired at phone numbers in Israel, Finland, China and Yemen; Citizen Lab assesses that server was likely for development, testing or demonstrations, and names no confirmed victim. CVE record SSVC (CISA ADP, 2 October 2026): exploitation none, automatable yes, technical impact total; this predates the Citizen Lab disclosure. Not in CISA KEV 2026.12.18; not in the CIRCL KEV catalogs feed copy of 18 December 2026 19:29 UTC. No public proof of concept: the report shows partial payloads only. Page read through the page reader (stored copy 12:46 UTC 18 December 2026); quotes were paraphrased by the reader, so M should confirm wording.",
+    "exploitation_note": "Citizen Lab email to security@tencent.com, 6 October 2026 (as published in the report timeline): \"We have evidence that this vulnerability is actively being exploited in the wild.\" Logs on an apparently Candiru-operated server show the exploit fired at phone numbers in Israel, Finland, China and Yemen; Citizen Lab assesses that server was likely for development, testing or demonstrations, and names no confirmed victim. CVE record SSVC (CISA ADP, 2 October 2026): exploitation none, automatable yes, technical impact total; this predates the Citizen Lab disclosure. Not in CISA KEV 2026.12.18; not in the CIRCL KEV catalogs feed copy of 18 December 2026 19:29 UTC. No public proof of concept: the report shows partial payloads only. M confirmed exploited_in_wild on 18 December 2026.",
     "cwe": [
       "CWE-89"
     ],
     "cwe_source": "https://www.cve.org/CVERecord?id=CVE-2026-51936",
-    "checked_by": "Citizen Lab report (stored copy 2026-12-18 12:46 UTC) and CVE record (cvelistV5 GitHub) read 2026-12-19 06:50 UTC by the scheduled evening sweep"
+    "checked_by": "Citizen Lab report (stored copy 2026-12-18 12:46 UTC) and CVE record (cvelistV5 GitHub) read 2026-12-19 06:50 UTC by the scheduled evening sweep; 6 October 2026 email text confirmed by M on 2026-12-18"
   }
 ]

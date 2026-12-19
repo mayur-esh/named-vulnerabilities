@@ -7898,7 +7898,7 @@
     "discoverer": "Oren Yomtov (Terra Security)",
     "feed_listed_date": "2026-12-18",
     "feed_listed_date_note": "date added to the Vulnerability Garden feed, not the disclosure date",
-    "date_added": null,
+    "date_added": "2026-12-19",
     "exploitation_status": "not_stated_on_reference_page",
     "threat_actors": [],
     "malware_or_tools": [],
