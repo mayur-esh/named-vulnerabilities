@@ -7,12 +7,26 @@
   "note": "Title, link, date, categories and a short excerpt of each post from the last 30 days, from the feeds listed. Read the article on securityweek.com for the full text.",
   "items": [
     {
+      "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+      "link": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
+      "published": "2026-12-19T12:58:06Z",
+      "categories": [
+        "Vulnerabilities",
+        "Acronis",
+        "CISA KEV",
+        "exploited",
+        "vulnerability"
+      ],
+      "excerpt": "Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks."
+    },
+    {
       "title": "Russian Jailed in US for Role in ICS Hacking Spree",
       "link": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
       "published": "2026-12-19T12:24:27Z",
       "categories": [
         "Cybercrime",
         "ICS/OT",
+        "Featured",
         "hacker",
         "ICS",
         "prison",
