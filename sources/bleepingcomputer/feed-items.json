@@ -6,6 +6,25 @@
   "note": "Title, link, date, categories and a short excerpt of each post from the last 30 days, from the feeds listed. Read the article on bleepingcomputer.com for the full text.",
   "items": [
     {
+      "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+      "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+      "published": "2026-12-19T15:26:32Z",
+      "categories": [
+        "Security"
+      ],
+      "excerpt": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]"
+    },
+    {
+      "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+      "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+      "published": "2026-12-19T15:17:34Z",
+      "categories": [
+        "Security",
+        "Gaming"
+      ],
+      "excerpt": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]"
+    },
+    {
       "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
       "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
       "published": "2026-12-18T22:41:27Z",
