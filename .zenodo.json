@@ -7,8 +7,8 @@
     }
   ],
   "description": "<p>Named security vulnerabilities (Heartbleed, Log4Shell, Certifried and so on) mapped to their CVE IDs, with CISA Known Exploited Vulnerabilities (KEV) status, known ransomware use and sourced evidence of real-world use. Names that have no CVE yet are listed separately, grouped by the evidence of real-world use.</p><p>Source repository: <a href=\"https://github.com/mayur-esh/named-vulnerabilities\">https://github.com/mayur-esh/named-vulnerabilities</a></p>",
-  "version": "2026.12.17",
-  "publication_date": "2026-12-17",
+  "version": "2026.12.19",
+  "publication_date": "2026-12-19",
   "access_right": "open",
   "license": "cc-by-sa-4.0",
   "keywords": [
