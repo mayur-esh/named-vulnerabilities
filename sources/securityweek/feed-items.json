@@ -7,6 +7,19 @@
   "note": "Title, link, date, categories and a short excerpt of each post from the last 30 days, from the feeds listed. Read the article on securityweek.com for the full text.",
   "items": [
     {
+      "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
+      "link": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
+      "published": "2026-12-20T11:00:00Z",
+      "categories": [
+        "Vulnerabilities",
+        "CISA KEV",
+        "exploited",
+        "Mitel",
+        "vulnerability"
+      ],
+      "excerpt": "CISA has added all eight defects to its KEV catalog, urging federal civilian agencies to patch them within three days."
+    },
+    {
       "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
       "link": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
       "published": "2026-12-19T12:58:06Z",
