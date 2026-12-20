@@ -7,6 +7,18 @@
   "note": "Title, link, date, categories and a short excerpt of each post from the last 30 days, from the feeds listed. Read the article on helpnetsecurity.com for the full text.",
   "items": [
     {
+      "title": "Anthropic releases Rattle, a Rust-like language, for when AI writes most code",
+      "link": "https://www.helpnetsecurity.com/2026/12/21/anthropic-rattle-language-available/",
+      "published": "2026-12-20T23:12:25Z",
+      "categories": [
+        "News",
+        "Anthropic",
+        "GitHub",
+        "programming"
+      ],
+      "excerpt": "Anthropic has released Rattle, a Rust-like programming language designed so that a program’s correctness can be proved all the way down to the bytes of its compiled x86 executable. The company published the language, its proof assistant and a formal model of x86 processors on GitHub as a research preview, and warns that Rattle “should not be used for deployment or verification of untrusted or malicious code.” That warning points at the limits of the … More →"
+    },
+    {
       "title": "Week in review: Deloitte breach exposes staff data, NemesIIS attacks escalate to ransomware",
       "link": "https://www.helpnetsecurity.com/2026/12/20/week-in-review-deloitte-breach-exposes-staff-data-nemesiis-attacks-escalate-to-ransomware/",
       "published": "2026-12-20T09:00:32Z",
