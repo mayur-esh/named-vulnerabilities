@@ -6,6 +6,16 @@
   "note": "Title, link, date, categories and a short excerpt of each post from the last 30 days, from the feeds listed. Read the article on bleepingcomputer.com for the full text.",
   "items": [
     {
+      "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+      "link": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+      "published": "2026-12-20T15:26:44Z",
+      "categories": [
+        "Security",
+        "Legal"
+      ],
+      "excerpt": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]"
+    },
+    {
       "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
       "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
       "published": "2026-12-19T15:26:32Z",
