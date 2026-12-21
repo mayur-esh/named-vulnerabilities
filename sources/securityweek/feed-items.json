@@ -7,6 +7,21 @@
   "note": "Title, link, date, categories and a short excerpt of each post from the last 30 days, from the feeds listed. Read the article on securityweek.com for the full text.",
   "items": [
     {
+      "title": "AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration",
+      "link": "https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/",
+      "published": "2026-12-21T16:59:49Z",
+      "categories": [
+        "Artificial Intelligence",
+        "Data Protection",
+        "Meta",
+        "Microsoft",
+        "Post quantum cryptography",
+        "PQC",
+        "Quantum"
+      ],
+      "excerpt": "Meta aims to complete its planned cryptographic upgrades by the end of 2027, days after Microsoft accelerated its own migration timeline."
+    },
+    {
       "title": "2026: The Year Cybersecurity Changed Speed",
       "link": "https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed/",
       "published": "2026-12-21T14:00:00Z",
