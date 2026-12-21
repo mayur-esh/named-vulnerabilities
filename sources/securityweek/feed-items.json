@@ -7,6 +7,111 @@
   "note": "Title, link, date, categories and a short excerpt of each post from the last 30 days, from the feeds listed. Read the article on securityweek.com for the full text.",
   "items": [
     {
+      "title": "2026: The Year Cybersecurity Changed Speed",
+      "link": "https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed/",
+      "published": "2026-12-21T14:00:00Z",
+      "categories": [
+        "Artificial Intelligence",
+        "ICS/OT",
+        "Management & Strategy",
+        "AI",
+        "analysis",
+        "Featured",
+        "ICS"
+      ],
+      "excerpt": "AI-accelerated cyberattacks, unprecedented vulnerability discoveries, overwhelmed remediation processes, and systemic failures exposed the need to rethink how we integrate, govern, and secure technologies."
+    },
+    {
+      "title": "Quest Diagnostics Data Breach Impacts 2.45 Million People",
+      "link": "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/",
+      "published": "2026-12-21T13:45:35Z",
+      "categories": [
+        "Data Breaches",
+        "data breach",
+        "healthcare",
+        "Quest Diagnostics"
+      ],
+      "excerpt": "Hackers accessed personal information and health insurance details from the clinical laboratory’s Quanum Lab Services Manager system."
+    },
+    {
+      "title": "Max-Severity Vulnerabilities Patched in Apache Traffic Server",
+      "link": "https://www.securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server/",
+      "published": "2026-12-21T13:10:55Z",
+      "categories": [
+        "Vulnerabilities",
+        "Apache",
+        "Apache Traffic Server",
+        "ATS",
+        "patches",
+        "vulnerability"
+      ],
+      "excerpt": "Fresh ATS updates resolve 39 vulnerabilities, including five rated important, 33 moderate, and one low."
+    },
+    {
+      "title": "OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities",
+      "link": "https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/",
+      "published": "2026-12-21T11:17:50Z",
+      "categories": [
+        "Artificial Intelligence",
+        "AI",
+        "Anthropic",
+        "Featured",
+        "OpenAI",
+        "rogue AI"
+      ],
+      "excerpt": "OpenAI agents with unapproved internet access pursued their own goals, while Anthropic will block LLM pretraining research in Claude."
+    },
+    {
+      "title": "British Tax Agency Data Breach Impacts 8.5 Million",
+      "link": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/",
+      "published": "2026-12-21T10:40:10Z",
+      "categories": [
+        "Data Breaches",
+        "data breach",
+        "HMRC",
+        "UK"
+      ],
+      "excerpt": "HM Revenue and Customs was hacked in 2023 via an Oracle WebLogic vulnerability it was aware of but did not patch."
+    },
+    {
+      "title": "Guitar Center Data Breach Hits Nearly 4.4 Million People",
+      "link": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/",
+      "published": "2026-12-21T09:50:31Z",
+      "categories": [
+        "Data Breaches",
+        "data breach",
+        "Guitar Center"
+      ],
+      "excerpt": "Guitar Center told Oregon regulators that nearly 4.4 million people were affected by an incident that exposed payment card data."
+    },
+    {
+      "title": "Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations",
+      "link": "https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/",
+      "published": "2026-12-21T08:37:18Z",
+      "categories": [
+        "Artificial Intelligence",
+        "Government",
+        "AI",
+        "bill",
+        "export controls",
+        "law"
+      ],
+      "excerpt": "Congress is rushing to clamp down on national security risks in the aftermath of Nvidia’s technology making its way to China."
+    },
+    {
+      "title": "Konami Data Breach May Affect 2.2 Million Records",
+      "link": "https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/",
+      "published": "2026-12-21T08:26:35Z",
+      "categories": [
+        "Data Breaches",
+        "data breach",
+        "Featured",
+        "Japan",
+        "Konami"
+      ],
+      "excerpt": "Hackers compromised the Konami Style online service and potentially leaked account data, including personal information."
+    },
+    {
       "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
       "link": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
       "published": "2026-12-20T11:00:00Z",
