@@ -7,6 +7,27 @@
   "note": "Title, link, date, categories and a short excerpt of each post from the last 30 days, from the feeds listed. Read the article on helpnetsecurity.com for the full text.",
   "items": [
     {
+      "title": "Your browser tabs can spy on each other through the GPU",
+      "link": "https://www.helpnetsecurity.com/2026/12/21/research-gpu-side-channel-attack/",
+      "published": "2026-12-21T06:00:02Z",
+      "categories": [
+        "Don't miss",
+        "Features",
+        "Hot stuff",
+        "News",
+        "Apple",
+        "browser",
+        "Chrome",
+        "Firefox",
+        "Google",
+        "Mozilla",
+        "privacy",
+        "research",
+        "Safari"
+      ],
+      "excerpt": "Researchers have built a browser attack called GPUScope that lets one web page work out which site or video you have open in another tab. It runs on JavaScript, and it works in Chrome, Safari, and Firefox. The team, from Ruhr University Bochum and the Max Planck Institute for Security and Privacy, reported the problem to Google, Mozilla, and Apple. All three acknowledged the risk. They are putting other kinds of vulnerabilities first, though, and … More →"
+    },
+    {
       "title": "Why fake a customer when you can hijack a real one?",
       "link": "https://www.helpnetsecurity.com/2026/12/21/customer-account-takeover-fraud/",
       "published": "2026-12-21T05:30:52Z",
