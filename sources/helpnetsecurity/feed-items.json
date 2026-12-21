@@ -7,6 +7,50 @@
   "note": "Title, link, date, categories and a short excerpt of each post from the last 30 days, from the feeds listed. Read the article on helpnetsecurity.com for the full text.",
   "items": [
     {
+      "title": "Why fake a customer when you can hijack a real one?",
+      "link": "https://www.helpnetsecurity.com/2026/12/21/customer-account-takeover-fraud/",
+      "published": "2026-12-21T05:30:52Z",
+      "categories": [
+        "News",
+        "AI",
+        "Alloy",
+        "banks",
+        "credentials",
+        "cybercrime",
+        "cybersecurity",
+        "fraud",
+        "identity theft",
+        "report",
+        "scams"
+      ],
+      "excerpt": "Fraudsters are breaking into real customers’ accounts, or talking the owners into sending the money themselves. Those two schemes are now the ones U.S. financial institutions most often name when asked what fraud they see. Last year’s leader, synthetic identity fraud, where a criminal signs up as a made-up person, has dropped to fifth. Survey findings (Source: Alloy) The Harris Poll surveyed 508 fraud decision-makers at banks, credit unions, and fintechs from August to October. … More →"
+    },
+    {
+      "title": "Signs of sensitive data keep turning up in workplace AI prompts",
+      "link": "https://www.helpnetsecurity.com/2026/12/21/employee-ai-use-sensitive-data/",
+      "published": "2026-12-21T05:00:17Z",
+      "categories": [
+        "News",
+        "AI",
+        "ChatGPT",
+        "report",
+        "survey"
+      ],
+      "excerpt": "Employees send a quarter of their workplace AI file uploads through free or personal accounts, and fewer than one in 20 meet the bar for using the tools effectively. NROC Security found both after analyzing about 280,000 AI interactions at selected customer organizations. More people, a lot more apps AI is turning into a habit at work. About one in four employees now uses it at least once a week, up from roughly one in … More →"
+    },
+    {
+      "title": "GitHub AI Scan now flags weak cryptography by default",
+      "link": "https://www.helpnetsecurity.com/2026/12/21/github-ai-scan-cryptography-default/",
+      "published": "2026-12-21T03:34:26Z",
+      "categories": [
+        "News",
+        "encryption",
+        "GitHub",
+        "scanning"
+      ],
+      "excerpt": "GitHub added weak and classical cryptography alerts to AI Scan, a feature of GitHub code scanning, and turned them on by default for repositories that already use it. Each alert names the code or configuration involved, gives the reason for the flag, and suggests next steps. A search for algorithm names across repositories shows where they appear, but it cannot tell a reviewer whether the code uses one to secure a connection, verify a signature, … More →"
+    },
+    {
       "title": "Anthropic releases Rattle, a Rust-like language, for when AI writes most code",
       "link": "https://www.helpnetsecurity.com/2026/12/21/anthropic-rattle-language-available/",
       "published": "2026-12-20T23:12:25Z",
