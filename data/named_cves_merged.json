@@ -67735,10 +67735,7 @@
     "discoverer_source": "https://www.slcyber.io/research/nemesiis",
     "exploitation_status": "exploited_in_wild",
     "threat_actors": [
-      "Eery Scorpius (Unit 42 attribution for a blocked Mallox deployment only; other clusters unattributed)",
-      "Evasive Panda (ESET: mass exploitation, then an extra payload only for targets in Taiwan and Vietnam)",
-      "RubySerpent (ESET: exploitation attempts against sensitive sectors)",
-      "ShadowPad-related cluster (ESET: exploitation attempts against sensitive sectors; no group name given)"
+      "Eery Scorpius (Unit 42 attribution for a blocked Mallox deployment only; other clusters unattributed)"
     ],
     "malware_or_tools": [
       "Sorry ransomware (.sorry extension)",
@@ -67753,9 +67750,7 @@
       "Invoke-ConPtyShell",
       "ASPX webshells",
       "Weaxor ransomware (Sophos: revised Mallox variant)",
-      "ARTEX agentic framework (Microsoft)",
-      "NemesIIS Autohunt worm (ESET: Win64/Agent.MCC, Win64/TrojanDownloader.Agent.DRN; Microsoft: Worm:Win32/IISNemes.A)",
-      "Autohunt iis.exe loader (Microsoft: Trojan:Win64/Convagent.DA!MTB, Trojan:Win64/Convagent.DB!MTB)"
+      "ARTEX agentic framework (Microsoft)"
     ],
     "campaigns": [],
     "first_seen_exploitation": "2026-12-09",
@@ -67764,16 +67759,14 @@
       "https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet",
       "https://www.sophos.com/en-us/blog/nemesiis-leads-to-multiple-strains-of-ransomware",
       "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
-      "https://www.trendmicro.com/ja_jp/about/announce/announces-20261215-01.html",
-      "https://eset.com/blog/en/research/iis-servers-siege-week-nemesiis-exploitation/",
-      "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/"
+      "https://www.trendmicro.com/ja_jp/about/announce/announces-20261215-01.html"
     ],
-    "exploitation_note": "Unit 42 has tracked exploitation since 9 December 2026, one day after disclosure, including mass scanning with a modified public proof of concept, machineKey theft, cryptominers and Sorry ransomware on an Exchange server on 12 and 13 December. Huntress also observed exploitation and ransomware with a .sorry extension; its page gives both 8 and 9 December as the start. KEV catalog 2026.12.11 lists known ransomware use. Sophos (blog, undated, covers 8 to 13 December 2026) saw Weaxor ransomware, which it links to Mallox, run on 10 December 2026 (22 servers by 11 December) and the .sorry chain on 27 servers at 25 organizations; Sophos names no threat actor. Microsoft (11 December 2026) says it directly observed attackers using the ARTEX agentic framework to exploit NemesIIS and names no threat actor. Trend Micro (notice dated 15 December 2026, Japanese site) says attacks exploiting NemesIIS affected one of its IIS servers and leaked partner portal data (names, company names, email addresses, usernames and partner portal passwords); it names no threat actor and gives no CVE number or intrusion date. Worm confirmed by two primary sources: ESET Research (blog, 16 December 2026) describes a self-spreading worm its author(s) call NemesIIS Autohunt, which picks a country (about 70% of the time from a preferred list of 34), scans that country's IP ranges for IIS and ASP.NET, exploits NemesIIS, reports successes and has a downloader fetch the next stage so each new victim keeps scanning; ESET lists the files sihosts.exe and iis.exe with SHA-1 hashes and payload hosts on jiancai008, zhzy999 and trustx domains. Microsoft (security blog update of 15 December 2026, page last modified 17 December 2026) says w3wp.exe downloads and launches the iis.exe loader, which adds a recurring SYSTEM scheduled task and Defender exclusions, then the worm takes country ranges from IPdeny, creates SYSTEM tasks WinDefUpd and WinDefUpdBoot, pushes iis.exe to the next server with PowerShell or certutil, and reports hostnames to x.trustx[.]cc/iispost.php with the user agent autohunt/1.0. ESET also names Evasive Panda, RubySerpent and a ShadowPad-related cluster among actors exploiting NemesIIS, and counted more than 26 million blocked exploitation attempts from 9 to 15 December 2026.",
+    "exploitation_note": "Unit 42 has tracked exploitation since 9 December 2026, one day after disclosure, including mass scanning with a modified public proof of concept, machineKey theft, cryptominers and Sorry ransomware on an Exchange server on 12 and 13 December. Huntress also observed exploitation and ransomware with a .sorry extension; its page gives both 8 and 9 December as the start. KEV catalog 2026.12.11 lists known ransomware use. Sophos (blog, undated, covers 8 to 13 December 2026) saw Weaxor ransomware, which it links to Mallox, run on 10 December 2026 (22 servers by 11 December) and the .sorry chain on 27 servers at 25 organizations; Sophos names no threat actor. Microsoft (11 December 2026) says it directly observed attackers using the ARTEX agentic framework to exploit NemesIIS and names no threat actor. Trend Micro (notice dated 15 December 2026, Japanese site) says attacks exploiting NemesIIS affected one of its IIS servers and leaked partner portal data (names, company names, email addresses, usernames and partner portal passwords); it names no threat actor and gives no CVE number or intrusion date. Lead not confirmed from a primary source: ESET Research reported a self-spreading worm it calls NemesIIS Autohunt (X post, which could not be read; news reports date it 14 or 15 December 2026).",
     "cwe": [
       "CWE-94"
     ],
     "cwe_source": "https://www.cve.org/CVERecord?id=CVE-2026-142748",
-    "checked_by": "Unit 42 and Huntress pages and CVE record read 2026-12-14; Trend Micro notice read 2026-12-16 by the scheduled sweep; ESET blog (16 December 2026) and Microsoft security blog (last modified 17 December 2026) read 2026-12-21"
+    "checked_by": "Unit 42 and Huntress pages and CVE record read 2026-12-14; Trend Micro notice read 2026-12-16 by the scheduled sweep"
   },
   {
     "cve": "CVE-2026-145705",
