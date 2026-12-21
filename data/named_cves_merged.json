@@ -68469,5 +68469,52 @@
     ],
     "cwe_source": "https://www.cve.org/CVERecord?id=CVE-2026-51936",
     "checked_by": "Citizen Lab report (stored copy 2026-12-18 12:46 UTC) and CVE record (cvelistV5 GitHub) read 2026-12-19 06:50 UTC by the scheduled evening sweep; 6 October 2026 email text confirmed by M on 2026-12-18"
+  },
+  {
+    "cve": "CVE-2026-138002",
+    "alias": "SyncJack",
+    "reference_url": "https://codeant.ai/security-research/syncjack-daytona-sysbox-container-escape",
+    "real_world_attack": null,
+    "attack_notes": null,
+    "in_kev": false,
+    "kev_date_added": null,
+    "kev_ransomware": null,
+    "discoverer": "CodeAnt AI Security Research Team (Hemanshu Baviskar)",
+    "feed_listed_date": null,
+    "feed_listed_date_note": null,
+    "date_added": "2026-12-21",
+    "added_at": "2026-12-21T20:24:07Z",
+    "real_world_attack_source": null,
+    "name_cve_sources": [
+      "researcher_page"
+    ],
+    "cve_link_basis": "stated_by_source",
+    "cve_link_relation": null,
+    "cve_link_sources": [
+      "https://codeant.ai/security-research/syncjack-daytona-sysbox-container-escape",
+      "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/138xxx/CVE-2026-138002.json"
+    ],
+    "cve_link_note": "CodeAnt AI write-up (20 December 2026) calls SyncJack a two-bug chain in Sysbox that it used to reach host root from a Daytona sandbox: Bug 1 is CVE-2026-138002 (sysbox-mgr special-volume sync follows symlinks and image-controlled paths; advisory GHSA-x9jv-fw95-9w3q) and Bug 2 is GHSA-29f3-v999-h2q5 (sysbox-runc does not validate the Docker data-root and k3s or rke2 data-dir values read from a container image; CWE-22), which has no CVE. Both advisories were published 15 November 2026; fixed in Sysbox CE 0.7.2 (23 November 2026), Sysbox EE 0.7.10 and Docker Desktop 4.101.0. The CVE record (Docker CNA, published 3 December 2026) does not use the name and credits Tianze Ding (Tencent Xuanwu Lab), Ante Projić and Yinxi Liu; CodeAnt says several teams reported the bugs independently. Not related to SyncJacking (Semperis, 2022, Azure AD account takeover) in the no-CVE file: different flaw, different product, so the two rows are not merged.",
+    "moved_from_no_cve_file": false,
+    "unconfirmed_candidate_cves": [],
+    "other_names_same_cve": [],
+    "discoverer_source": "https://codeant.ai/security-research/syncjack-daytona-sysbox-container-escape",
+    "exploitation_status": "no_report_found",
+    "threat_actors": [],
+    "malware_or_tools": [],
+    "campaigns": [],
+    "first_seen_exploitation": null,
+    "exploitation_sources": [
+      "https://codeant.ai/security-research/syncjack-daytona-sysbox-container-escape"
+    ],
+    "exploitation_note": "No exploitation by third parties reported. CodeAnt describes its own testing on Daytona production runners (26 September to 5 October 2026); Daytona deployed a hotfix on 5 October 2026. The write-up gives partial technical detail but no released full exploit. CVE record SSVC (CISA ADP, 7 December 2026): exploitation none, automatable no, technical impact total. Not in CISA KEV 2026.12.18.",
+    "cwe": [
+      "CWE-22",
+      "CWE-59"
+    ],
+    "cwe_source": "https://www.cve.org/CVERecord?id=CVE-2026-138002",
+    "cve_record_affects": "Nestybox Sysbox Community Edition before 0.7.2 (sysbox-mgr), Docker Sysbox Enterprise Edition 0.2.0 before 0.7.10, Docker Desktop with Enhanced Container Isolation before 4.101.0",
+    "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/138xxx/CVE-2026-138002.json",
+    "checked_by": "CVE record (cvelistV5 GitHub) read 2026-12-21; CodeAnt write-up (stored copy 2026-12-21 13:45 UTC) and both GitHub advisories (stored copies of 4 and 20 December 2026) read 2026-12-21; proposed by the 21 December 2026 sweep; M confirmed the name on 21 December 2026"
   }
 ]
