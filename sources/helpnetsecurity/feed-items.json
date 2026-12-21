@@ -7,6 +7,108 @@
   "note": "Title, link, date, categories and a short excerpt of each post from the last 30 days, from the feeds listed. Read the article on helpnetsecurity.com for the full text.",
   "items": [
     {
+      "title": "China-linked attackers used AI agents to target nearly 300 organizations",
+      "link": "https://www.helpnetsecurity.com/2026/12/21/vapor-panda-artex-ai-attacks/",
+      "published": "2026-12-21T14:34:12Z",
+      "categories": [
+        "Don't miss",
+        "Hot stuff",
+        "News",
+        "agentic AI",
+        "attack tools",
+        "China",
+        "CrowdStrike",
+        "cyber espionage",
+        "government-backed attacks",
+        "Okta",
+        "semiconductors",
+        "telecommunications",
+        "UK",
+        "USA"
+      ],
+      "excerpt": "A China-linked threat actor has used the ARTEX agentic AI framework to target some 290 organizations in almost 60 countries and territories, CrowdStrike says. A week after CrowdStrike’s update on the group it calls Vapor Panda, Okta detailed similar ARTEX-assisted attacks, mainly against US semiconductor companies and US and UK media. One operator When we first covered ARTEX-powered, China-linked attacks in November, CrowdStrike had confirmed post-exploitation activity at nine organizations. Its"
+    },
+    {
+      "title": "Cyberattacks hit two Polish energy firms, causing service disruptions and possible data theft",
+      "link": "https://www.helpnetsecurity.com/2026/12/21/poland-energy-companies-cyberattacks-orlen-tauron/",
+      "published": "2026-12-21T12:59:31Z",
+      "categories": [
+        "News",
+        "critical infrastructure",
+        "cyberattack",
+        "EU",
+        "Poland"
+      ],
+      "excerpt": "Two Polish energy companies, Orlen and Tauron, experienced cyber incidents that disrupted operations and may have exposed customer data. Orlen fuel deliveries and card payments disrupted Orlen, an oil and fuel company with refineries in Poland, Lithuania and Czechia and some 3,500 fuel stations in seven countries, wrote on X that its infrastructure had been hit by “a serious cyberattack”. Its refineries and energy facilities kept running, but fuel deliveries from its depots were interrupted … Mo"
+    },
+    {
+      "title": "Konami data breach may have exposed up to 2.24 million accounts dating back to 2003",
+      "link": "https://www.helpnetsecurity.com/2026/12/21/konami-data-breach-2-24-million-accounts/",
+      "published": "2026-12-21T10:38:11Z",
+      "categories": [
+        "Don't miss",
+        "Hot stuff",
+        "News",
+        "breach",
+        "cyberattack",
+        "data breach",
+        "data leak",
+        "Japan",
+        "online gaming"
+      ],
+      "excerpt": "A cyberattack on Konami Style, the Japanese game publisher’s online store, may have exposed customer records going back to 2003. Konami Digital Entertainment, maker of the Metal Gear and Silent Hill video games and the Yu-Gi-Oh! trading card game, said the intrusion happened on December 16 and affects up to about 2.24 million customers who registered between July 24, 2003 and the day of the attack. The registration data includes each customer’s name, date of … More →"
+    },
+    {
+      "title": "Native Instruments discloses customer data breach caused by an unrevoked credential",
+      "link": "https://www.helpnetsecurity.com/2026/12/21/native-instruments-data-breach/",
+      "published": "2026-12-21T08:28:26Z",
+      "categories": [
+        "Don't miss",
+        "Hot stuff",
+        "News",
+        "breach",
+        "cyberattack",
+        "data breach"
+      ],
+      "excerpt": "Native Instruments is emailing customers who may be affected by a data breach involving their account information, the music technology company disclosed. The Berlin-based firm is behind music production and DJ tools such as Kontakt, Maschine and Traktor. “On 1 December 2026, Native Instruments identified that a technical access credential belonging to a related party had been used to copy a limited set of customer account information from our systems without authority. The credential had … More"
+    },
+    {
+      "title": "Your compromised AI agent may look like a productive one",
+      "link": "https://www.helpnetsecurity.com/2026/12/21/ankita-gupta-akto-ai-agent-monitoring/",
+      "published": "2026-12-21T07:00:30Z",
+      "categories": [
+        "Don't miss",
+        "Features",
+        "Hot stuff",
+        "News",
+        "agentic AI",
+        "CXO",
+        "cybersecurity",
+        "opinion",
+        "strategy",
+        "tips"
+      ],
+      "excerpt": "In this interview, Ankita Gupta, CEO of Akto, talks about how security teams can spot and investigate attacks run by AI agents. She explains which human habits disappear when an agent does the work, and why dwell time alone tells a board too little. Gupta covers what agent logs should record, why each agent needs its own identity, and how to match an agent’s log to the system it changed. She describes a case where … More →"
+    },
+    {
+      "title": "RedAmon: Open-source AI penetration testing",
+      "link": "https://www.helpnetsecurity.com/2026/12/21/redamon-open-source-ai-penetration-testing/",
+      "published": "2026-12-21T06:30:56Z",
+      "categories": [
+        "Don't miss",
+        "News",
+        "agentic AI",
+        "AI",
+        "Claude Code",
+        "cybersecurity",
+        "GitHub",
+        "open source",
+        "penetration testing",
+        "software"
+      ],
+      "excerpt": "Most security scanners hand you a list of problems and wish you luck. RedAmon goes further: it looks for a weakness, tries to exploit it, and can then propose the code change that closes it. RedAmon is a free penetration testing framework driven by an AI agent. It’s released under the MIT license and runs in Docker on your infrastructure. You pick the AI model behind it, including a local one if your data has … More →"
+    },
+    {
       "title": "Your browser tabs can spy on each other through the GPU",
       "link": "https://www.helpnetsecurity.com/2026/12/21/research-gpu-side-channel-attack/",
       "published": "2026-12-21T06:00:02Z",
