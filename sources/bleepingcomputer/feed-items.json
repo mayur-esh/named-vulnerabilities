@@ -6,6 +6,51 @@
   "note": "Title, link, date, categories and a short excerpt of each post from the last 30 days, from the feeds listed. Read the article on bleepingcomputer.com for the full text.",
   "items": [
     {
+      "title": "LastPass warns of new phishing attacks targeting master passwords",
+      "link": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+      "published": "2026-12-21T16:01:21Z",
+      "categories": [
+        "Security"
+      ],
+      "excerpt": "LastPass is warning users about a phishing campaign that targets master passwords and multi-factor authentication (MFA) codes through messages posing as security notifications. [...]"
+    },
+    {
+      "title": "Coinbase data breach exposes customer KYC verification information",
+      "link": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
+      "published": "2026-12-21T15:26:55Z",
+      "categories": [
+        "Security"
+      ],
+      "excerpt": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]"
+    },
+    {
+      "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
+      "link": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
+      "published": "2026-12-21T15:01:11Z",
+      "categories": [
+        "Security"
+      ],
+      "excerpt": "Passwords stolen by infostealers can remain usable for months or even years after the original infection has been remediated. Specops Software examines why these credentials pose a lasting threat and how organizations can detect exposed passwords and prevent their continued use. [...]"
+    },
+    {
+      "title": "Nestlé data breach exposed information of 1 million accounts",
+      "link": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+      "published": "2026-12-21T12:56:24Z",
+      "categories": [
+        "Security"
+      ],
+      "excerpt": "Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestlé stole the email addresses and other personal information of more than 1 million accounts. [...]"
+    },
+    {
+      "title": "European railway operator Eurostar discloses data breach",
+      "link": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+      "published": "2026-12-21T11:38:02Z",
+      "categories": [
+        "Security"
+      ],
+      "excerpt": "Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers. [...]"
+    },
+    {
       "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
       "link": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
       "published": "2026-12-21T03:53:54Z",
