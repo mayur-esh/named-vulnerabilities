@@ -27,14 +27,42 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Wait for the rest of a multi-file upload
+        # Files uploaded one at a time on github.com each start a run, and until the last file
+        # is in, data, dist, CITATION.cff and .zenodo.json do not match. A newer push cancels this
+        # run (see concurrency above), so only the run for the last upload goes on to the checks.
+        if: github.event_name == 'push'
+        run: sleep 360
       - name: Install jsonschema
         run: python -m pip install --require-hashes --no-deps -r requirements.lock
+      - name: Check the data did not move back to an older copy
+        if: github.event_name == 'push' || github.event_name == 'pull_request'
+        env:
+          BASE: ${{ github.event_name == 'pull_request' && github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          set -euo pipefail
+          if [ -z "$BASE" ] || [ "$BASE" = "0000000000000000000000000000000000000000" ]; then
+            echo "No earlier commit to compare with."
+            exit 0
+          fi
+          git fetch --no-tags --depth=1 origin "$BASE"
+          python scripts/named_vulns.py history --base "$BASE"
       - name: Validate data files
         run: python scripts/named_vulns.py validate
       - name: Check the plugin bundle is current
         run: python scripts/named_vulns.py build --check
       - name: Run the tests
         run: python -m unittest discover -s tests -v
+      - name: Explain a failure
+        if: failure()
+        run: |
+          cat >> "$GITHUB_STEP_SUMMARY" <<'MD'
+          ## What to do
+
+          - **Check the data did not move back:** an older copy of `data/metadata.json` or `data/named_cves_merged.json` was uploaded over a newer one. Upload the data files from the newest delivery again.
+          - **Check the plugin bundle is current:** `data/`, `dist/named-vulnerabilities.json`, `CITATION.cff` and `.zenodo.json` do not match. They come together in each changes zip; upload all of them in one commit (Add file, Upload files, drop every file and folder from the unzipped changes zip at once).
+          - **Validate data files:** a row breaks a dataset rule. The log of that step names the file, the row number and the rule.
+          MD
 
   kev-drift:
     if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
