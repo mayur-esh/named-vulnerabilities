@@ -6,6 +6,34 @@
   "note": "Title, link, date, categories and a short excerpt of each post from the last 30 days, from the feeds listed. Read the article on bleepingcomputer.com for the full text.",
   "items": [
     {
+      "title": "Yazio data breach exposes personal data of 26.5 million users",
+      "link": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+      "published": "2026-12-21T23:00:16Z",
+      "categories": [
+        "Security"
+      ],
+      "excerpt": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]"
+    },
+    {
+      "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
+      "link": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
+      "published": "2026-12-21T21:02:55Z",
+      "categories": [
+        "Security"
+      ],
+      "excerpt": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a group wedding. [...]"
+    },
+    {
+      "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
+      "link": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
+      "published": "2026-12-21T19:02:59Z",
+      "categories": [
+        "Security",
+        "Artificial Intelligence"
+      ],
+      "excerpt": "An operation believed to serve China's interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities. [...]"
+    },
+    {
       "title": "LastPass warns of new phishing attacks targeting master passwords",
       "link": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
       "published": "2026-12-21T16:01:21Z",
@@ -13,6 +41,15 @@
         "Security"
       ],
       "excerpt": "LastPass is warning users about a phishing campaign that targets master passwords and multi-factor authentication (MFA) codes through messages posing as security notifications. [...]"
+    },
+    {
+      "title": "Coinbase discloses vendor data breach exposing KYC verification info",
+      "link": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+      "published": "2026-12-21T15:26:55Z",
+      "categories": [
+        "Security"
+      ],
+      "excerpt": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]"
     },
     {
       "title": "Coinbase data breach exposes customer KYC verification information",
