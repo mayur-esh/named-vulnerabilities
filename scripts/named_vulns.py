@@ -12,6 +12,10 @@ Commands:
                             CITATION.cff and .zenodo.json in step with data_as_of.
                             --check exits 1 when the committed bundle or a citation
                             file is out of date.
+  history --base REF        Compare the data with the same files at git commit REF.
+                            Exits 1 when data_as_of moved back, which means an older
+                            copy of the data was uploaded over a newer one. Rows that
+                            REF had and this copy lacks are listed as notes.
 
 Only the Python standard library and jsonschema are used.
 """
@@ -21,6 +25,7 @@ import argparse
 import datetime as dt
 import json
 import re
+import subprocess
 import sys
 import unicodedata
 import urllib.parse
@@ -410,6 +415,55 @@ def build(check_only: bool) -> int:
     return 0
 
 
+def load_at(ref: str, path: Path):
+    """The JSON file at path as it was in git commit ref, or None when ref did not have it."""
+    rel = path.relative_to(ROOT).as_posix()
+    res = subprocess.run(["git", "-C", str(ROOT), "show", f"{ref}:{rel}"],
+                         capture_output=True, check=False)
+    if res.returncode != 0:
+        return None
+    return json.loads(res.stdout.decode("utf-8"))
+
+
+def row_keys(rows) -> set[tuple]:
+    return {(r.get("cve"), (r.get("alias") or "").casefold()) for r in rows or []}
+
+
+def history(base: str) -> int:
+    """Refuse data whose data_as_of is older than the data at commit base.
+
+    The data files are often uploaded one by one, sometimes from different deliveries. An older
+    copy uploaded last silently undoes the newer change, and data_as_of moving back is its mark.
+    To roll back on purpose, set data_as_of to the current date and run build.
+    """
+    res = subprocess.run(["git", "-C", str(ROOT), "rev-parse", "--verify", "--quiet", f"{base}^{{commit}}"],
+                         capture_output=True, text=True, check=False)
+    if res.returncode != 0:
+        print(f"ERROR commit {base} is not in this checkout, so the data cannot be compared with it.")
+        return 1
+    old_meta = load_at(base, META_FILE)
+    if old_meta is None:
+        print(f"{base[:12]} has no {META_FILE.relative_to(ROOT).as_posix()}; nothing to compare.")
+        return 0
+    new_meta = load(META_FILE)
+    old_date, new_date = parse_date(old_meta.get("data_as_of")), parse_date(new_meta.get("data_as_of"))
+    errors = []
+    if old_date and new_date and new_date < old_date:
+        errors.append(f"data_as_of moved back from {old_date} to {new_date}. An older copy of the data "
+                      f"was probably uploaded over the newer one, which undoes the newer change. Upload "
+                      f"the data files from the newest delivery. To roll back on purpose, set "
+                      f"data_as_of to the current date and run build.")
+    for path, label in ((CVE_FILE, "named_cves_merged"), (NO_CVE_FILE, "named_vulns_no_cve")):
+        gone = sorted(row_keys(load_at(base, path)) - row_keys(load(path)), key=str)
+        for cve, alias in gone:
+            print(f"NOTE {label}: {alias} {cve or ''} was in {base[:12]} and is not in this copy".rstrip())
+    for e in errors:
+        print("ERROR", e)
+    if not errors:
+        print(f"data_as_of {new_date} is not older than {old_date} in {base[:12]}.")
+    return 1 if errors else 0
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = parser.add_subparsers(dest="cmd", required=True)
@@ -420,11 +474,15 @@ def main() -> int:
     p.add_argument("--check", action="store_true")
     p = sub.add_parser("build")
     p.add_argument("--check", action="store_true")
+    p = sub.add_parser("history")
+    p.add_argument("--base", required=True, help="git commit to compare with, such as HEAD^")
     args = parser.parse_args()
     if args.cmd == "validate":
         return check(args.fix)
     if args.cmd == "kev":
         return kev(args.catalog, args.check)
+    if args.cmd == "history":
+        return history(args.base)
     return build(args.check)
 
 
