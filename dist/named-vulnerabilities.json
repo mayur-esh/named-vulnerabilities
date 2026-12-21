@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "metadata": {
-    "data_as_of": "2026-12-19",
+    "data_as_of": "2026-12-21",
     "kev_catalog_version": "2026.12.18",
     "kev_date_released": "2026-12-18T19:46:51.5617Z",
     "license": {
@@ -41117,7 +41117,10 @@
       "kev_ransomware": "Known",
       "exploitation_status": "exploited_in_wild",
       "threat_actors": [
-        "Eery Scorpius (Unit 42 attribution for a blocked Mallox deployment only; other clusters unattributed)"
+        "Eery Scorpius (Unit 42 attribution for a blocked Mallox deployment only; other clusters unattributed)",
+        "Evasive Panda (ESET: mass exploitation, then an extra payload only for targets in Taiwan and Vietnam)",
+        "RubySerpent (ESET: exploitation attempts against sensitive sectors)",
+        "ShadowPad-related cluster (ESET: exploitation attempts against sensitive sectors; no group name given)"
       ],
       "malware_or_tools": [
         "Sorry ransomware (.sorry extension)",
@@ -41132,7 +41135,9 @@
         "Invoke-ConPtyShell",
         "ASPX webshells",
         "Weaxor ransomware (Sophos: revised Mallox variant)",
-        "ARTEX agentic framework (Microsoft)"
+        "ARTEX agentic framework (Microsoft)",
+        "NemesIIS Autohunt worm (ESET: Win64/Agent.MCC, Win64/TrojanDownloader.Agent.DRN; Microsoft: Worm:Win32/IISNemes.A)",
+        "Autohunt iis.exe loader (Microsoft: Trojan:Win64/Convagent.DA!MTB, Trojan:Win64/Convagent.DB!MTB)"
       ],
       "campaigns": [],
       "first_seen_exploitation": "2026-12-09",
@@ -41141,7 +41146,9 @@
         "https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet",
         "https://www.sophos.com/en-us/blog/nemesiis-leads-to-multiple-strains-of-ransomware",
         "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
-        "https://www.trendmicro.com/ja_jp/about/announce/announces-20261215-01.html"
+        "https://www.trendmicro.com/ja_jp/about/announce/announces-20261215-01.html",
+        "https://eset.com/blog/en/research/iis-servers-siege-week-nemesiis-exploitation/",
+        "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/"
       ],
       "cve_link_relation": null,
       "cve_link_sources": [],
