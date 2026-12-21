@@ -334,3 +334,45 @@ class CitationFiles(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class HistoryCheck(unittest.TestCase):
+    """history --base refuses an older copy of the data uploaded over a newer one."""
+
+    def setUp(self):
+        self.repo = Repo()
+        self.addCleanup(self.repo.close)
+        self.git("init", "-q")
+        self.git("add", "-A")
+        self.git("-c", "user.name=test", "-c", "user.email=test@example.invalid", "commit", "-q", "-m", "base")
+
+    def git(self, *args: str) -> None:
+        subprocess.run(["git", "-C", str(self.repo.tmp), *args], check=True, capture_output=True)
+
+    def set_date(self, days: int) -> None:
+        meta = self.repo.load("metadata.json")
+        meta["data_as_of"] = (dt.date.fromisoformat(meta["data_as_of"]) + dt.timedelta(days=days)).isoformat()
+        self.repo.save("metadata.json", meta)
+
+    def test_an_older_data_date_is_refused(self):
+        self.set_date(-1)
+        res = self.repo.run("history", "--base", "HEAD")
+        self.assertEqual(res.returncode, 1, res.stdout)
+        self.assertIn("data_as_of moved back", res.stdout)
+
+    def test_the_same_or_a_newer_data_date_passes(self):
+        self.assertEqual(self.repo.run("history", "--base", "HEAD").returncode, 0)
+        self.set_date(1)
+        self.assertEqual(self.repo.run("history", "--base", "HEAD").returncode, 0)
+
+    def test_a_removed_row_is_listed_but_not_refused(self):
+        rows = self.repo.load("named_cves_merged.json")
+        self.repo.save("named_cves_merged.json", rows[1:])
+        res = self.repo.run("history", "--base", "HEAD")
+        self.assertEqual(res.returncode, 0, res.stdout)
+        self.assertIn(f"NOTE named_cves_merged: {rows[0]['alias'].casefold()}", res.stdout)
+
+    def test_an_unknown_commit_is_refused(self):
+        res = self.repo.run("history", "--base", "0" * 40)
+        self.assertEqual(res.returncode, 1)
+        self.assertIn("is not in this checkout", res.stdout)
