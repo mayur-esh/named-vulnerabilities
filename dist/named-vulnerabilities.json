@@ -41641,6 +41641,38 @@
       "feed_listed_date": "2026-12-17",
       "date_added": "2026-12-19",
       "added_at": "2026-12-19T07:11:49Z"
+    },
+    {
+      "cve": "CVE-2026-138002",
+      "alias": "SyncJack",
+      "reference_url": "https://codeant.ai/security-research/syncjack-daytona-sysbox-container-escape",
+      "real_world_attack": null,
+      "attack_notes": null,
+      "in_kev": false,
+      "kev_date_added": null,
+      "kev_ransomware": null,
+      "exploitation_status": "no_report_found",
+      "threat_actors": [],
+      "malware_or_tools": [],
+      "campaigns": [],
+      "first_seen_exploitation": null,
+      "exploitation_sources": [
+        "https://codeant.ai/security-research/syncjack-daytona-sysbox-container-escape"
+      ],
+      "cve_link_relation": null,
+      "cve_link_sources": [
+        "https://codeant.ai/security-research/syncjack-daytona-sysbox-container-escape",
+        "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/138xxx/CVE-2026-138002.json"
+      ],
+      "unconfirmed_candidate_cves": [],
+      "cve_record_affects": "Nestybox Sysbox Community Edition before 0.7.2 (sysbox-mgr), Docker Sysbox Enterprise Edition 0.2.0 before 0.7.10, Docker Desktop with Enhanced Container Isolation before 4.101.0",
+      "cwe": [
+        "CWE-22",
+        "CWE-59"
+      ],
+      "feed_listed_date": null,
+      "date_added": "2026-12-21",
+      "added_at": "2026-12-21T20:24:07Z"
     }
   ],
   "no_cve_entries": [
