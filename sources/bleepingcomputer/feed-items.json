@@ -6,6 +6,15 @@
   "note": "Title, link, date, categories and a short excerpt of each post from the last 30 days, from the feeds listed. Read the article on bleepingcomputer.com for the full text.",
   "items": [
     {
+      "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+      "link": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+      "published": "2026-12-21T03:53:54Z",
+      "categories": [
+        "Security"
+      ],
+      "excerpt": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or completing multi-factor authentication (MFA). [...]"
+    },
+    {
       "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
       "link": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
       "published": "2026-12-20T15:26:44Z",
