@@ -7,6 +7,65 @@
   "note": "Title, link, date, categories and a short excerpt of each post from the last 30 days, from the feeds listed. Read the article on helpnetsecurity.com for the full text.",
   "items": [
     {
+      "title": "Your AI agent installed a package, but who checked what came with it?",
+      "link": "https://www.helpnetsecurity.com/2026/12/22/ai-agent-package-installs-danger/",
+      "published": "2026-12-22T06:30:51Z",
+      "categories": [
+        "Don't miss",
+        "News",
+        "agentic AI",
+        "Claude Code",
+        "cybersecurity",
+        "DevSecOps",
+        "Python",
+        "research"
+      ],
+      "excerpt": "AI coding agents will install software with known security holes if a project asks for it. Two researchers at the Qatar Computing Research Institute have built a tool that checks each package first. In their tests, it stopped every risky install command the agents issued. Developers who let an agent run commands on their machines are the ones exposed. A Python package can run code while it installs, so a malicious one can act before … More →"
+    },
+    {
+      "title": "Federal Authorization to Operate (ATO) is a decision about trust",
+      "link": "https://www.helpnetsecurity.com/2026/12/22/rapidfort-federal-authorization-to-operate/",
+      "published": "2026-12-22T06:00:13Z",
+      "categories": [
+        "Don't miss",
+        "Expert analysis",
+        "Hot stuff",
+        "News",
+        "AI",
+        "compliance",
+        "cybersecurity",
+        "opinion",
+        "risk management"
+      ],
+      "excerpt": "Government leaders are not simply approving documentation. They are accepting mission risk. The central challenge for vendors is often not whether a product performs well, but about whether government stakeholders can clearly understand how the system works, what it depends on, how it is governed, and what happens if it fails. The difference between capability and explainability can determine whether an otherwise strong technology moves successfully through authorization. For technology companie"
+    },
+    {
+      "title": "Product showcase: Certo AntiSpy checks for spyware and security slip-ups",
+      "link": "https://www.helpnetsecurity.com/2026/12/22/product-showcase-certo-antispy/",
+      "published": "2026-12-22T05:30:08Z",
+      "categories": [
+        "News",
+        "cybersecurity",
+        "data protection",
+        "identity protection",
+        "iOS",
+        "iPhone",
+        "mobile security",
+        "Product showcase"
+      ],
+      "excerpt": "Certo AntiSpy, developed by Certo Software, is a mobile security app designed to identify potential signs of compromise, assess device settings and protect personal information. It is available for iOS, iPadOS and Android, with companion software for Windows PC and Mac that supports deeper scans of Apple devices. Device security scanning The Home screen provides access to two scanning options: Quick Scan and Deep Scan. My Quick Scan returned zero issues. Certo found no known … More →"
+    },
+    {
+      "title": "Cybersecurity jobs available right now: December 22, 2026",
+      "link": "https://www.helpnetsecurity.com/2026/12/22/cybersecurity-jobs-available-right-now-december-22-2026/",
+      "published": "2026-12-22T05:00:03Z",
+      "categories": [
+        "News",
+        "cybersecurity jobs"
+      ],
+      "excerpt": "AI Red Teamer, Cybersecurity Handshake | USA | Remote – View job details As an AI Red Teamer, Cybersecurity, you will design adversarial prompts and evaluate AI model responses across the cyber kill chain, assessing technical accuracy, real-world exploitability, and potential harm. You will test dual-use boundaries, simulate attacker personas and multi-step attack scenarios, and develop cybersecurity-specific evaluation frameworks. Cyber Security Specialist Confidentiel | UAE | On-site – View jo"
+    },
+    {
       "title": "China-linked attackers used AI agents to target nearly 300 organizations",
       "link": "https://www.helpnetsecurity.com/2026/12/21/vapor-panda-artex-ai-attacks/",
       "published": "2026-12-21T14:34:12Z",
