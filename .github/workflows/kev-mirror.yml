@@ -2,7 +2,8 @@ name: Mirror CISA KEV catalog
 
 # Keeps a copy of CISA's Known Exploited Vulnerabilities catalog in this repository,
 # so tools that can read raw.githubusercontent.com but not www.cisa.gov can use it.
-# Commits only when the downloaded catalog differs from the stored copy.
+# Replaces the stored catalog only when the download differs. Writes
+# sources/cisa-kev/last_checked.json on every successful run.
 
 on:
   schedule:
@@ -27,6 +28,11 @@ jobs:
       MAX_DROP: "10"
     steps:
       - uses: actions/checkout@v4
+        with:
+          # Commit history without file contents, so last_checked.json can give
+          # the time the catalog last changed.
+          fetch-depth: 0
+          filter: blob:none
 
       - name: Download the catalog
         run: |
@@ -68,27 +74,37 @@ jobs:
             fi
           fi
 
-      - name: Save and commit when the catalog changed
+      - name: Save the catalog and last_checked.json, then commit
+        # last_checked.json is written on every successful run, so a reader can tell
+        # "checked, nothing changed" apart from "not checked".
         run: |
           set -euo pipefail
           new="$RUNNER_TEMP/kev.json"
           if [ -f "$KEV_PATH" ] && cmp -s "$new" "$KEV_PATH"; then
-            echo "Stored catalog is already current."
-            exit 0
+            result=unchanged
+          else
+            result=updated
+            mkdir -p "$(dirname "$KEV_PATH")"
+            cp "$new" "$KEV_PATH"
           fi
-          mkdir -p "$(dirname "$KEV_PATH")"
-          cp "$new" "$KEV_PATH"
+          python3 -I scripts/mirror_last_checked.py --kind kev --source "CISA KEV" \
+            --urls "$KEV_URL" --file "$KEV_PATH" --result "$result"
           version=$(jq -r .catalogVersion "$KEV_PATH")
+          if [ "$result" = updated ]; then
+            message="CISA KEV catalog $version"
+          else
+            message="CISA KEV checked, catalog $version unchanged"
+          fi
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-          git add "$KEV_PATH"
-          git commit -m "CISA KEV catalog $version"
-          for attempt in 1 2 3; do
+          git add "$KEV_PATH" "$(dirname "$KEV_PATH")/last_checked.json"
+          git commit -m "$message"
+          for attempt in 1 2 3 4 5; do
             if git pull --rebase origin "$GITHUB_REF_NAME" && git push origin "HEAD:$GITHUB_REF_NAME"; then
-              echo "Saved catalog $version."
+              echo "Saved: $message."
               exit 0
             fi
-            sleep $((attempt * 10))
+            sleep $((attempt * 10 + RANDOM % 10))
           done
-          echo "::error::Could not push the catalog after 3 tries."
+          echo "::error::Could not push after 5 tries."
           exit 1
