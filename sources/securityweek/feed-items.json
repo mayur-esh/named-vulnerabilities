@@ -7,6 +7,17 @@
   "note": "Title, link, date, categories and a short excerpt of each post from the last 30 days, from the feeds listed. Read the article on securityweek.com for the full text.",
   "items": [
     {
+      "title": "Hackers Accessed Data of 26.5 Million Yazio Users",
+      "link": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/",
+      "published": "2026-12-22T16:33:51Z",
+      "categories": [
+        "Data Breaches",
+        "data breach",
+        "Yazio"
+      ],
+      "excerpt": "Hackers breached the company’s internal systems and accessed names, email addresses, and nutrition and fitness profile information."
+    },
+    {
       "title": "Game Over: Continue?",
       "link": "https://www.securityweek.com/game-over-continue/",
       "published": "2026-12-22T14:30:00Z",
