@@ -7,6 +7,23 @@
   "note": "Title, link, date, categories and a short excerpt of each post from the last 30 days, from the feeds listed. Read the article on helpnetsecurity.com for the full text.",
   "items": [
     {
+      "title": "Approving AI requests all day? The fix is fewer approvals, not more attention",
+      "link": "https://www.helpnetsecurity.com/2026/12/22/ricardo-amper-incode-ai-agent-security/",
+      "published": "2026-12-22T07:00:22Z",
+      "categories": [
+        "Don't miss",
+        "Features",
+        "Hot stuff",
+        "News",
+        "agentic AI",
+        "cybersecurity",
+        "opinion",
+        "strategy",
+        "tips"
+      ],
+      "excerpt": "In this interview with Help Net Security, Ricardo Amper, CEO at Incode, discusses AI agent security and what companies get wrong when they hand work to agents. He explains why asking one person to approve hundreds of requests a day does not work, and why human sign-off should be kept for a few critical decisions. Amper says each agent needs its own identity, limited permissions and a record of its actions. He also talks about … More →"
+    },
+    {
       "title": "Your AI agent installed a package, but who checked what came with it?",
       "link": "https://www.helpnetsecurity.com/2026/12/22/ai-agent-package-installs-danger/",
       "published": "2026-12-22T06:30:51Z",
