@@ -2,7 +2,8 @@ name: Mirror Vulnerability Garden and security news feeds
 
 # Keeps copies of these sources in this repository, so tools that can read
 # raw.githubusercontent.com but not these sites can use them.
-# Each job commits only when its copy changed.
+# Each job replaces its copy only when the source changed, and writes a
+# last_checked.json next to it on every successful run.
 
 on:
   schedule:
@@ -28,6 +29,11 @@ jobs:
       MAX_DROP_PERCENT: "5"
     steps:
       - uses: actions/checkout@v4
+        with:
+          # Commit history without file contents, so last_checked.json can give
+          # the time the mirrored file last changed.
+          fetch-depth: 0
+          filter: blob:none
 
       - name: Download vulns.json
         run: |
@@ -65,13 +71,18 @@ jobs:
             fi
           fi
 
-      - name: Save and commit when vulns.json or its credit changed
+      - name: Save vulns.json, its credit and last_checked.json, then commit
         run: |
           set -euo pipefail
           new="$RUNNER_TEMP/vulns.json"
           dir="$(dirname "$DST_PATH")"
           mkdir -p "$dir"
-          cmp -s "$new" "$DST_PATH" 2>/dev/null || cp "$new" "$DST_PATH"
+          if cmp -s "$new" "$DST_PATH" 2>/dev/null; then
+            result=unchanged
+          else
+            result=updated
+            cp "$new" "$DST_PATH"
+          fi
           # Credit and licence, as CC BY-SA 4.0 asks for in a redistributed copy.
           cat > "$dir/README.md" <<'MD'
           # Vulnerability Garden copy
@@ -82,23 +93,26 @@ jobs:
 
           The workflow `.github/workflows/sources-mirror.yml` refreshes the file every 2 hours and does not change its contents.
           MD
-          git add "$DST_PATH" "$dir/README.md"
-          if git diff --cached --quiet; then
-            echo "Stored copy is already current."
-            exit 0
-          fi
+          python3 -I scripts/mirror_last_checked.py --kind garden --source "Vulnerability Garden" \
+            --urls "$SRC_URL" --file "$DST_PATH" --result "$result"
+          git add "$DST_PATH" "$dir/README.md" "$dir/last_checked.json"
           count=$(grep -c '"canonical-link"' "$DST_PATH" || true)
+          if [ "$result" = updated ]; then
+            message="Vulnerability Garden vulns.json, $count entries"
+          else
+            message="Vulnerability Garden checked, $count entries unchanged"
+          fi
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Vulnerability Garden vulns.json, $count entries"
-          for attempt in 1 2 3; do
+          git commit -m "$message"
+          for attempt in 1 2 3 4 5; do
             if git pull --rebase origin "$GITHUB_REF_NAME" && git push origin "HEAD:$GITHUB_REF_NAME"; then
-              echo "Saved vulns.json."
+              echo "Saved: $message."
               exit 0
             fi
-            sleep $((attempt * 10))
+            sleep $((attempt * 10 + RANDOM % 10))
           done
-          echo "::error::Could not push after 3 tries."
+          echo "::error::Could not push after 5 tries."
           exit 1
 
   feeds:
@@ -132,6 +146,11 @@ jobs:
       KEEP_DAYS: "30"
     steps:
       - uses: actions/checkout@v4
+        with:
+          # Commit history without file contents, so last_checked.json can give
+          # the time the mirrored file last changed.
+          fetch-depth: 0
+          filter: blob:none
 
       - name: Download the feeds
         run: |
@@ -240,24 +259,32 @@ jobs:
           print(f"Stored list has {len(kept)} item(s).")
           PY
 
-      - name: Commit when the stored list changed
+      - name: Write last_checked.json and commit
         run: |
           set -euo pipefail
           if git diff --quiet -- "$DST_PATH" && git ls-files --error-unmatch "$DST_PATH" >/dev/null 2>&1; then
-            echo "Stored list is already current."
-            exit 0
+            result=unchanged
+          else
+            result=updated
           fi
+          python3 -I scripts/mirror_last_checked.py --kind feed --source "$SOURCE_NAME" \
+            --urls "$SRC_URLS" --file "$DST_PATH" --result "$result"
           count=$(python3 -I -c 'import json,sys; print(len(json.load(open(sys.argv[1]))["items"]))' "$DST_PATH")
+          if [ "$result" = updated ]; then
+            message="$SOURCE_NAME feed items, $count stored"
+          else
+            message="$SOURCE_NAME feeds checked, $count stored, no new items"
+          fi
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-          git add "$DST_PATH"
-          git commit -m "$SOURCE_NAME feed items, $count stored"
-          for attempt in 1 2 3; do
+          git add "$DST_PATH" "$(dirname "$DST_PATH")/last_checked.json"
+          git commit -m "$message"
+          for attempt in 1 2 3 4 5; do
             if git pull --rebase origin "$GITHUB_REF_NAME" && git push origin "HEAD:$GITHUB_REF_NAME"; then
-              echo "Saved feed items."
+              echo "Saved: $message."
               exit 0
             fi
-            sleep $((attempt * 10))
+            sleep $((attempt * 10 + RANDOM % 10))
           done
-          echo "::error::Could not push after 3 tries."
+          echo "::error::Could not push after 5 tries."
           exit 1
