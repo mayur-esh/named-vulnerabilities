@@ -7,6 +7,118 @@
   "note": "Title, link, date, categories and a short excerpt of each post from the last 30 days, from the feeds listed. Read the article on securityweek.com for the full text.",
   "items": [
     {
+      "title": "Game Over: Continue?",
+      "link": "https://www.securityweek.com/game-over-continue/",
+      "published": "2026-12-22T14:30:00Z",
+      "categories": [
+        "Incident Response",
+        "Vulnerabilities",
+        "Patch",
+        "vulnerabiliites"
+      ],
+      "excerpt": "Vulnerability discovery got cheap. Figuring out which bugs matter is pricier than ever."
+    },
+    {
+      "title": "OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
+      "link": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/",
+      "published": "2026-12-22T13:47:29Z",
+      "categories": [
+        "Artificial Intelligence",
+        "AI",
+        "GPT-6.2 Cyber",
+        "OpenAI"
+      ],
+      "excerpt": "GPT-6.2 Cyber can reverse engineer compiled software and firmware to find vulnerabilities, build exploits, and craft patches."
+    },
+    {
+      "title": "Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks",
+      "link": "https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/",
+      "published": "2026-12-22T13:33:46Z",
+      "categories": [
+        "Government",
+        "Australia",
+        "cyberattack"
+      ],
+      "excerpt": "The wave of cyberattacks most notably wrought havoc at Australia’s biggest supermarket chain, Woolworths, which suspended online shopping and grocery deliveries."
+    },
+    {
+      "title": "1 Million Email Addresses Exposed in Nestle Data Breach",
+      "link": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/",
+      "published": "2026-12-22T12:26:58Z",
+      "categories": [
+        "Data Breaches",
+        "data breach",
+        "Nestle"
+      ],
+      "excerpt": "A leaked copy of Nestle’s Entra ID directory contains employee and guest information, including email addresses and names."
+    },
+    {
+      "title": "Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners",
+      "link": "https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/",
+      "published": "2026-12-22T12:18:55Z",
+      "categories": [
+        "Incident Response",
+        "AdvancedMD",
+        "cyberattack",
+        "healthcare",
+        "LifeStance"
+      ],
+      "excerpt": "AdvancedMD took its cloud platform offline after detecting unauthorized activity, leaving medical practices without key tools."
+    },
+    {
+      "title": "US Charges Two Suspected ShinyHunters Hackers Held in France",
+      "link": "https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france/",
+      "published": "2026-12-22T11:52:33Z",
+      "categories": [
+        "Cybercrime",
+        "arrested",
+        "charged",
+        "Featured",
+        "hacker",
+        "ShinyHunters"
+      ],
+      "excerpt": "Adel Zohair El Mainy and Rafael Lenoir allegedly participated in ShinyHunters operations starting in 2020 and established BreachForums v2 in 2023."
+    },
+    {
+      "title": "Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense",
+      "link": "https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/",
+      "published": "2026-12-22T10:50:26Z",
+      "categories": [
+        "Artificial Intelligence",
+        "AI",
+        "Microsoft"
+      ],
+      "excerpt": "Nadella echoed concerns other industry leaders have voiced about the increasingly low barrier to sophisticated cyberattacks."
+    },
+    {
+      "title": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack",
+      "link": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/",
+      "published": "2026-12-22T09:44:41Z",
+      "categories": [
+        "Cloud Security",
+        "cloud security",
+        "cyberattack",
+        "Featured",
+        "Ivanti",
+        "Ivanti ITSM"
+      ],
+      "excerpt": "The attacker has used credentials harvested during the attack to target customer environments and succeeded in at least one instance."
+    },
+    {
+      "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
+      "link": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
+      "published": "2026-12-22T07:06:58Z",
+      "categories": [
+        "Mobile & Wireless",
+        "Vulnerabilities",
+        "Apple",
+        "Featured",
+        "iOS",
+        "Zero-Day"
+      ],
+      "excerpt": "OpenAI’s new GPT-6.2 Cyber model assisted the investigation into CVE-2026-145459, a flaw that can lead to arbitrary code execution."
+    },
+    {
       "title": "AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration",
       "link": "https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/",
       "published": "2026-12-21T16:59:49Z",
