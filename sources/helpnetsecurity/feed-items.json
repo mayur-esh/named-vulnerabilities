@@ -7,6 +7,141 @@
   "note": "Title, link, date, categories and a short excerpt of each post from the last 30 days, from the feeds listed. Read the article on helpnetsecurity.com for the full text.",
   "items": [
     {
+      "title": "Archetyp dark web drug market founder sentenced to nine years in prison",
+      "link": "https://www.helpnetsecurity.com/2026/12/22/archetyp-market-founder-sentenced-nine-years-prison/",
+      "published": "2026-12-22T14:48:47Z",
+      "categories": [
+        "News",
+        "cybercrime",
+        "dark web",
+        "Eurojust",
+        "law enforcement"
+      ],
+      "excerpt": "The founder of a dark web drug market that took more than two million orders in under three years has been sentenced to nine years in prison in Germany and ordered to give up about €176 million in criminal proceeds. The site, Archetyp Market, was shut down by police in June 2025. “Archetyp Market operated for over five years, facilitating the sale of illicit drugs, including cocaine, heroin, crystal methamphetamine and fentanyl. At the time … More →"
+    },
+    {
+      "title": "Abstract introduces real-time detection and response for AI-driven threats",
+      "link": "https://www.helpnetsecurity.com/2026/12/22/abstract-agentic-detection-and-response/",
+      "published": "2026-12-22T14:34:10Z",
+      "categories": [
+        "Industry news"
+      ],
+      "excerpt": "Abstract launched Abstract Agentic Detection and Response, which detects and stops attacks run by AI agents. It collects evidence from systems agentic attacks hit first, detects threats in the data stream before anything is stored, and uses Astro AI to investigate and contain each attack within the policies the customer sets. It works alongside the security tools a company already runs, with no migration needed. Attackers now use AI agents that go from first access … More →"
+    },
+    {
+      "title": "Attackers breach Yodeck cloud, push malware to devices running customers’ screens",
+      "link": "https://www.helpnetsecurity.com/2026/12/22/yodeck-breach-customer-data-exposed/",
+      "published": "2026-12-22T13:48:11Z",
+      "categories": [
+        "Don't miss",
+        "Hot stuff",
+        "News",
+        "breach",
+        "cybercrime",
+        "data breach",
+        "malware"
+      ],
+      "excerpt": "Attackers got into the cloud infrastructure of digital signage provider Yodeck and used that access to send a malicious widget to customers’ screens. “On Saturday, December 19, an unauthorized party gained access to Yodeck’s cloud infrastructure. As a result, additional code was sent to Yodeck Players, which is why screens may show a blank display or behave unexpectedly. Content and data inside Yodeck accounts may also have been accessed,” the company wrote on its status … More →"
+    },
+    {
+      "title": "Airia expands AI control plane with agent identity and delegation controls",
+      "link": "https://www.helpnetsecurity.com/2026/12/22/airia-ai-agent-identity/",
+      "published": "2026-12-22T13:33:50Z",
+      "categories": [
+        "Industry news"
+      ],
+      "excerpt": "Airia announced an expansion of its enterprise AI control plane with built-in agent identity and granular controls over how agents exercise and delegate authority. Each model and tool call made through Airia is bound to a verified agent identity. The capabilities support agents built on LangChain, Microsoft Copilot Studio, Microsoft Foundry, Claude Code, Cursor and other supported platforms. Identity has never been more complicated Enterprise identity was built to answer one question: which pers"
+    },
+    {
+      "title": "Brava Voyage brings real-world SecOps to the CTF arena",
+      "link": "https://www.helpnetsecurity.com/2026/12/22/brava-security-voyage/",
+      "published": "2026-12-22T13:00:15Z",
+      "categories": [
+        "Industry news"
+      ],
+      "excerpt": "Security operations teams no longer work alone with a keyboard and a manual. The people who monitor networks, investigate alerts and respond to threats now rely on AI assistants, scripts and a growing set of automated tools to keep up with the volume of their work. Security operations (SecOps) has become a blend of human judgment and machine speed, and any test of practitioner skill that ignores that reality is measuring something other than the … More →"
+    },
+    {
+      "title": "Microsoft CEO warns AI could drive up the price of staying safe",
+      "link": "https://www.helpnetsecurity.com/2026/12/22/microsoft-ceo-satya-nadella-ai-cyberattack-defense-costs/",
+      "published": "2026-12-22T12:27:55Z",
+      "categories": [
+        "Don't miss",
+        "Hot stuff",
+        "News",
+        "agentic AI",
+        "AI",
+        "CISO",
+        "cybersecurity",
+        "Microsoft",
+        "strategy"
+      ],
+      "excerpt": "AI is giving attackers an edge over defenders, and companies that once had a week to test an important patch may have only minutes to install it, Microsoft’s CEO warned in a LinkedIn post. “As AI advances, are we breaking more things than we’re building?” Satya Nadella asked, calling it one of his biggest concerns. He compared the situation to fire. It took centuries to develop the fire codes, fire departments and insurance that keep … More →"
+    },
+    {
+      "title": "Anthropic puts limits on Claude Opus 5.6’s hacking skills",
+      "link": "https://www.helpnetsecurity.com/2026/12/22/anthropic-introduces-claude-opus-5-6-and-sonnet-5-6/",
+      "published": "2026-12-22T11:20:48Z",
+      "categories": [
+        "News",
+        "agentic AI",
+        "AI",
+        "Anthropic",
+        "Claude Code",
+        "code analysis",
+        "cybersecurity",
+        "LLMs",
+        "penetration testing",
+        "vulnerability management"
+      ],
+      "excerpt": "Anthropic introduced Claude Opus 5.6 and Sonnet 5.6, expanding their capabilities in software development, vulnerability discovery, and analysis. The company delayed the general release of Opus 5.6 to strengthen safeguards against misuse. Customers participating in Anthropic’s Cyber Verification Program found that Opus 5.6 matched or exceeded Mythos 5.2 in vulnerability discovery. In some cases, the model uncovered security flaws in code that Mythos 5.2 had already examined. Vulnerability discov"
+    },
+    {
+      "title": "Hackers use espionage-grade iPhone exploit kits to steal crypto, hijack social media accounts",
+      "link": "https://www.helpnetsecurity.com/2026/12/22/iphone-exploit-kits-coruna-darksword-crypto-theft/",
+      "published": "2026-12-22T09:38:23Z",
+      "categories": [
+        "Don't miss",
+        "Hot stuff",
+        "News",
+        "Apple",
+        "cryptocurrency",
+        "cybercrime",
+        "iPhone",
+        "Kaspersky",
+        "malware"
+      ],
+      "excerpt": "Cybercriminals are emptying cryptocurrency wallets on iPhones and breaking into their owners’ Instagram and Telegram accounts with exploit kits once associated with cyberespionage, according to Kaspersky. The campaign was spotted in early December and involves two kits, Coruna and DarkSword. Coruna targets iPhones running iOS 13 through 17, while DarkSword goes after those on iOS 18. If the phone is vulnerable, loading a malicious page is enough to infect it, and the owner doesn’t have … More →"
+    },
+    {
+      "title": "OpenAI’s GPT-6.2 Cyber finds and fixes vulnerabilities without source code",
+      "link": "https://www.helpnetsecurity.com/2026/12/22/openai-gpt-6-2-cyber/",
+      "published": "2026-12-22T09:30:18Z",
+      "categories": [
+        "News",
+        "agentic AI",
+        "AI",
+        "cybersecurity",
+        "OpenAI",
+        "patching",
+        "vulnerability management"
+      ],
+      "excerpt": "OpenAI introduced GPT-6.2 Cyber, an AI model designed to discover software vulnerabilities, develop patches, and test whether attackers can bypass them, even without access to the original source code. The model is available to select Daybreak Red customers. Vulnerability discovery and patching According to OpenAI’s evaluations, GPT-6.2 Cyber and GPT-6.3 Astra outperformed previous models in cybersecurity tasks. In ExploitBench Plus, which tests whether models can exploit a known vulnerability t"
+    },
+    {
+      "title": "Open-weight AI models are just a few months behind the best closed ones at hacking",
+      "link": "https://www.helpnetsecurity.com/2026/12/22/ai-models-offensive-cyber-capabilities/",
+      "published": "2026-12-22T07:17:13Z",
+      "categories": [
+        "News",
+        "agentic AI",
+        "AI",
+        "cybersecurity",
+        "Irregular"
+      ],
+      "excerpt": "The strongest freely downloadable AI models can carry out multi-stage cyberattacks with little help and almost never refuse to do it, according to new tests by Irregular. “Open-weight models are steadily improving in cyberoffensive capabilities, and trail frontier closed models by roughly 3–4 months,” Irregular said. Open-weight models are those whose trained weights are published, so anyone can download, run and modify them on their own hardware. The company took nine recently released models o"
+    },
+    {
       "title": "Approving AI requests all day? The fix is fewer approvals, not more attention",
       "link": "https://www.helpnetsecurity.com/2026/12/22/ricardo-amper-incode-ai-agent-security/",
       "published": "2026-12-22T07:00:22Z",
