@@ -7,6 +7,30 @@
   "note": "Title, link, date, categories and a short excerpt of each post from the last 30 days, from the feeds listed. Read the article on securityweek.com for the full text.",
   "items": [
     {
+      "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
+      "link": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
+      "published": "2026-12-23T13:49:52Z",
+      "categories": [
+        "Artificial Intelligence",
+        "aerospace",
+        "AI",
+        "defense"
+      ],
+      "excerpt": "The attackers targeted more than 130 organizations, including component suppliers, weapons manufacturers, and policy institutions."
+    },
+    {
+      "title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
+      "link": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
+      "published": "2026-12-23T11:49:58Z",
+      "categories": [
+        "Data Breaches",
+        "data breach",
+        "Japan",
+        "Sompo"
+      ],
+      "excerpt": "Hackers breached i-entry, a customer survey system operated by third-party service provider Scala Communications."
+    },
+    {
       "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
       "link": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
       "published": "2026-12-23T09:22:29Z",
