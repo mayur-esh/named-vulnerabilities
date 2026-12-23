@@ -7916,5 +7916,33 @@
     "enriched_on": "2026-12-18",
     "real_world_attack_source": null,
     "discoverer_source": "https://www.terra.security/blog/1leak-1password-autofill-leak"
+  },
+  {
+    "cve": null,
+    "alias": "GitRoot",
+    "reference_url": "https://cirriustech.co.uk/blog/i-am-gitroot/",
+    "real_world_attack": null,
+    "attack_notes": null,
+    "discoverer": "CirriusTech blog author (name not given on the page)",
+    "feed_listed_date": "2026-12-22",
+    "feed_listed_date_note": "date added to the Vulnerability Garden feed, not the disclosure date",
+    "date_added": null,
+    "exploitation_status": "no_report_found",
+    "threat_actors": [],
+    "malware_or_tools": [],
+    "campaigns": [],
+    "first_seen_exploitation": null,
+    "exploitation_sources": [
+      "https://cirriustech.co.uk/blog/i-am-gitroot/"
+    ],
+    "exploitation_note": "CirriusTech write-up (20 December 2026): job containers on standard VM-backed Linux GitHub-hosted runners get the host Docker socket (/var/run/docker.sock) mapped in, so a job can control the rootful Docker daemon on the runner VM even without --privileged. GitHub replied through HackerOne that this is \"an intentional design decision and the behaviour was expected\" and ruled it ineligible for a bounty, so no fix, advisory or CVE. The author's own tests (Operation Groundhog Day) found no cross-job persistence, no runner reuse and no cross-tenant compromise. No exploitation by third parties reported. Evidence and code were sent to GitHub; no public PoC stated. Vendor disputes that this is a vulnerability.",
+    "later_cve_unconfirmed_candidates": [],
+    "later_cve_unconfirmed_note": null,
+    "cwe": [],
+    "cwe_source": null,
+    "checked_by": "CirriusTech page read 2026-12-23 about 05:35 UTC by the evening sweep (manual follow-up after M pasted the new Garden entries); Garden feed.xml read the same time; no-CVE file column format",
+    "enriched_on": "2026-12-22",
+    "real_world_attack_source": null,
+    "discoverer_source": "https://cirriustech.co.uk/blog/i-am-gitroot/"
   }
 ]
