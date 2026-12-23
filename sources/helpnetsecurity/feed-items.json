@@ -7,6 +7,23 @@
   "note": "Title, link, date, categories and a short excerpt of each post from the last 30 days, from the feeds listed. Read the article on helpnetsecurity.com for the full text.",
   "items": [
     {
+      "title": "They had backups, but 54% got only part of their data back",
+      "link": "https://www.helpnetsecurity.com/2026/12/23/data-backup-recovery/",
+      "published": "2026-12-23T05:00:01Z",
+      "categories": [
+        "News",
+        "Apricorn",
+        "backup",
+        "cybersecurity",
+        "data security",
+        "disaster recovery",
+        "report",
+        "storage",
+        "UK"
+      ],
+      "excerpt": "Backups let down 60% of the U.S. organizations Apricorn surveyed this year. When they went to restore their data, some or all of it didn’t come back. Last year, that figure was 21%. Apricorn, which sells encrypted external drives, questioned 400 IT security decision makers across the U.S. and UK. Among the Americans, 41% had recovered everything, down from 73% in 2025. Another 54% got only some of their data back, and 6% came up … More →"
+    },
+    {
       "title": "Archetyp dark web drug market founder sentenced to nine years in prison",
       "link": "https://www.helpnetsecurity.com/2026/12/22/archetyp-market-founder-sentenced-nine-years-prison/",
       "published": "2026-12-22T14:48:47Z",
