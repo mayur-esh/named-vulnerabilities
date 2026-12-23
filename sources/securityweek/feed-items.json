@@ -7,6 +7,45 @@
   "note": "Title, link, date, categories and a short excerpt of each post from the last 30 days, from the feeds listed. Read the article on securityweek.com for the full text.",
   "items": [
     {
+      "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
+      "link": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
+      "published": "2026-12-23T09:22:29Z",
+      "categories": [
+        "Vulnerabilities",
+        "exploited",
+        "Featured",
+        "ServiceNow",
+        "vulnerability",
+        "Zero-Day"
+      ],
+      "excerpt": "The sandbox escape could allow remote, unauthenticated attackers to execute arbitrary code on affected instances."
+    },
+    {
+      "title": "Voya Financial Discloses Data Breach Impacting Thousands",
+      "link": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
+      "published": "2026-12-23T09:15:10Z",
+      "categories": [
+        "Data Breaches",
+        "data breach",
+        "Voya Financial"
+      ],
+      "excerpt": "Hackers accessed two Voya portals in October and stole financial advisors’ personal data, including Social Security numbers."
+    },
+    {
+      "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
+      "link": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
+      "published": "2026-12-23T06:47:22Z",
+      "categories": [
+        "Vulnerabilities",
+        "exploited",
+        "Featured",
+        "Trellix",
+        "vulnerability",
+        "Zero-Day"
+      ],
+      "excerpt": "The cybersecurity firm has patched three HX appliance flaws, but it’s unclear how many of them were exploited before fixes arrived."
+    },
+    {
       "title": "Hackers Accessed Data of 26.5 Million Yazio Users",
       "link": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/",
       "published": "2026-12-22T16:33:51Z",
