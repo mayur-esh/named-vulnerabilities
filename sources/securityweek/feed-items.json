@@ -7,6 +7,48 @@
   "note": "Title, link, date, categories and a short excerpt of each post from the last 30 days, from the feeds listed. Read the article on securityweek.com for the full text.",
   "items": [
     {
+      "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
+      "link": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
+      "published": "2026-12-24T12:34:14Z",
+      "categories": [
+        "Vulnerabilities",
+        "CISA KEV",
+        "exploited",
+        "Quantum CatDV",
+        "vulnerability",
+        "Zero-Day"
+      ],
+      "excerpt": "The vulnerabilities could allow attackers to create administrator accounts and use them to access the application."
+    },
+    {
+      "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
+      "link": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
+      "published": "2026-12-24T12:25:47Z",
+      "categories": [
+        "Vulnerabilities",
+        "CISA KEV",
+        "CMS",
+        "exploited",
+        "Featured",
+        "Movable Type",
+        "vulnerability",
+        "Zero-Day"
+      ],
+      "excerpt": "The vulnerabilities allow attackers to execute OS commands and obtain sensitive information."
+    },
+    {
+      "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+      "link": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+      "published": "2026-12-24T12:19:04Z",
+      "categories": [
+        "Data Breaches",
+        "data breach",
+        "Scylla",
+        "ScyllaDB"
+      ],
+      "excerpt": "A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments."
+    },
+    {
       "title": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
       "link": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
       "published": "2026-12-24T08:59:53Z",
@@ -14,6 +56,7 @@
         "Funding/M&A",
         "M&A Tracker",
         "AI",
+        "Featured",
         "M&A",
         "Palo Alto Networks",
         "Terra Security"
