@@ -7,6 +7,36 @@
   "note": "Title, link, date, categories and a short excerpt of each post from the last 30 days, from the feeds listed. Read the article on securityweek.com for the full text.",
   "items": [
     {
+      "title": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
+      "link": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
+      "published": "2026-12-24T08:59:53Z",
+      "categories": [
+        "Funding/M&A",
+        "M&A Tracker",
+        "AI",
+        "M&A",
+        "Palo Alto Networks",
+        "Terra Security"
+      ],
+      "excerpt": "The acquisition will bring Terra’s AI-powered penetration testing and red teaming capabilities to the Cortex platform."
+    },
+    {
+      "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
+      "link": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
+      "published": "2026-12-24T06:29:15Z",
+      "categories": [
+        "Artificial Intelligence",
+        "Vulnerabilities",
+        "Anthorpic",
+        "Featured",
+        "open source",
+        "OSS",
+        "OSS Scanner",
+        "vulnerability"
+      ],
+      "excerpt": "Open source maintainers have patched roughly a quarter of the 85,000-plus reports sent by Anthropic’s OSS Scanner since October."
+    },
+    {
       "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
       "link": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
       "published": "2026-12-23T13:49:52Z",
@@ -14,7 +44,8 @@
         "Artificial Intelligence",
         "aerospace",
         "AI",
-        "defense"
+        "defense",
+        "Featured"
       ],
       "excerpt": "The attackers targeted more than 130 organizations, including component suppliers, weapons manufacturers, and policy institutions."
     },
