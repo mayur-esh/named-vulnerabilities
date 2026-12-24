@@ -7,6 +7,54 @@
   "note": "Title, link, date, categories and a short excerpt of each post from the last 30 days, from the feeds listed. Read the article on helpnetsecurity.com for the full text.",
   "items": [
     {
+      "title": "Cybercriminals find new ways to weaponize AI in Android malware",
+      "link": "https://www.helpnetsecurity.com/2026/12/24/zscaler-ai-powered-android-malware-report/",
+      "published": "2026-12-24T06:00:09Z",
+      "categories": [
+        "News",
+        "agentic AI",
+        "Android",
+        "cybersecurity",
+        "Google Play",
+        "malware",
+        "report",
+        "trojan",
+        "Zscaler"
+      ],
+      "excerpt": "Cybercriminals are integrating AI into Android malware, extending its use beyond code generation to malware distribution and control of infected devices, according to Zscaler’s ThreatLabz 2026 Mobile Report. Nearly 22 million Android malware transactions were blocked through the company’s cloud infrastructure between September 2025 and August 2026. From fixed instructions to AI-driven actions PromptSpy, an Android malware family previously documented by ESET researchers, uses generative AI to de"
+    },
+    {
+      "title": "Healthcare has the worst record on identity recovery testing",
+      "link": "https://www.helpnetsecurity.com/2026/12/24/quest-identity-threat-detection/",
+      "published": "2026-12-24T05:30:29Z",
+      "categories": [
+        "News",
+        "agentic AI",
+        "AI",
+        "credentials",
+        "cybersecurity",
+        "identity management",
+        "non-human identities",
+        "report"
+      ],
+      "excerpt": "Non-human identities are the most difficult part of identity infrastructure to monitor or secure for 65% of organizations, up from 51% a year ago, according to Quest’s The State of ITDR 2027 report. Service accounts complicate identity management Service accounts, application identities, API keys and AI agents fall under the category of non-human identities. These accounts and credentials allow applications and automated processes to access services, exchange information and perform tasks across"
+    },
+    {
+      "title": "Mobile phishing on employee devices is up 380%",
+      "link": "https://www.helpnetsecurity.com/2026/12/24/zimperium-report-mobile-phishing-employee-devices/",
+      "published": "2026-12-24T05:00:27Z",
+      "categories": [
+        "News",
+        "cybercrime",
+        "cybersecurity",
+        "mobile security",
+        "report",
+        "survey",
+        "Zimperium"
+      ],
+      "excerpt": "A text about an unpaid toll, a message from a recruiter or a QR code can all give attackers a way into corporate systems, Zimperium warned in a list of 12 mobile scams organizations should prepare for in 2027. The company’s 2026 Global Mobile Threat Report puts the rise in phishing events detected on employee devices at 380% since January 2025, and the number of devices on which employees clicked malicious links grew 110% in … More →"
+    },
+    {
       "title": "Alleged ShinyHunters members accused of hacking over 60 companies, founding BreachForums",
       "link": "https://www.helpnetsecurity.com/2026/12/23/shinyhunters-breachforums-suspects-charged/",
       "published": "2026-12-23T09:58:27Z",
