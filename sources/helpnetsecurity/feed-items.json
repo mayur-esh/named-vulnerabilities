@@ -1401,24 +1401,6 @@
         "vulnerability"
       ],
       "excerpt": "Attackers have been exploiting CVE-2026-132165, a flaw that lets them take over unpatched Drupal sites without logging in, since at least November 19, the Drupal Security Team has warned. Drupal is a free and open-source web content management system used by government agencies, universities, media outlets and large enterprises. The vulnerability is one of three that the US Cybersecurity and Infrastructure Security Agency (CISA) added to its Known Exploited Vulnerabilities catalog on Tuesday, an"
-    },
-    {
-      "title": "Azure API Management vulnerability exploited to steal customers’ secrets",
-      "link": "https://www.helpnetsecurity.com/2026/11/24/azure-apim-vulnerability-credential-theft/",
-      "published": "2026-11-24T12:04:37Z",
-      "categories": [
-        "Don't miss",
-        "Hot stuff",
-        "News",
-        "API security",
-        "credentials",
-        "data theft",
-        "energy sector",
-        "Microsoft Azure",
-        "Norway",
-        "vulnerability"
-      ],
-      "excerpt": "Attackers have exploited a vulnerability in Azure API Management (APIM) to steal credentials stored in customers’ instances, Microsoft has warned. Among the victims are several Norwegian organizations, including energy companies Equinor and Skagerak Energi, and organizations in other sectors and outside Norway, the country’s National Security Authority (NSM) confirmed. APIM Classic tiers affected APIM is a gateway that sits in front of an organization’s APIs and handles authentication, routing a"
     }
   ]
 }
