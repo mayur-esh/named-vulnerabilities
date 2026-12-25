@@ -7,6 +7,16 @@
   "note": "Title, link, date, categories and a short excerpt of each post from the last 30 days, from the feeds listed. Read the article on securityweek.com for the full text.",
   "items": [
     {
+      "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
+      "link": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
+      "published": "2026-12-25T12:33:46Z",
+      "categories": [
+        "Data Breaches",
+        "In Other News"
+      ],
+      "excerpt": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices."
+    },
+    {
       "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
       "link": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
       "published": "2026-12-24T12:34:14Z",
