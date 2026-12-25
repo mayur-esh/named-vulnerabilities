@@ -1384,23 +1384,6 @@
         "vulnerability"
       ],
       "excerpt": "JetBrains has fixed a critical authentication bypass vulnerability (CVE-2026-136858) in TeamCity On-Premises that allows unauthenticated attackers to impersonate legitimate build agents. Successful exploitation could allow them to intercept builds, access the secrets passed to them, and tamper with build results and artifacts, the company warned on Wednesday. About TeamCity TeamCity is JetBrains’ continuous integration and continuous delivery (CI/CD) server, i.e., the software that automatically"
-    },
-    {
-      "title": "Critical Drupal installer flaw under active attack (CVE-2026-132165)",
-      "link": "https://www.helpnetsecurity.com/2026/11/25/drupal-installer-rce-cve-2026-132165-exploited/",
-      "published": "2026-11-25T13:37:28Z",
-      "categories": [
-        "Don't miss",
-        "Hot stuff",
-        "News",
-        "CISA",
-        "CVE",
-        "Drupal",
-        "enterprise",
-        "Searchlight Cyber",
-        "vulnerability"
-      ],
-      "excerpt": "Attackers have been exploiting CVE-2026-132165, a flaw that lets them take over unpatched Drupal sites without logging in, since at least November 19, the Drupal Security Team has warned. Drupal is a free and open-source web content management system used by government agencies, universities, media outlets and large enterprises. The vulnerability is one of three that the US Cybersecurity and Infrastructure Security Agency (CISA) added to its Known Exploited Vulnerabilities catalog on Tuesday, an"
     }
   ]
 }
