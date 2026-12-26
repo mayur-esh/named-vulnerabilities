@@ -6,6 +6,16 @@
   "note": "Title, link, date, categories and a short excerpt of each post from the last 30 days, from the feeds listed. Read the article on bleepingcomputer.com for the full text.",
   "items": [
     {
+      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+      "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+      "published": "2026-12-26T16:49:38Z",
+      "categories": [
+        "Security",
+        "Artificial Intelligence"
+      ],
+      "excerpt": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]"
+    },
+    {
       "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
       "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
       "published": "2026-12-26T15:32:34Z",
