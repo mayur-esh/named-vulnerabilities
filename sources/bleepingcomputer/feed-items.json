@@ -6,6 +6,24 @@
   "note": "Title, link, date, categories and a short excerpt of each post from the last 30 days, from the feeds listed. Read the article on bleepingcomputer.com for the full text.",
   "items": [
     {
+      "title": "Vodafone data breach exposes banking details of some UK customers",
+      "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+      "published": "2026-12-27T16:40:59Z",
+      "categories": [
+        "Security"
+      ],
+      "excerpt": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]"
+    },
+    {
+      "title": "Rogers warns of data breach impacting internet and TV customers",
+      "link": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+      "published": "2026-12-27T15:37:46Z",
+      "categories": [
+        "Security"
+      ],
+      "excerpt": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]"
+    },
+    {
       "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
       "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
       "published": "2026-12-26T16:49:38Z",
