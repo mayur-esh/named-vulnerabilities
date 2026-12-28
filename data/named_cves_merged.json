@@ -68409,19 +68409,23 @@
     "unconfirmed_candidate_cves": [],
     "other_names_same_cve": [],
     "discoverer_source": "https://agus.red/DirtyWrap",
-    "exploitation_status": "no_report_found",
+    "exploitation_status": "exploited_in_wild",
     "threat_actors": [],
     "malware_or_tools": [],
     "campaigns": [],
     "first_seen_exploitation": null,
     "exploitation_sources": [
       "https://agus.red/DirtyWrap",
-      "https://www.openwall.com/lists/oss-security/2026/12/16/3"
+      "https://www.openwall.com/lists/oss-security/2026/12/16/3",
+      "https://moje.cert.pl/komunikaty/2026/244/aktywnie-wykorzystywana-podatnosc-dirty-wrap-w-systemach-linux/",
+      "https://previdian.com/CVE-2026-145930"
     ],
-    "exploitation_note": "Linux kernel kTLS flaw that lets an unprivileged local user write to page-cache pages of read-only files and gain root. Neither the write-up nor the oss-security post reports exploitation in the wild. The researcher released public exploit code (https://github.com/agusnicco/DirtyWrap). Not in CISA KEV catalog 2026.12.17.",
-    "cwe": [],
+    "exploitation_note": "Linux kernel kTLS flaw that lets an unprivileged local user write to page-cache pages of read-only files and gain root. CERT Polska advisory 244/2026 of 23 December 2026 states: \"Luka jest aktywnie wykorzystywana do przeprowadzania ataków.\" (\"The vulnerability is actively being used to carry out attacks.\") It names no threat actor, victims or indicators and does not say who observed the attacks or when they began. Previdian lists the CVE as known exploited on the basis of that CERT Polska report (trusted third party report, recorded 23 December 2026, first observed date blank) and says its own honeypot network has not observed exploitation attempts. Neither the researcher write-up nor the oss-security post reports exploitation. The researcher released public exploit code (https://github.com/agusnicco/DirtyWrap). CISA ADP SSVC on the CVE record (17 December 2026): exploitation poc. Not in CISA KEV catalog 2026.12.23.",
+    "cwe": [
+      "CWE-787"
+    ],
     "cwe_source": "https://www.cve.org/CVERecord?id=CVE-2026-145930",
-    "checked_by": "Write-up, oss-security post and CVE record read 2026-12-17; Garden date-added 12/16/26 seen in mirror commit ae19880 on 2026-12-18"
+    "checked_by": "Write-up, oss-security post and CVE record read 2026-12-17; Garden date-added 12/16/26 seen in mirror commit ae19880 on 2026-12-18; CERT Polska advisory 244/2026 read by the 27 December 2026 sweep (WebFetch stored copy 02:16 UTC 27 December 2026; unreachable on 28 December 2026); CVE record (CISA ADP CWE-787, dateUpdated 2026-12-24) and Previdian CVE page read 2026-12-28"
   },
   {
     "cve": "CVE-2026-51936",
@@ -68516,5 +68520,339 @@
     "cve_record_affects": "Nestybox Sysbox Community Edition before 0.7.2 (sysbox-mgr), Docker Sysbox Enterprise Edition 0.2.0 before 0.7.10, Docker Desktop with Enhanced Container Isolation before 4.101.0",
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/138xxx/CVE-2026-138002.json",
     "checked_by": "CVE record (cvelistV5 GitHub) read 2026-12-21; CodeAnt write-up (stored copy 2026-12-21 13:45 UTC) and both GitHub advisories (stored copies of 4 and 20 December 2026) read 2026-12-21; proposed by the 21 December 2026 sweep; M confirmed the name on 21 December 2026"
+  },
+  {
+    "cve": "CVE-2026-20671",
+    "alias": "AirSnitch",
+    "reference_url": "https://www.airsnitchattacks.com",
+    "real_world_attack": null,
+    "attack_notes": null,
+    "in_kev": false,
+    "kev_date_added": null,
+    "kev_ransomware": null,
+    "discoverer": "Xin'an Zhou, Juefei Pu, Zhutian Liu, Zhiyun Qian, Zhaowei Tan, Srikanth V. Krishnamurthy, Mathy Vanhoef (University of California, Riverside; DistriNet, KU Leuven)",
+    "feed_listed_date": "2026-12-25",
+    "feed_listed_date_note": "date added to the Vulnerability Garden feed, not the disclosure date",
+    "date_added": "2026-12-28",
+    "added_at": "2026-12-28T18:03:55Z",
+    "real_world_attack_source": null,
+    "name_cve_sources": [
+      "garden_feed",
+      "researcher_page"
+    ],
+    "cve_link_basis": "stated_by_source",
+    "cve_link_relation": null,
+    "cve_link_sources": [
+      "https://www.airsnitchattacks.com",
+      "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/20xxx/CVE-2026-20671.json"
+    ],
+    "cve_link_note": "The AirSnitch project page (NDSS 2026 paper \"AirSnitch\", DOI 10.14722/ndss.2026.241282, presented at NDSS, San Diego, 23 to 27 February 2026) lists CVE-2026-20671 for the \"Cross-layer MitM (client side)\" attack and marks it fixed. The CVE record does not use the name. Vendor: Apple (CVE record published 11 February 2026). Apple advisory https://support.apple.com/en-us/126346 (iOS 26.3 and iPadOS 26.3, released 11 February 2026) lists component Kernel, impact \"An attacker in a privileged network position may be able to intercept network traffic\", and credits the seven AirSnitch authors. The project page says the CVE list will grow as more disclosures complete.",
+    "moved_from_no_cve_file": false,
+    "unconfirmed_candidate_cves": [],
+    "other_names_same_cve": [],
+    "discoverer_source": "https://www.airsnitchattacks.com",
+    "exploitation_status": "no_report_found",
+    "threat_actors": [],
+    "malware_or_tools": [],
+    "campaigns": [],
+    "first_seen_exploitation": null,
+    "exploitation_sources": [
+      "https://www.airsnitchattacks.com",
+      "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/20xxx/CVE-2026-20671.json"
+    ],
+    "exploitation_note": "No exploitation in the wild reported; the project page makes no statement about it. Not in CISA KEV catalog 2026.12.23. CISA ADP SSVC on the CVE record: exploitation none. Public proof-of-concept and test code is linked from the project page (github.com/zhouxinan/airsnitch and github.com/vanhoefm/airsnitch; repositories not opened).",
+    "cwe": [],
+    "cwe_source": null,
+    "cve_record_affects": "Apple iOS and iPadOS, macOS, tvOS, visionOS and watchOS before the releases of 11 February 2026 (iOS 26.3, iPadOS 26.3, iOS 18.7.5, iPadOS 18.7.5, macOS Tahoe 26.3, macOS Sequoia 15.7.4, macOS Sonoma 14.8.4, tvOS 26.3 and others)",
+    "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/20xxx/CVE-2026-20671.json",
+    "checked_by": "Proposed by the 25 December 2026 evening sweep; on 28 December 2026: CVE record (cvelistV5 GitHub) read, AirSnitch project page read (WebFetch stored copy 00:41 UTC 28 December 2026; direct fetch refused), Vulnerability Garden mirror entry (date-added 12/25/26) read, CISA KEV 2026.12.23 (cisagov/kev-data) checked; Apple advisory 126346 read (stored copy 16 December 2026)"
+  },
+  {
+    "cve": "CVE-2026-23601",
+    "alias": "AirSnitch",
+    "reference_url": "https://www.airsnitchattacks.com",
+    "real_world_attack": null,
+    "attack_notes": null,
+    "in_kev": false,
+    "kev_date_added": null,
+    "kev_ransomware": null,
+    "discoverer": "Xin'an Zhou, Juefei Pu, Zhutian Liu, Zhiyun Qian, Zhaowei Tan, Srikanth V. Krishnamurthy, Mathy Vanhoef (University of California, Riverside; DistriNet, KU Leuven)",
+    "feed_listed_date": "2026-12-25",
+    "feed_listed_date_note": "date added to the Vulnerability Garden feed, not the disclosure date",
+    "date_added": "2026-12-28",
+    "added_at": "2026-12-28T18:03:55Z",
+    "real_world_attack_source": null,
+    "name_cve_sources": [
+      "garden_feed",
+      "researcher_page"
+    ],
+    "cve_link_basis": "stated_by_source",
+    "cve_link_relation": null,
+    "cve_link_sources": [
+      "https://www.airsnitchattacks.com",
+      "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/23xxx/CVE-2026-23601.json"
+    ],
+    "cve_link_note": "The AirSnitch project page (NDSS 2026 paper \"AirSnitch\", DOI 10.14722/ndss.2026.241282, presented at NDSS, San Diego, 23 to 27 February 2026) lists CVE-2026-23601 for the \"Direct GTK Abuse, Frame Injection\" attack and marks it fixed. The CVE record does not use the name. Vendor: HPE Aruba Networking Wireless Operating System AOS-8 and AOS-10 (HPE CNA, CVE record published 4 March 2026, title \"Frame Injection via Shared GTK Allows Traffic Spoofing and Client Compromise\"; HPE bulletin hpesbnw05026en_us could not be read on 25 or 28 December 2026). The project page says the CVE list will grow as more disclosures complete.",
+    "moved_from_no_cve_file": false,
+    "unconfirmed_candidate_cves": [],
+    "other_names_same_cve": [],
+    "discoverer_source": "https://www.airsnitchattacks.com",
+    "exploitation_status": "no_report_found",
+    "threat_actors": [],
+    "malware_or_tools": [],
+    "campaigns": [],
+    "first_seen_exploitation": null,
+    "exploitation_sources": [
+      "https://www.airsnitchattacks.com",
+      "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/23xxx/CVE-2026-23601.json"
+    ],
+    "exploitation_note": "No exploitation in the wild reported; the project page makes no statement about it. Not in CISA KEV catalog 2026.12.23. CISA ADP SSVC on the CVE record: exploitation none. Public proof-of-concept and test code is linked from the project page (github.com/zhouxinan/airsnitch and github.com/vanhoefm/airsnitch; repositories not opened).",
+    "cwe": [
+      "CWE-327"
+    ],
+    "cwe_source": "https://www.cve.org/CVERecord?id=CVE-2026-23601",
+    "cve_record_affects": "HPE Aruba Networking Wireless Operating System AOS-8 and AOS-10",
+    "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/23xxx/CVE-2026-23601.json",
+    "checked_by": "Proposed by the 25 December 2026 evening sweep; on 28 December 2026: CVE record (cvelistV5 GitHub) read, AirSnitch project page read (WebFetch stored copy 00:41 UTC 28 December 2026; direct fetch refused), Vulnerability Garden mirror entry (date-added 12/25/26) read, CISA KEV 2026.12.23 (cisagov/kev-data) checked; HPE bulletin hpesbnw05026en_us unreadable"
+  },
+  {
+    "cve": "CVE-2026-23808",
+    "alias": "AirSnitch",
+    "reference_url": "https://www.airsnitchattacks.com",
+    "real_world_attack": null,
+    "attack_notes": null,
+    "in_kev": false,
+    "kev_date_added": null,
+    "kev_ransomware": null,
+    "discoverer": "Xin'an Zhou, Juefei Pu, Zhutian Liu, Zhiyun Qian, Zhaowei Tan, Srikanth V. Krishnamurthy, Mathy Vanhoef (University of California, Riverside; DistriNet, KU Leuven)",
+    "feed_listed_date": "2026-12-25",
+    "feed_listed_date_note": "date added to the Vulnerability Garden feed, not the disclosure date",
+    "date_added": "2026-12-28",
+    "added_at": "2026-12-28T18:03:55Z",
+    "real_world_attack_source": null,
+    "name_cve_sources": [
+      "garden_feed",
+      "researcher_page"
+    ],
+    "cve_link_basis": "stated_by_source",
+    "cve_link_relation": null,
+    "cve_link_sources": [
+      "https://www.airsnitchattacks.com",
+      "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/23xxx/CVE-2026-23808.json"
+    ],
+    "cve_link_note": "The AirSnitch project page (NDSS 2026 paper \"AirSnitch\", DOI 10.14722/ndss.2026.241282, presented at NDSS, San Diego, 23 to 27 February 2026) lists CVE-2026-23808 for the \"IGTK Abuse, Attacker-Chosen GTK Installation\" attack and marks it fixed. The CVE record does not use the name. Vendor: HPE Aruba Networking Wireless Operating System AOS-8 and AOS-10 (HPE CNA, CVE record published 4 March 2026, title \"Client Isolation Bypass via GTK Manipulation\"; HPE bulletin hpesbnw05026en_us could not be read on 25 or 28 December 2026). The project page says the CVE list will grow as more disclosures complete.",
+    "moved_from_no_cve_file": false,
+    "unconfirmed_candidate_cves": [],
+    "other_names_same_cve": [],
+    "discoverer_source": "https://www.airsnitchattacks.com",
+    "exploitation_status": "no_report_found",
+    "threat_actors": [],
+    "malware_or_tools": [],
+    "campaigns": [],
+    "first_seen_exploitation": null,
+    "exploitation_sources": [
+      "https://www.airsnitchattacks.com",
+      "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/23xxx/CVE-2026-23808.json"
+    ],
+    "exploitation_note": "No exploitation in the wild reported; the project page makes no statement about it. Not in CISA KEV catalog 2026.12.23. CISA ADP SSVC on the CVE record: exploitation none. Public proof-of-concept and test code is linked from the project page (github.com/zhouxinan/airsnitch and github.com/vanhoefm/airsnitch; repositories not opened).",
+    "cwe": [
+      "CWE-94"
+    ],
+    "cwe_source": "https://www.cve.org/CVERecord?id=CVE-2026-23808",
+    "cve_record_affects": "HPE Aruba Networking Wireless Operating System AOS-8 and AOS-10",
+    "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/23xxx/CVE-2026-23808.json",
+    "checked_by": "Proposed by the 25 December 2026 evening sweep; on 28 December 2026: CVE record (cvelistV5 GitHub) read, AirSnitch project page read (WebFetch stored copy 00:41 UTC 28 December 2026; direct fetch refused), Vulnerability Garden mirror entry (date-added 12/25/26) read, CISA KEV 2026.12.23 (cisagov/kev-data) checked; HPE bulletin hpesbnw05026en_us unreadable"
+  },
+  {
+    "cve": "CVE-2026-23809",
+    "alias": "AirSnitch",
+    "reference_url": "https://www.airsnitchattacks.com",
+    "real_world_attack": null,
+    "attack_notes": null,
+    "in_kev": false,
+    "kev_date_added": null,
+    "kev_ransomware": null,
+    "discoverer": "Xin'an Zhou, Juefei Pu, Zhutian Liu, Zhiyun Qian, Zhaowei Tan, Srikanth V. Krishnamurthy, Mathy Vanhoef (University of California, Riverside; DistriNet, KU Leuven)",
+    "feed_listed_date": "2026-12-25",
+    "feed_listed_date_note": "date added to the Vulnerability Garden feed, not the disclosure date",
+    "date_added": "2026-12-28",
+    "added_at": "2026-12-28T18:03:55Z",
+    "real_world_attack_source": null,
+    "name_cve_sources": [
+      "garden_feed",
+      "researcher_page"
+    ],
+    "cve_link_basis": "stated_by_source",
+    "cve_link_relation": null,
+    "cve_link_sources": [
+      "https://www.airsnitchattacks.com",
+      "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/23xxx/CVE-2026-23809.json"
+    ],
+    "cve_link_note": "The AirSnitch project page (NDSS 2026 paper \"AirSnitch\", DOI 10.14722/ndss.2026.241282, presented at NDSS, San Diego, 23 to 27 February 2026) lists CVE-2026-23809 for the \"Port-Stealing, Inter-BSSID Bypass\" attack and marks it fixed. The CVE record does not use the name. Vendor: HPE Aruba Networking Wireless Operating System AOS-8 and AOS-10 (HPE CNA, CVE record published 4 March 2026, title \"MAC Address Spoofing leads to Inter-BSSID Isolation Bypass Resulting in Traffic Redirection\"; HPE bulletin hpesbnw05026en_us could not be read on 25 or 28 December 2026). The project page says the CVE list will grow as more disclosures complete.",
+    "moved_from_no_cve_file": false,
+    "unconfirmed_candidate_cves": [],
+    "other_names_same_cve": [],
+    "discoverer_source": "https://www.airsnitchattacks.com",
+    "exploitation_status": "no_report_found",
+    "threat_actors": [],
+    "malware_or_tools": [],
+    "campaigns": [],
+    "first_seen_exploitation": null,
+    "exploitation_sources": [
+      "https://www.airsnitchattacks.com",
+      "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/23xxx/CVE-2026-23809.json"
+    ],
+    "exploitation_note": "No exploitation in the wild reported; the project page makes no statement about it. Not in CISA KEV catalog 2026.12.23. CISA ADP SSVC on the CVE record: exploitation none. Public proof-of-concept and test code is linked from the project page (github.com/zhouxinan/airsnitch and github.com/vanhoefm/airsnitch; repositories not opened).",
+    "cwe": [
+      "CWE-400"
+    ],
+    "cwe_source": "https://www.cve.org/CVERecord?id=CVE-2026-23809",
+    "cve_record_affects": "HPE Aruba Networking Wireless Operating System AOS-8 and AOS-10",
+    "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/23xxx/CVE-2026-23809.json",
+    "checked_by": "Proposed by the 25 December 2026 evening sweep; on 28 December 2026: CVE record (cvelistV5 GitHub) read, AirSnitch project page read (WebFetch stored copy 00:41 UTC 28 December 2026; direct fetch refused), Vulnerability Garden mirror entry (date-added 12/25/26) read, CISA KEV 2026.12.23 (cisagov/kev-data) checked; HPE bulletin hpesbnw05026en_us unreadable"
+  },
+  {
+    "cve": "CVE-2026-23810",
+    "alias": "AirSnitch",
+    "reference_url": "https://www.airsnitchattacks.com",
+    "real_world_attack": null,
+    "attack_notes": null,
+    "in_kev": false,
+    "kev_date_added": null,
+    "kev_ransomware": null,
+    "discoverer": "Xin'an Zhou, Juefei Pu, Zhutian Liu, Zhiyun Qian, Zhaowei Tan, Srikanth V. Krishnamurthy, Mathy Vanhoef (University of California, Riverside; DistriNet, KU Leuven)",
+    "feed_listed_date": "2026-12-25",
+    "feed_listed_date_note": "date added to the Vulnerability Garden feed, not the disclosure date",
+    "date_added": "2026-12-28",
+    "added_at": "2026-12-28T18:03:55Z",
+    "real_world_attack_source": null,
+    "name_cve_sources": [
+      "garden_feed",
+      "researcher_page"
+    ],
+    "cve_link_basis": "stated_by_source",
+    "cve_link_relation": null,
+    "cve_link_sources": [
+      "https://www.airsnitchattacks.com",
+      "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/23xxx/CVE-2026-23810.json"
+    ],
+    "cve_link_note": "The AirSnitch project page (NDSS 2026 paper \"AirSnitch\", DOI 10.14722/ndss.2026.241282, presented at NDSS, San Diego, 23 to 27 February 2026) lists CVE-2026-23810 for the \"Broadcast Reflection\" attack and marks it fixed. The CVE record does not use the name. Vendor: HPE Aruba Networking Wireless Operating System AOS-8 and AOS-10 (HPE CNA, CVE record published 4 March 2026, title \"Cross-BSSID GTK Re-encryption and Traffic Injection\"; HPE bulletin hpesbnw05026en_us could not be read on 25 or 28 December 2026). The project page says the CVE list will grow as more disclosures complete.",
+    "moved_from_no_cve_file": false,
+    "unconfirmed_candidate_cves": [],
+    "other_names_same_cve": [],
+    "discoverer_source": "https://www.airsnitchattacks.com",
+    "exploitation_status": "no_report_found",
+    "threat_actors": [],
+    "malware_or_tools": [],
+    "campaigns": [],
+    "first_seen_exploitation": null,
+    "exploitation_sources": [
+      "https://www.airsnitchattacks.com",
+      "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/23xxx/CVE-2026-23810.json"
+    ],
+    "exploitation_note": "No exploitation in the wild reported; the project page makes no statement about it. Not in CISA KEV catalog 2026.12.23. CISA ADP SSVC on the CVE record: exploitation none. Public proof-of-concept and test code is linked from the project page (github.com/zhouxinan/airsnitch and github.com/vanhoefm/airsnitch; repositories not opened).",
+    "cwe": [
+      "CWE-300"
+    ],
+    "cwe_source": "https://www.cve.org/CVERecord?id=CVE-2026-23810",
+    "cve_record_affects": "HPE Aruba Networking Wireless Operating System AOS-8 and AOS-10",
+    "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/23xxx/CVE-2026-23810.json",
+    "checked_by": "Proposed by the 25 December 2026 evening sweep; on 28 December 2026: CVE record (cvelistV5 GitHub) read, AirSnitch project page read (WebFetch stored copy 00:41 UTC 28 December 2026; direct fetch refused), Vulnerability Garden mirror entry (date-added 12/25/26) read, CISA KEV 2026.12.23 (cisagov/kev-data) checked; HPE bulletin hpesbnw05026en_us unreadable"
+  },
+  {
+    "cve": "CVE-2026-23811",
+    "alias": "AirSnitch",
+    "reference_url": "https://www.airsnitchattacks.com",
+    "real_world_attack": null,
+    "attack_notes": null,
+    "in_kev": false,
+    "kev_date_added": null,
+    "kev_ransomware": null,
+    "discoverer": "Xin'an Zhou, Juefei Pu, Zhutian Liu, Zhiyun Qian, Zhaowei Tan, Srikanth V. Krishnamurthy, Mathy Vanhoef (University of California, Riverside; DistriNet, KU Leuven)",
+    "feed_listed_date": "2026-12-25",
+    "feed_listed_date_note": "date added to the Vulnerability Garden feed, not the disclosure date",
+    "date_added": "2026-12-28",
+    "added_at": "2026-12-28T18:03:55Z",
+    "real_world_attack_source": null,
+    "name_cve_sources": [
+      "garden_feed",
+      "researcher_page"
+    ],
+    "cve_link_basis": "stated_by_source",
+    "cve_link_relation": null,
+    "cve_link_sources": [
+      "https://www.airsnitchattacks.com",
+      "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/23xxx/CVE-2026-23811.json"
+    ],
+    "cve_link_note": "The AirSnitch project page (NDSS 2026 paper \"AirSnitch\", DOI 10.14722/ndss.2026.241282, presented at NDSS, San Diego, 23 to 27 February 2026) lists CVE-2026-23811 for the \"Gateway Bouncing\" attack and marks it fixed. The CVE record does not use the name. Vendor: HPE Aruba Networking Wireless Operating System AOS-8 and AOS-10 (HPE CNA, CVE record published 4 March 2026, title \"Unauthorized Bi-Directional Traffic Interception via L2/L3 Manipulation\"; HPE bulletin hpesbnw05026en_us could not be read on 25 or 28 December 2026). The project page says the CVE list will grow as more disclosures complete.",
+    "moved_from_no_cve_file": false,
+    "unconfirmed_candidate_cves": [],
+    "other_names_same_cve": [],
+    "discoverer_source": "https://www.airsnitchattacks.com",
+    "exploitation_status": "no_report_found",
+    "threat_actors": [],
+    "malware_or_tools": [],
+    "campaigns": [],
+    "first_seen_exploitation": null,
+    "exploitation_sources": [
+      "https://www.airsnitchattacks.com",
+      "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/23xxx/CVE-2026-23811.json"
+    ],
+    "exploitation_note": "No exploitation in the wild reported; the project page makes no statement about it. Not in CISA KEV catalog 2026.12.23. CISA ADP SSVC on the CVE record: exploitation none. Public proof-of-concept and test code is linked from the project page (github.com/zhouxinan/airsnitch and github.com/vanhoefm/airsnitch; repositories not opened).",
+    "cwe": [
+      "CWE-300"
+    ],
+    "cwe_source": "https://www.cve.org/CVERecord?id=CVE-2026-23811",
+    "cve_record_affects": "HPE Aruba Networking Wireless Operating System AOS-8 and AOS-10",
+    "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/23xxx/CVE-2026-23811.json",
+    "checked_by": "Proposed by the 25 December 2026 evening sweep; on 28 December 2026: CVE record (cvelistV5 GitHub) read, AirSnitch project page read (WebFetch stored copy 00:41 UTC 28 December 2026; direct fetch refused), Vulnerability Garden mirror entry (date-added 12/25/26) read, CISA KEV 2026.12.23 (cisagov/kev-data) checked; HPE bulletin hpesbnw05026en_us unreadable"
+  },
+  {
+    "cve": "CVE-2026-23812",
+    "alias": "AirSnitch",
+    "reference_url": "https://www.airsnitchattacks.com",
+    "real_world_attack": null,
+    "attack_notes": null,
+    "in_kev": false,
+    "kev_date_added": null,
+    "kev_ransomware": null,
+    "discoverer": "Xin'an Zhou, Juefei Pu, Zhutian Liu, Zhiyun Qian, Zhaowei Tan, Srikanth V. Krishnamurthy, Mathy Vanhoef (University of California, Riverside; DistriNet, KU Leuven)",
+    "feed_listed_date": "2026-12-25",
+    "feed_listed_date_note": "date added to the Vulnerability Garden feed, not the disclosure date",
+    "date_added": "2026-12-28",
+    "added_at": "2026-12-28T18:03:55Z",
+    "real_world_attack_source": null,
+    "name_cve_sources": [
+      "garden_feed",
+      "researcher_page"
+    ],
+    "cve_link_basis": "stated_by_source",
+    "cve_link_relation": null,
+    "cve_link_sources": [
+      "https://www.airsnitchattacks.com",
+      "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/23xxx/CVE-2026-23812.json"
+    ],
+    "cve_link_note": "The AirSnitch project page (NDSS 2026 paper \"AirSnitch\", DOI 10.14722/ndss.2026.241282, presented at NDSS, San Diego, 23 to 27 February 2026) lists CVE-2026-23812 for the \"Port-Stealing, Gateway Impersonation\" attack and marks it fixed. The CVE record does not use the name. Vendor: HPE Aruba Networking Wireless Operating System AOS-8 and AOS-10 (HPE CNA, CVE record published 4 March 2026, title \"Security Boundary Bypass via Routing Node Impersonation\"; HPE bulletin hpesbnw05026en_us could not be read on 25 or 28 December 2026). The project page says the CVE list will grow as more disclosures complete.",
+    "moved_from_no_cve_file": false,
+    "unconfirmed_candidate_cves": [],
+    "other_names_same_cve": [],
+    "discoverer_source": "https://www.airsnitchattacks.com",
+    "exploitation_status": "no_report_found",
+    "threat_actors": [],
+    "malware_or_tools": [],
+    "campaigns": [],
+    "first_seen_exploitation": null,
+    "exploitation_sources": [
+      "https://www.airsnitchattacks.com",
+      "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/23xxx/CVE-2026-23812.json"
+    ],
+    "exploitation_note": "No exploitation in the wild reported; the project page makes no statement about it. Not in CISA KEV catalog 2026.12.23. CISA ADP SSVC on the CVE record: exploitation none. Public proof-of-concept and test code is linked from the project page (github.com/zhouxinan/airsnitch and github.com/vanhoefm/airsnitch; repositories not opened).",
+    "cwe": [
+      "CWE-300"
+    ],
+    "cwe_source": "https://www.cve.org/CVERecord?id=CVE-2026-23812",
+    "cve_record_affects": "HPE Aruba Networking Wireless Operating System AOS-8 and AOS-10",
+    "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/23xxx/CVE-2026-23812.json",
+    "checked_by": "Proposed by the 25 December 2026 evening sweep; on 28 December 2026: CVE record (cvelistV5 GitHub) read, AirSnitch project page read (WebFetch stored copy 00:41 UTC 28 December 2026; direct fetch refused), Vulnerability Garden mirror entry (date-added 12/25/26) read, CISA KEV 2026.12.23 (cisagov/kev-data) checked; HPE bulletin hpesbnw05026en_us unreadable"
   }
 ]
