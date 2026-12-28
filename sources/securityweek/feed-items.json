@@ -7,6 +7,20 @@
   "note": "Title, link, date, categories and a short excerpt of each post from the last 30 days, from the feeds listed. Read the article on securityweek.com for the full text.",
   "items": [
     {
+      "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
+      "link": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
+      "published": "2026-12-28T12:15:22Z",
+      "categories": [
+        "Artificial Intelligence",
+        "Data Breaches",
+        "AI",
+        "data breach",
+        "Featured",
+        "Mistral"
+      ],
+      "excerpt": "An intruder accessed some Vibe sandboxes in early November, potentially exposing customer source code, files and session histories."
+    },
+    {
       "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
       "link": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
       "published": "2026-12-28T09:57:23Z",
