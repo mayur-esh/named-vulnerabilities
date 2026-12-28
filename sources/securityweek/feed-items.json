@@ -7,6 +7,73 @@
   "note": "Title, link, date, categories and a short excerpt of each post from the last 30 days, from the feeds listed. Read the article on securityweek.com for the full text.",
   "items": [
     {
+      "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
+      "link": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
+      "published": "2026-12-28T09:57:23Z",
+      "categories": [
+        "Data Breaches",
+        "telecom",
+        "UK",
+        "Vodafone"
+      ],
+      "excerpt": "The company said “limited information” about some customers was accessed and that affected users were told by email."
+    },
+    {
+      "title": "Blackboard Breach Triggers Global Learning Platform Outage",
+      "link": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
+      "published": "2026-12-28T09:04:53Z",
+      "categories": [
+        "Data Breaches",
+        "Blackboard",
+        "cyberattack",
+        "data breach",
+        "education",
+        "university"
+      ],
+      "excerpt": "The outage hit customers in the Americas, Europe, the Middle East, Africa, and Asia Pacific, and also affected the company’s US government cloud."
+    },
+    {
+      "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
+      "link": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
+      "published": "2026-12-28T07:50:08Z",
+      "categories": [
+        "Privacy",
+        "ban",
+        "Meta",
+        "Meta glasses",
+        "Netherlands"
+      ],
+      "excerpt": "The court said the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy breaches."
+    },
+    {
+      "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+      "link": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
+      "published": "2026-12-28T07:27:09Z",
+      "categories": [
+        "Vulnerabilities",
+        "AI",
+        "exploited",
+        "Featured",
+        "PaperCut",
+        "vulnerability",
+        "Zero-Day"
+      ],
+      "excerpt": "PaperCut recommends disconnecting servers from the internet until patches are released on December 28."
+    },
+    {
+      "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
+      "link": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
+      "published": "2026-12-28T05:41:08Z",
+      "categories": [
+        "Data Breaches",
+        "data breach",
+        "Featured",
+        "Rogers",
+        "telecom"
+      ],
+      "excerpt": "Hackers gained access to an internal Rogers system that stores data on some internet and TV customers in three Canadian provinces."
+    },
+    {
       "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
       "link": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
       "published": "2026-12-25T12:33:46Z",
