@@ -7,6 +7,71 @@
   "note": "Title, link, date, categories and a short excerpt of each post from the last 30 days, from the feeds listed. Read the article on helpnetsecurity.com for the full text.",
   "items": [
     {
+      "title": "Free open-source scanner finds AWS roles that can make themselves admin",
+      "link": "https://www.helpnetsecurity.com/2026/12/28/pathbreak-audit-aws-privilege-escalation/",
+      "published": "2026-12-28T06:30:17Z",
+      "categories": [
+        "Don't miss",
+        "News",
+        "AWS",
+        "Bishop Fox",
+        "cybersecurity",
+        "Datadog",
+        "GitHub",
+        "identity management",
+        "open source",
+        "privileged accounts",
+        "software"
+      ],
+      "excerpt": "Pathbreak has published pathbreak-audit, a free and open-source tool that finds the AWS IAM roles and users holding permissions an attacker could use to escalate privileges. The tool reads an account’s IAM policies, ranks each risky grant by severity, and pairs every finding with the least-privilege change that would remove it. A role or user allowed to edit IAM policies can often grant itself administrator access. The tool flags single permissions that are dangerous alone … More →"
+    },
+    {
+      "title": "Companies give AI agents human-level access, often without a key security control",
+      "link": "https://www.helpnetsecurity.com/2026/12/28/ory-report-firms-ai-agent-permissions/",
+      "published": "2026-12-28T06:00:46Z",
+      "categories": [
+        "News",
+        "agentic AI",
+        "AI",
+        "cybersecurity",
+        "report",
+        "survey"
+      ],
+      "excerpt": "Organizations that let AI agents work with the same or broader permissions than their human colleagues are more than twice as likely to report missing at least one of the controls needed to trace and stop those agents, a new survey by identity company Ory shows. Of the participants whose agents hold human-level permissions or more, 51% answered “no” for at least one of five security capabilities. Where agents are kept on narrower permissions, the … More →"
+    },
+    {
+      "title": "CISOs on when to trust AI, which flaws need fixing first and where money should go",
+      "link": "https://www.helpnetsecurity.com/2026/12/28/ciso-cybersecurity-insights-interviews/",
+      "published": "2026-12-28T05:30:31Z",
+      "categories": [
+        "News",
+        "agentic AI",
+        "AI",
+        "CISO",
+        "cybersecurity",
+        "Google",
+        "Qualys",
+        "resilience",
+        "risk management",
+        "strategy",
+        "vulnerability management"
+      ],
+      "excerpt": "In this series of Help Net Security interviews, CISOs from various industries share their insights into the security issues they encounter and how they are addressing them. They discuss the expanding responsibilities of security leaders, AI governance, vulnerability prioritization, industrial cybersecurity, and the future of security operations. The interviews also explore how organizations can manage evolving risks, allocate security resources, and strengthen operational resilience. U.S. Bank C"
+    },
+    {
+      "title": "The old data you delete today could be what AI needs tomorrow",
+      "link": "https://www.helpnetsecurity.com/2026/12/28/storage-data-retention/",
+      "published": "2026-12-28T05:00:31Z",
+      "categories": [
+        "News",
+        "data",
+        "report",
+        "Seagate",
+        "storage"
+      ],
+      "excerpt": "Companies are clearing out old data to save on storage, and many of them are finding out later that they needed it. That’s what technology leaders around the world told Seagate when the storage maker asked how they decide what stays and what goes. Some had to redo work. Others were left with a bill far bigger than they’d want to explain. It’s easy to see how this happens. Storage costs money, systems fill up, … More →"
+    },
+    {
       "title": "Cybercriminals find new ways to weaponize AI in Android malware",
       "link": "https://www.helpnetsecurity.com/2026/12/24/zscaler-ai-powered-android-malware-report/",
       "published": "2026-12-24T06:00:09Z",
