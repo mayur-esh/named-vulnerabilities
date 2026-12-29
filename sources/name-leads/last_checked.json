@@ -1,0 +1,16 @@
+{
+  "checked_at": "2026-12-29T21:38:23Z",
+  "cve_records_changed": 33889,
+  "cve_records_read": 33889,
+  "cve_records_not_found": 0,
+  "deltalog_reaches_last_scan": true,
+  "feeds_read": 19,
+  "feeds_failed": [
+    "horizon3",
+    "orca",
+    "securelist"
+  ],
+  "new_or_changed_leads": 14,
+  "leads_kept": 14,
+  "run_url": "https://github.com/mayur-esh/named-vulnerabilities/actions/runs/52619250281"
+}

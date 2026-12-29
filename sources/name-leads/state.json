@@ -1,0 +1,126 @@
+{
+  "seen_names": {
+    "28th": {
+      "name": "28th",
+      "first_seen": "2026-12-29T21:38:23Z",
+      "source": "https://research.checkpoint.com/2026/28th-december-threat-intelligence-report-2/"
+    },
+    "28thdecember": {
+      "name": "28th December",
+      "first_seen": "2026-12-29T21:38:23Z",
+      "source": "https://research.checkpoint.com/2026/28th-december-threat-intelligence-report-2/"
+    },
+    "bunkerbuster": {
+      "name": "BunkerBuster",
+      "first_seen": "2026-12-29T21:38:23Z",
+      "source": "https://github.com/Quaerendir/cve-2026-157642-bunkerbuster-audit"
+    },
+    "confusedtcp": {
+      "name": "ConfusedTCP",
+      "first_seen": "2026-12-29T21:38:23Z",
+      "source": "https://seclists.org/oss-sec/2026/q4/1386"
+    },
+    "designware": {
+      "name": "DesignWare",
+      "first_seen": "2026-12-29T21:38:23Z",
+      "source": "https://seclists.org/fulldisclosure/2026/Dec/85"
+    },
+    "dirtyfrag": {
+      "name": "DirtyFrag",
+      "first_seen": "2026-12-29T21:38:23Z",
+      "source": "https://github.com/shini159/vivo-iqoo-root-kernel-lt-6.6.138"
+    },
+    "dirtywrap": {
+      "name": "DirtyWrap",
+      "first_seen": "2026-12-29T21:38:23Z",
+      "source": "https://github.com/hylivibecoder/6.12.96-altlinux-temp-root"
+    },
+    "django4shell": {
+      "name": "Django4Shell",
+      "first_seen": "2026-12-29T21:38:23Z",
+      "source": "https://github.com/Yordanosmelaku/django4shell-checker"
+    },
+    "dwroot": {
+      "name": "DWRoot",
+      "first_seen": "2026-12-29T21:38:23Z",
+      "source": "https://github.com/FatBrother1/CVE-2026-145930-f171"
+    },
+    "ghostlock": {
+      "name": "GhostLock",
+      "first_seen": "2026-12-29T21:38:23Z",
+      "source": "https://github.com/janewas/vivo-z3i-ghostlock-temproot"
+    },
+    "halo2shell": {
+      "name": "Halo2Shell",
+      "first_seen": "2026-12-29T21:38:23Z",
+      "source": "https://www.cve.org/CVERecord?id=CVE-2026-160777"
+    },
+    "java4shell": {
+      "name": "Java4Shell",
+      "first_seen": "2026-12-29T21:38:23Z",
+      "source": "https://github.com/shanon00/CVE-2026-114938-poc"
+    },
+    "kroki2shell": {
+      "name": "Kroki2Shell",
+      "first_seen": "2026-12-29T21:38:23Z",
+      "source": "https://www.cve.org/CVERecord?id=CVE-2026-150780"
+    },
+    "movabletype2shell": {
+      "name": "movabletype2shell",
+      "first_seen": "2026-12-29T21:38:23Z",
+      "source": "https://github.com/Christbowel/movabletype2shell"
+    },
+    "php2shell": {
+      "name": "php2shell",
+      "first_seen": "2026-12-29T21:38:23Z",
+      "source": "https://github.com/Yordanosmelaku/php2shell-hunter"
+    },
+    "react2shell": {
+      "name": "React2Shell",
+      "first_seen": "2026-12-29T21:38:23Z",
+      "source": "https://github.com/securityhamzariaz/React2Shell-CVE-2025-55182"
+    },
+    "rmms": {
+      "name": "RMMs",
+      "first_seen": "2026-12-29T21:38:23Z",
+      "source": "https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/"
+    },
+    "schutzwerk": {
+      "name": "SCHUTZWERK",
+      "first_seen": "2026-12-29T21:38:23Z",
+      "source": "https://seclists.org/fulldisclosure/2026/Dec/79"
+    },
+    "spring4shell": {
+      "name": "Spring4Shell",
+      "first_seen": "2026-12-29T21:38:23Z",
+      "source": "https://www.cve.org/CVERecord?id=CVE-2026-153082"
+    },
+    "sweet32": {
+      "name": "Sweet32",
+      "first_seen": "2026-12-29T21:38:23Z",
+      "source": "https://www.cve.org/CVERecord?id=CVE-2016-2183"
+    },
+    "tudoor": {
+      "name": "TuDoor",
+      "first_seen": "2026-12-29T21:38:23Z",
+      "source": "https://www.cve.org/CVERecord?id=CVE-2023-29483"
+    },
+    "victorialogs": {
+      "name": "VictoriaLogs",
+      "first_seen": "2026-12-29T21:38:23Z",
+      "source": "https://www.vulncheck.com/blog/vlogs_tutorial"
+    },
+    "vulncheck": {
+      "name": "VulnCheck",
+      "first_seen": "2026-12-29T21:38:23Z",
+      "source": "https://www.vulncheck.com/blog/vlogs_tutorial"
+    },
+    "winbtrfs": {
+      "name": "WinBtrfs",
+      "first_seen": "2026-12-29T21:38:23Z",
+      "source": "https://seclists.org/fulldisclosure/2026/Dec/91"
+    }
+  },
+  "cvelist_cursor": "2026-12-29T21:30:28.687Z",
+  "feeds_since": "2026-12-29T21:38:23Z"
+}
