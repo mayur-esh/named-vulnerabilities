@@ -7,6 +7,91 @@
   "note": "Title, link, date, categories and a short excerpt of each post from the last 30 days, from the feeds listed. Read the article on helpnetsecurity.com for the full text.",
   "items": [
     {
+      "title": "AI agent attacks are noisy, predictable and beatable, says Defused CEO",
+      "link": "https://www.helpnetsecurity.com/2026/12/29/simo-kohonen-defused-ai-agent-attacks/",
+      "published": "2026-12-29T07:00:55Z",
+      "categories": [
+        "Don't miss",
+        "Features",
+        "Hot stuff",
+        "News",
+        "agentic AI",
+        "AI",
+        "cybersecurity",
+        "data security",
+        "Defused",
+        "opinion",
+        "strategy",
+        "tips"
+      ],
+      "excerpt": "In this interview with Help Net Security, Simo Kohonen, CEO at Defused, explains what his company has learned from watching AI agents attack its decoys. He covers the tells that give agents away, from repeated user-agent formats to unusual timing, and why one artefact alone can mislead defenders. Kohonen describes what makes a decoy easy for an agent to spot, what a company should do in the first hour after finding an agent on its … More →"
+    },
+    {
+      "title": "AI is changing cybersecurity from the codebase to the factory floor",
+      "link": "https://www.helpnetsecurity.com/2026/12/29/ai-cybersecurity-2026-reports/",
+      "published": "2026-12-29T06:30:18Z",
+      "categories": [
+        "News",
+        "AI",
+        "cybersecurity",
+        "data security",
+        "DataTribe",
+        "DNSFilter",
+        "ISC2",
+        "Mend",
+        "penetration testing",
+        "report",
+        "Riverbed",
+        "SANS",
+        "software development"
+      ],
+      "excerpt": "AI has found its way into everything from software development and penetration testing to vulnerability research and IT operations. In 2026, companies reported increased spending on AI security, concerns about employee use of AI tools, and challenges in determining how much autonomy to give these systems. Here are some studies exploring these issues, along with developments in AI governance, industrial security, and the cybersecurity workforce. At most companies AppSec teams aren’t the ones secu"
+    },
+    {
+      "title": "Product showcase: Straja checks suspicious messages and links for signs of fraud",
+      "link": "https://www.helpnetsecurity.com/2026/12/29/product-showcase-straja/",
+      "published": "2026-12-29T06:00:41Z",
+      "categories": [
+        "News",
+        "fraud",
+        "iOS",
+        "iPhone",
+        "mobile security",
+        "phishing",
+        "Product showcase",
+        "scams"
+      ],
+      "excerpt": "Straja is a security app designed to detect phishing attempts and online fraud. It is available for iOS, iPadOS, and Android. The company also offers a Chrome extension and web-based scanning tools. I tested the iPhone app. Getting started The Home screen presents a checklist for running a first security check, enabling notifications, and checking an email address for data exposure. My security health score increased from 30 to 70 out of 100 after I … More →"
+    },
+    {
+      "title": "Automation overtakes humans in responding to high-impact security incidents",
+      "link": "https://www.helpnetsecurity.com/2026/12/29/anomali-report-ai-decision-authority-security/",
+      "published": "2026-12-29T05:30:17Z",
+      "categories": [
+        "News",
+        "AI",
+        "Anomali",
+        "automation",
+        "cybersecurity",
+        "report",
+        "survey"
+      ],
+      "excerpt": "The share of organizations where systems act automatically under human oversight during high-impact security incidents grew from 9% to 40% in a year, a survey of 302 U.S. cybersecurity leaders by threat intelligence company Anomali shows. Over the same period, humans went from holding primary decision authority at nearly three quarters of organizations to 47%, respondents said. Another 10% let systems act with limited oversight, which puts automated response at half of organizations. The survey "
+    },
+    {
+      "title": "Most public safety workers worry about colleagues snooping in sensitive records",
+      "link": "https://www.helpnetsecurity.com/2026/12/29/public-safety-cybersecurity-report/",
+      "published": "2026-12-29T05:00:33Z",
+      "categories": [
+        "News",
+        "Box",
+        "cybersecurity",
+        "Mark43",
+        "report"
+      ],
+      "excerpt": "Police, fire, EMS and 911 staff were more likely to name insider misuse than ransomware as their field’s biggest cybersecurity risk. Mark43 surveyed 472 of them across the United States. About one in five picked deliberate misuse by people who already have access. About one in ten picked ransomware. The records at stake cover victims, witnesses and suspects. An outside attacker has to break in to reach them. An employee with a valid login can … More →"
+    },
+    {
       "title": "Free open-source scanner finds AWS roles that can make themselves admin",
       "link": "https://www.helpnetsecurity.com/2026/12/28/pathbreak-audit-aws-privilege-escalation/",
       "published": "2026-12-28T06:30:17Z",
