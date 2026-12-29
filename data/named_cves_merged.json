@@ -65111,16 +65111,23 @@
     "unconfirmed_candidate_cves": [],
     "other_names_same_cve": [],
     "discoverer_source": "https://github.com/MSPNightmare/CVEs/tree/main/0-Days/N-Central%20N-Able/Able2Shell",
-    "exploitation_status": null,
+    "exploitation_status": "exploited_in_wild",
     "threat_actors": [],
     "malware_or_tools": [],
     "campaigns": [],
-    "first_seen_exploitation": null,
-    "exploitation_sources": [],
-    "exploitation_note": null,
-    "cwe": [],
-    "cwe_source": null,
-    "checked_by": null
+    "first_seen_exploitation": "2026-11-18",
+    "exploitation_sources": [
+      "https://support.citrix.com/external/article/CTX697472/citrix-security-advisory-for-impact-of-c.html",
+      "https://community.citrix.com/techzone-blogs/110_security-updates/notice-of-security-incident-citrix-endpoint-management-cloud-service-r1675/",
+      "https://github.com/cisagov/kev-data/blob/develop/known_exploited_vulnerabilities.json",
+      "https://www.cve.org/CVERecord?id=CVE-2026-90436"
+    ],
+    "exploitation_note": "Apache Axis 1.x SOAP fault unsafe reflection (CWE-470). The exploitation reports are about Citrix products that ship Axis 1.4, not N-able N-central. Citrix advisory CTX697472 (first published 28 December 2026): \"Exploits of CVE-2026-90436 on unmitigated Citrix Endpoint Management - XenMobile Server instances have been observed.\" Fixed in XenMobile Server 10.15 Rolling Patch 15 Hotfix and 10.16 Rolling Patch 10 Hotfix. Citrix incident notice (updated 16:07 UTC, 28 December 2026): on 24 December 2026 an attacker took control of one Citrix Endpoint Management cloud server through CVE-2026-90436, moved to other production systems and copied customer data; Citrix has not attributed the attack to any threat actor. CISA added the CVE to its KEV catalog on 18 November 2026 (ransomware use Unknown), and the CISA ADP SSVC entry on the CVE record (17 November 2026) gives exploitation active; neither names the product attacked. The first_seen_exploitation value is that KEV date, the earliest dated public statement of exploitation; 24 December 2026 is the first attack date Citrix gives. No source reports exploitation of the N-central Axis endpoint (see the 4EverAble2Shell row).",
+    "cwe": [
+      "CWE-470"
+    ],
+    "cwe_source": "https://www.cve.org/CVERecord?id=CVE-2026-90436",
+    "checked_by": "Citrix CTX697472 and incident notice read from his pasted copies and WebFetch (29 December 2026); CVE record (Apache CNA, dateUpdated 2026-11-19) read from cvelistV5 on 29 December 2026; CISA KEV entry read from the repository mirror (catalog 2026.12.28) and cisagov/kev-data develop (catalog 2026.12.29)"
   },
   {
     "cve": "CVE-2026-90894",
@@ -68867,14 +68874,14 @@
     "discoverer": "Sean Bales (same researcher as Able2Shell, per Huntress)",
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden mirror (last changed 2026-12-25); live Garden not reachable on 28 December 2026",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2026-12-28",
+    "added_at": "2026-12-28T18:03:55Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record_references",
       "researcher_page"
     ],
-    "cve_link_basis": "cve_record_references",
+    "cve_link_basis": "assigned_later_cve_record",
     "cve_link_relation": null,
     "cve_link_sources": [
       "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160777.json",
@@ -68915,8 +68922,8 @@
     "discoverer": "Ryosuke Iwahashi, Ikotas Labs",
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden mirror (last changed 2026-12-25); surfaced by web search (Cyber Press)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2026-12-29",
+    "added_at": "2026-12-29T19:21:58Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "researcher_page"
