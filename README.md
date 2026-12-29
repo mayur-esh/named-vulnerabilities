@@ -13,11 +13,14 @@ The tables and statistics are published on [PenTestIT.com](https://pentestit.com
 | `data/metadata.json`              | Data date and the KEV catalog version used for the KEV fields.                  |
 | `schema/`                         | JSON schemas for the three data files.                                          |
 | `scripts/named_vulns.py`          | Validation, KEV refresh and bundle build.                                       |
-| `tests/`                          | Tests for the validator and the bundle build.                                   |
+| `tests/`                          | Tests for the validator, the bundle build and the lead finder.                  |
 | `dist/named-vulnerabilities.json` | The bundle the website reads. Built from `data/` ; do not edit it by hand.      |
 | `CITATION.cff`                    | How to cite the dataset. GitHub builds its "Cite this repository" link from it. |
 | `.zenodo.json`                    | The record Zenodo uses when it archives a release.                              |
 | `.github/workflows/validate.yml`  | Runs validation on every push and pull request, and a weekly KEV comparison.    |
+| `scripts/name_leads.py`          | Finds leads for newly named vulnerabilities without Vulnerability Garden.      |
+| `sources/name-leads/`             | The leads, the feeds read and the ignore list. See its README.                  |
+| `.github/workflows/name-leads.yml` | Runs `name_leads.py` every 6 hours and commits the leads.                      |
 
 ## Commands
 

@@ -1,0 +1,24 @@
+{
+  "note": "Researcher, vendor and mailing list feeds read by .github/workflows/name-leads.yml. kind is researcher_feed, vendor_feed, mailing_list or research_papers. Set enabled to false to stop reading a feed. checked says when an address was last confirmed to return a feed. Never add thehackernews.com: the script skips it.",
+  "feeds": [
+    {"id": "watchtowr", "source": "watchTowr Labs", "kind": "researcher_feed", "url": "https://labs.watchtowr.com/rss/", "checked": "2026-12-29"},
+    {"id": "wiz", "source": "Wiz Blog", "kind": "researcher_feed", "url": "https://www.wiz.io/blog/rss", "checked": "2026-12-29"},
+    {"id": "checkpoint-research", "source": "Check Point Research", "kind": "researcher_feed", "url": "https://research.checkpoint.com/feed/", "checked": "2026-12-29"},
+    {"id": "project-zero", "source": "Google Project Zero", "kind": "researcher_feed", "url": "https://projectzero.google/feed.xml", "checked": "2026-12-29"},
+    {"id": "unit42", "source": "Unit 42", "kind": "researcher_feed", "url": "https://unit42.paloaltonetworks.com/feed/", "checked": "2026-12-29"},
+    {"id": "varonis", "source": "Varonis Blog", "kind": "researcher_feed", "url": "https://www.varonis.com/blog/rss.xml", "checked": "2026-12-29"},
+    {"id": "tenable", "source": "Tenable Blog", "kind": "researcher_feed", "url": "https://www.tenable.com/blog/feed", "checked": "2026-12-29"},
+    {"id": "horizon3", "source": "Horizon3", "kind": "researcher_feed", "url": "https://horizon3.ai/feed/", "checked": "2026-12-29"},
+    {"id": "zdi", "source": "Zero Day Initiative", "kind": "researcher_feed", "url": "https://www.zerodayinitiative.com/blog?format=rss", "checked": "2026-12-29"},
+    {"id": "rapid7", "source": "Rapid7 Blog", "kind": "researcher_feed", "url": "https://www.rapid7.com/blog/rss/", "checked": "2026-12-29"},
+    {"id": "orca", "source": "Orca Security", "kind": "researcher_feed", "url": "https://orca.security/feed/", "checked": "2026-12-29"},
+    {"id": "qualys", "source": "Qualys Security Blog", "kind": "researcher_feed", "url": "https://blog.qualys.com/feed", "checked": "2026-12-29"},
+    {"id": "citizenlab", "source": "The Citizen Lab", "kind": "researcher_feed", "url": "https://citizenlab.ca/feed/", "checked": "2026-12-29"},
+    {"id": "securelist", "source": "Securelist", "kind": "researcher_feed", "url": "https://securelist.com/feed/", "checked": "2026-12-29"},
+    {"id": "vulncheck", "source": "VulnCheck Blog", "kind": "researcher_feed", "url": "https://www.vulncheck.com/feed/blog/atom.xml", "checked": "2026-12-29"},
+    {"id": "sansec", "source": "Sansec", "kind": "researcher_feed", "url": "https://sansec.io/atom.xml", "checked": "2026-12-29"},
+    {"id": "oss-security", "source": "oss-security mailing list (seclists.org)", "kind": "mailing_list", "url": "https://seclists.org/rss/oss-sec.rss", "checked": "2026-12-29"},
+    {"id": "full-disclosure", "source": "Full Disclosure mailing list (seclists.org)", "kind": "mailing_list", "url": "https://seclists.org/rss/fulldisclosure.rss", "checked": "2026-12-29"},
+    {"id": "arxiv-cs-cr", "source": "arXiv cs.CR", "kind": "research_papers", "url": "https://rss.arxiv.org/rss/cs.CR", "checked": "2026-12-29", "enabled": false, "why_disabled": "Many attack papers are techniques, which the dataset leaves out; turn on to catch arXiv-only names."}
+  ]
+}

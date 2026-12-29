@@ -1,0 +1,192 @@
+"""Tests for scripts/name_leads.py: the name patterns, feed parsing, the CVE change log cursor,
+the leads file and reading CVE records from a partial clone. No network is used.
+
+Run from the repository root:
+
+  python3 -m unittest discover -s tests -v
+"""
+from __future__ import annotations
+
+import datetime as dt
+import importlib.util
+import json
+import shutil
+import subprocess
+import tempfile
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+spec = importlib.util.spec_from_file_location("name_leads", ROOT / "scripts" / "name_leads.py")
+nl = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(nl)
+
+
+def known(names=(), cves=None):
+    """A Known built from a small data folder, with the real data's name parts."""
+    tmp = Path(tempfile.mkdtemp(prefix="name-leads-test-"))
+    rows = [{"alias": n, "cve": (cves or {}).get(n)} for n in names]
+    (tmp / "named_cves_merged.json").write_text(json.dumps([r for r in rows if r["cve"]]))
+    (tmp / "named_vulns_no_cve.json").write_text(json.dumps([r for r in rows if not r["cve"]]))
+    k = nl.Known(tmp, ROOT / "sources" / "name-leads" / "ignore.json")
+    k.parts = nl.Known(ROOT / "data", None).parts
+    k.add_products(["Microsoft", "Internet Information Services (IIS)", "Oracle Database", "PowerShell"])
+    shutil.rmtree(tmp)
+    return k
+
+
+def names(text, k=None, prose=True, title=None, title_names=False):
+    return {f["name"]: f["pattern"] for f in nl.find_names(text, k or known(), prose, title, title_names)}
+
+
+class Patterns(unittest.TestCase):
+    def test_naming_phrases(self):
+        self.assertEqual(names("Researchers have built a browser attack called GPUScope that lets one page spy."),
+                         {"GPUScope": "naming_phrase"})
+        self.assertIn("Dirty Wrap", names('The flaw, dubbed "Dirty Wrap", lets a container write the page cache.'))
+
+    def test_name_next_to_cve(self):
+        self.assertEqual(names("CVE-2026-127507 (Oracle24Shell): 24-year-old Oracle Database flaw")["Oracle24Shell"],
+                         "name_cve_pair")
+        self.assertEqual(names("lateral movement through Dirty Wrap (CVE-2026-145930) page cache writes")["Dirty Wrap"],
+                         "name_cve_pair")
+        self.assertIn("usb2shell", names("Tracking usb2shell (CVE-2026-98232), the Linux kernel SCSI CDL bug"))
+
+    def test_name_before_flaw_word(self):
+        self.assertIn("NemesIIS", names("Attackers exploited the NemesIIS vulnerability to breach a server."))
+        self.assertIn("PickBucket", names("Act Security uncovers PickBucket flaw in 30+ storage products"))
+
+    def test_researcher_titles(self):
+        self.assertEqual(names("AVasion: Jailbreaking Gemini Models with Audio\nAn attack on the model.",
+                               title="AVasion: Jailbreaking Gemini Models with Audio", title_names=True),
+                         {"AVasion": "title_lead"})
+        t = "Oh SnApigee! How a vulnerability chain left customer data exposed"
+        self.assertIn("SnApigee", names(t, title=t, title_names=True))
+        self.assertNotIn("SnApigee", names(t, title=t))  # news titles do not use this pattern
+
+    def test_not_names(self):
+        self.assertEqual(names("Improper Neutralization ('SQL Injection') vulnerability in a plugin."), {})
+        self.assertEqual(names("A function called GetValue in the parser has an overflow vulnerability.",
+                               prose=False), {})
+        self.assertEqual(names("A new Android malware called GhostBroker packs 133 exploits."), {})
+        self.assertEqual(names("escapeHtml() fails to escape quotes, a cross-site scripting flaw.", prose=False), {})
+        self.assertEqual(names("commit b52a8dd142c5a2b75748362a30ca50112a1bad72 fixes the bug", prose=False), {})
+        self.assertEqual(names("A remote code execution vulnerability exists when PowerShell improperly handles input."),
+                         {})
+
+    def test_cve_records_keep_only_clear_patterns(self):
+        text = "Halo Status: Zero day vulnerability found in the /api/tickets endpoint\nHuntress: Halo2Shell HaloPSA"
+        self.assertEqual(names(text, prose=False), {"Halo2Shell": "name_shape"})
+        self.assertEqual(names("RootCerts and DirtyBit settings are not checked, a bypass vulnerability.",
+                               prose=False), {})
+
+
+class Feeds(unittest.TestCase):
+    RSS = b"""<?xml version="1.0"?><rss version="2.0"><channel><title>t</title>
+      <item><title>Week in review</title><link>https://example.org/a</link>
+      <pubDate>Mon, 28 Dec 2026 14:50:18 +0000</pubDate><description>&lt;p&gt;text&lt;/p&gt;</description></item>
+      <item><title>no link</title></item></channel></rss>"""
+    ATOM = b"""<?xml version="1.0"?><feed xmlns="http://www.w3.org/2005/Atom"><title>t</title>
+      <entry><title>Testing zlib</title><link rel="self" href="https://example.org/self"/>
+      <link rel="alternate" href="https://example.org/b"/><link rel="replies" href="https://example.org/r"/>
+      <published>2026-12-10T00:00:00Z</published><summary>s</summary></entry></feed>"""
+
+    def test_rss_and_atom(self):
+        rss = nl.parse_feed(self.RSS)
+        self.assertEqual([(i["title"], i["link"], i["published"], i["text"]) for i in rss],
+                         [("Week in review", "https://example.org/a", "2026-12-28T14:50:18Z", "text")])
+        atom = nl.parse_feed(self.ATOM)
+        self.assertEqual((atom[0]["link"], atom[0]["published"]), ("https://example.org/b", "2026-12-10T00:00:00Z"))
+
+    def test_banned_source_is_skipped(self):
+        items = [{"title": "Researchers dubbed it ZeroBleed vulnerability", "link": "https://thehackernews.com/x",
+                  "published": "2026-12-28T00:00:00Z"}]
+        self.assertEqual(nl.scan_items(items, {"kind": "news_feed", "source": "x"}, None, known()), [])
+
+
+class Cursor(unittest.TestCase):
+    LOG = [
+        {"fetchTime": "2026-12-29T10:00:00Z", "new": [{"cveId": "CVE-2026-2"}], "updated": [{"cveId": "CVE–2026–1000"}]},
+        {"fetchTime": "2026-12-28T10:00:00Z", "new": [{"cveId": "CVE-2026-1001"}], "updated": []},
+    ]
+
+    def test_changes_after_the_cursor_only(self):
+        ids, newest, covered = nl.changed_since(self.LOG, "2026-12-28T12:00:00Z")
+        self.assertEqual(ids, {"CVE-2026-1000": "updated"})  # dashes normalised, too-short ID dropped
+        self.assertEqual(newest, "2026-12-29T10:00:00Z")
+        self.assertTrue(covered)
+
+    def test_gap_is_reported(self):
+        _, _, covered = nl.changed_since(self.LOG, "2026-12-01T00:00:00Z")
+        self.assertFalse(covered)
+
+
+class Leads(unittest.TestCase):
+    def test_statuses_and_dedup(self):
+        k = known(["NemesIIS"], {"NemesIIS": "CVE-2026-142748"})
+        now = dt.datetime(2026, 12, 29, tzinfo=dt.timezone.utc)
+        hit = lambda name, cves, url: {"name": name, "cves": cves, "url": url, "kind": "news_feed",
+                                       "source": "s", "pattern": "naming_phrase", "evidence": "e"}
+        leads, seen = {}, {}
+        touched = nl.merge([hit("NemesIIS", ["CVE-2026-142748"], "https://a"),
+                            hit("NemesIIS", ["CVE-2026-145705"], "https://b"),
+                            hit("GPUScope", [], "https://c"), hit("GPUScope", [], "https://c")],
+                           leads, k, now, seen)
+        by = {l["name"]: l for l in leads["leads"]}
+        self.assertEqual(by["NemesIIS"]["status"], "known_name_new_cve")
+        self.assertEqual(by["NemesIIS"]["cves"], ["CVE-2026-145705"])
+        self.assertEqual(len(by["GPUScope"]["sources"]), 1)
+        self.assertEqual(len(touched), 2)
+        self.assertEqual(set(seen), {"nemesiis", "gpuscope"})
+        k2 = known(["PHP2Shell (PHPocalypse)"], {"PHP2Shell (PHPocalypse)": "CVE-2026-109618"})
+        self.assertEqual(nl.merge([hit("PHPocalypse", ["CVE-2026-1"], "https://d")], {}, k2, now), [])
+        old = now + dt.timedelta(days=61)
+        nl.merge([], leads, k, old)
+        self.assertEqual(leads["leads"], [])
+
+
+class Records(unittest.TestCase):
+    def test_reads_changed_records_from_a_partial_clone(self):
+        tmp = Path(tempfile.mkdtemp(prefix="name-leads-git-"))
+        try:
+            src = tmp / "src"
+            rec = src / "cves" / "2026" / "1xxx"
+            rec.mkdir(parents=True)
+            doc = {"cveMetadata": {"state": "PUBLISHED"}, "containers": {"cna": {
+                "title": "Foo2Shell", "descriptions": [{"lang": "en", "value": "A flaw dubbed Foo2Shell."}],
+                "affected": [{"vendor": "Acme", "product": "Widget"}]}}}
+            (rec / "CVE-2026-1000.json").write_text(json.dumps(doc))
+            (rec / "CVE-2026-1001.json").write_text(json.dumps(doc))
+            git = lambda *a, cwd=src: subprocess.run(["git", *a], cwd=cwd, check=True, capture_output=True)
+            git("init", "-q")
+            git("config", "uploadpack.allowFilter", "true")
+            git("config", "uploadpack.allowAnySHA1InWant", "true")
+            git("add", ".")
+            git("-c", "user.name=t", "-c", "user.email=t@example.org", "commit", "-q", "-m", "x")
+            git("clone", "-q", "--depth", "1", "--filter=blob:none", "--no-checkout", src.as_uri(), str(tmp / "c"),
+                cwd=tmp)
+            records, missing = nl.read_records(tmp / "c", ["CVE-2026-1000", "CVE-2026-9999"])
+            self.assertEqual(list(records), ["CVE-2026-1000"])
+            self.assertEqual(missing, 1)
+            k = known()
+            docs, _ = nl.load_records(tmp / "c", {"CVE-2026-1000"}, k)
+            self.assertIn("widget", k.products)
+            hits = nl.scan_records({"CVE-2026-1000": "new"}, docs, k)
+            self.assertEqual([(h["name"], h["cves"]) for h in hits], [("Foo2Shell", ["CVE-2026-1000"])])
+        finally:
+            shutil.rmtree(tmp)
+
+
+class Files(unittest.TestCase):
+    def test_config_files(self):
+        feeds = json.loads((ROOT / "sources" / "name-leads" / "feeds.json").read_text())["feeds"]
+        self.assertEqual(len({f["id"] for f in feeds}), len(feeds))
+        for f in feeds:
+            self.assertTrue(f["url"].startswith("https://"), f["id"])
+            self.assertFalse(nl.is_banned(f["url"]), f["id"])
+            self.assertIn(f["kind"], ("researcher_feed", "vendor_feed", "mailing_list", "research_papers"))
+        json.loads((ROOT / "sources" / "name-leads" / "ignore.json").read_text())
+
+
+if __name__ == "__main__":
+    unittest.main()
