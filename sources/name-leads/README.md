@@ -1,6 +1,6 @@
 # Name leads
 
-Leads for newly named vulnerabilities, found without Vulnerability Garden by `.github/workflows/name-leads.yml` every 6 hours.
+Leads for newly named vulnerabilities, by `.github/workflows/name-leads.yml` every 6 hours.
 
 A lead is not data. Before a row goes into `data/`, confirm the name and every CVE from the researcher's write-up or the vendor advisory, as `CONTRIBUTING.md` asks. News sites and PoC repositories are leads only: PoC authors sometimes coin names of their own.
 
