@@ -7,6 +7,45 @@
   "note": "Title, link, date, categories and a short excerpt of each post from the last 30 days, from the feeds listed. Read the article on securityweek.com for the full text.",
   "items": [
     {
+      "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
+      "link": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
+      "published": "2026-12-29T17:58:28Z",
+      "categories": [
+        "Artificial Intelligence",
+        "Data Breaches",
+        "AI",
+        "data breach",
+        "Featured",
+        "Gemini",
+        "google"
+      ],
+      "excerpt": "A hacker broke into a Google cloud testing environment and took code from two widely available Gemini 4 models."
+    },
+    {
+      "title": "CISO Conversations: James Blake, CISO of CISOs",
+      "link": "https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/",
+      "published": "2026-12-29T13:02:30Z",
+      "categories": [
+        "CISO Conversations",
+        "CISO Strategy",
+        "CISO"
+      ],
+      "excerpt": "James Blake is a British – one could say ‘very British’ – cybersecurity expert."
+    },
+    {
+      "title": "Red Hat Investigating Ansible Galaxy Hack",
+      "link": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/",
+      "published": "2026-12-29T13:00:19Z",
+      "categories": [
+        "Data Breaches",
+        "Ansible",
+        "exploited",
+        "red hat",
+        "vulnerability"
+      ],
+      "excerpt": "A zero-day flaw let an attacker run code during collection imports and expose API tokens, GitHub tokens, and admin credentials in public logs."
+    },
+    {
       "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
       "link": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
       "published": "2026-12-29T10:50:00Z",
