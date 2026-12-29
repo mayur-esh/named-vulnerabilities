@@ -1,0 +1,103 @@
+name: Find named vulnerability leads
+
+# Looks for newly named vulnerabilities without Vulnerability Garden, in:
+#   - CVE records created or changed since the last run (CVEProject/cvelistV5),
+#   - new public PoC repositories, as listed by nomi-sec/PoC-in-GitHub,
+#   - the researcher, vendor and mailing list feeds in sources/name-leads/feeds.json,
+#   - the news feed copies the sources mirror keeps in sources/.
+# Writes sources/name-leads/leads.json. A lead is not data: the daily sweep confirms each
+# name and CVE from the researcher's write-up or the vendor advisory before adding a row.
+
+on:
+  schedule:
+    # Every 6 hours, 20 minutes after the sources mirror so its news copies are fresh.
+    - cron: "57 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: name-leads
+  cancel-in-progress: false
+
+jobs:
+  leads:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    env:
+      OUT: sources/name-leads
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch the CVE list tree (no file contents)
+        # Only the records that changed are downloaded later, in one request, by the script.
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth 1 --filter=blob:none --no-checkout \
+            https://github.com/CVEProject/cvelistV5 "$RUNNER_TEMP/cvelistV5"
+          # deltaLog.json lists every record created or updated in the last 30 days.
+          git -C "$RUNNER_TEMP/cvelistV5" show HEAD:cves/deltaLog.json > "$RUNNER_TEMP/deltaLog.json"
+          echo "CVE list at $(git -C "$RUNNER_TEMP/cvelistV5" rev-parse --short HEAD)."
+
+      - name: Fetch the PoC repository listing for this year and last year
+        run: |
+          set -euo pipefail
+          year=$(date -u +%Y)
+          git clone --quiet --depth 1 --filter=blob:none --sparse \
+            https://github.com/nomi-sec/PoC-in-GitHub "$RUNNER_TEMP/poc"
+          git -C "$RUNNER_TEMP/poc" sparse-checkout set "$((year - 1))" "$year"
+          echo "PoC-in-GitHub at $(git -C "$RUNNER_TEMP/poc" rev-parse --short HEAD)."
+
+      - name: Look for names
+        run: |
+          set -euo pipefail
+          python3 -I scripts/name_leads.py scan \
+            --deltalog "$RUNNER_TEMP/deltaLog.json" \
+            --cvelist "$RUNNER_TEMP/cvelistV5" \
+            --poc-dir "$RUNNER_TEMP/poc" \
+            --feeds "$OUT/feeds.json" \
+            --kev sources/cisa-kev/known_exploited_vulnerabilities.json \
+            --mirror sources/helpnetsecurity/feed-items.json \
+            --mirror sources/bleepingcomputer/feed-items.json \
+            --mirror sources/securityweek/feed-items.json \
+            --out "$OUT"
+
+      - name: Compare with the Vulnerability Garden copy
+        # For the side-by-side period: Garden names added in the last 30 days, and whether the
+        # leads had them. The Garden copy stops changing while the Garden site is down.
+        continue-on-error: true
+        run: |
+          set -euo pipefail
+          {
+            echo "## Vulnerability Garden names added in the last 30 days"
+            echo
+            python3 -I scripts/name_leads.py compare \
+              --garden sources/vulnerability-garden/vulns.json \
+              --leads "$OUT/leads.json" --state "$OUT/state.json" \
+              --since "$(date -u -d '30 days ago' +%F)"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Commit the leads
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add "$OUT/leads.json" "$OUT/state.json" "$OUT/last_checked.json"
+          if git diff --cached --quiet; then
+            echo "Nothing to commit."
+            exit 0
+          fi
+          message=$(python3 -I -c 'import json,sys; d=json.load(open(sys.argv[1])); print("Name leads: %d new or changed, %d kept" % (d["new_or_changed_leads"], d["leads_kept"]))' "$OUT/last_checked.json")
+          git commit -m "$message"
+          for attempt in 1 2 3 4 5; do
+            if git pull --rebase origin "$GITHUB_REF_NAME" && git push origin "HEAD:$GITHUB_REF_NAME"; then
+              echo "Saved: $message."
+              exit 0
+            fi
+            sleep $((attempt * 10 + RANDOM % 10))
+          done
+          echo "::error::Could not push after 5 tries."
+          exit 1
