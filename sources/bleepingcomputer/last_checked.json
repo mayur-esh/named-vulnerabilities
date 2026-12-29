@@ -4,15 +4,15 @@
     "https://www.bleepingcomputer.com/feed/"
   ],
   "mirrored_file": "feed-items.json",
-  "checked_at": "2026-12-29T04:22:56Z",
+  "checked_at": "2026-12-29T12:59:16Z",
   "result": "updated",
-  "last_changed_at": "2026-12-29T04:22:56Z",
-  "sha256": "74c768ffaf212e793d3cade32c030015793162badbc5daafe3625260bba1e4a5",
-  "bytes": 47166,
-  "entries": 87,
-  "newest_item_published": "2026-12-28T22:51:08Z",
+  "last_changed_at": "2026-12-29T12:59:16Z",
+  "sha256": "03cc358c7fe90ec369d9059fe39d7896bc33b75ce9d4076b7b79fce5c53277ed",
+  "bytes": 49275,
+  "entries": 91,
+  "newest_item_published": "2026-12-29T12:28:42Z",
   "workflow": "Mirror Vulnerability Garden and security news feeds",
-  "run_number": 59,
-  "run_url": "https://github.com/mayur-esh/named-vulnerabilities/actions/runs/52448220815",
+  "run_number": 60,
+  "run_url": "https://github.com/mayur-esh/named-vulnerabilities/actions/runs/52525717983",
   "note": "checked_at is when this workflow last downloaded the source and found it valid; last_changed_at is when the mirrored file last changed. Written on every successful run."
 }
