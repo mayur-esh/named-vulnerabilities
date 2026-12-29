@@ -68854,5 +68854,97 @@
     "cve_record_affects": "HPE Aruba Networking Wireless Operating System AOS-8 and AOS-10",
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/23xxx/CVE-2026-23812.json",
     "checked_by": "Proposed by the 25 December 2026 evening sweep; on 28 December 2026: CVE record (cvelistV5 GitHub) read, AirSnitch project page read (WebFetch stored copy 00:41 UTC 28 December 2026; direct fetch refused), Vulnerability Garden mirror entry (date-added 12/25/26) read, CISA KEV 2026.12.23 (cisagov/kev-data) checked; HPE bulletin hpesbnw05026en_us unreadable"
+  },
+  {
+    "cve": "CVE-2026-160777",
+    "alias": "Halo2Shell",
+    "reference_url": "https://www.huntress.com/blog/halo2shell-halopsa",
+    "real_world_attack": null,
+    "attack_notes": null,
+    "in_kev": false,
+    "kev_date_added": null,
+    "kev_ransomware": null,
+    "discoverer": "Sean Bales (same researcher as Able2Shell, per Huntress)",
+    "feed_listed_date": null,
+    "feed_listed_date_note": "not in the Vulnerability Garden mirror (last changed 2026-12-25); live Garden not reachable on 28 December 2026",
+    "date_added": null,
+    "added_at": null,
+    "real_world_attack_source": null,
+    "name_cve_sources": [
+      "cve_record_references",
+      "researcher_page"
+    ],
+    "cve_link_basis": "cve_record_references",
+    "cve_link_relation": null,
+    "cve_link_sources": [
+      "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160777.json",
+      "https://www.vulncheck.com/advisories/halopsa-2.250.115-and-beta-2.264.9-unauthenticated-authentication-bypass-via-slack-import-in-api-tickets"
+    ],
+    "cve_link_note": "CVE record by the VulnCheck CNA, reserved 2026-12-28 13:41 UTC, published 2026-12-28 21:24 UTC, title \"HaloPSA < 2.250.115 and Beta < 2.264.9 Unauthenticated Authentication Bypass via Slack Import in /api/Tickets\". It does not use the name in its text, but it describes the same chain (anonymous /api/Tickets request flagged as a Slack import, sqllookup custom field running SQL, Administrator API application created), credits Sean Bales as finder, and lists as references the Halo2Shell proof of concept (MSPNightmare GitHub, tagged exploit), the Huntress and Previdian Halo2Shell posts and Halo's incident page. Huntress (Key Takeaways) and Previdian still said no CVE at their last reads (stored copies 28 December 2026). Affected: HaloPSA before 2.250.115, and beta builds 2.251.0 to before 2.264.9. Fixed: stable 2.250.115, beta 2.264.9.",
+    "moved_from_no_cve_file": true,
+    "unconfirmed_candidate_cves": [],
+    "other_names_same_cve": [],
+    "discoverer_source": "https://hol.org/blog/halo2shell-halopsa-rce",
+    "exploitation_status": "exploited_in_wild",
+    "threat_actors": [],
+    "malware_or_tools": [],
+    "campaigns": [],
+    "first_seen_exploitation": "2026-12-28",
+    "exploitation_sources": [
+      "https://www.huntress.com/blog/halo2shell-halopsa",
+      "https://blog.previdian.com/halo2shell-halopsa/"
+    ],
+    "exploitation_note": "Huntress Update #2 (11:20 AM Eastern, 16:20 UTC, 28 December 2026): \"started seeing active exploitation of this vulnerability across our telemetry\"; one affected organization, three source addresses making 223 exploit requests, a User-Agent of Halo2Shell/1.0 among others, contained before escalation. The first_seen_exploitation value is the date of that report; Huntress gives no earlier first-seen time. Previdian (update of 28 December 2026) says Halo confirmed exploitation of unpatched self-hosted deployments and that Huntress found no evidence the code-execution stage completed. No threat actor named. Public proof of concept by Sean Bales since 27 December 2026 (MSPNightmare GitHub; folder not readable, robots). Not in CISA KEV catalog 2026.12.28. Halo's incident page could not be read (robots); BleepingComputer's report (19:59 UTC 28 December) could not be read, only its feed excerpt.",
+    "cwe": [
+      "CWE-288"
+    ],
+    "cwe_source": "https://www.cve.org/CVERecord?id=CVE-2026-160777",
+    "cve_record_affects": "Halo Service Solutions HaloPSA before 2.250.115; beta 2.251.0 to before 2.264.9",
+    "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160777.json",
+    "checked_by": "Proposed by the 28 December 2026 evening sweep (moved from named_vulns_no_cve.json); CVE record read from cvelistV5 about 07:00 UTC 29 December 2026; Huntress, Previdian and VulnCheck read as stored copies of 28 December 2026"
+  },
+  {
+    "cve": "CVE-2026-157642",
+    "alias": "BunkerBuster",
+    "reference_url": "https://ikotaslabs.com/en/news/2026-12-28",
+    "real_world_attack": null,
+    "attack_notes": null,
+    "in_kev": false,
+    "kev_date_added": null,
+    "kev_ransomware": null,
+    "discoverer": "Ryosuke Iwahashi, Ikotas Labs",
+    "feed_listed_date": null,
+    "feed_listed_date_note": "not in the Vulnerability Garden mirror (last changed 2026-12-25); surfaced by web search (Cyber Press)",
+    "date_added": null,
+    "added_at": null,
+    "real_world_attack_source": null,
+    "name_cve_sources": [
+      "researcher_page"
+    ],
+    "cve_link_basis": "stated_by_source",
+    "cve_link_relation": null,
+    "cve_link_sources": [
+      "https://ikotaslabs.com/en/news/2026-12-28",
+      "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/157xxx/CVE-2026-157642.json"
+    ],
+    "cve_link_note": "Ikotas Labs names it BunkerBuster (CVE-2026-157642) in its report of 28 December 2026: IPv6 fragment reassembly in netfilter conntrack records the transport header position wrongly, so internet traffic can reach services the host firewall blocks. The CVE record (Linux CNA, published 2026-12-22, title \"netfilter: nf_conntrack_reasm: do not set transport header to fragment header\") does not use the name and says the fix is \"Heavily based on patch by Ryosuke Iwahashi\". Bug introduced by a 2013 change (commit 6aafeef03b9d); fixed in 6.6.166, 6.12.123, 6.18.69, 7.3.10 and 7.4 (fix commit e048a66805d8), per Ikotas Labs. Separate from CVE-2026-139281, the other Linux IPv6 firewall bypass reported in December 2026.",
+    "moved_from_no_cve_file": false,
+    "unconfirmed_candidate_cves": [],
+    "other_names_same_cve": [],
+    "discoverer_source": "https://cyberpress.org/13-year-old-linux-kernel-flaw/",
+    "exploitation_status": "no_report_found",
+    "threat_actors": [],
+    "malware_or_tools": [],
+    "campaigns": [],
+    "first_seen_exploitation": null,
+    "exploitation_sources": [
+      "https://ikotaslabs.com/en/news/2026-12-28"
+    ],
+    "exploitation_note": "No exploitation in the wild reported. Ikotas Labs published a demonstration video (external client reaching an SSH service the firewall blocks, reproduced on Ubuntu and Arch Linux); no public exploit code mentioned. Not in CISA KEV catalog 2026.12.28.",
+    "cwe": [],
+    "cwe_source": null,
+    "cve_record_affects": "Linux kernel (netfilter nf_conntrack_reasm, IPv6)",
+    "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/157xxx/CVE-2026-157642.json",
+    "checked_by": "Proposed by the 28 December 2026 evening sweep; Ikotas Labs report read as a stored copy (11:03 UTC 28 December 2026); CVE record read from cvelistV5 about 07:00 UTC 29 December 2026; Cyber Press read 29 December 2026"
   }
 ]

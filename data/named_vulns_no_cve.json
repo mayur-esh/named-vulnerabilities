@@ -7944,37 +7944,5 @@
     "enriched_on": "2026-12-22",
     "real_world_attack_source": null,
     "discoverer_source": "https://cirriustech.co.uk/blog/i-am-gitroot/"
-  },
-  {
-    "cve": null,
-    "alias": "Halo2Shell",
-    "reference_url": "https://www.huntress.com/blog/halo2shell-halopsa",
-    "real_world_attack": null,
-    "attack_notes": null,
-    "discoverer": "Sean Bales (same researcher as Able2Shell, per Huntress)",
-    "feed_listed_date": null,
-    "feed_listed_date_note": null,
-    "date_added": "2026-12-28",
-    "added_at": "2026-12-28T18:03:55Z",
-    "exploitation_status": "no_report_found",
-    "threat_actors": [],
-    "malware_or_tools": [],
-    "campaigns": [],
-    "first_seen_exploitation": null,
-    "exploitation_sources": [
-      "https://www.huntress.com/blog/halo2shell-halopsa",
-      "https://hol.org/blog/halo2shell-halopsa-rce",
-      "https://blog.previdian.com/halo2shell-halopsa/",
-      "https://fieldeffect.com/blog/halo2shell-could-compromise-windows-servers"
-    ],
-    "exploitation_note": "Unauthenticated remote code execution chain in self-hosted HaloPSA (Halo Service Solutions) on Windows and IIS, published with proof-of-concept code on 27 December 2026. Tested against HaloPSA 2.250.112 (database version 2250); Halo has not published an affected range or a fixed version number. Huntress and HOL describe an anonymous request to the /api/Tickets endpoint that reaches an unsafe SQL lookup and creates a privileged API application, then code execution as the IIS application pool account through the bundled wkhtmltoimage. Halo's incident notices, as quoted by Huntress: a zero day in the /api/tickets endpoint confirmed at 21:39 UTC 27 December 2026, WAF rules for hosted and on-premises customers, and the original flaw patched with a validated fix at 00:03 UTC 28 December 2026 while further findings were investigated. No CVE assigned (Huntress, HOL). Huntress has not observed exploitation in its partners' environments; HOL says no attacks have been confirmed. Not in CISA KEV 2026.12.23.",
-    "later_cve_unconfirmed_candidates": [],
-    "later_cve_unconfirmed_note": null,
-    "cwe": [],
-    "cwe_source": null,
-    "checked_by": "Proposed by the 27 December 2026 evening sweep; Huntress (stored copy 04:51 UTC 28 December 2026) and HOL (stored copy 02:34 UTC 28 December 2026) read 2026-12-28; Previdian and Field Effect read by the sweep only; Halo incident page and the GitHub proof-of-concept folder not readable; not in the Vulnerability Garden mirror (last changed 25 December 2026)",
-    "enriched_on": "2026-12-28",
-    "real_world_attack_source": null,
-    "discoverer_source": "https://hol.org/blog/halo2shell-halopsa-rce"
   }
 ]
