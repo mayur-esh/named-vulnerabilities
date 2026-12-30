@@ -68879,8 +68879,8 @@
     "kev_date_added": null,
     "kev_ransomware": null,
     "discoverer": "Sean Bales (same researcher as Able2Shell, per Huntress)",
-    "feed_listed_date": null,
-    "feed_listed_date_note": "not in the Vulnerability Garden mirror (last changed 2026-12-25); live Garden not reachable on 28 December 2026",
+    "feed_listed_date": "2026-12-28",
+    "feed_listed_date_note": "date added to the Vulnerability Garden feed, not the disclosure date; the Garden entry gives no CVE",
     "date_added": "2026-12-28",
     "added_at": "2026-12-28T18:03:55Z",
     "real_world_attack_source": null,
@@ -69092,9 +69092,10 @@
     "campaigns": [],
     "first_seen_exploitation": null,
     "exploitation_sources": [
-      "https://vuldb.com/vuln/457132"
+      "https://vuldb.com/vuln/457132",
+      "https://derivai.substack.com/p/kroki2shell-cve-2026-150780"
     ],
-    "exploitation_note": "No exploitation in the wild reported. VulDB says no exploit is available, though technical details are known. CISA's ADP entry on the CVE record gives Exploitation: none. Not in CISA KEV catalog 2026.12.29.",
+    "exploitation_note": "No exploitation in the wild reported. VulDB says no exploit is available, though technical details are known. CISA's ADP entry on the CVE record gives Exploitation: none. Not in CISA KEV catalog 2026.12.29. Public proof of concept: the write-up at derivai.substack.com, which names Allan Njuguna of Deriv as the finder, includes working payload snippets, which updates the VulDB statement.",
     "cwe": [
       "CWE-94",
       "CWE-74"
@@ -69197,5 +69198,153 @@
     "cve_record_affects": "Six Apart Movable Type, Movable Type Advanced, Premium and Premium Advanced Edition",
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/139xxx/CVE-2026-139968.json",
     "checked_by": "Name leads workflow lead (29 December 2026 run); repository README read from a clone 29 December 2026; CVE record read from cvelistV5 about 22:30 UTC 29 December 2026; KEV from the sources/cisa-kev mirror, catalog 2026.12.29"
+  },
+  {
+    "cve": "CVE-2019-10639",
+    "alias": "THE TCP RCE",
+    "reference_url": "https://v4bel.github.io/linux/2026/12/24/the-tcp-rce.html",
+    "real_world_attack": null,
+    "attack_notes": null,
+    "in_kev": false,
+    "kev_date_added": null,
+    "kev_ransomware": null,
+    "discoverer": "Hyunwoo Kim (@v4bel)",
+    "feed_listed_date": "2026-12-26",
+    "feed_listed_date_note": "date added to the Vulnerability Garden feed, not the disclosure date",
+    "date_added": null,
+    "added_at": null,
+    "real_world_attack_source": null,
+    "name_cve_sources": [
+      "garden_feed",
+      "researcher_page"
+    ],
+    "cve_link_basis": "stated_by_source",
+    "cve_link_relation": null,
+    "cve_link_sources": [
+      "https://v4bel.github.io/linux/2026/12/24/the-tcp-rce.html",
+      "https://github.com/V4bel/THE-TCP-RCE",
+      "https://github.com/CVEProject/cvelistV5/blob/main/cves/2019/10xxx/CVE-2019-10639.json"
+    ],
+    "cve_link_note": "THE TCP RCE is the name of an exploit chain of older, already patched Linux kernel bugs, published 24 December 2026. CVE-2019-10639 is only the information leak that defeats kernel address randomization in the chain. The flaw that gives code execution, a TCP request socket IPv4 option ownership race fixed by commit c92e8c02fe66 (21 October 2017), has no CVE in the write-up or the repository README. The author calls it a follow-up to NoisyTCP (CVE-2026-99288), which is not part of this chain.",
+    "moved_from_no_cve_file": false,
+    "unconfirmed_candidate_cves": [],
+    "other_names_same_cve": [],
+    "discoverer_source": "https://github.com/V4bel/THE-TCP-RCE",
+    "exploitation_status": "no_report_found",
+    "threat_actors": [],
+    "malware_or_tools": [],
+    "campaigns": [],
+    "first_seen_exploitation": null,
+    "exploitation_sources": [
+      "https://securityonline.info/linux-tcp-rce-poc-public/",
+      "https://github.com/V4bel/THE-TCP-RCE"
+    ],
+    "exploitation_note": "No exploitation in the wild reported; securityonline.info says it found no confirmed attacks with this chain as of 26 December 2026. Public proof of concept by the author (V4bel/THE-TCP-RCE), shown against Debian 9.1 running nginx. Not in CISA KEV catalog 2026.12.29.",
+    "cwe": [],
+    "cwe_source": null,
+    "cve_record_affects": "Linux kernel 4.x from 4.1 and 5.x before 5.0.8 (from the record description; the affected fields say n/a)",
+    "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2019/10xxx/CVE-2019-10639.json",
+    "checked_by": "Proposed by the 29 December 2026 evening sweep; write-up read through WebFetch, README read from a clone and CVE record read from cvelistV5 about 06:49 UTC 30 December 2026; the record gives no CWE"
+  },
+  {
+    "cve": "CVE-2026-116779",
+    "alias": "SIP2Shell",
+    "reference_url": "https://sangomakb.atlassian.net/wiki/spaces/SBC/pages/2209480882/Session+Border+Controller+-+SIP2Shell+SBC+Mitigation+Details",
+    "real_world_attack": null,
+    "attack_notes": null,
+    "in_kev": true,
+    "kev_date_added": "2026-11-09",
+    "kev_ransomware": "Unknown",
+    "discoverer": "Örn Arnarson and Gunnlaugur (credited in the SignalWire advisory)",
+    "feed_listed_date": null,
+    "feed_listed_date_note": "not in the Vulnerability Garden (1,374 entries, read 30 December 2026 UTC); surfaced by the something2shell tracker (github.com/4rthurAI/something2shell) and x2shell.dev",
+    "date_added": null,
+    "added_at": null,
+    "real_world_attack_source": null,
+    "name_cve_sources": [
+      "vendor_advisory",
+      "x2shell_dev"
+    ],
+    "cve_link_basis": "stated_by_source",
+    "cve_link_relation": null,
+    "cve_link_sources": [
+      "https://sangomakb.atlassian.net/wiki/spaces/SBC/pages/2209480882/Session+Border+Controller+-+SIP2Shell+SBC+Mitigation+Details",
+      "https://www.acn.gov.it/portale/w/sangoma-aggiornamenti-di-sicurezza-per-nsc-session-border-controller",
+      "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/116xxx/CVE-2026-116779.json"
+    ],
+    "cve_link_note": "Sangoma, whose session border controllers ship FreeSWITCH, writes \"CVE-2026-116779 (SIP2Shell)\" on its mitigation page, and CSIRT Italia (alert AL06/261201, 1 December 2026) says the CVE is also known as SIP2Shell. The finders and the SignalWire advisory do not use the name. The something2shell tracker says it came from an exploit tool by DeathShotXD (14 November 2026).",
+    "moved_from_no_cve_file": false,
+    "unconfirmed_candidate_cves": [],
+    "other_names_same_cve": [],
+    "discoverer_source": "https://github.com/signalwire/freeswitch/security/advisories/GHSA-mg63-h38w-8p9p",
+    "exploitation_status": "exploited_in_wild",
+    "threat_actors": [],
+    "malware_or_tools": [],
+    "campaigns": [],
+    "first_seen_exploitation": "2026-10-28",
+    "exploitation_sources": [
+      "https://github.com/signalwire/freeswitch/security/advisories/GHSA-mg63-h38w-8p9p",
+      "https://www.acn.gov.it/portale/w/sangoma-aggiornamenti-di-sicurezza-per-nsc-session-border-controller",
+      "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-116779",
+      "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/116xxx/CVE-2026-116779.json"
+    ],
+    "exploitation_note": "SignalWire's advisory (published 28 October 2026) says exploitation has been observed in the wild. CISA added the CVE to KEV on 9 November 2026 (ransomware use Unknown), and CSIRT Italia reports exploitation and public proofs of concept. The first_seen_exploitation value is the advisory date, the earliest dated public statement read, not a first attack date. No threat actor named. Public proof of concept: DeathShotXD/SIP2Shell and others.",
+    "cwe": [
+      "CWE-77",
+      "CWE-78",
+      "CWE-749"
+    ],
+    "cwe_source": "https://www.cve.org/CVERecord?id=CVE-2026-116779",
+    "cve_record_affects": "SignalWire FreeSWITCH before 1.11.3",
+    "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/116xxx/CVE-2026-116779.json",
+    "checked_by": "Proposed by the 29 December 2026 evening sweep; Sangoma and CSIRT Italia pages read live through Firecrawl, SignalWire advisory read as a stored copy of 29 October 2026, CVE record read from cvelistV5 about 06:48 UTC 30 December 2026; KEV catalog 2026.12.29"
+  },
+  {
+    "cve": "CVE-2026-128988",
+    "alias": "Escape2Shell",
+    "reference_url": "https://opensec.in/blog/escape2shell-cve-2026-128988",
+    "real_world_attack": null,
+    "attack_notes": null,
+    "in_kev": false,
+    "kev_date_added": null,
+    "kev_ransomware": null,
+    "discoverer": "Kushal Khemka (OpenSec), who named it; the CVE record credits ten reporters",
+    "feed_listed_date": null,
+    "feed_listed_date_note": "not in the Vulnerability Garden (1,374 entries, read 30 December 2026 UTC); surfaced by the something2shell tracker (github.com/4rthurAI/something2shell) and x2shell.dev",
+    "date_added": null,
+    "added_at": null,
+    "real_world_attack_source": null,
+    "name_cve_sources": [
+      "researcher_page",
+      "x2shell_dev"
+    ],
+    "cve_link_basis": "stated_by_source",
+    "cve_link_relation": null,
+    "cve_link_sources": [
+      "https://opensec.in/blog/escape2shell-cve-2026-128988",
+      "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/128xxx/CVE-2026-128988.json"
+    ],
+    "cve_link_note": "OpenSec names the bug escape2shell and ties it to CVE-2026-128988 (GHSA-8w5p-3fr7-83xp). The CVE record, by the PHP CNA (published 17 December 2026), credits Kushal Khemka as a reporter and does not use the name.",
+    "moved_from_no_cve_file": false,
+    "unconfirmed_candidate_cves": [],
+    "other_names_same_cve": [],
+    "discoverer_source": "https://opensec.in/blog/escape2shell-cve-2026-128988",
+    "exploitation_status": "no_report_found",
+    "threat_actors": [],
+    "malware_or_tools": [],
+    "campaigns": [],
+    "first_seen_exploitation": null,
+    "exploitation_sources": [
+      "https://opensec.in/blog/escape2shell-cve-2026-128988",
+      "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/128xxx/CVE-2026-128988.json"
+    ],
+    "exploitation_note": "No exploitation in the wild reported. CISA's ADP entry on the CVE record gives Exploitation: none (17 December 2026). Public proof of concept: OpenSec's write-up includes a short one. Not in CISA KEV catalog 2026.12.29.",
+    "cwe": [
+      "CWE-78"
+    ],
+    "cwe_source": "https://www.cve.org/CVERecord?id=CVE-2026-128988",
+    "cve_record_affects": "PHP before 8.2.37, 8.3.x before 8.3.38, 8.4.x before 8.4.29, 8.5.x before 8.5.14, 8.6.x before 8.6.1",
+    "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/128xxx/CVE-2026-128988.json",
+    "checked_by": "Proposed by the 29 December 2026 evening sweep; OpenSec write-up read through WebFetch and CVE record read from cvelistV5 about 06:48 UTC 30 December 2026; KEV catalog 2026.12.29"
   }
 ]

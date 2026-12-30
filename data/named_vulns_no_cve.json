@@ -166,9 +166,10 @@
       "CVE-2026-125882",
       "CVE-2026-129272",
       "CVE-2026-129280",
-      "CVE-2026-129286"
+      "CVE-2026-129286",
+      "CVE-2026-151699"
     ],
-    "later_cve_unconfirmed_note": "The curated source lists Agent2Shell as an alias of Able2Shell with these CVEs; the Vulnerability Garden feed lists Agent2Shell on its own with no CVE",
+    "later_cve_unconfirmed_note": "The curated source lists Agent2Shell as an alias of Able2Shell with these CVEs; the Vulnerability Garden feed lists Agent2Shell on its own with no CVE. CVE-2026-151699 (N-able, 15 December 2026, \"N-central Agent CodeDrop Remote Code Execution\", credited to Sean Bales) matches the CodeDrop chain in his Agent2Shell README by finder and mechanism; no source read ties the CVE to this name, and x2shell.dev files it under Able2Shell",
     "cwe": [],
     "cwe_source": null,
     "checked_by": "reference page read 2026-12-09",
