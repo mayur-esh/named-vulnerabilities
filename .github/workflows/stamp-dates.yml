@@ -125,7 +125,9 @@ jobs:
           PY
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-          git add data dist CITATION.cff .zenodo.json "$MARKER"
+          # -u stages changes to files git already tracks, so an ignore rule such as dist/ cannot stop it.
+          git add -u -- data dist CITATION.cff .zenodo.json
+          git add -- "$MARKER"
           if [ "$dated" -gt 0 ]; then
             message="Dates for new rows"
           else
