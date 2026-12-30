@@ -49,11 +49,13 @@ jobs:
       - name: Check every copy
         id: health
         run: |
-          set -uo pipefail
+          set -euo pipefail
+          # Exit 2 means something needs attention, which is a result, not a failure of this step.
+          # GitHub runs steps with bash -e, so the code is caught here instead of ending the step.
+          code=0
           python3 -I scripts/workflow_health.py --failed-runs "$RUNNER_TEMP/failed.json" \
             --report "$RUNNER_TEMP/report.md" \
-            --repo-url "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY"
-          code=$?
+            --repo-url "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY" || code=$?
           if [ "$code" -eq 1 ]; then exit 1; fi
           cat "$RUNNER_TEMP/report.md" >> "$GITHUB_STEP_SUMMARY"
           echo "attention=$([ "$code" -eq 2 ] && echo yes || echo no)" >> "$GITHUB_OUTPUT"
