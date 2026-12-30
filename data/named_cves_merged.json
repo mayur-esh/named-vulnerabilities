@@ -68432,14 +68432,15 @@
       "https://agus.red/DirtyWrap",
       "https://www.openwall.com/lists/oss-security/2026/12/16/3",
       "https://moje.cert.pl/komunikaty/2026/244/aktywnie-wykorzystywana-podatnosc-dirty-wrap-w-systemach-linux/",
-      "https://previdian.com/CVE-2026-145930"
+      "https://previdian.com/CVE-2026-145930",
+      "https://vulnerability.circl.lu/vuln/CVE-2026-145930"
     ],
-    "exploitation_note": "Linux kernel kTLS flaw that lets an unprivileged local user write to page-cache pages of read-only files and gain root. CERT Polska advisory 244/2026 of 23 December 2026 states: \"Luka jest aktywnie wykorzystywana do przeprowadzania ataków.\" (\"The vulnerability is actively being used to carry out attacks.\") It names no threat actor, victims or indicators and does not say who observed the attacks or when they began. Previdian lists the CVE as known exploited on the basis of that CERT Polska report (trusted third party report, recorded 23 December 2026, first observed date blank) and says its own honeypot network has not observed exploitation attempts. Neither the researcher write-up nor the oss-security post reports exploitation. The researcher released public exploit code (https://github.com/agusnicco/DirtyWrap). CISA ADP SSVC on the CVE record (17 December 2026): exploitation poc. Not in CISA KEV catalog 2026.12.23.",
+    "exploitation_note": "Linux kernel kTLS flaw that lets an unprivileged local user write to page-cache pages of read-only files and gain root. CERT Polska advisory 244/2026 of 23 December 2026 states: \"Luka jest aktywnie wykorzystywana do przeprowadzania ataków.\" (\"The vulnerability is actively being used to carry out attacks.\") It names no threat actor, victims or indicators and does not say who observed the attacks or when they began. Previdian lists the CVE as known exploited on the basis of that CERT Polska report (trusted third party report, recorded 23 December 2026, first observed date blank) and says its own honeypot network has not observed exploitation attempts. Neither the researcher write-up nor the oss-security post reports exploitation. The researcher released public exploit code (https://github.com/agusnicco/DirtyWrap). CISA ADP SSVC on the CVE record (17 December 2026): exploitation poc. ENISA EU KEV lists it as Confirmed, exploited, first seen 30 December 2026 (origin CERT.PL, a CSIRT report of successful exploitation at 75% confidence; CIRCL vulnerability page and Previdian's CVE page, read 30 December 2026). This rests on the same CERT Polska report, so it is a second catalog, not new evidence of attacks. Not in CISA KEV catalog 2026.12.30.",
     "cwe": [
       "CWE-787"
     ],
     "cwe_source": "https://www.cve.org/CVERecord?id=CVE-2026-145930",
-    "checked_by": "Write-up, oss-security post and CVE record read 2026-12-17; Garden date-added 12/16/26 seen in mirror commit ae19880 on 2026-12-18; CERT Polska advisory 244/2026 read by the 27 December 2026 sweep (WebFetch stored copy 02:16 UTC 27 December 2026; unreachable on 28 December 2026); CVE record (CISA ADP CWE-787, dateUpdated 2026-12-24) and Previdian CVE page read 2026-12-28"
+    "checked_by": "Write-up, oss-security post and CVE record read 2026-12-17; Garden date-added 12/16/26 seen in mirror commit ae19880 on 2026-12-18; CERT Polska advisory 244/2026 read by the 27 December 2026 sweep (WebFetch stored copy 02:16 UTC 27 December 2026; unreachable on 28 December 2026); CVE record (CISA ADP CWE-787, dateUpdated 2026-12-24) and Previdian CVE page read 2026-12-28; ENISA EU KEV listing read on CIRCL's vulnerability page (stored copy 10:51 UTC 30 December 2026) and Previdian's CVE page (30 December 2026); ENISA's own EUVD service could not be read"
   },
   {
     "cve": "CVE-2026-51936",
@@ -69346,5 +69347,55 @@
     "cve_record_affects": "PHP before 8.2.37, 8.3.x before 8.3.38, 8.4.x before 8.4.29, 8.5.x before 8.5.14, 8.6.x before 8.6.1",
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/128xxx/CVE-2026-128988.json",
     "checked_by": "Proposed by the 29 December 2026 evening sweep; OpenSec write-up read through WebFetch and CVE record read from cvelistV5 about 06:48 UTC 30 December 2026; KEV catalog 2026.12.29. Rechecked 30 December 2026 UTC: CVE record read from cvelistV5 and CISA KEV catalog 2026.12.30 (main mirror) read about 17:50 UTC; OpenSec write-up (stored copy 30 December 2026) and PHP advisory (stored copy 17 December 2026) read through WebFetch."
+  },
+  {
+    "cve": "CVE-2026-136270",
+    "alias": "glib*hit",
+    "reference_url": "https://glibchit.com/",
+    "real_world_attack": null,
+    "attack_notes": null,
+    "in_kev": false,
+    "kev_date_added": null,
+    "kev_ransomware": null,
+    "discoverer": "Yigit Colakoglu, Toon Kling, Ozgun Kultekin and Taha Biyikli (Wakefield); the glibc advisory credits Ozgun Kultekin, Wakefield",
+    "feed_listed_date": null,
+    "feed_listed_date_note": "not in the Vulnerability Garden (live feed.xml, 1,376 items, read 18:50 UTC 30 December 2026); surfaced by BleepingComputer (30 December 2026) and web search",
+    "date_added": "2026-12-30",
+    "added_at": "2026-12-30T19:33:21Z",
+    "real_world_attack_source": null,
+    "name_cve_sources": [
+      "researcher_page"
+    ],
+    "cve_link_basis": "stated_by_source",
+    "cve_link_relation": null,
+    "cve_link_sources": [
+      "https://glibchit.com/",
+      "https://www.openwall.com/lists/oss-security/2026/12/08/8",
+      "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/136xxx/CVE-2026-136270.json"
+    ],
+    "cve_link_note": "Wakefield's own page names the flaw glib*hit and ties it to CVE-2026-136270. The glibc advisory GLIBC-SA-2026-0033 (oss-security, 8 December 2026) and the CVE record (glibc CNA, published 8 December 2026, title \"Privilege escalation in AT_SECURE programs using OUTPUT_CHARSET environment variable\") do not use the name. Affects glibc 2.2 through 2.44; fixed in 2.45 by commit 360590d3b2339f1418e82806c334a3dffc7313e7. Wakefield says the attack depends on changes in glibc 2.32 and 2.33, so CentOS 7 and Amazon Linux 2 are not affected. Debian fixed versions: bookworm 2.36-9+deb12u15, trixie 2.41-12+deb13u6, forky 2.44-6. BleepingComputer (30 December 2026) writes the name as glib*hit.",
+    "moved_from_no_cve_file": false,
+    "unconfirmed_candidate_cves": [],
+    "other_names_same_cve": [],
+    "discoverer_source": "https://glibchit.com/",
+    "exploitation_status": "no_report_found",
+    "threat_actors": [],
+    "malware_or_tools": [],
+    "campaigns": [],
+    "first_seen_exploitation": null,
+    "exploitation_sources": [
+      "https://glibchit.com/",
+      "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/136xxx/CVE-2026-136270.json",
+      "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/"
+    ],
+    "exploitation_note": "No exploitation in the wild reported. CISA's ADP entry on the CVE record gives Exploitation: none (11 December 2026). Public proof of concept: no; Wakefield describes root access in its own testing but has not released exploit code (BleepingComputer: the proof of concept \"hasn't been released yet\"). Not in CISA KEV catalog 2026.12.30.",
+    "cwe": [
+      "CWE-270",
+      "CWE-184"
+    ],
+    "cwe_source": "https://www.cve.org/CVERecord?id=CVE-2026-136270",
+    "cve_record_affects": "GNU C Library (glibc) 2.2 through 2.44",
+    "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/136xxx/CVE-2026-136270.json",
+    "checked_by": "Proposed by the 30 December 2026 morning sweep. Rechecked 30 December 2026 UTC: CVE record read from cvelistV5 about 19:35 UTC; Wakefield page (stored copy 20:43 UTC 29 December 2026), glibc advisory on oss-security (stored copy 21:28 UTC 29 December 2026), Debian tracker (stored copy 02:05 UTC 30 December 2026) and BleepingComputer article read through WebFetch; CISA KEV catalog 2026.12.30 (main mirror)."
   }
 ]
