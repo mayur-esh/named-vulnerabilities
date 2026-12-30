@@ -1,6 +1,54 @@
 {
   "leads": [
     {
+      "key": "cves",
+      "name": "CVEs",
+      "status": "new_name",
+      "cves": [
+        "CVE-2026-161326",
+        "CVE-2026-161327",
+        "CVE-2026-161328"
+      ],
+      "first_seen": "2026-12-30T07:28:27Z",
+      "last_seen": "2026-12-30T07:28:27Z",
+      "sources": [
+        {
+          "kind": "mailing_list",
+          "source": "oss-security mailing list (seclists.org)",
+          "url": "https://seclists.org/oss-sec/2026/q4/1390",
+          "published": "2026-12-29T22:09:16Z",
+          "pattern": "title_name",
+          "evidence": "IO-Socket-SSL versions before 2.100 for Perl (3 CVEs)",
+          "title": "IO-Socket-SSL versions before 2.100 for Perl (3 CVEs)",
+          "found_at": "2026-12-30T07:28:27Z"
+        }
+      ],
+      "confidence": "low"
+    },
+    {
+      "key": "customoplibrary",
+      "name": "customOpLibrary",
+      "status": "new_name",
+      "cves": [
+        "CVE-2026-158040"
+      ],
+      "first_seen": "2026-12-30T07:28:27Z",
+      "last_seen": "2026-12-30T07:28:27Z",
+      "sources": [
+        {
+          "kind": "poc_repository",
+          "source": "PoC-in-GitHub",
+          "url": "https://github.com/xnamishx/djl-serving-customoplibrary-rce",
+          "published": "2026-12-29T23:55:02Z",
+          "pattern": "name_cve_pair",
+          "evidence": "djl-serving-customoplibrary-rce\ndjl-serving RCE via model package option.customOpLibrary (CVE-2026-158040 fix bypass) - AWS VDP write-up",
+          "title": "djl-serving-customoplibrary-rce",
+          "found_at": "2026-12-30T07:28:27Z"
+        }
+      ],
+      "confidence": "low"
+    },
+    {
       "key": "winbtrfs",
       "name": "WinBtrfs",
       "status": "new_name",
@@ -306,5 +354,5 @@
     }
   ],
   "note": "Leads for named vulnerabilities, found without Vulnerability Garden. A lead is not data: confirm the name and every CVE from the researcher's write-up or the vendor advisory before adding a row. News sites are leads only. Kept for 60 days after last seen.",
-  "generated_at": "2026-12-29T21:38:23Z"
+  "generated_at": "2026-12-30T07:28:27Z"
 }
