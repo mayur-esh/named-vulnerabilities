@@ -8,7 +8,7 @@
     {"id": "unit42", "source": "Unit 42", "kind": "researcher_feed", "url": "https://unit42.paloaltonetworks.com/feed/", "checked": "2026-12-29"},
     {"id": "varonis", "source": "Varonis Blog", "kind": "researcher_feed", "url": "https://www.varonis.com/blog/rss.xml", "checked": "2026-12-29"},
     {"id": "tenable", "source": "Tenable Blog", "kind": "researcher_feed", "url": "https://www.tenable.com/blog/feed", "checked": "2026-12-29"},
-    {"id": "horizon3", "source": "Horizon3", "kind": "researcher_feed", "url": "https://horizon3.ai/feed/", "checked": "2026-12-29"},
+    {"id": "horizon3", "source": "Horizon3", "kind": "researcher_feed", "url": "https://horizon3.ai/feed/", "checked": "2026-12-29", "enabled": false, "why_disabled": "Horizon3 answered GitHub's runner with HTTP 403 on 29 December 2026."},
     {"id": "zdi", "source": "Zero Day Initiative", "kind": "researcher_feed", "url": "https://www.zerodayinitiative.com/blog?format=rss", "checked": "2026-12-29"},
     {"id": "rapid7", "source": "Rapid7 Blog", "kind": "researcher_feed", "url": "https://www.rapid7.com/blog/rss/", "checked": "2026-12-29"},
     {"id": "orca", "source": "Orca Security", "kind": "researcher_feed", "url": "https://orca.security/feed/", "checked": "2026-12-29"},

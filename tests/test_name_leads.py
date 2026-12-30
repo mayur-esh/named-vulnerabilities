@@ -98,6 +98,24 @@ class Feeds(unittest.TestCase):
         atom = nl.parse_feed(self.ATOM)
         self.assertEqual((atom[0]["link"], atom[0]["published"]), ("https://example.org/b", "2026-12-10T00:00:00Z"))
 
+    def test_own_name_dates_and_web_pages(self):
+        items = [{"title": "How to Export VulnCheck Canary Data to VictoriaLogs", "link": "https://example.org/v",
+                  "published": "2026-12-28T00:00:00Z", "text": "exploitation of a vulnerability"},
+                 {"title": "28th December: Threat Intelligence Report", "link": "https://example.org/t",
+                  "published": "2026-12-28T00:00:00Z", "text": "new vulnerabilities and attacks"}]
+        items.append({"title": "SCHUTZWERK-SA-2026-002: Privilege Escalation in Visual Guard",
+                      "link": "https://example.org/s", "published": "2026-12-28T00:00:00Z", "text": ""})
+        hits = nl.scan_items(items, {"kind": "researcher_feed", "source": "VulnCheck Blog", "id": "vulncheck"},
+                             None, known())
+        self.assertEqual(hits, [])
+        cache = Path(tempfile.mkdtemp(prefix="name-leads-feed-"))
+        try:
+            (cache / "x.xml").write_bytes(b"<!DOCTYPE html><html><body>Just a moment</body></html>")
+            out = nl.download_feeds([{"id": "x", "url": "https://example.org/x"}], "r", cache, offline=True)
+            self.assertIn("web page", out["x"][1])
+        finally:
+            shutil.rmtree(cache)
+
     def test_banned_source_is_skipped(self):
         items = [{"title": "Researchers dubbed it ZeroBleed vulnerability", "link": "https://thehackernews.com/x",
                   "published": "2026-12-28T00:00:00Z"}]

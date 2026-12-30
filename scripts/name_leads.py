@@ -26,12 +26,14 @@ import argparse
 import concurrent.futures as cf
 import datetime as dt
 import html
+import http.cookiejar
 import json
 import os
 import re
 import subprocess
 import sys
 import unicodedata
+import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -244,6 +246,8 @@ NOT_FLAW = re.compile(r"\b(?:malware|wiper|ransomware|botnet|backdoor|trojan|ste
 NAME_BEFORE_NOUN = re.compile(rf"\b(?P<n>{NAME_WORD})(?:\s(?:\w+\s)?)?(?=(?i:{VULN_NOUN})\b)")
 CVE_PAIR = re.compile(rf"(?P<n1>{NAME})\s*\(\s*CVE[‐‑‒–—―−-]\d{{4}}[‐‑‒–—―−-]\d{{4,}}|"
                       rf"CVE[‐‑‒–—―−-]\d{{4}}[‐‑‒–—―−-]\d{{4,}}\s*(?:\(\s*|[—–:-]+\s*)(?P<n2>{NAME})")
+MONTHS = {"january", "february", "march", "april", "may", "june", "july", "august", "september", "october",
+          "november", "december"}
 TITLE_LEAD = re.compile(rf"^(?P<n>{NAME_WORD}(?:\s{NAME_WORD})?)\s*[:–—|]\s")
 
 
@@ -258,6 +262,8 @@ def distinctive(token: str, known: Known) -> bool:
         return token.isalpha() and len(token) >= 5
     if re.fullmatch(r"[a-z]+\d+[a-z]?", token):
         return False  # kernel4, arm64, oracle19c
+    if re.fullmatch(r"\d+(?:st|nd|rd|th|s)", token, re.I):
+        return False  # 28th, 1990s
     inner = token[1:]
     return bool(re.search(r"[A-Z0-9]", inner) and re.search(r"[a-z]", token))
 
@@ -313,10 +319,13 @@ def find_names(text: str, known: Known, prose: bool = True, title: str | None = 
     if prose:
         if title and flaw_context(0, min(len(text), 400)):
             m = TITLE_LEAD.match(title)
-            if m and (distinctive(m.group("n").split()[0], known) or name_shaped(m.group("n"), known.parts)):
+            if m and not MONTHS & {w.lower() for w in m.group("n").split()} \
+                    and (distinctive(m.group("n").split()[0], known) or name_shaped(m.group("n"), known.parts)):
                 add(m.group("n"), "title_lead", m, title)
             for m in re.finditer(r"[A-Za-z0-9][\w!]*", title if title_names else ""):
                 tok = m.group(0).rstrip("!")
+                if re.match(r"-(?:SA|ADV|VU|\d)", title[m.end():m.end() + 4], re.I):
+                    continue  # advisory IDs such as SCHUTZWERK-SA-2026-002
                 if distinctive(tok, known) and not NOT_FLAW.search(title[max(0, m.start() - 40):m.start()]):
                     add(tok, "title_name", m, title)
         for m in CVE_PAIR.finditer(text):
@@ -471,7 +480,10 @@ def fetch(url: str, repo: str) -> bytes:
     req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT.format(repo=repo),
                                                "Accept": "application/rss+xml, application/atom+xml, "
                                                          "application/xml;q=0.9, */*;q=0.5"})
-    with urllib.request.urlopen(req, timeout=FEED_TIMEOUT) as resp:
+    # Each feed gets its own cookie jar: some sites set a cookie and redirect to the same address,
+    # which loops forever without one.
+    opener = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()))
+    with opener.open(req, timeout=FEED_TIMEOUT) as resp:
         if not resp.geturl().startswith("https://"):
             raise ValueError("redirected away from https")
         body = resp.read(MAX_FEED_BYTES + 1)
@@ -543,9 +555,15 @@ def download_feeds(feeds: list[dict], repo: str, cache: Path | None, offline: bo
                 if cached:
                     cached.parent.mkdir(parents=True, exist_ok=True)
                     cached.write_bytes(body)
+            head = body.lstrip()[:300].lower()
+            if head.startswith(b"<!doctype html") or head.startswith(b"<html"):
+                raise ValueError("the site sent a web page, not a feed (often a bot check or an error page)")
             return f["id"], parse_feed(body), None
         except Exception as e:  # one broken feed must not stop the others
-            return f["id"], [], f"{type(e).__name__}: {e}"[:300]
+            reason = getattr(e, "reason", None)
+            detail = f"{e}" if not isinstance(e, urllib.error.URLError) or isinstance(e, urllib.error.HTTPError) \
+                else f"{reason!r}"
+            return f["id"], [], " ".join(f"{type(e).__name__}: {detail}".split())[:300]
 
     with cf.ThreadPoolExecutor(max_workers=FEED_WORKERS) as pool:
         return {fid: (items, err) for fid, items, err in pool.map(one, feeds)}
@@ -553,6 +571,8 @@ def download_feeds(feeds: list[dict], repo: str, cache: Path | None, offline: bo
 
 def scan_items(items: list[dict], meta: dict, since: dt.datetime | None, known: Known) -> list[dict]:
     hits = []
+    # A blog's or advisory list's own name in its titles (VulnCheck, SCHUTZWERK-SA-…) is not a lead.
+    own = {name_key(w) for w in re.findall(r"[A-Za-z0-9]+", f"{meta.get('source', '')} {meta.get('id', '')}")}
     for it in items:
         if is_banned(it["link"]):
             continue
@@ -561,6 +581,8 @@ def scan_items(items: list[dict], meta: dict, since: dt.datetime | None, known: 
         text = f"{it['title']}\n{it.get('text') or it.get('excerpt') or ''}"
         for f in find_names(text, known, prose=True, title=it["title"],
                             title_names=meta["kind"] in ("researcher_feed", "mailing_list")):
+            if name_key(f["name"]) in own or name_key(f["name"].split("-")[0]) in own:
+                continue
             hits.append({**f, "cves": sorted(set(it.get("cves") or []) | set(cves_in(text))),
                          "kind": meta["kind"], "source": meta["source"],
                          "url": it["link"], "published": it.get("published"), "title": it["title"]})
@@ -731,6 +753,7 @@ def cmd_scan(a) -> int:
         "checked_at": iso(now), "cve_records_changed": len(ids), "cve_records_read": read,
         "cve_records_not_found": len(ids) - read, "deltalog_reaches_last_scan": covered,
         "feeds_read": len(feed_status) - len(failed), "feeds_failed": failed,
+        "feed_errors": {fid: feed_status[fid][1] for fid in failed},
         "new_or_changed_leads": len(touched), "leads_kept": len(leads["leads"]),
         "run_url": (f"{os.environ.get('GITHUB_SERVER_URL', 'https://github.com')}/{repo}/actions/runs/"
                     f"{os.environ['GITHUB_RUN_ID']}" if os.environ.get("GITHUB_RUN_ID") else None),

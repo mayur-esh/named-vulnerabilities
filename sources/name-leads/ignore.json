@@ -69,6 +69,10 @@
     "ReDoS",
     "Poc Poc",
     "WinPad",
-    "MobileBackup"
+    "MobileBackup",
+    "RMMs",
+    "VictoriaLogs",
+    "DesignWare",
+    "WinBtrfs"
   ]
 }
