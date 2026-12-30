@@ -23,6 +23,7 @@ The tables and statistics are published on [PenTestIT.com](https://pentestit.com
 | `.github/workflows/name-leads.yml` | Runs `name_leads.py` every 6 hours and commits the leads.                      |
 | `.github/workflows/stamp-dates.yml` | After each data upload, fills `date_added` and `added_at` for new rows and rebuilds the bundle. |
 | `sources/date-stamps/`            | The commit the date workflow last checked.                                      |
+| `.github/workflows/workflow-health.yml` | Twice a day, opens an issue when a scheduled workflow stops running or a run fails. |
 
 ## Commands
 
