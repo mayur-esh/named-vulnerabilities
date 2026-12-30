@@ -11,7 +11,7 @@
     {"id": "horizon3", "source": "Horizon3", "kind": "researcher_feed", "url": "https://horizon3.ai/feed/", "checked": "2026-12-29", "enabled": false, "why_disabled": "Horizon3 answered GitHub's runner with HTTP 403 on 29 December 2026."},
     {"id": "zdi", "source": "Zero Day Initiative", "kind": "researcher_feed", "url": "https://www.zerodayinitiative.com/blog?format=rss", "checked": "2026-12-29"},
     {"id": "rapid7", "source": "Rapid7 Blog", "kind": "researcher_feed", "url": "https://www.rapid7.com/blog/rss/", "checked": "2026-12-29"},
-    {"id": "orca", "source": "Orca Security", "kind": "researcher_feed", "url": "https://orca.security/feed/", "checked": "2026-12-29"},
+    {"id": "orca", "source": "Orca Security", "kind": "researcher_feed", "url": "https://orca.security/feed/", "checked": "2026-12-29", "enabled": false, "why_disabled": "Orca's site sent GitHub's runner round a redirect loop (HTTP 302) on every run from 29 to 30 December 2026, with cookies kept, while the feed opens in a browser."},
     {"id": "qualys", "source": "Qualys Security Blog", "kind": "researcher_feed", "url": "https://blog.qualys.com/feed", "checked": "2026-12-29"},
     {"id": "citizenlab", "source": "The Citizen Lab", "kind": "researcher_feed", "url": "https://citizenlab.ca/feed/", "checked": "2026-12-29"},
     {"id": "securelist", "source": "Securelist", "kind": "researcher_feed", "url": "https://securelist.com/feed/", "checked": "2026-12-29"},
