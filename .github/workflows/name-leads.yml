@@ -4,6 +4,7 @@ name: Find named vulnerability leads
 #   - CVE records created or changed since the last run (CVEProject/cvelistV5),
 #   - new public PoC repositories, as listed by nomi-sec/PoC-in-GitHub,
 #   - the researcher, vendor and mailing list feeds in sources/name-leads/feeds.json,
+#   - the name trackers listed there too (something2shell, x2shell.dev),
 #   - the news feed copies the sources mirror keeps in sources/.
 # Writes sources/name-leads/leads.json. A lead is not data: the daily sweep confirms each
 # name and CVE from the researcher's write-up or the vendor advisory before adding a row.
