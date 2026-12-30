@@ -6,6 +6,25 @@
   "note": "Title, link, date, categories and a short excerpt of each post from the last 30 days, from the feeds listed. Read the article on bleepingcomputer.com for the full text.",
   "items": [
     {
+      "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+      "link": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+      "published": "2026-12-30T09:16:32Z",
+      "categories": [
+        "Security",
+        "CryptoCurrency"
+      ],
+      "excerpt": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds. [...]"
+    },
+    {
+      "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+      "link": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+      "published": "2026-12-30T08:14:11Z",
+      "categories": [
+        "Security"
+      ],
+      "excerpt": "A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the firewall explicitly blocks external access. [...]"
+    },
+    {
       "title": "PaperCut patches seven flaws exploited in zero-day attacks",
       "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
       "published": "2026-12-29T20:36:45Z",
