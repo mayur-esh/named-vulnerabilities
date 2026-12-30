@@ -73,6 +73,8 @@
     "RMMs",
     "VictoriaLogs",
     "DesignWare",
-    "WinBtrfs"
+    "WinBtrfs",
+    "CVEs",
+    "SCHUTZWERK"
   ]
 }

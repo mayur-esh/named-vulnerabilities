@@ -16,6 +16,12 @@ Commands:
                             Exits 1 when data_as_of moved back, which means an older
                             copy of the data was uploaded over a newer one. Rows that
                             REF had and this copy lacks are listed as notes.
+  stamp --base REF          Fill date_added and added_at for rows added since git commit
+      [--limit N] [--dry-run] REF that have no date_added yet, from the time of the commit
+                            that first had each row, then rebuild the bundle. Renamed
+                            rows and rows moved from the no-CVE file are not dated.
+                            Stops without writing when more than N rows (default 25)
+                            would be dated.
 
 Only the Python standard library and jsonschema are used.
 """
@@ -464,6 +470,119 @@ def history(base: str) -> int:
     return 1 if errors else 0
 
 
+def git_lines(*args: str) -> list[str]:
+    res = subprocess.run(["git", "-C", str(ROOT), *args], capture_output=True, text=True, check=True)
+    return [line for line in res.stdout.splitlines() if line.strip()]
+
+
+def stamp_keys(cves, no_cves) -> tuple[set, set]:
+    """Row keys: (CVE, name) for CVE rows and the name for no-CVE rows, names compared without case."""
+    return ({(r.get("cve"), (r.get("alias") or "").casefold()) for r in cves or []},
+            {(r.get("alias") or "").casefold() for r in no_cves or []})
+
+
+def with_dates(row: dict, day: str, at: str) -> dict:
+    """The row with date_added and added_at set, added_at kept right after date_added."""
+    out = {}
+    for k, v in row.items():
+        if k == "added_at":
+            continue
+        out[k] = v
+        if k == "date_added":
+            out["date_added"], out["added_at"] = day, at
+    if "added_at" not in out:
+        out["date_added"], out["added_at"] = day, at
+    return out
+
+
+def stamp(base: str, limit: int, dry_run: bool) -> int:
+    """Date the rows added since commit base, from the time of the first commit that had each row.
+
+    A row is dated only when date_added is empty and the row is new since base. A CVE row is not new
+    when base had the same CVE under a name that is now gone (a rename), or when its name was a no-CVE
+    entry at base that is now gone (a no-CVE entry that got its CVE). When a no-CVE name from base is
+    gone, a renamed no-CVE entry cannot be told apart from a new one, so no no-CVE row is dated.
+    """
+    if subprocess.run(["git", "-C", str(ROOT), "rev-parse", "--verify", "--quiet", f"{base}^{{commit}}"],
+                      capture_output=True, check=False).returncode != 0:
+        print(f"ERROR commit {base} is not in this checkout, so new rows cannot be found.")
+        return 1
+    cves, no_cves = load(CVE_FILE), load(NO_CVE_FILE)
+    old_cves, old_no = load_at(base, CVE_FILE) or [], load_at(base, NO_CVE_FILE) or []
+    old_cve_keys, old_no_names = stamp_keys(old_cves, old_no)
+    cve_keys, no_names = stamp_keys(cves, no_cves)
+    all_names_now = {a for _, a in cve_keys} | no_names
+
+    renamed_cves = {c for c, a in old_cve_keys if (c, a) not in cve_keys}  # a name left this CVE
+    moved = {a for a in old_no_names if a not in no_names}  # no-CVE names gone from the no-CVE file
+    lost_no_cve = sorted(a for a in moved if a not in all_names_now)
+
+    # When each row first appeared after base: committer time of the first commit that had it.
+    first: dict[tuple, dt.datetime] = {}
+    commits = git_lines("log", "--reverse", "--format=%H %ct", f"{base}..HEAD", "--",
+                        CVE_FILE.relative_to(ROOT).as_posix(), NO_CVE_FILE.relative_to(ROOT).as_posix())
+    for line in commits:
+        sha, ts = line.split()
+        when = dt.datetime.fromtimestamp(int(ts), dt.timezone.utc)
+        ck, nk = stamp_keys(load_at(sha, CVE_FILE), load_at(sha, NO_CVE_FILE))
+        for k in ck:
+            first.setdefault(("cve",) + k, when)
+        for k in nk:
+            first.setdefault(("no_cve", k), when)
+    head_time = dt.datetime.fromtimestamp(int(git_lines("log", "-1", "--format=%ct", "HEAD")[0]), dt.timezone.utc)
+
+    todo, notes = [], []
+    for label, rows, kind in (("named_cves_merged", cves, "cve"), ("named_vulns_no_cve", no_cves, "no_cve")):
+        for i, r in enumerate(rows):
+            if r.get("date_added") is not None:
+                continue
+            alias = (r.get("alias") or "").casefold()
+            if kind == "cve":
+                key = (r.get("cve"), alias)
+                if key in old_cve_keys:
+                    continue
+                if r.get("cve") in renamed_cves:
+                    notes.append(f"{label}[{i}] {r.get('alias')} {r.get('cve')}: not dated, because "
+                                 f"{base[:12]} had this CVE under a name that is gone now (a rename)")
+                    continue
+                if alias in old_no_names:
+                    notes.append(f"{label}[{i}] {r.get('alias')} {r.get('cve')}: not dated, because it was "
+                                 f"a no-CVE entry in {base[:12]}")
+                    continue
+                fkey = ("cve",) + key
+            else:
+                if alias in old_no_names or alias in {a for _, a in old_cve_keys}:
+                    continue
+                if lost_no_cve:
+                    notes.append(f"{label}[{i}] {r.get('alias')}: not dated, because "
+                                 f"{', '.join(lost_no_cve)} left the no-CVE file, so this may be a rename")
+                    continue
+                fkey = ("no_cve", alias)
+            when = first.get(fkey, head_time)
+            todo.append((label, rows, i, when))
+
+    for n in notes:
+        print("NOTE", n)
+    if len(todo) > limit:
+        print(f"ERROR {len(todo)} rows would be dated, more than the limit of {limit}. Nothing was written. "
+              f"Check that commit {base[:12]} is the right starting point, or date the rows by hand.")
+        return 1
+    if not todo:
+        print(f"No new undated rows since {base[:12]}.")
+        return 0
+    for label, rows, i, when in todo:
+        day, at = when.date().isoformat(), when.strftime("%Y-%m-%dT%H:%M:%SZ")
+        rows[i] = with_dates(rows[i], day, at)
+        print(f"{'Would date' if dry_run else 'Dated'} {label}[{i}] {rows[i].get('alias')} "
+              f"{rows[i].get('cve') or ''}: date_added {day}, added_at {at}".replace("  ", " "))
+    if dry_run:
+        return 0
+    for path, rows, label in ((CVE_FILE, cves, "named_cves_merged"), (NO_CVE_FILE, no_cves, "named_vulns_no_cve")):
+        if any(t[0] == label for t in todo):  # rewrite only the files that changed
+            dump(path, rows)
+    return build(False)
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = parser.add_subparsers(dest="cmd", required=True)
@@ -476,6 +595,10 @@ def main() -> int:
     p.add_argument("--check", action="store_true")
     p = sub.add_parser("history")
     p.add_argument("--base", required=True, help="git commit to compare with, such as HEAD^")
+    p = sub.add_parser("stamp")
+    p.add_argument("--base", required=True, help="git commit before the rows were added")
+    p.add_argument("--limit", type=int, default=25, help="most rows to date in one run")
+    p.add_argument("--dry-run", action="store_true", help="list the rows, write nothing")
     args = parser.parse_args()
     if args.cmd == "validate":
         return check(args.fix)
@@ -483,6 +606,8 @@ def main() -> int:
         return kev(args.catalog, args.check)
     if args.cmd == "history":
         return history(args.base)
+    if args.cmd == "stamp":
+        return stamp(args.base, args.limit, args.dry_run)
     return build(args.check)
 
 

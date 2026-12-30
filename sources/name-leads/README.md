@@ -21,7 +21,11 @@ A lead is not data. Before a row goes into `data/`, confirm the name and every C
 | `feeds.json` | The feeds to read. Set `enabled` to `false` to stop one. |
 | `ignore.json` | Words the finder should not report, such as product names that look like vulnerability names. Add a name when a lead turns out to be wrong. |
 | `state.json` | Where the last run stopped, and when each name was first seen (names in the data included), for the Garden comparison. |
-| `last_checked.json` | The last run's counts, and the feeds that failed. |
+| `last_checked.json` | The last run's counts, the feeds that failed and why (`feed_errors`), and the leads settled this run (`leads_settled`). |
+
+## Settled leads
+
+Each run takes out the leads that are settled: names now in the data with every CVE the lead gave, names on the ignore list, dates such as "28th December", and a feed's own name. A name now in the data that still lacks some of the lead's CVEs stays, as `known_name_new_cve` with only the missing CVEs. The run summary and `last_checked.json` list what was taken out and why. To reject a lead for good, add its name to `ignore.json`.
 
 ## Confidence
 

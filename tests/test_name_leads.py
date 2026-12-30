@@ -163,6 +163,36 @@ class Leads(unittest.TestCase):
         self.assertEqual(leads["leads"], [])
 
 
+class Settle(unittest.TestCase):
+    def lead(self, name, cves=(), source="Some Blog", status="new_name"):
+        return {"key": nl.name_key(name), "name": name, "status": status, "cves": list(cves),
+                "sources": [{"source": source, "url": "https://x"}], "confidence": "low",
+                "first_seen": "2026-12-29T00:00:00Z", "last_seen": "2026-12-29T00:00:00Z"}
+
+    def test_settled_leads_are_taken_out(self):
+        k = known(["NemesIIS"], {"NemesIIS": "CVE-2026-142748"})
+        k.ignored.add(nl.name_key("WinBtrfs"))
+        leads = {"leads": [
+            self.lead("NemesIIS", ["CVE-2026-142748"]),
+            self.lead("WinBtrfs"),
+            self.lead("28th December"),
+            self.lead("VulnCheck", source="VulnCheck Blog"),
+            self.lead("GPUScope", ["CVE-2026-1"]),
+        ]}
+        settled = {x["name"]: x["why"] for x in nl.settle(leads, k)}
+        self.assertEqual(settled, {"NemesIIS": "in the data with these CVEs", "WinBtrfs": "on the ignore list",
+                                   "28th December": "a date, not a name",
+                                   "VulnCheck": "the name of the feed it came from"})
+        self.assertEqual([l["name"] for l in leads["leads"]], ["GPUScope"])
+
+    def test_a_name_now_in_the_data_keeps_only_its_missing_cves(self):
+        k = known(["NemesIIS"], {"NemesIIS": "CVE-2026-142748"})
+        leads = {"leads": [self.lead("NemesIIS", ["CVE-2026-142748", "CVE-2026-145705"])]}
+        self.assertEqual(nl.settle(leads, k), [])
+        self.assertEqual(leads["leads"][0]["status"], "known_name_new_cve")
+        self.assertEqual(leads["leads"][0]["cves"], ["CVE-2026-145705"])
+
+
 class Records(unittest.TestCase):
     def test_reads_changed_records_from_a_partial_clone(self):
         tmp = Path(tempfile.mkdtemp(prefix="name-leads-git-"))

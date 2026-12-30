@@ -25,6 +25,12 @@ Thank you for helping keep this dataset accurate. Every entry is a claim that so
 python3 scripts/named_vulns.py kev
 ```
 
+## How date_added is set
+
+`date_added` is the UTC day a row entered the dataset and `added_at` the UTC time, recorded from 14 and 15 December 2026 on. Rows that entered earlier keep both empty; the Vulnerability Garden listing date goes in `feed_listed_date`, never in `date_added`.
+
+Leave both empty in a new row. After each upload to `main`, `.github/workflows/stamp-dates.yml` fills them with the time of the commit that first had the row, rebuilds `dist/named-vulnerabilities.json`, runs the checks and commits. It does not date a renamed row, a row moved from the no-CVE file, or any no-CVE row when a no-CVE name has gone (it cannot tell a rename from a new entry); it lists those in its run summary for a date by hand. A row that already has a date is left as it is.
+
 ## Where entries go
 
 - A name with a CVE goes in `data/named_cves_merged.json`, one row per name and CVE pair. A name that covers three CVEs takes three rows.

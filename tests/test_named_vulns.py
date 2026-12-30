@@ -376,3 +376,107 @@ class HistoryCheck(unittest.TestCase):
         res = self.repo.run("history", "--base", "0" * 40)
         self.assertEqual(res.returncode, 1)
         self.assertIn("is not in this checkout", res.stdout)
+
+
+class StampDates(unittest.TestCase):
+    """stamp --base dates rows added since a commit, from the time of the commit that added each one."""
+
+    T1 = "2026-12-30T07:05:38Z"
+    T2 = "2026-12-30T09:47:34Z"
+
+    def setUp(self):
+        self.repo = Repo()
+        self.addCleanup(self.repo.close)
+        self.git("init", "-q")
+        self.commit("base", "2026-12-29T22:00:00Z")
+        self.base = self.head()
+
+    def git(self, *args: str, env: dict | None = None) -> str:
+        res = subprocess.run(["git", "-C", str(self.repo.tmp), *args], check=True, capture_output=True,
+                             text=True, env=env)
+        return res.stdout.strip()
+
+    def head(self) -> str:
+        return self.git("rev-parse", "HEAD")
+
+    def commit(self, message: str, when: str) -> None:
+        import os
+        env = dict(os.environ, GIT_COMMITTER_DATE=when, GIT_AUTHOR_DATE=when)
+        self.git("add", "-A")
+        self.git("-c", "user.name=test", "-c", "user.email=test@example.invalid", "commit", "-q",
+                 "--allow-empty", "-m", message, env=env)
+
+    def add_cve_row(self, alias: str, cve: str, base_index: int = 0) -> None:
+        rows = self.repo.load("named_cves_merged.json")
+        row = dict(rows[base_index], alias=alias, cve=cve, date_added=None)
+        row.pop("added_at", None)
+        self.repo.save("named_cves_merged.json", rows + [row])
+
+    def stamp(self, *extra: str) -> subprocess.CompletedProcess:
+        return self.repo.run("stamp", "--base", self.base, *extra)
+
+    def row(self, alias: str) -> dict:
+        return next(r for r in self.repo.load("named_cves_merged.json") if r["alias"] == alias)
+
+    def test_new_rows_get_the_time_of_the_commit_that_added_them(self):
+        self.add_cve_row("FirstTestShell", "CVE-2026-900001")
+        self.commit("first upload", self.T1)
+        self.add_cve_row("SecondTestShell", "CVE-2026-900002")
+        self.commit("second upload", self.T2)
+        res = self.stamp()
+        self.assertEqual(res.returncode, 0, res.stdout + res.stderr)
+        self.assertEqual((self.row("FirstTestShell")["date_added"], self.row("FirstTestShell")["added_at"]),
+                         ("2026-12-30", self.T1))
+        self.assertEqual(self.row("SecondTestShell")["added_at"], self.T2)
+        keys = list(self.row("FirstTestShell"))
+        self.assertEqual(keys[keys.index("date_added") + 1], "added_at")
+        self.assertEqual(self.repo.run("validate").returncode, 0)
+        self.assertEqual(self.repo.run("build", "--check").returncode, 0)
+
+    def test_rows_that_already_have_a_date_are_left_alone(self):
+        rows = self.repo.load("named_cves_merged.json")
+        before = [(r["alias"], r["date_added"], r.get("added_at")) for r in rows]
+        self.commit("nothing new", self.T1)
+        res = self.stamp()
+        self.assertEqual(res.returncode, 0, res.stdout)
+        self.assertIn("No new undated rows", res.stdout)
+        self.assertEqual([(r["alias"], r["date_added"], r.get("added_at"))
+                          for r in self.repo.load("named_cves_merged.json")], before)
+
+    def test_a_renamed_row_is_listed_and_not_dated(self):
+        rows = self.repo.load("named_cves_merged.json")
+        old = rows[3]  # the undated row from before recording started
+        rows[3] = dict(old, alias=old["alias"] + " (renamed)")
+        self.repo.save("named_cves_merged.json", rows)
+        self.commit("rename", self.T1)
+        res = self.stamp()
+        self.assertEqual(res.returncode, 0, res.stdout)
+        self.assertIn("(a rename)", res.stdout)
+        self.assertIsNone(self.repo.load("named_cves_merged.json")[3]["date_added"])
+
+    def test_dry_run_writes_nothing(self):
+        self.add_cve_row("DryTestShell", "CVE-2026-900003")
+        self.commit("upload", self.T1)
+        res = self.stamp("--dry-run")
+        self.assertIn("Would date", res.stdout)
+        self.assertIsNone(self.row("DryTestShell")["date_added"])
+
+    def test_more_rows_than_the_limit_writes_nothing(self):
+        self.add_cve_row("LimitOneShell", "CVE-2026-900004")
+        self.add_cve_row("LimitTwoShell", "CVE-2026-900005")
+        self.commit("upload", self.T1)
+        res = self.stamp("--limit", "1")
+        self.assertEqual(res.returncode, 1)
+        self.assertIn("more than the limit of 1", res.stdout)
+        self.assertIsNone(self.row("LimitOneShell")["date_added"])
+
+    def test_a_new_no_cve_row_is_dated(self):
+        rows = self.repo.load("named_vulns_no_cve.json")
+        row = dict(rows[0], alias="NoCveTestName", date_added=None)
+        row.pop("added_at", None)
+        self.repo.save("named_vulns_no_cve.json", rows + [row])
+        self.commit("upload", self.T1)
+        res = self.stamp()
+        self.assertEqual(res.returncode, 0, res.stdout)
+        new = self.repo.load("named_vulns_no_cve.json")[-1]
+        self.assertEqual((new["date_added"], new["added_at"]), ("2026-12-30", self.T1))

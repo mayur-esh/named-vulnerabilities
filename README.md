@@ -21,6 +21,8 @@ The tables and statistics are published on [PenTestIT.com](https://pentestit.com
 | `scripts/name_leads.py`          | Finds leads for newly named vulnerabilities without Vulnerability Garden.      |
 | `sources/name-leads/`             | The leads, the feeds read and the ignore list. See its README.                  |
 | `.github/workflows/name-leads.yml` | Runs `name_leads.py` every 6 hours and commits the leads.                      |
+| `.github/workflows/stamp-dates.yml` | After each data upload, fills `date_added` and `added_at` for new rows and rebuilds the bundle. |
+| `sources/date-stamps/`            | The commit the date workflow last checked.                                      |
 
 ## Commands
 
@@ -28,6 +30,7 @@ The tables and statistics are published on [PenTestIT.com](https://pentestit.com
 python3 -m pip install -r requirements.txt
 
 python3 scripts/named_vulns.py validate          # schema, CVE ID format, duplicates, source rules, KEV consistency
+python3 scripts/named_vulns.py stamp --base REF --dry-run   # rows added since commit REF that the date workflow would date
 python3 scripts/named_vulns.py validate --fix    # also rewrite look-alike dashes in CVE IDs
 python3 scripts/named_vulns.py kev               # refresh KEV fields from the live CISA catalog
 python3 scripts/named_vulns.py kev --catalog known_exploited_vulnerabilities.json   # or from a downloaded copy

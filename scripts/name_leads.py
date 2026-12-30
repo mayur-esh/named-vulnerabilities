@@ -248,6 +248,7 @@ CVE_PAIR = re.compile(rf"(?P<n1>{NAME})\s*\(\s*CVE[‐‑‒–—―−-]\d{{4}
                       rf"CVE[‐‑‒–—―−-]\d{{4}}[‐‑‒–—―−-]\d{{4,}}\s*(?:\(\s*|[—–:-]+\s*)(?P<n2>{NAME})")
 MONTHS = {"january", "february", "march", "april", "may", "june", "july", "august", "september", "october",
           "november", "december"}
+ORDINAL = re.compile(r"\d{1,2}(?:st|nd|rd|th)", re.I)
 TITLE_LEAD = re.compile(rf"^(?P<n>{NAME_WORD}(?:\s{NAME_WORD})?)\s*[:–—|]\s")
 
 
@@ -657,6 +658,42 @@ def merge(hits: list[dict], leads: dict, known: Known, now: dt.datetime, seen: d
     return touched
 
 
+def settle(leads: dict, known: Known) -> list[dict]:
+    """Take out the leads that the data or the ignore list has settled since they were found.
+
+    A lead is settled when its name is on the ignore list, or when the data now has the name with
+    every CVE the lead gave. A name now in the data that still lacks some of the lead's CVEs stays,
+    as known_name_new_cve with only the missing CVEs. Returns the leads taken out, each with why.
+    """
+    kept, settled = [], []
+    for lead in leads.get("leads", []):
+        k = lead["key"]
+        if k in known.ignored:
+            settled.append({"name": lead["name"], "why": "on the ignore list"})
+            continue
+        words = {w.lower() for w in lead["name"].split()}
+        if words & MONTHS or ORDINAL.fullmatch(lead["name"]):
+            settled.append({"name": lead["name"], "why": "a date, not a name"})
+            continue
+        own = {name_key(w) for src in lead.get("sources", []) for w in re.findall(r"[A-Za-z0-9]+", src.get("source", ""))}
+        if lead.get("sources") and k in own:
+            settled.append({"name": lead["name"], "why": "the name of the feed it came from"})
+            continue
+        has = known.cves.get(k)
+        if has is None and k in known.parts_of_aliases:
+            settled.append({"name": lead["name"], "why": "part of a longer name in the data"})
+            continue
+        if has is not None:
+            missing = sorted(c for c in lead.get("cves", []) if c not in has)
+            if not missing:
+                settled.append({"name": lead["name"], "why": "in the data with these CVEs"})
+                continue
+            lead["status"], lead["cves"] = "known_name_new_cve", missing
+        kept.append(lead)
+    leads["leads"] = kept
+    return settled
+
+
 def confidence(lead: dict) -> str:
     patterns = {s["pattern"] for s in lead["sources"]}
     places = {s["source"] for s in lead["sources"]}
@@ -734,6 +771,7 @@ def cmd_scan(a) -> int:
     rec_hits = scan_records(ids, docs, known)
     feed_hits = [h for items, meta in sets for h in scan_items(items, meta, since, known)]
     seen = state.get("seen_names") or {}
+    settled = settle(leads, known)
     touched = merge(rec_hits + feed_hits, leads, known, now, seen)
     cutoff = now - dt.timedelta(days=KEEP_DAYS)
     state["seen_names"] = {k: v for k, v in sorted(seen.items()) if parse_iso(v["first_seen"]) >= cutoff}
@@ -755,10 +793,14 @@ def cmd_scan(a) -> int:
         "feeds_read": len(feed_status) - len(failed), "feeds_failed": failed,
         "feed_errors": {fid: feed_status[fid][1] for fid in failed},
         "new_or_changed_leads": len(touched), "leads_kept": len(leads["leads"]),
+        "leads_settled": settled,
         "run_url": (f"{os.environ.get('GITHUB_SERVER_URL', 'https://github.com')}/{repo}/actions/runs/"
                     f"{os.environ['GITHUB_RUN_ID']}" if os.environ.get("GITHUB_RUN_ID") else None),
     })
     md = summary_md(touched, feed_status, stats)
+    if settled:
+        md += "\n## Leads settled since the last run\n\n" + "".join(
+            f"- {x['name']}: {x['why']}\n" for x in settled)
     if os.environ.get("GITHUB_STEP_SUMMARY"):
         with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as fh:
             fh.write(md)
@@ -766,7 +808,7 @@ def cmd_scan(a) -> int:
         print(md)
     for fid in failed:
         print(f"::warning::Feed {fid} failed: {feed_status[fid][1]}")
-    print(f"{len(touched)} new or changed lead(s); {len(leads['leads'])} kept.")
+    print(f"{len(touched)} new or changed lead(s); {len(settled)} settled; {len(leads['leads'])} kept.")
     return 0
 
 
