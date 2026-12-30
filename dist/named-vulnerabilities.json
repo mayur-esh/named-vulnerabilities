@@ -2,8 +2,8 @@
   "schema_version": 1,
   "metadata": {
     "data_as_of": "2026-12-30",
-    "kev_catalog_version": "2026.12.29",
-    "kev_date_released": "2026-12-29T17:48:43.0698Z",
+    "kev_catalog_version": "2026.12.30",
+    "kev_date_released": "2026-12-30T15:51:05.4745Z",
     "license": {
       "name": "CC BY-SA 4.0",
       "url": "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -42161,8 +42161,8 @@
       "cve_record_affects": "Linux kernel 4.x from 4.1 and 5.x before 5.0.8 (from the record description; the affected fields say n/a)",
       "cwe": [],
       "feed_listed_date": "2026-12-26",
-      "date_added": null,
-      "added_at": null
+      "date_added": "2026-12-30",
+      "added_at": "2026-12-30T07:05:38Z"
     },
     {
       "cve": "CVE-2026-116779",
@@ -42198,8 +42198,8 @@
         "CWE-749"
       ],
       "feed_listed_date": null,
-      "date_added": null,
-      "added_at": null
+      "date_added": "2026-12-30",
+      "added_at": "2026-12-30T07:05:38Z"
     },
     {
       "cve": "CVE-2026-128988",
@@ -42230,8 +42230,8 @@
         "CWE-78"
       ],
       "feed_listed_date": null,
-      "date_added": null,
-      "added_at": null
+      "date_added": "2026-12-30",
+      "added_at": "2026-12-30T07:05:38Z"
     }
   ],
   "no_cve_entries": [

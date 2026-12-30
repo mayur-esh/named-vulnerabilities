@@ -69211,8 +69211,8 @@
     "discoverer": "Hyunwoo Kim (@v4bel)",
     "feed_listed_date": "2026-12-26",
     "feed_listed_date_note": "date added to the Vulnerability Garden feed, not the disclosure date",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2026-12-30",
+    "added_at": "2026-12-30T07:05:38Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "garden_feed",
@@ -69239,12 +69239,12 @@
       "https://securityonline.info/linux-tcp-rce-poc-public/",
       "https://github.com/V4bel/THE-TCP-RCE"
     ],
-    "exploitation_note": "No exploitation in the wild reported; securityonline.info says it found no confirmed attacks with this chain as of 26 December 2026. Public proof of concept by the author (V4bel/THE-TCP-RCE), shown against Debian 9.1 running nginx. Not in CISA KEV catalog 2026.12.29.",
+    "exploitation_note": "No exploitation in the wild reported; securityonline.info says it found no confirmed attacks with this chain as of 26 December 2026. Public proof of concept by the author (V4bel/THE-TCP-RCE), shown against Debian 9.1 running nginx. Not in CISA KEV catalog 2026.12.30.",
     "cwe": [],
     "cwe_source": null,
     "cve_record_affects": "Linux kernel 4.x from 4.1 and 5.x before 5.0.8 (from the record description; the affected fields say n/a)",
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2019/10xxx/CVE-2019-10639.json",
-    "checked_by": "Proposed by the 29 December 2026 evening sweep; write-up read through WebFetch, README read from a clone and CVE record read from cvelistV5 about 06:49 UTC 30 December 2026; the record gives no CWE"
+    "checked_by": "Proposed by the 29 December 2026 evening sweep; write-up read through WebFetch, README read from a clone and CVE record read from cvelistV5 about 06:49 UTC 30 December 2026; the record gives no CWE. Rechecked 30 December 2026 UTC: CVE record read from cvelistV5 and CISA KEV catalog 2026.12.30 (main mirror) read about 17:50 UTC; Hyunwoo Kim's write-up (stored copy 30 December 2026) and repository README (stored copy 25 December 2026) read through WebFetch; securityonline.info read through WebFetch."
   },
   {
     "cve": "CVE-2026-116779",
@@ -69258,8 +69258,8 @@
     "discoverer": "Örn Arnarson and Gunnlaugur (credited in the SignalWire advisory)",
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden (1,374 entries, read 30 December 2026 UTC); surfaced by the something2shell tracker (github.com/4rthurAI/something2shell) and x2shell.dev",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2026-12-30",
+    "added_at": "2026-12-30T07:05:38Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "vendor_advisory",
@@ -69297,7 +69297,7 @@
     "cwe_source": "https://www.cve.org/CVERecord?id=CVE-2026-116779",
     "cve_record_affects": "SignalWire FreeSWITCH before 1.11.3",
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/116xxx/CVE-2026-116779.json",
-    "checked_by": "Proposed by the 29 December 2026 evening sweep; Sangoma and CSIRT Italia pages read live through Firecrawl, SignalWire advisory read as a stored copy of 29 October 2026, CVE record read from cvelistV5 about 06:48 UTC 30 December 2026; KEV catalog 2026.12.29"
+    "checked_by": "Proposed by the 29 December 2026 evening sweep; Sangoma and CSIRT Italia pages read live through Firecrawl, SignalWire advisory read as a stored copy of 29 October 2026, CVE record read from cvelistV5 about 06:48 UTC 30 December 2026; KEV catalog 2026.12.29. Rechecked 30 December 2026 UTC: CVE record read from cvelistV5 and CISA KEV catalog 2026.12.30 (main mirror) read about 17:50 UTC; Sangoma mitigation page and CSIRT Italia alert AL06/261201 read live through Firecrawl; SignalWire advisory read through WebFetch (stored copy 29 October 2026)."
   },
   {
     "cve": "CVE-2026-128988",
@@ -69311,8 +69311,8 @@
     "discoverer": "Kushal Khemka (OpenSec), who named it; the CVE record credits ten reporters",
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden (1,374 entries, read 30 December 2026 UTC); surfaced by the something2shell tracker (github.com/4rthurAI/something2shell) and x2shell.dev",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2026-12-30",
+    "added_at": "2026-12-30T07:05:38Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "researcher_page",
@@ -69338,13 +69338,13 @@
       "https://opensec.in/blog/escape2shell-cve-2026-128988",
       "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/128xxx/CVE-2026-128988.json"
     ],
-    "exploitation_note": "No exploitation in the wild reported. CISA's ADP entry on the CVE record gives Exploitation: none (17 December 2026). Public proof of concept: OpenSec's write-up includes a short one. Not in CISA KEV catalog 2026.12.29.",
+    "exploitation_note": "No exploitation in the wild reported. CISA's ADP entry on the CVE record gives Exploitation: none (17 December 2026). Public proof of concept: OpenSec's write-up includes a short one. Not in CISA KEV catalog 2026.12.30.",
     "cwe": [
       "CWE-78"
     ],
     "cwe_source": "https://www.cve.org/CVERecord?id=CVE-2026-128988",
     "cve_record_affects": "PHP before 8.2.37, 8.3.x before 8.3.38, 8.4.x before 8.4.29, 8.5.x before 8.5.14, 8.6.x before 8.6.1",
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/128xxx/CVE-2026-128988.json",
-    "checked_by": "Proposed by the 29 December 2026 evening sweep; OpenSec write-up read through WebFetch and CVE record read from cvelistV5 about 06:48 UTC 30 December 2026; KEV catalog 2026.12.29"
+    "checked_by": "Proposed by the 29 December 2026 evening sweep; OpenSec write-up read through WebFetch and CVE record read from cvelistV5 about 06:48 UTC 30 December 2026; KEV catalog 2026.12.29. Rechecked 30 December 2026 UTC: CVE record read from cvelistV5 and CISA KEV catalog 2026.12.30 (main mirror) read about 17:50 UTC; OpenSec write-up (stored copy 30 December 2026) and PHP advisory (stored copy 17 December 2026) read through WebFetch."
   }
 ]
