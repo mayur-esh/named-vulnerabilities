@@ -76,6 +76,11 @@ CODE_WORDS = ("file", "files", "function", "method", "parameter", "argument", "v
 PHRASE = re.compile(rf"\b(?P<verb>(?i:{PHRASE_VERBS}))\s+(?:the\s+|a\s+|an\s+)?(?:{quoted('q')}|(?P<bare>{NAME}))")
 # A quoted name next to a word such as vulnerability or attack. Not CWE titles, which CVE records
 # quote in brackets: ('SQL Injection').
+# After a strong naming verb, a name may hold symbols or be in capitals: dubbed glib*hit, dubbed "THE TCP RCE".
+STRONG_PHRASE = re.compile(r"\b(?i:dubbed|nicknamed|codenamed|code-named|christened)\s+(?:the\s+|a\s+|an\s+)?"
+                           r"(?:(?i:flaw|bug|vulnerability|issue|attack|exploit|chain)\s+)?"
+                           rf"(?:[{Q_OPEN}](?P<sq>[^\n{Q_OPEN}{Q_CLOSE}]{{2,40}})[{Q_CLOSE}]|"
+                           r"(?P<sb>[A-Za-z0-9][A-Za-z0-9*!@&+.'-]*[*!@&+][A-Za-z0-9*!@&+.'-]*[A-Za-z0-9!]))")
 QUOTED_NEAR = re.compile(rf"(?<!\(){quoted('a')}(?!\))(?=[^.\n]{{0,40}}\b(?i:{VULN_NOUN})\b)|"
                          rf"\b(?i:{VULN_NOUN})\b[^.\n]{{0,25}}(?<!\(){quoted('b')}(?!\))")
 TOKEN = re.compile(r"\b[A-Za-z][A-Za-z0-9]*[A-Z0-9][A-Za-z0-9]*\b")
@@ -159,6 +164,10 @@ class Known:
                     s = self.cves.setdefault(k, set())
                     if r.get("cve"):
                         s.add(normalize_cve(r["cve"]))
+        self.by_cve: dict[str, set[str]] = {}
+        for k, cves in self.cves.items():
+            for c in cves:
+                self.by_cve.setdefault(c, set()).add(self.label[k])
         ignore = load_json(ignore_file, {}) if ignore_file else {}
         self.ignored = {name_key(n) for n in ignore.get("names", [])}
         self.parts = self._name_parts()
@@ -189,7 +198,8 @@ class Known:
 
 # ---------------------------------------------------------------- finding names in text
 
-def good_name(name: str, known: Known) -> bool:
+def good_name(name: str, known: Known, strong: bool = False) -> bool:
+    """strong is True after a naming verb such as dubbed, where a name in capitals is still a name."""
     words = name.split()
     if not 2 <= len(name) <= 40 or len(words) > 4:
         return False
@@ -197,7 +207,7 @@ def good_name(name: str, known: Known) -> bool:
         return False
     if len(words) == 1 and name.isupper() and len(name) <= 3:
         return False  # RCE, XSS, SQL and the like
-    if len(words) > 1 and all(w.isupper() for w in words):
+    if not strong and len(words) > 1 and all(w.isupper() for w in words):
         return False  # headings and product codes in capitals
     return bool(name_key(name))
 
@@ -281,9 +291,9 @@ def find_names(text: str, known: Known, prose: bool = True, title: str | None = 
     ranks = {"naming_phrase": 0, "name_cve_pair": 1, "title_lead": 1, "quoted_name": 1, "name_before_noun": 2,
              "title_name": 3, "name_shape": 3}
 
-    def add(name, kind, m, where=text):
+    def add(name, kind, m, where=text, strong=False):
         name = name.strip(" .,;:'\"")
-        if not good_name(name, known):
+        if not good_name(name, known, strong):
             return
         k = name_key(name)
         if k not in found or ranks[kind] < found[k]["rank"]:
@@ -306,6 +316,8 @@ def find_names(text: str, known: Known, prose: bool = True, title: str | None = 
             continue
         if bare and looks_like_code(text, m.start("bare"), m.end("bare")):
             continue
+        if bare and text[m.end("bare"):m.end("bare") + 1] in ("*", "!", "@", "&", "+"):
+            continue  # the start of a name with a symbol in it, which STRONG_PHRASE reads whole
         strong_verb = verb in ("dubbed", "nicknamed", "codenamed", "code-named", "code named", "christened")
         if not prose:
             # CVE records: "aka", "known as" and "named" mostly give product aliases or code names.
@@ -316,6 +328,11 @@ def find_names(text: str, known: Known, prose: bool = True, title: str | None = 
                                                 or name_key(bare) in known.cves):
             continue  # "a flaw called Remote Desktop" and similar ordinary words
         add(name, "naming_phrase", m)
+
+    for m in STRONG_PHRASE.finditer(text):
+        name = (m.group("sq") or m.group("sb")).strip()
+        if prose and flaw_context(m.start(), m.end()) and not looks_like_code(text, m.start(), m.end()):
+            add(name, "naming_phrase", m, strong=True)
 
     if prose:
         if title and flaw_context(0, min(len(text), 400)):
@@ -529,6 +546,77 @@ def parse_feed(body: bytes) -> list[dict]:
     return items
 
 
+TRACKER_ROW = re.compile(r"^\|\s*\[(?P<name>[^\]]+)\]\((?P<anchor>#[^)\s]+)\)\s*\|(?P<product>[^|]*)\|(?P<cve>[^|]*)\|"
+                         r"(?P<date>[^|]*)\|", re.M)
+CVE_RANGE = re.compile(r"(CVE-\d{4}-)(\d{4,})\s+(?:through|to)\s+CVE-\d{4}-(\d{4,})", re.I)
+
+
+def cves_with_ranges(text: str) -> list[str]:
+    """CVE IDs in text, with "CVE-2026-77876 through CVE-2026-77881" written out (50 IDs at most)."""
+    out = cves_in(text)
+    for m in CVE_RANGE.finditer(text.translate(DASHES)):
+        a, b = int(m.group(2)), int(m.group(3))
+        if 0 < b - a <= 50:
+            out += [f"{m.group(1).upper()}{n}" for n in range(a, b + 1)]
+    return sorted(set(out))
+
+
+def parse_tracker(body: bytes, feed: dict) -> list[dict]:
+    """Entries of a curated list of named vulnerabilities: name, other names, CVEs, link, date.
+
+    format markdown_table reads a README table whose rows start "| [Name](#anchor) | product | CVE |
+    date |", with the full CVE list from the entry's "- **CVEs:**" line. format x2shell_json reads
+    {"vulnerabilities": [{"slug", "name", "aliases", "cves", "disclosedDate"}]}.
+    """
+    fmt, url = feed.get("format"), feed["url"]
+    items = []
+    if fmt == "markdown_table":
+        text = body.decode("utf-8", "replace")
+        page = feed.get("page_url") or url
+        for m in TRACKER_ROW.finditer(text):
+            name, anchor = m.group("name").strip(), m.group("anchor")
+            cves = cves_with_ranges(m.group("cve"))
+            sec = re.search(rf"^###\s+{re.escape(name)}\s*$(?P<body>.*?)(?=^###\s|\Z)", text, re.M | re.S)
+            line = re.search(r"^- \*\*CVEs?:\*\*(?P<l>.*)$", sec.group("body"), re.M) if sec else None
+            if line:
+                cves = sorted(set(cves) | set(cves_with_ranges(line.group("l"))))
+            items.append({"name": name, "aliases": [], "cves": cves, "link": page + anchor,
+                          "published": (parse_date_any(m.group("date").strip()) or None),
+                          "title": f"{name}: {m.group('product').strip()}"})
+    elif fmt == "x2shell_json":
+        doc = json.loads(body)
+        for v in doc.get("vulnerabilities", []) if isinstance(doc, dict) else []:
+            if not isinstance(v, dict) or not isinstance(v.get("name"), str):
+                continue
+            cves = sorted({c for x in v.get("cves") or [] if isinstance(x, str) for c in cves_with_ranges(x)})
+            items.append({"name": v["name"].strip(), "aliases": [a for a in v.get("aliases") or [] if isinstance(a, str)],
+                          "cves": cves, "link": f"{feed.get('page_url') or url}#{v.get('slug') or name_key(v['name'])}",
+                          "published": parse_date_any(str(v.get("disclosedDate") or "")),
+                          "title": f"{v['name']}: {v.get('component') or ''}".strip(": ")})
+    else:
+        raise ValueError(f"unknown tracker format {fmt!r}")
+    for it in items:
+        it["published"] = iso(it["published"]) if it["published"] else None
+    return items
+
+
+def tracker_hits(items: list[dict], meta: dict, known: Known) -> list[dict]:
+    """One hit per tracker entry, under the name the data already uses when one of its names is known."""
+    hits = []
+    for it in items:
+        names = [it["name"]] + it.get("aliases", [])
+        shown = next((n for n in names if name_key(n) in known.cves), it["name"])
+        if not good_name(shown, known, strong=True):
+            continue
+        also = [n for n in names if n != shown]
+        cves = ", ".join(it["cves"]) or "no CVE"
+        hits.append({"name": shown, "cves": it["cves"], "url": it["link"], "kind": "name_tracker",
+                     "source": meta.get("source", meta.get("id")), "pattern": "tracker_entry",
+                     "evidence": f"{it['title']} ({cves})" + (f"; also called {', '.join(also)}" if also else ""),
+                     "title": it["title"], "published": it.get("published")})
+    return hits
+
+
 def parse_date_any(value: str) -> dt.datetime | None:
     from email.utils import parsedate_to_datetime
     for f in (parsedate_to_datetime, parse_iso):
@@ -559,6 +647,8 @@ def download_feeds(feeds: list[dict], repo: str, cache: Path | None, offline: bo
             head = body.lstrip()[:300].lower()
             if head.startswith(b"<!doctype html") or head.startswith(b"<html"):
                 raise ValueError("the site sent a web page, not a feed (often a bot check or an error page)")
+            if f.get("kind") == "name_tracker":
+                return f["id"], parse_tracker(body, f), None
             return f["id"], parse_feed(body), None
         except Exception as e:  # one broken feed must not stop the others
             reason = getattr(e, "reason", None)
@@ -626,11 +716,18 @@ def merge(hits: list[dict], leads: dict, known: Known, now: dt.datetime, seen: d
         has = known.cves.get(k)
         if has is None and k in known.parts_of_aliases:
             continue  # part of a longer name in the data, such as PHPocalypse in "PHP2Shell (PHPocalypse)"
+        known_as = []
         if has is not None:
             extra = [c for c in h["cves"] if c not in has]
             if not extra:
                 continue  # already in the dataset with these CVEs
             status = "known_name_new_cve"
+        elif h["cves"] and all(c in known.by_cve for c in h["cves"]):
+            if h["pattern"] not in ("tracker_entry", "naming_phrase"):
+                continue  # most often the product name next to a CVE the data already has
+            extra = list(h["cves"])
+            status = "other_name_known_cve"
+            known_as = sorted({n for c in h["cves"] for n in known.by_cve[c]})
         else:
             extra = list(h["cves"])
             status = "new_name"
@@ -641,6 +738,10 @@ def merge(hits: list[dict], leads: dict, known: Known, now: dt.datetime, seen: d
         if any(s["url"] == h["url"] for s in lead["sources"]):
             continue
         lead["status"] = status
+        if known_as:
+            lead["known_as"] = known_as
+        else:
+            lead.pop("known_as", None)
         lead["cves"] = sorted(set(lead["cves"]) | set(extra))
         lead["last_seen"] = iso(now)
         src = {k2: h[k2] for k2 in ("kind", "source", "url", "published", "pattern", "evidence", "title")
@@ -699,7 +800,7 @@ def confidence(lead: dict) -> str:
     places = {s["source"] for s in lead["sources"]}
     if "naming_phrase" in patterns or len(places) >= 2:
         return "high"
-    if patterns & {"quoted_name", "title_lead", "name_before_noun"}:
+    if patterns & {"quoted_name", "title_lead", "name_before_noun", "tracker_entry"}:
         return "medium"
     return "low"
 
@@ -748,10 +849,11 @@ def cmd_scan(a) -> int:
     feeds = [f for f in feeds if f.get("enabled", True) and not is_banned(f["url"])]
     results = download_feeds(feeds, repo, Path(a.feed_cache) if a.feed_cache else None, a.no_download)
     sets, feed_status = [], {}  # (items, meta)
+    tracker_sets = []
     for f in feeds:
         items, err = results[f["id"]]
         feed_status[f["id"]] = (len(items), err)
-        sets.append((items, f))
+        (tracker_sets if f.get("kind") == "name_tracker" else sets).append((items, f))
     for m in a.mirror or []:
         doc = load_json(Path(m), {}) or {}
         items = doc.get("items", [])
@@ -770,6 +872,7 @@ def cmd_scan(a) -> int:
     read = sum(1 for c in ids if c in docs)
     rec_hits = scan_records(ids, docs, known)
     feed_hits = [h for items, meta in sets for h in scan_items(items, meta, since, known)]
+    feed_hits += [h for items, meta in tracker_sets for h in tracker_hits(items, meta, known)]
     seen = state.get("seen_names") or {}
     settled = settle(leads, known)
     touched = merge(rec_hits + feed_hits, leads, known, now, seen)

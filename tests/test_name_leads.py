@@ -193,6 +193,88 @@ class Settle(unittest.TestCase):
         self.assertEqual(leads["leads"][0]["cves"], ["CVE-2026-145705"])
 
 
+class Trackers(unittest.TestCase):
+    MD = """# Something2shell
+
+| Name | Product | CVE | Disclosed | Status | CISA KEV added |
+|---|---|---|---|---|---|
+| [SIP2Shell](#sip2shell) | FreeSWITCH | CVE-2026-116779 | 2026-10-28 | **Exploited** | 2026-11-09 |
+| [CWP2Shell](#cwp2shell) | Control Web Panel | CVE-2026-73695 +9 | 2026-11-03 | Public PoC | - |
+| [Java2Shell](#java2shell) | OpenJDK | CVE-2026-114938 | 2026-11-17 | Public PoC | - |
+| [4HTTP2Shell](#4http2shell) | Cacti | No CVE (GHSA-5x85-g4vc-gq53) | 2026-11-26 | Public PoC | - |
+
+### CWP2Shell
+
+- **CVEs:** CVE-2026-73695 to CVE-2026-73697, CVE-2026-77876 to CVE-2026-77881 and CVE-2026-104080. Named by VulnCheck.
+- **Affected:** before 1.29; CVE-2026-99999 is a different bug.
+
+### Java2Shell
+
+- **CVEs:** CVE-2026-114938.
+"""
+    FEED = {"id": "t", "source": "tracker", "kind": "name_tracker", "format": "markdown_table", "url": "https://x/README.md",
+            "page_url": "https://github.com/a/b"}
+
+    def test_markdown_table(self):
+        items = {i["name"]: i for i in nl.parse_tracker(self.MD.encode(), self.FEED)}
+        self.assertEqual(items["SIP2Shell"]["cves"], ["CVE-2026-116779"])
+        self.assertEqual(items["SIP2Shell"]["link"], "https://github.com/a/b#sip2shell")
+        self.assertEqual(items["SIP2Shell"]["published"], "2026-10-28T00:00:00Z")
+        self.assertEqual(len(items["CWP2Shell"]["cves"]), 10)
+        self.assertNotIn("CVE-2026-99999", items["CWP2Shell"]["cves"])
+        self.assertEqual(items["4HTTP2Shell"]["cves"], [])
+
+    def test_x2shell_json(self):
+        body = json.dumps({"vulnerabilities": [
+            {"slug": "escape2shell", "name": "Escape2Shell", "aliases": [], "cves": ["CVE-2026-128988"],
+             "disclosedDate": "2026-12-17", "component": "PHP"},
+            {"slug": "iis2shell", "name": "IIS2Shell", "aliases": ["NemesIIS"], "cves": ["CVE-2026-142748"],
+             "disclosedDate": "2026-12-08"},
+            {"name": 5}]}).encode()
+        feed = dict(self.FEED, format="x2shell_json", page_url="https://x2shell.dev/")
+        items = {i["name"]: i for i in nl.parse_tracker(body, feed)}
+        self.assertEqual(set(items), {"Escape2Shell", "IIS2Shell"})
+        self.assertEqual(items["Escape2Shell"]["link"], "https://x2shell.dev/#escape2shell")
+        k = known(["NemesIIS"], {"NemesIIS": "CVE-2026-142748"})
+        hits = {h["name"]: h for h in nl.tracker_hits(list(items.values()), feed, k)}
+        self.assertIn("NemesIIS", hits)  # the name the data already uses
+        self.assertIn("also called IIS2Shell", hits["NemesIIS"]["evidence"])
+
+    def test_statuses_from_a_tracker(self):
+        k = known(["Java4Shell", "CWP2Shell"], {"Java4Shell": "CVE-2026-114938", "CWP2Shell": "CVE-2026-73695"})
+        items = nl.parse_tracker(self.MD.encode(), self.FEED)
+        leads = {}
+        nl.merge(nl.tracker_hits(items, self.FEED, k), leads, k, dt.datetime(2026, 12, 30, tzinfo=dt.timezone.utc))
+        by = {l["name"]: l for l in leads["leads"]}
+        self.assertEqual(by["SIP2Shell"]["status"], "new_name")
+        self.assertEqual(by["Java2Shell"]["status"], "other_name_known_cve")
+        self.assertEqual(by["Java2Shell"]["known_as"], ["Java4Shell"])
+        self.assertEqual(by["CWP2Shell"]["status"], "known_name_new_cve")
+        self.assertEqual(len(by["CWP2Shell"]["cves"]), 9)
+        self.assertEqual(by["SIP2Shell"]["confidence"], "medium")
+
+
+class StrongNames(unittest.TestCase):
+    def test_names_with_symbols_or_capitals_after_dubbed(self):
+        self.assertEqual(names("The bug, dubbed glib*hit, affects GLib and lets attackers run code.").get("glib*hit"),
+                         "naming_phrase")
+        self.assertIn("THE TCP RCE", names('Researchers dubbed the flaw "THE TCP RCE", a remote code execution '
+                                           'vulnerability in the Linux kernel.'))
+        found = names("A new vulnerability dubbed Yo!Shell lets attackers bypass checks.")
+        self.assertIn("Yo!Shell", found)
+        self.assertNotIn("Yo", found)
+
+    def test_still_not_names(self):
+        self.assertEqual(names("The malware dubbed Foo*Bar steals data."), {})
+        self.assertNotIn("SECURITY ADVISORY", names("SECURITY ADVISORY: a vulnerability in the server."))
+
+    def test_a_product_next_to_a_known_cve_is_not_a_lead(self):
+        k = known(["glib*hit"], {"glib*hit": "CVE-2026-136270"})
+        hit = {"name": "GLib", "cves": ["CVE-2026-136270"], "url": "https://a", "kind": "news_feed",
+               "source": "s", "pattern": "name_cve_pair", "evidence": "e"}
+        self.assertEqual(nl.merge([hit], {}, k, dt.datetime(2026, 12, 30, tzinfo=dt.timezone.utc)), [])
+
+
 class Records(unittest.TestCase):
     def test_reads_changed_records_from_a_partial_clone(self):
         tmp = Path(tempfile.mkdtemp(prefix="name-leads-git-"))
@@ -232,7 +314,10 @@ class Files(unittest.TestCase):
         for f in feeds:
             self.assertTrue(f["url"].startswith("https://"), f["id"])
             self.assertFalse(nl.is_banned(f["url"]), f["id"])
-            self.assertIn(f["kind"], ("researcher_feed", "vendor_feed", "mailing_list", "research_papers"))
+            self.assertIn(f["kind"], ("researcher_feed", "vendor_feed", "mailing_list", "research_papers",
+                                      "name_tracker"))
+            if f["kind"] == "name_tracker":
+                self.assertIn(f.get("format"), ("markdown_table", "x2shell_json"), f["id"])
         json.loads((ROOT / "sources" / "name-leads" / "ignore.json").read_text())
 
 

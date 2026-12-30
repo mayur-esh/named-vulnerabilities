@@ -1,5 +1,5 @@
 {
-  "note": "Researcher, vendor and mailing list feeds read by .github/workflows/name-leads.yml. kind is researcher_feed, vendor_feed, mailing_list or research_papers. Set enabled to false to stop reading a feed. checked says when an address was last confirmed to return a feed. Never add thehackernews.com: the script skips it.",
+  "note": "Researcher, vendor and mailing list feeds read by .github/workflows/name-leads.yml. kind is researcher_feed, vendor_feed, mailing_list, research_papers or name_tracker (a curated list of names; format says how to read it: markdown_table or x2shell_json). Set enabled to false to stop reading a feed. checked says when an address was last confirmed to return a feed. Never add thehackernews.com: the script skips it.",
   "feeds": [
     {"id": "watchtowr", "source": "watchTowr Labs", "kind": "researcher_feed", "url": "https://labs.watchtowr.com/rss/", "checked": "2026-12-29"},
     {"id": "wiz", "source": "Wiz Blog", "kind": "researcher_feed", "url": "https://www.wiz.io/blog/rss", "checked": "2026-12-29"},
@@ -17,6 +17,8 @@
     {"id": "securelist", "source": "Securelist", "kind": "researcher_feed", "url": "https://securelist.com/feed/", "checked": "2026-12-29"},
     {"id": "vulncheck", "source": "VulnCheck Blog", "kind": "researcher_feed", "url": "https://www.vulncheck.com/feed/blog/atom.xml", "checked": "2026-12-29"},
     {"id": "sansec", "source": "Sansec", "kind": "researcher_feed", "url": "https://sansec.io/atom.xml", "checked": "2026-12-29"},
+    {"id": "something2shell", "source": "something2shell tracker (4rthurAI, MIT licence)", "kind": "name_tracker", "format": "markdown_table", "url": "https://raw.githubusercontent.com/4rthurAI/something2shell/main/README.md", "page_url": "https://github.com/4rthurAI/something2shell", "checked": "2026-12-30"},
+    {"id": "x2shell", "source": "x2shell.dev directory", "kind": "name_tracker", "format": "x2shell_json", "url": "https://x2shell.dev/api/v1/vulnerabilities.json", "page_url": "https://x2shell.dev/", "checked": "2026-12-30"},
     {"id": "oss-security", "source": "oss-security mailing list (seclists.org)", "kind": "mailing_list", "url": "https://seclists.org/rss/oss-sec.rss", "checked": "2026-12-29"},
     {"id": "full-disclosure", "source": "Full Disclosure mailing list (seclists.org)", "kind": "mailing_list", "url": "https://seclists.org/rss/fulldisclosure.rss", "checked": "2026-12-29"},
     {"id": "arxiv-cs-cr", "source": "arXiv cs.CR", "kind": "research_papers", "url": "https://rss.arxiv.org/rss/cs.CR", "checked": "2026-12-29", "enabled": false, "why_disabled": "Many attack papers are techniques, which the dataset leaves out; turn on to catch arXiv-only names."}

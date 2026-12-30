@@ -11,13 +11,14 @@ A lead is not data. Before a row goes into `data/`, confirm the name and every C
 | CVE records | Every record created or updated since the last run, from `cves/deltaLog.json` in [CVEProject/cvelistV5](https://github.com/CVEProject/cvelistV5). Only the changed records are downloaded. |
 | New PoC repositories | Repositories created since the last run, as listed per CVE in [nomi-sec/PoC-in-GitHub](https://github.com/nomi-sec/PoC-in-GitHub) for this year and last year. |
 | Researcher, vendor and mailing list feeds | The feeds in `feeds.json`. |
+| Name trackers | Curated lists of named vulnerabilities with their CVEs: the [something2shell](https://github.com/4rthurAI/something2shell) table and the [x2shell.dev](https://x2shell.dev/) directory (`kind` `name_tracker` in `feeds.json`). Every entry is read each run; entries already in the data are skipped. |
 | News feeds | The copies in `sources/helpnetsecurity`, `sources/bleepingcomputer` and `sources/securityweek`, kept by the sources mirror. |
 
 ## Files
 
 | File | What it holds |
 | --- | --- |
-| `leads.json` | One entry per name: `status` (`new_name`, or `known_name_new_cve` for a name already in the data that a source ties to a CVE the data lacks), `confidence`, `cves`, `first_seen`, `last_seen` and every source with the matched text. Kept 60 days after a name was last seen. |
+| `leads.json` | One entry per name: `status` (`new_name`; `known_name_new_cve` for a name already in the data that a source ties to a CVE the data lacks; `other_name_known_cve` for a name the data lacks on CVEs the data has under another name, given in `known_as`: either another name for the same flaw or a conflict to settle), `confidence`, `cves`, `first_seen`, `last_seen` and every source with the matched text. Kept 60 days after a name was last seen. |
 | `feeds.json` | The feeds to read. Set `enabled` to `false` to stop one. |
 | `ignore.json` | Words the finder should not report, such as product names that look like vulnerability names. Add a name when a lead turns out to be wrong. |
 | `state.json` | Where the last run stopped, and when each name was first seen (names in the data included), for the Garden comparison. |
@@ -29,8 +30,9 @@ Each run takes out the leads that are settled: names now in the data with every 
 
 ## Confidence
 
+- **Names with symbols or capitals:** after "dubbed", "nicknamed", "codenamed" or "christened", a name keeps symbols and capitals (glib*hit, "THE TCP RCE").
 - **high:** a naming phrase ("dubbed", "called", "codenamed" and the like next to a word such as vulnerability or attack), or the same name from two or more sources.
-- **medium:** a quoted name next to such a word, a coined-looking word right before one, a name next to a CVE ID, or a researcher post whose title starts with the name.
+- **medium:** an entry in a name tracker, a quoted name next to such a word, a coined-looking word right before one, a name next to a CVE ID, or a researcher post whose title starts with the name.
 - **low:** a word built like other names in the data (Log4Shell, Heartbleed), or a coined-looking word in a researcher post's title.
 
 ## Comparing with the Garden
