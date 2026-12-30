@@ -7,6 +7,53 @@
   "note": "Title, link, date, categories and a short excerpt of each post from the last 30 days, from the feeds listed. Read the article on securityweek.com for the full text.",
   "items": [
     {
+      "title": "Oscar Health Data Breaches Impact 8.1 Million People",
+      "link": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
+      "published": "2026-12-30T09:06:43Z",
+      "categories": [
+        "Data Breaches",
+        "data breach",
+        "insurance",
+        "Oscar Health"
+      ],
+      "excerpt": "Contact information, Social Security numbers, and health insurance details were stolen in three separate incidents."
+    },
+    {
+      "title": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December",
+      "link": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/",
+      "published": "2026-12-30T09:03:21Z",
+      "categories": [
+        "Government",
+        "cyberattack",
+        "Featured",
+        "state of emergency",
+        "Wyoming"
+      ],
+      "excerpt": "Four December cyberattacks, two of them believed to be AI-assisted, disrupted state services and exposed personal information."
+    },
+    {
+      "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
+      "link": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
+      "published": "2026-12-30T08:22:42Z",
+      "categories": [
+        "Vulnerabilities",
+        "exploited",
+        "vulnerability"
+      ],
+      "excerpt": "The max-severity flaw was fixed in UI-TARS source code, but the patch was never pushed to NPM."
+    },
+    {
+      "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
+      "link": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
+      "published": "2026-12-30T07:23:20Z",
+      "categories": [
+        "Data Breaches",
+        "data breach",
+        "ezTaxReturn"
+      ],
+      "excerpt": "ezTaxReturn provides online services for preparing and filing federal and state tax returns."
+    },
+    {
       "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
       "link": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
       "published": "2026-12-29T17:58:28Z",
@@ -28,7 +75,8 @@
       "categories": [
         "CISO Conversations",
         "CISO Strategy",
-        "CISO"
+        "CISO",
+        "Featured"
       ],
       "excerpt": "James Blake is a British – one could say ‘very British’ – cybersecurity expert."
     },
