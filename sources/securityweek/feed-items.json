@@ -7,6 +7,18 @@
   "note": "Title, link, date, categories and a short excerpt of each post from the last 30 days, from the feeds listed. Read the article on securityweek.com for the full text.",
   "items": [
     {
+      "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
+      "link": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
+      "published": "2026-12-30T17:34:33Z",
+      "categories": [
+        "Vulnerabilities",
+        "CISA KEV",
+        "exploited",
+        "vulnerability"
+      ],
+      "excerpt": "The cybersecurity agency added GLPI, Carel boss, Nu.Validator, Movable Type, SonicWall SMA 1000, and Rocket flaws to the KEV catalog."
+    },
+    {
       "title": "Oscar Health Data Breaches Impact 8.1 Million People",
       "link": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
       "published": "2026-12-30T09:06:43Z",
