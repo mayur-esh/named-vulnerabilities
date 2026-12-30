@@ -7,6 +7,75 @@
   "note": "Title, link, date, categories and a short excerpt of each post from the last 30 days, from the feeds listed. Read the article on helpnetsecurity.com for the full text.",
   "items": [
     {
+      "title": "Companies gave AI agents power they’re struggling to take back",
+      "link": "https://www.helpnetsecurity.com/2026/12/30/ai-agents-ai-agent-security-controls-reports/",
+      "published": "2026-12-30T06:30:40Z",
+      "categories": [
+        "News",
+        "agentic AI",
+        "AI",
+        "cybersecurity",
+        "Irregular",
+        "Palo Alto Networks",
+        "report",
+        "RSA",
+        "SailPoint"
+      ],
+      "excerpt": "AI agents write and modify code, access company data, and manage cloud infrastructure, leaving security teams struggling to track their actions, revoke access, and intervene when something goes wrong. Studies show that agents can bypass security controls, misuse permissions, and carry out destructive actions without human approval. In many cases, it doesn’t take an attacker for things to go wrong. Unapproved AI commands wipe directories, drop databases and overwrite shared code AI agents deleted"
+    },
+    {
+      "title": "Phishers favor free services provided by Google and Cloudflare",
+      "link": "https://www.helpnetsecurity.com/2026/12/30/phisheye-phishing-website-hosting-report/",
+      "published": "2026-12-30T06:00:33Z",
+      "categories": [
+        "News",
+        "certificates",
+        "cybersecurity",
+        "digital wallet",
+        "phishing",
+        "report",
+        "social media",
+        "web hosting"
+      ],
+      "excerpt": "PhishEye analyzed 29,300 phishing indicators collected between July 15 and October 20, 2026, identifying 9,169 on free online platforms, including website builders, hosting, development and storage services. Almost a third of phishing sits on free platforms (Source: PhishEye) Domains registered by attackers or compromised websites accounted for 19,717 indicators, with another 414 associated with direct IP addresses. The dataset comprised 18,117 URLs, 11,112 domains and 71 standalone IP addresses"
+    },
+    {
+      "title": "Hottest cybersecurity open-source tools of the month: December 2026",
+      "link": "https://www.helpnetsecurity.com/2026/12/30/hottest-cybersecurity-open-source-tools-of-the-month-december-2026/",
+      "published": "2026-12-30T05:30:31Z",
+      "categories": [
+        "News",
+        "agentic AI",
+        "authentication",
+        "AWS",
+        "Bishop Fox",
+        "Datadog",
+        "GitHub",
+        "identity management",
+        "LLMs",
+        "open source",
+        "OpenID",
+        "penetration testing",
+        "SOC",
+        "software"
+      ],
+      "excerpt": "Presented here is a curated selection of noteworthy open-source cybersecurity solutions that have drawn recognition for their ability to enhance security postures across diverse settings. Issuerd: An open-source, OpenID-certified alternative to Keycloak Issuerd, an open-source identity and login server written in Rust and built to replace Keycloak, has passed the OpenID Foundation’s certification tests. It ships as a single program with no Java underneath, follows the same realm model and admin "
+    },
+    {
+      "title": "Security teams rate human threat hunters above LLMs for catching new attacks",
+      "link": "https://www.helpnetsecurity.com/2026/12/30/llm-threat-detection-new-attacks/",
+      "published": "2026-12-30T05:00:04Z",
+      "categories": [
+        "News",
+        "cybersecurity",
+        "LLMs",
+        "MixMode",
+        "Ponemon Institute",
+        "report"
+      ],
+      "excerpt": "Large language models, the technology behind ChatGPT, have missed new kinds of cyberattacks at most of the companies that use them to look for those attacks. Ponemon Institute asked IT and security staff whether an LLM had failed to spot one, and 73% of those using the models this way said yes. Yet 51% of the same group called the models effective. Put those numbers together and roughly a quarter of these users, at minimum, … More →"
+    },
+    {
       "title": "AI agent attacks are noisy, predictable and beatable, says Defused CEO",
       "link": "https://www.helpnetsecurity.com/2026/12/29/simo-kohonen-defused-ai-agent-attacks/",
       "published": "2026-12-29T07:00:55Z",
