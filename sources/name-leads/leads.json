@@ -1,26 +1,70 @@
 {
   "leads": [
     {
-      "key": "cves",
-      "name": "CVEs",
+      "key": "timerroot",
+      "name": "TimerRoot",
       "status": "new_name",
       "cves": [
-        "CVE-2026-161326",
-        "CVE-2026-161327",
-        "CVE-2026-161328"
+        "CVE-2026-99491"
       ],
-      "first_seen": "2026-12-30T07:28:27Z",
-      "last_seen": "2026-12-30T07:28:27Z",
+      "first_seen": "2026-12-30T19:58:15Z",
+      "last_seen": "2026-12-30T19:58:15Z",
       "sources": [
         {
-          "kind": "mailing_list",
-          "source": "oss-security mailing list (seclists.org)",
-          "url": "https://seclists.org/oss-sec/2026/q4/1390",
-          "published": "2026-12-29T22:09:16Z",
-          "pattern": "title_name",
-          "evidence": "IO-Socket-SSL versions before 2.100 for Perl (3 CVEs)",
-          "title": "IO-Socket-SSL versions before 2.100 for Perl (3 CVEs)",
-          "found_at": "2026-12-30T07:28:27Z"
+          "kind": "poc_repository",
+          "source": "PoC-in-GitHub",
+          "url": "https://github.com/nsy1637964915-collab/iQOO12Pro-17.3.11.8-CVE-2026-99491-symbols",
+          "published": "2026-12-30T14:23:22Z",
+          "pattern": "name_shape",
+          "evidence": "…-99491-symbols\nFree & open-source kernel symbol table for iQOO 12 Pro (PD2329B_A_17.3.11.8), CVE-2026-99491 / TimerRoot",
+          "title": "iQOO12Pro-17.3.11.8-CVE-2026-99491-symbols",
+          "found_at": "2026-12-30T19:58:15Z"
+        }
+      ],
+      "confidence": "low"
+    },
+    {
+      "key": "ksuroot",
+      "name": "KSuRoot",
+      "status": "new_name",
+      "cves": [
+        "CVE-2026-43499"
+      ],
+      "first_seen": "2026-12-30T19:58:15Z",
+      "last_seen": "2026-12-30T19:58:15Z",
+      "sources": [
+        {
+          "kind": "poc_repository",
+          "source": "PoC-in-GitHub",
+          "url": "https://github.com/Siu-Leung/vivo-x200-ultra-ksu-research",
+          "published": "2026-12-30T13:54:17Z",
+          "pattern": "name_shape",
+          "evidence": "vivo-x200-ultra-ksu-research\nvivo X200 Ultra (PD2454/V2454A) - KSuRoot 4.1.2 / CVE-2026-43499 GhostLock adaptation notes: boot/vendor_boot parsing, vr.ko tag offsets (6/44), payloa…",
+          "title": "vivo-x200-ultra-ksu-research",
+          "found_at": "2026-12-30T19:58:15Z"
+        }
+      ],
+      "confidence": "low"
+    },
+    {
+      "key": "dfroot",
+      "name": "DFRoot",
+      "status": "new_name",
+      "cves": [
+        "CVE-2026-43284"
+      ],
+      "first_seen": "2026-12-30T19:58:15Z",
+      "last_seen": "2026-12-30T19:58:15Z",
+      "sources": [
+        {
+          "kind": "poc_repository",
+          "source": "PoC-in-GitHub",
+          "url": "https://github.com/Sayan201/dfroot-pipa",
+          "published": "2026-12-30T17:52:23Z",
+          "pattern": "name_shape",
+          "evidence": "dfroot-pipa\nDFRoot Pipa — temporary root for Xiaomi Pad 6 (pipa) without bootloader unlock via DirtyFrag CVE-2026-43284. Android…",
+          "title": "dfroot-pipa",
+          "found_at": "2026-12-30T19:58:15Z"
         }
       ],
       "confidence": "low"
@@ -49,113 +93,6 @@
       "confidence": "low"
     },
     {
-      "key": "winbtrfs",
-      "name": "WinBtrfs",
-      "status": "new_name",
-      "cves": [],
-      "first_seen": "2026-12-29T21:38:23Z",
-      "last_seen": "2026-12-29T21:38:23Z",
-      "sources": [
-        {
-          "kind": "mailing_list",
-          "source": "Full Disclosure mailing list (seclists.org)",
-          "url": "https://seclists.org/fulldisclosure/2026/Dec/91",
-          "published": "2026-12-29T20:55:28Z",
-          "pattern": "title_lead",
-          "evidence": "WinBtrfs — Stack-Based Buffer Overflow in mkbtrfs.exe",
-          "title": "WinBtrfs — Stack-Based Buffer Overflow in mkbtrfs.exe",
-          "found_at": "2026-12-29T21:38:23Z"
-        }
-      ],
-      "confidence": "medium"
-    },
-    {
-      "key": "confusedtcp",
-      "name": "ConfusedTCP",
-      "status": "new_name",
-      "cves": [
-        "CVE-2026-157840"
-      ],
-      "first_seen": "2026-12-29T21:38:23Z",
-      "last_seen": "2026-12-29T21:38:23Z",
-      "sources": [
-        {
-          "kind": "mailing_list",
-          "source": "oss-security mailing list (seclists.org)",
-          "url": "https://seclists.org/oss-sec/2026/q4/1386",
-          "published": "2026-12-29T19:20:20Z",
-          "pattern": "quoted_name",
-          "evidence": "…Posted by Juan Agustin Niccolini on Dec 29 Hello everyone, I am writing to inform you about CVE-2026-157840, \"ConfusedTCP\", a flaw in the Linux IP/TCP stack that allows a remote unauthenticated attacker to trigger an out-of-bounds r…",
-          "title": "CVE-2026-157840 \"ConfusedTCP\": Linux remote kernel memory corruption on default configuration from v3.6 (2012-09-30) to v7.4",
-          "found_at": "2026-12-29T21:38:23Z"
-        }
-      ],
-      "confidence": "medium"
-    },
-    {
-      "key": "28thdecember",
-      "name": "28th December",
-      "status": "new_name",
-      "cves": [],
-      "first_seen": "2026-12-29T21:38:23Z",
-      "last_seen": "2026-12-29T21:38:23Z",
-      "sources": [
-        {
-          "kind": "researcher_feed",
-          "source": "Check Point Research",
-          "url": "https://research.checkpoint.com/2026/28th-december-threat-intelligence-report-2/",
-          "published": "2026-12-28T14:50:18Z",
-          "pattern": "title_lead",
-          "evidence": "28th December– Threat Intelligence Report",
-          "title": "28th December– Threat Intelligence Report",
-          "found_at": "2026-12-29T21:38:23Z"
-        }
-      ],
-      "confidence": "medium"
-    },
-    {
-      "key": "vulncheck",
-      "name": "VulnCheck",
-      "status": "new_name",
-      "cves": [],
-      "first_seen": "2026-12-29T21:38:23Z",
-      "last_seen": "2026-12-29T21:38:23Z",
-      "sources": [
-        {
-          "kind": "researcher_feed",
-          "source": "VulnCheck Blog",
-          "url": "https://www.vulncheck.com/blog/vlogs_tutorial",
-          "published": "2026-12-28T00:00:00Z",
-          "pattern": "title_name",
-          "evidence": "How to Export VulnCheck Canary Data to VictoriaLogs",
-          "title": "How to Export VulnCheck Canary Data to VictoriaLogs",
-          "found_at": "2026-12-29T21:38:23Z"
-        }
-      ],
-      "confidence": "low"
-    },
-    {
-      "key": "victorialogs",
-      "name": "VictoriaLogs",
-      "status": "new_name",
-      "cves": [],
-      "first_seen": "2026-12-29T21:38:23Z",
-      "last_seen": "2026-12-29T21:38:23Z",
-      "sources": [
-        {
-          "kind": "researcher_feed",
-          "source": "VulnCheck Blog",
-          "url": "https://www.vulncheck.com/blog/vlogs_tutorial",
-          "published": "2026-12-28T00:00:00Z",
-          "pattern": "title_name",
-          "evidence": "How to Export VulnCheck Canary Data to VictoriaLogs",
-          "title": "How to Export VulnCheck Canary Data to VictoriaLogs",
-          "found_at": "2026-12-29T21:38:23Z"
-        }
-      ],
-      "confidence": "low"
-    },
-    {
       "key": "spring4shell",
       "name": "Spring4Shell",
       "status": "known_name_new_cve",
@@ -172,116 +109,6 @@
           "published": "2026-12-15T22:22:40.593Z",
           "pattern": "name_shape",
           "evidence": "Local privilege escalation through Python modules in /tmp in the Linux Log4j, Spring4Shell and Apache Commons Text scans of Cyberwatch Vulnerability Manager and Compliance Manager\nUncontrolled search…",
-          "found_at": "2026-12-29T21:38:23Z"
-        }
-      ],
-      "confidence": "low"
-    },
-    {
-      "key": "schutzwerk",
-      "name": "SCHUTZWERK",
-      "status": "new_name",
-      "cves": [],
-      "first_seen": "2026-12-29T21:38:23Z",
-      "last_seen": "2026-12-29T21:38:23Z",
-      "sources": [
-        {
-          "kind": "mailing_list",
-          "source": "Full Disclosure mailing list (seclists.org)",
-          "url": "https://seclists.org/fulldisclosure/2026/Dec/79",
-          "published": "2026-12-28T01:04:59Z",
-          "pattern": "title_name",
-          "evidence": "SCHUTZWERK-SA-2026-002: Privilege Escalation in Novalys Visual Guard Database through Role Misconfiguration",
-          "title": "SCHUTZWERK-SA-2026-002: Privilege Escalation in Novalys Visual Guard Database through Role Misconfiguration",
-          "found_at": "2026-12-29T21:38:23Z"
-        }
-      ],
-      "confidence": "low"
-    },
-    {
-      "key": "rmms",
-      "name": "RMMs",
-      "status": "new_name",
-      "cves": [],
-      "first_seen": "2026-12-29T21:38:23Z",
-      "last_seen": "2026-12-29T21:38:23Z",
-      "sources": [
-        {
-          "kind": "researcher_feed",
-          "source": "Unit 42",
-          "url": "https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/",
-          "published": "2026-12-28T15:00:14Z",
-          "pattern": "title_name",
-          "evidence": "Abuse With RMMs: The Needle in a Haystack",
-          "title": "Abuse With RMMs: The Needle in a Haystack",
-          "found_at": "2026-12-29T21:38:23Z"
-        }
-      ],
-      "confidence": "low"
-    },
-    {
-      "key": "movabletype2shell",
-      "name": "movabletype2shell",
-      "status": "new_name",
-      "cves": [
-        "CVE-2026-125615",
-        "CVE-2026-139968"
-      ],
-      "first_seen": "2026-12-29T21:38:23Z",
-      "last_seen": "2026-12-29T21:38:23Z",
-      "sources": [
-        {
-          "kind": "poc_repository",
-          "source": "PoC-in-GitHub",
-          "url": "https://github.com/Christbowel/movabletype2shell",
-          "published": "2026-12-29T10:13:30Z",
-          "pattern": "name_shape",
-          "evidence": "movabletype2shell\nmovabletype2shell: Movable Type unauthenticated RCE checker and exploit (CVE-2026-125615 + CVE-2026-139968)",
-          "title": "movabletype2shell",
-          "found_at": "2026-12-29T21:38:23Z"
-        }
-      ],
-      "confidence": "low"
-    },
-    {
-      "key": "kroki2shell",
-      "name": "Kroki2Shell",
-      "status": "new_name",
-      "cves": [
-        "CVE-2026-150780"
-      ],
-      "first_seen": "2026-12-29T21:38:23Z",
-      "last_seen": "2026-12-29T21:38:23Z",
-      "sources": [
-        {
-          "kind": "cve_record",
-          "source": "CVE record",
-          "url": "https://www.cve.org/CVERecord?id=CVE-2026-150780",
-          "published": "2026-12-14T01:15:21.057Z",
-          "pattern": "name_shape",
-          "evidence": "yuzutech kroki Kroki2Shell Bytefield.java code injection\nA security flaw has been discovered in yuzutech kroki up to 0.34.0. This issue…",
-          "found_at": "2026-12-29T21:38:23Z"
-        }
-      ],
-      "confidence": "low"
-    },
-    {
-      "key": "halo2shell",
-      "name": "Halo2Shell",
-      "status": "known_name_new_cve",
-      "cves": [
-        "CVE-2026-160778"
-      ],
-      "first_seen": "2026-12-29T21:38:23Z",
-      "last_seen": "2026-12-29T21:38:23Z",
-      "sources": [
-        {
-          "kind": "cve_record",
-          "source": "CVE record",
-          "url": "https://www.cve.org/CVERecord?id=CVE-2026-160778",
-          "published": "2026-12-28T21:25:22.085Z",
-          "pattern": "name_shape",
-          "evidence": "…ions without authentication.\nHalo Status: Zero day vulnerability found in the /api/tickets endpoint\nHuntress: Halo2Shell HaloPSA\nVulnCheck Advisory: HaloPSA < 2.250.115 and Beta < 2.264.9 Missing Authorization via Knowledge Base A…",
           "found_at": "2026-12-29T21:38:23Z"
         }
       ],
@@ -309,50 +136,8 @@
         }
       ],
       "confidence": "low"
-    },
-    {
-      "key": "designware",
-      "name": "DesignWare",
-      "status": "new_name",
-      "cves": [],
-      "first_seen": "2026-12-29T21:38:23Z",
-      "last_seen": "2026-12-29T21:38:23Z",
-      "sources": [
-        {
-          "kind": "mailing_list",
-          "source": "Full Disclosure mailing list (seclists.org)",
-          "url": "https://seclists.org/fulldisclosure/2026/Dec/85",
-          "published": "2026-12-28T01:05:15Z",
-          "pattern": "title_name",
-          "evidence": "Linux Kernel All Supported Versions -- USB DesignWare Hi-Speed OTG (DWC2) Non-Isochronous Descriptor-DMA Chain-Limit Out-of-Bounds Write",
-          "title": "Linux Kernel All Supported Versions -- USB DesignWare Hi-Speed OTG (DWC2) Non-Isochronous Descriptor-DMA Chain-Limit Out-of-Bounds Write",
-          "found_at": "2026-12-29T21:38:23Z"
-        }
-      ],
-      "confidence": "low"
-    },
-    {
-      "key": "28th",
-      "name": "28th",
-      "status": "new_name",
-      "cves": [],
-      "first_seen": "2026-12-29T21:38:23Z",
-      "last_seen": "2026-12-29T21:38:23Z",
-      "sources": [
-        {
-          "kind": "researcher_feed",
-          "source": "Check Point Research",
-          "url": "https://research.checkpoint.com/2026/28th-december-threat-intelligence-report-2/",
-          "published": "2026-12-28T14:50:18Z",
-          "pattern": "title_name",
-          "evidence": "28th December– Threat Intelligence Report",
-          "title": "28th December– Threat Intelligence Report",
-          "found_at": "2026-12-29T21:38:23Z"
-        }
-      ],
-      "confidence": "low"
     }
   ],
   "note": "Leads for named vulnerabilities, found without Vulnerability Garden. A lead is not data: confirm the name and every CVE from the researcher's write-up or the vendor advisory before adding a row. News sites are leads only. Kept for 60 days after last seen.",
-  "generated_at": "2026-12-30T07:28:27Z"
+  "generated_at": "2026-12-30T19:58:15Z"
 }

@@ -1,14 +1,71 @@
 {
-  "checked_at": "2026-12-30T07:28:27Z",
-  "cve_records_changed": 6804,
-  "cve_records_read": 6804,
+  "checked_at": "2026-12-30T19:58:15Z",
+  "cve_records_changed": 907,
+  "cve_records_read": 907,
   "cve_records_not_found": 0,
   "deltalog_reaches_last_scan": true,
-  "feeds_read": 21,
+  "feeds_read": 20,
   "feeds_failed": [
-    "horizon3"
+    "orca"
   ],
-  "new_or_changed_leads": 2,
-  "leads_kept": 16,
-  "run_url": "https://github.com/mayur-esh/named-vulnerabilities/actions/runs/52703194958"
+  "feed_errors": {
+    "orca": "HTTPError: HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop. The last 30x error message was: Found"
+  },
+  "new_or_changed_leads": 3,
+  "leads_kept": 6,
+  "leads_settled": [
+    {
+      "name": "CVEs",
+      "why": "on the ignore list"
+    },
+    {
+      "name": "WinBtrfs",
+      "why": "on the ignore list"
+    },
+    {
+      "name": "ConfusedTCP",
+      "why": "in the data with these CVEs"
+    },
+    {
+      "name": "28th December",
+      "why": "a date, not a name"
+    },
+    {
+      "name": "VulnCheck",
+      "why": "the name of the feed it came from"
+    },
+    {
+      "name": "VictoriaLogs",
+      "why": "on the ignore list"
+    },
+    {
+      "name": "SCHUTZWERK",
+      "why": "on the ignore list"
+    },
+    {
+      "name": "RMMs",
+      "why": "on the ignore list"
+    },
+    {
+      "name": "movabletype2shell",
+      "why": "in the data with these CVEs"
+    },
+    {
+      "name": "Kroki2Shell",
+      "why": "in the data with these CVEs"
+    },
+    {
+      "name": "Halo2Shell",
+      "why": "in the data with these CVEs"
+    },
+    {
+      "name": "DesignWare",
+      "why": "on the ignore list"
+    },
+    {
+      "name": "28th",
+      "why": "a date, not a name"
+    }
+  ],
+  "run_url": "https://github.com/mayur-esh/named-vulnerabilities/actions/runs/52828599674"
 }
