@@ -1,0 +1,86 @@
+name: Check the workflows are running
+
+# Twice a day, before each named vulnerabilities sweep, checks that every scheduled workflow has
+# run successfully recently (from the last_checked.json each one writes) and lists any workflow
+# run that failed in the last 24 hours. When something needs attention, it opens one issue titled
+# "Workflow health: something needs attention" (GitHub emails the repository owner) and keeps
+# its text current. When everything is fine again, it comments and closes the issue.
+# Writes nothing to the repository.
+
+on:
+  schedule:
+    # 15:17 UTC (7:17 AM Pacific) and 03:17 UTC (7:17 PM Pacific).
+    - cron: "17 3,15 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: workflow-health
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      actions: read
+      issues: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      TITLE: "Workflow health: something needs attention"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: List workflow runs that failed in the last 24 hours
+        run: |
+          set -euo pipefail
+          since=$(date -u -d '24 hours ago' +%Y-%m-%dT%H:%M:%SZ)
+          gh api -X GET --paginate "repos/$GITHUB_REPOSITORY/actions/runs" \
+            -f status=failure -f created=">=$since" -f per_page=100 \
+            --jq '[.workflow_runs[] | {workflowName: .name, url: .html_url, createdAt: .created_at, event: .event}]' \
+            | jq -s 'add // []' > "$RUNNER_TEMP/failed.json"
+          echo "Failed runs: $(jq length "$RUNNER_TEMP/failed.json")"
+
+      - name: Check every copy
+        id: health
+        run: |
+          set -uo pipefail
+          python3 -I scripts/workflow_health.py --failed-runs "$RUNNER_TEMP/failed.json" \
+            --report "$RUNNER_TEMP/report.md" \
+            --repo-url "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY"
+          code=$?
+          if [ "$code" -eq 1 ]; then exit 1; fi
+          cat "$RUNNER_TEMP/report.md" >> "$GITHUB_STEP_SUMMARY"
+          echo "attention=$([ "$code" -eq 2 ] && echo yes || echo no)" >> "$GITHUB_OUTPUT"
+
+      - name: Open, update or close the issue
+        env:
+          ATTENTION: ${{ steps.health.outputs.attention }}
+        run: |
+          set -euo pipefail
+          number=$(gh api -X GET --paginate "repos/$GITHUB_REPOSITORY/issues" -f state=open -f per_page=100 \
+            --jq '.[] | select(.pull_request == null and .title == $ENV.TITLE and .user.login == "github-actions[bot]") | .number' \
+            | head -n 1)
+          body=$(cat "$RUNNER_TEMP/report.md"; printf '\nRun: %s/%s/actions/runs/%s\n' "$GITHUB_SERVER_URL" "$GITHUB_REPOSITORY" "$GITHUB_RUN_ID")
+          if [ "$ATTENTION" = yes ]; then
+            if [ -n "$number" ]; then
+              # Editing does not send a new email, so an alert that stays open does not repeat itself.
+              gh api -X PATCH "repos/$GITHUB_REPOSITORY/issues/$number" -f body="$body" > /dev/null
+              echo "Updated issue #$number."
+            else
+              number=$(gh api -X POST "repos/$GITHUB_REPOSITORY/issues" -f title="$TITLE" -f body="$body" --jq .number)
+              echo "Opened issue #$number."
+            fi
+          elif [ -n "$number" ]; then
+            gh api -X POST "repos/$GITHUB_REPOSITORY/issues/$number/comments" \
+              -f body="Every copy is fresh again and no run failed in the last 24 hours. Closing." > /dev/null
+            gh api -X PATCH "repos/$GITHUB_REPOSITORY/issues/$number" -f state=closed -f state_reason=completed > /dev/null
+            echo "Closed issue #$number."
+          else
+            echo "Nothing needs attention."
+          fi
