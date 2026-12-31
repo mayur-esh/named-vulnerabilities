@@ -75,6 +75,11 @@
     "DesignWare",
     "WinBtrfs",
     "CVEs",
-    "SCHUTZWERK"
+    "SCHUTZWERK",
+    "TimerRoot",
+    "KSuRoot",
+    "DFRoot",
+    "DWRoot",
+    "customOpLibrary"
   ]
 }
