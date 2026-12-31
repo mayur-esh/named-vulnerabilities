@@ -69628,8 +69628,8 @@
     "discoverer": "iVerify Threat Intelligence Team and Report URI (found the kit in use); the exploit code's author is not named",
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden (1,376 entries, live feed read 31 December 2026 UTC); surfaced by news (Reuters story, then web search)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2026-12-31",
+    "added_at": "2026-12-31T19:26:00Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "researcher_page"
@@ -69679,8 +69679,8 @@
     "discoverer": "iVerify Threat Intelligence Team and Report URI (found the kit in use); the exploit code's author is not named",
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden (1,376 entries, live feed read 31 December 2026 UTC); surfaced by news (Reuters story, then web search)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2026-12-31",
+    "added_at": "2026-12-31T19:26:00Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "researcher_page"

@@ -42454,8 +42454,8 @@
         "CWE-787"
       ],
       "feed_listed_date": null,
-      "date_added": null,
-      "added_at": null
+      "date_added": "2026-12-31",
+      "added_at": "2026-12-31T19:26:00Z"
     },
     {
       "cve": "CVE-2026-113897",
@@ -42489,8 +42489,8 @@
         "CWE-693"
       ],
       "feed_listed_date": null,
-      "date_added": null,
-      "added_at": null
+      "date_added": "2026-12-31",
+      "added_at": "2026-12-31T19:26:00Z"
     }
   ],
   "no_cve_entries": [
