@@ -1,71 +1,35 @@
 {
-  "checked_at": "2026-12-30T19:58:15Z",
-  "cve_records_changed": 907,
-  "cve_records_read": 907,
+  "checked_at": "2026-12-31T07:31:14Z",
+  "cve_records_changed": 1622,
+  "cve_records_read": 1622,
   "cve_records_not_found": 0,
   "deltalog_reaches_last_scan": true,
-  "feeds_read": 20,
-  "feeds_failed": [
-    "orca"
-  ],
-  "feed_errors": {
-    "orca": "HTTPError: HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop. The last 30x error message was: Found"
-  },
-  "new_or_changed_leads": 3,
-  "leads_kept": 6,
+  "feeds_read": 22,
+  "feeds_failed": [],
+  "feed_errors": {},
+  "new_or_changed_leads": 13,
+  "leads_kept": 14,
   "leads_settled": [
     {
-      "name": "CVEs",
+      "name": "TimerRoot",
       "why": "on the ignore list"
     },
     {
-      "name": "WinBtrfs",
+      "name": "KSuRoot",
       "why": "on the ignore list"
     },
     {
-      "name": "ConfusedTCP",
-      "why": "in the data with these CVEs"
-    },
-    {
-      "name": "28th December",
-      "why": "a date, not a name"
-    },
-    {
-      "name": "VulnCheck",
-      "why": "the name of the feed it came from"
-    },
-    {
-      "name": "VictoriaLogs",
+      "name": "DFRoot",
       "why": "on the ignore list"
     },
     {
-      "name": "SCHUTZWERK",
+      "name": "customOpLibrary",
       "why": "on the ignore list"
     },
     {
-      "name": "RMMs",
+      "name": "DWRoot",
       "why": "on the ignore list"
-    },
-    {
-      "name": "movabletype2shell",
-      "why": "in the data with these CVEs"
-    },
-    {
-      "name": "Kroki2Shell",
-      "why": "in the data with these CVEs"
-    },
-    {
-      "name": "Halo2Shell",
-      "why": "in the data with these CVEs"
-    },
-    {
-      "name": "DesignWare",
-      "why": "on the ignore list"
-    },
-    {
-      "name": "28th",
-      "why": "a date, not a name"
     }
   ],
-  "run_url": "https://github.com/mayur-esh/named-vulnerabilities/actions/runs/52828599674"
+  "run_url": "https://github.com/mayur-esh/named-vulnerabilities/actions/runs/52923972879"
 }

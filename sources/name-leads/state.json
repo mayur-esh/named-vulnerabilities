@@ -10,15 +10,60 @@
       "first_seen": "2026-12-29T21:38:23Z",
       "source": "https://research.checkpoint.com/2026/28th-december-threat-intelligence-report-2/"
     },
+    "4everable2shell": {
+      "name": "4EverAble2Shell",
+      "first_seen": "2026-12-31T07:31:14Z",
+      "source": "https://github.com/4rthurAI/something2shell#4everable2shell"
+    },
+    "4http2shell": {
+      "name": "4HTTP2Shell",
+      "first_seen": "2026-12-31T07:31:14Z",
+      "source": "https://github.com/4rthurAI/something2shell#4http2shell"
+    },
+    "able2shell": {
+      "name": "Able2Shell",
+      "first_seen": "2026-12-31T07:31:14Z",
+      "source": "https://github.com/4rthurAI/something2shell#able2shell"
+    },
+    "broccoli2shell": {
+      "name": "Broccoli2Shell",
+      "first_seen": "2026-12-31T07:31:14Z",
+      "source": "https://x2shell.dev/#node2shell"
+    },
     "bunkerbuster": {
       "name": "BunkerBuster",
       "first_seen": "2026-12-29T21:38:23Z",
       "source": "https://github.com/Quaerendir/cve-2026-157642-bunkerbuster-audit"
     },
+    "cbpf": {
+      "name": "cBPF",
+      "first_seen": "2026-12-31T07:31:14Z",
+      "source": "https://seclists.org/oss-sec/2026/q4/1410"
+    },
+    "click2shell": {
+      "name": "Click2Shell",
+      "first_seen": "2026-12-31T07:31:14Z",
+      "source": "https://github.com/4rthurAI/something2shell#click2shell"
+    },
+    "comment2shell": {
+      "name": "Comment2Shell",
+      "first_seen": "2026-12-31T07:31:14Z",
+      "source": "https://github.com/4rthurAI/something2shell#comment2shell"
+    },
+    "composer2shell": {
+      "name": "Composer2Shell",
+      "first_seen": "2026-12-31T07:31:14Z",
+      "source": "https://github.com/4rthurAI/something2shell#composer2shell"
+    },
     "confusedtcp": {
       "name": "ConfusedTCP",
       "first_seen": "2026-12-29T21:38:23Z",
       "source": "https://seclists.org/oss-sec/2026/q4/1386"
+    },
+    "copyfail": {
+      "name": "Copy-Fail",
+      "first_seen": "2026-12-31T07:31:14Z",
+      "source": "https://github.com/rippsec/CVE-2026-31431-Copy-Fail"
     },
     "customoplibrary": {
       "name": "customOpLibrary",
@@ -29,6 +74,11 @@
       "name": "CVEs",
       "first_seen": "2026-12-30T07:28:27Z",
       "source": "https://seclists.org/oss-sec/2026/q4/1390"
+    },
+    "cwp2shell": {
+      "name": "CWP2Shell",
+      "first_seen": "2026-12-31T07:31:14Z",
+      "source": "https://github.com/4rthurAI/something2shell#cwp2shell"
     },
     "designware": {
       "name": "DesignWare",
@@ -60,20 +110,60 @@
       "first_seen": "2026-12-29T21:38:23Z",
       "source": "https://github.com/FatBrother1/CVE-2026-145930-f171"
     },
+    "escape2shell": {
+      "name": "Escape2Shell",
+      "first_seen": "2026-12-31T07:31:14Z",
+      "source": "https://github.com/4rthurAI/something2shell#escape2shell"
+    },
+    "fortinet2shell": {
+      "name": "Fortinet2Shell",
+      "first_seen": "2026-12-31T07:31:14Z",
+      "source": "https://github.com/4rthurAI/something2shell#fortinet2shell"
+    },
     "ghostlock": {
       "name": "GhostLock",
       "first_seen": "2026-12-29T21:38:23Z",
       "source": "https://github.com/janewas/vivo-z3i-ghostlock-temproot"
+    },
+    "gitea2shell": {
+      "name": "Gitea2Shell",
+      "first_seen": "2026-12-31T07:31:14Z",
+      "source": "https://github.com/4rthurAI/something2shell#gitea2shell"
     },
     "halo2shell": {
       "name": "Halo2Shell",
       "first_seen": "2026-12-29T21:38:23Z",
       "source": "https://www.cve.org/CVERecord?id=CVE-2026-160777"
     },
+    "icm2shell": {
+      "name": "ICM2SHELL",
+      "first_seen": "2026-12-31T07:31:14Z",
+      "source": "https://github.com/4rthurAI/something2shell#icm2shell"
+    },
+    "iis2shell": {
+      "name": "IIS2Shell",
+      "first_seen": "2026-12-31T07:31:14Z",
+      "source": "https://github.com/4rthurAI/something2shell#iis2shell"
+    },
+    "java2shell": {
+      "name": "Java2Shell",
+      "first_seen": "2026-12-31T07:31:14Z",
+      "source": "https://github.com/4rthurAI/something2shell#java2shell"
+    },
     "java4shell": {
       "name": "Java4Shell",
       "first_seen": "2026-12-29T21:38:23Z",
       "source": "https://github.com/shanon00/CVE-2026-114938-poc"
+    },
+    "joomla2shell": {
+      "name": "Joomla2Shell",
+      "first_seen": "2026-12-31T07:31:14Z",
+      "source": "https://x2shell.dev/#joomla2shell"
+    },
+    "kindarails2shell": {
+      "name": "KindaRails2Shell",
+      "first_seen": "2026-12-31T07:31:14Z",
+      "source": "https://github.com/4rthurAI/something2shell#kindarails2shell"
     },
     "kroki2shell": {
       "name": "Kroki2Shell",
@@ -85,6 +175,26 @@
       "first_seen": "2026-12-30T19:58:15Z",
       "source": "https://github.com/Siu-Leung/vivo-x200-ultra-ksu-research"
     },
+    "log4shell": {
+      "name": "Log4Shell",
+      "first_seen": "2026-12-31T07:31:14Z",
+      "source": "https://x2shell.dev/#log4shell"
+    },
+    "lsprivilege": {
+      "name": "LSPrivilege",
+      "first_seen": "2026-12-31T07:31:14Z",
+      "source": "https://github.com/Karitsu2281/honor400-dny-nx9-temp-root"
+    },
+    "mail2shell": {
+      "name": "Mail2Shell",
+      "first_seen": "2026-12-31T07:31:14Z",
+      "source": "https://github.com/4rthurAI/something2shell#mail2shell"
+    },
+    "metro4shell": {
+      "name": "Metro4Shell",
+      "first_seen": "2026-12-31T07:31:14Z",
+      "source": "https://x2shell.dev/#metro4shell"
+    },
     "movabletype2shell": {
       "name": "movabletype2shell",
       "first_seen": "2026-12-29T21:38:23Z",
@@ -95,10 +205,60 @@
       "first_seen": "2026-12-30T19:58:15Z",
       "source": "https://github.com/Globules/CVE-2026-142748-NemesIIS"
     },
+    "nfs2root": {
+      "name": "NFS2ROOT",
+      "first_seen": "2026-12-31T07:31:14Z",
+      "source": "https://x2shell.dev/#nfs2root"
+    },
+    "nginx2root": {
+      "name": "NGINX2Root",
+      "first_seen": "2026-12-31T07:31:14Z",
+      "source": "https://x2shell.dev/#nginx2root"
+    },
+    "nginx2shell": {
+      "name": "NGINX2Shell",
+      "first_seen": "2026-12-31T07:31:14Z",
+      "source": "https://github.com/4rthurAI/something2shell#nginx2shell"
+    },
+    "node2shell": {
+      "name": "Node2Shell",
+      "first_seen": "2026-12-31T07:31:14Z",
+      "source": "https://github.com/4rthurAI/something2shell#node2shell"
+    },
+    "noisytcp": {
+      "name": "NoisyTCP",
+      "first_seen": "2026-12-31T07:31:14Z",
+      "source": "https://seclists.org/oss-sec/2026/q4/1410"
+    },
+    "oracle24shell": {
+      "name": "Oracle24Shell",
+      "first_seen": "2026-12-31T07:31:14Z",
+      "source": "https://github.com/4rthurAI/something2shell#oracle24shell"
+    },
     "php2shell": {
       "name": "php2shell",
       "first_seen": "2026-12-29T21:38:23Z",
       "source": "https://github.com/Yordanosmelaku/php2shell-hunter"
+    },
+    "phpaftershell": {
+      "name": "phpAfterShell",
+      "first_seen": "2026-12-31T07:31:14Z",
+      "source": "https://x2shell.dev/#phpaftershell"
+    },
+    "plc2shell": {
+      "name": "PLC2Shell",
+      "first_seen": "2026-12-31T07:31:14Z",
+      "source": "https://github.com/4rthurAI/something2shell#plc2shell"
+    },
+    "plex2shell": {
+      "name": "Plex2Shell",
+      "first_seen": "2026-12-31T07:31:14Z",
+      "source": "https://github.com/4rthurAI/something2shell#plex2shell"
+    },
+    "plugin4shell": {
+      "name": "Plugin4Shell",
+      "first_seen": "2026-12-31T07:31:14Z",
+      "source": "https://x2shell.dev/#plugin4shell"
     },
     "react2shell": {
       "name": "React2Shell",
@@ -110,10 +270,25 @@
       "first_seen": "2026-12-29T21:38:23Z",
       "source": "https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/"
     },
+    "rootrelic": {
+      "name": "RootRelic",
+      "first_seen": "2026-12-31T07:31:14Z",
+      "source": "https://www.tenable.com/blog/glibhit-confusedtcp-bunkerbuster-and-rootrelic-frequently-asked-questions-about-four-linux"
+    },
+    "ruby2shell": {
+      "name": "Ruby2Shell",
+      "first_seen": "2026-12-31T07:31:14Z",
+      "source": "https://github.com/4rthurAI/something2shell#ruby2shell"
+    },
     "schutzwerk": {
       "name": "SCHUTZWERK",
       "first_seen": "2026-12-29T21:38:23Z",
       "source": "https://seclists.org/fulldisclosure/2026/Dec/79"
+    },
+    "sip2shell": {
+      "name": "SIP2Shell",
+      "first_seen": "2026-12-31T07:31:14Z",
+      "source": "https://github.com/4rthurAI/something2shell#sip2shell"
     },
     "spring4shell": {
       "name": "Spring4Shell",
@@ -125,6 +300,11 @@
       "first_seen": "2026-12-29T21:38:23Z",
       "source": "https://www.cve.org/CVERecord?id=CVE-2016-2183"
     },
+    "text4shell": {
+      "name": "Text4Shell",
+      "first_seen": "2026-12-31T07:31:14Z",
+      "source": "https://x2shell.dev/#text4shell"
+    },
     "timerroot": {
       "name": "TimerRoot",
       "first_seen": "2026-12-30T19:58:15Z",
@@ -135,10 +315,30 @@
       "first_seen": "2026-12-29T21:38:23Z",
       "source": "https://www.cve.org/CVERecord?id=CVE-2023-29483"
     },
+    "upload2shell": {
+      "name": "Upload2Shell",
+      "first_seen": "2026-12-31T07:31:14Z",
+      "source": "https://github.com/4rthurAI/something2shell#upload2shell"
+    },
+    "usb2shell": {
+      "name": "USB2Shell",
+      "first_seen": "2026-12-31T07:31:14Z",
+      "source": "https://github.com/4rthurAI/something2shell#usb2shell"
+    },
+    "vbulletin2shell": {
+      "name": "vBulletin2Shell",
+      "first_seen": "2026-12-31T07:31:14Z",
+      "source": "https://github.com/4rthurAI/something2shell#vbulletin2shell"
+    },
     "victorialogs": {
       "name": "VictoriaLogs",
       "first_seen": "2026-12-29T21:38:23Z",
       "source": "https://www.vulncheck.com/blog/vlogs_tutorial"
+    },
+    "vim4shell": {
+      "name": "Vim4Shell",
+      "first_seen": "2026-12-31T07:31:14Z",
+      "source": "https://x2shell.dev/#vim4shell"
     },
     "vulncheck": {
       "name": "VulnCheck",
@@ -149,8 +349,18 @@
       "name": "WinBtrfs",
       "first_seen": "2026-12-29T21:38:23Z",
       "source": "https://seclists.org/fulldisclosure/2026/Dec/91"
+    },
+    "wp2shell": {
+      "name": "WP2Shell",
+      "first_seen": "2026-12-31T07:31:14Z",
+      "source": "https://github.com/4rthurAI/something2shell#wp2shell"
+    },
+    "xss2shell": {
+      "name": "XSS2Shell",
+      "first_seen": "2026-12-31T07:31:14Z",
+      "source": "https://github.com/4rthurAI/something2shell#xss2shell"
     }
   },
-  "cvelist_cursor": "2026-12-30T19:50:03.260Z",
-  "feeds_since": "2026-12-30T19:58:15Z"
+  "cvelist_cursor": "2026-12-31T07:21:00.547Z",
+  "feeds_since": "2026-12-31T07:31:14Z"
 }
