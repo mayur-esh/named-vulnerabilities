@@ -68918,16 +68918,18 @@
     "first_seen_exploitation": "2026-12-28",
     "exploitation_sources": [
       "https://www.huntress.com/blog/halo2shell-halopsa",
-      "https://blog.previdian.com/halo2shell-halopsa/"
+      "https://blog.previdian.com/halo2shell-halopsa/",
+      "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
+      "https://github.com/cisagov/kev-data/blob/main/known_exploited_vulnerabilities.json"
     ],
-    "exploitation_note": "Huntress Update #2 (11:20 AM Eastern, 16:20 UTC, 28 December 2026): \"started seeing active exploitation of this vulnerability across our telemetry\"; one affected organization, three source addresses making 223 exploit requests, a User-Agent of Halo2Shell/1.0 among others, contained before escalation. The first_seen_exploitation value is the date of that report; Huntress gives no earlier first-seen time. Previdian (update of 28 December 2026) says Halo confirmed exploitation of unpatched self-hosted deployments and that Huntress found no evidence the code-execution stage completed. No threat actor named. Public proof of concept by Sean Bales since 27 December 2026 (MSPNightmare GitHub; folder not readable, robots). Not in CISA KEV catalog 2026.12.28. Halo's incident page could not be read (robots); BleepingComputer's report (19:59 UTC 28 December) could not be read, only its feed excerpt.",
+    "exploitation_note": "Huntress Update #2 (11:20 AM Eastern, 16:20 UTC, 28 December 2026): \"started seeing active exploitation of this vulnerability across our telemetry\"; one affected organization, three source addresses making 223 exploit requests, a User-Agent of Halo2Shell/1.0 among others, contained before escalation. The first_seen_exploitation value is the date of that report; Huntress gives no earlier first-seen time. Previdian (update of 28 December 2026) says Halo confirmed exploitation of unpatched self-hosted deployments and that Huntress found no evidence the code-execution stage completed. No threat actor named. Public proof of concept by Sean Bales since 27 December 2026 (MSPNightmare GitHub; folder not readable, robots). SecurityWeek (29 December 2026) reports the same single organization and quotes Halo: \"Hosted instances are all patched and show no evidence of compromise.\" Previdian's catalog lists it as exploited from 29 December 2026. CISA added it to KEV on 31 December 2026 (catalog 2026.12.31 as re-released 16:00:17 UTC on CISA's GitHub copy; known ransomware use Unknown; due 3 January 2027); the KEV notes cite Halo's page \"Checking for a Halo2Shell exploit\". The in_kev fields follow the repository's mirror of cisa.gov and change when that copy carries the new entry. Halo's incident page could not be read (robots); BleepingComputer's report (19:59 UTC 28 December) could not be read, only its feed excerpt.",
     "cwe": [
       "CWE-288"
     ],
     "cwe_source": "https://www.cve.org/CVERecord?id=CVE-2026-160777",
     "cve_record_affects": "Halo Service Solutions HaloPSA before 2.250.115; beta 2.251.0 to before 2.264.9",
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160777.json",
-    "checked_by": "Proposed by the 28 December 2026 evening sweep (moved from named_vulns_no_cve.json); CVE record read from cvelistV5 about 07:00 UTC 29 December 2026; Huntress, Previdian and VulnCheck read as stored copies of 28 December 2026"
+    "checked_by": "Proposed by the 28 December 2026 evening sweep (moved from named_vulns_no_cve.json); CVE record read from cvelistV5 about 07:00 UTC 29 December 2026; Huntress, Previdian and VulnCheck read as stored copies of 28 December 2026; 31 December 2026: CISA's GitHub copy of KEV catalog 2026.12.31 (16:00:17 UTC release) read with curl about 19:15 UTC, SecurityWeek read through WebFetch (stored copy 14:20 UTC 31 December 2026)"
   },
   {
     "cve": "CVE-2026-157642",
@@ -69613,5 +69615,106 @@
     "cve_record_affects": "MediaTek chipset (wlan)",
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/79xxx/CVE-2026-79062.json",
     "checked_by": "Found 30 December 2026 (Pacific) while testing Hacker News as a source; 40C3 talk page and schedule, MediaTek bulletin, ForeThreat and Previdian read through WebFetch (stored copies of 30 and 31 December 2026); CVE record read from cvelistV5 31 December 2026 UTC; KEV catalog 2026.12.30"
+  },
+  {
+    "cve": "CVE-2026-132519",
+    "alias": "d0wnp0ur",
+    "reference_url": "https://www.iverify.com/blog/attackers-build-d0wnp0ur-ios-27-exploit-kit",
+    "real_world_attack": null,
+    "attack_notes": null,
+    "in_kev": false,
+    "kev_date_added": null,
+    "kev_ransomware": null,
+    "discoverer": "iVerify Threat Intelligence Team and Report URI (found the kit in use); the exploit code's author is not named",
+    "feed_listed_date": null,
+    "feed_listed_date_note": "not in the Vulnerability Garden (1,376 entries, live feed read 31 December 2026 UTC); surfaced by news (Reuters story, then web search)",
+    "date_added": null,
+    "added_at": null,
+    "real_world_attack_source": null,
+    "name_cve_sources": [
+      "researcher_page"
+    ],
+    "cve_link_basis": "stated_by_source",
+    "cve_link_relation": null,
+    "cve_link_sources": [
+      "https://www.iverify.com/blog/attackers-build-d0wnp0ur-ios-27-exploit-kit",
+      "https://hol.org/blog/d0wnp0ur-ios-27-exploit-kit",
+      "https://cyberscoop.com/d0wnp0ur-ios-27-safari-exploit-kit-active-attacks-iverify/",
+      "https://support.apple.com/en-us/150141",
+      "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/132xxx/CVE-2026-132519.json"
+    ],
+    "cve_link_note": "The kit's entry point: a WebKit out-of-bounds write in Safari (CVE record published 14 December 2026; Apple's iOS 27.3 advisory of 14 December 2026, WebKit Bugzilla 328108, credit Apple). Fixed in Safari 27.3, iOS and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3 and visionOS 27.3. iVerify's post (iVerify Threat Intelligence Team with Report URI, 31 December 2026) says \"We call it d0wnp0ur\": an exploit kit for iOS 27 Safari that attackers built and tested on live websites. It uses CVE-2026-132519 to break into Safari and CVE-2026-113897 to read files outside Safari's sandbox. Report URI first saw it in use at 11:17 on 28 December 2026, about 14 hours after working exploit code was posted on GitHub (21:03, 27 December 2026; author not named). Targets iOS 27.0, 27.0.1, 27.2 and 27.2.1; iVerify advises iOS 27.3.1 or later, which includes both fixes. HOL (31 December 2026) also ties the name to both CVEs; CyberScoop (31 December 2026) gives only CVE-2026-132519. The CVE records and Apple's advisories do not use the name.",
+    "moved_from_no_cve_file": false,
+    "unconfirmed_candidate_cves": [],
+    "other_names_same_cve": [],
+    "discoverer_source": "https://www.iverify.com/blog/attackers-build-d0wnp0ur-ios-27-exploit-kit",
+    "exploitation_status": "exploitation_attempts_seen",
+    "threat_actors": [],
+    "malware_or_tools": [],
+    "campaigns": [],
+    "first_seen_exploitation": "2026-12-28",
+    "exploitation_sources": [
+      "https://www.iverify.com/blog/attackers-build-d0wnp0ur-ios-27-exploit-kit",
+      "https://cyberscoop.com/d0wnp0ur-ios-27-safari-exploit-kit-active-attacks-iverify/",
+      "https://hol.org/blog/d0wnp0ur-ios-27-exploit-kit"
+    ],
+    "exploitation_note": "Attempts against real visitors, success not confirmed. iVerify: the kit was loaded from a small number of websites (Turkish-language streaming sites and an Arabic-language adult video site, some possibly compromised); \"We saw no sign that any of these tests succeeded\" and \"We have not seen d0wnp0ur take cookies, messages or passwords from any device.\" The first_seen_exploitation value is Report URI's first sighting (28 December 2026). No threat actor named; iVerify assesses with moderate confidence that the attackers are Turkish-speaking. Public exploit code since 27 December 2026 (GitHub, author not named); HOL says the kit is based on a public exploit it calls sl0pra1n, which iVerify's post as read does not name. Code execution inside Safari was reached in iVerify's own tests, but not reliably. CISA ADP SSVC on the CVE record gives Exploitation: none (14 December 2026, before the kit appeared). Not in CISA KEV catalog 2026.12.31 (16:00:17 UTC release).",
+    "cwe": [
+      "CWE-787"
+    ],
+    "cwe_source": "https://www.cve.org/CVERecord?id=CVE-2026-132519",
+    "cve_record_affects": "Apple Safari, iOS and iPadOS, macOS and visionOS before 27.3; iPadOS before 26.7.4",
+    "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/132xxx/CVE-2026-132519.json",
+    "checked_by": "Proposed by the 31 December 2026 morning sweep. Rechecked 31 December 2026 UTC: CVE record read from cvelistV5 about 19:20 UTC; iVerify post (stored copy 15:12 UTC 31 December 2026), HOL (stored copy 17:59 UTC 31 December 2026), CyberScoop and Apple's iOS 27.3 advisory (stored copy 04:08 UTC 31 December 2026) read through WebFetch; CISA KEV catalog 2026.12.31 (both the 14:44:20 UTC release on the repository's mirror and the 16:00:17 UTC release on CISA's GitHub copy)."
+  },
+  {
+    "cve": "CVE-2026-113897",
+    "alias": "d0wnp0ur",
+    "reference_url": "https://www.iverify.com/blog/attackers-build-d0wnp0ur-ios-27-exploit-kit",
+    "real_world_attack": null,
+    "attack_notes": null,
+    "in_kev": false,
+    "kev_date_added": null,
+    "kev_ransomware": null,
+    "discoverer": "iVerify Threat Intelligence Team and Report URI (found the kit in use); the exploit code's author is not named",
+    "feed_listed_date": null,
+    "feed_listed_date_note": "not in the Vulnerability Garden (1,376 entries, live feed read 31 December 2026 UTC); surfaced by news (Reuters story, then web search)",
+    "date_added": null,
+    "added_at": null,
+    "real_world_attack_source": null,
+    "name_cve_sources": [
+      "researcher_page"
+    ],
+    "cve_link_basis": "stated_by_source",
+    "cve_link_relation": null,
+    "cve_link_sources": [
+      "https://www.iverify.com/blog/attackers-build-d0wnp0ur-ios-27-exploit-kit",
+      "https://hol.org/blog/d0wnp0ur-ios-27-exploit-kit",
+      "https://support.apple.com/en-us/149230",
+      "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/113xxx/CVE-2026-113897.json"
+    ],
+    "cve_link_note": "Used by the kit to read files outside Safari's Web Content sandbox (CVE record published 26 October 2026). Apple's iOS 27.2 advisory (released 26 October 2026, entry updated 14 December 2026, WebKit Process Model, WebKit Bugzilla 328129, credit Mohit Negi (RootXLabs.ai), Stan S, Luke Francis and Jackson Kuja) and the CVE record give the fix as Safari 27.2, iOS and iPadOS 27.2, macOS Golden Gate 27.2 and visionOS 27.2. iVerify's advice to move to 27.3.1 covers both CVEs and does not contradict this. iVerify's post (iVerify Threat Intelligence Team with Report URI, 31 December 2026) says \"We call it d0wnp0ur\": an exploit kit for iOS 27 Safari that attackers built and tested on live websites. It uses CVE-2026-132519 to break into Safari and CVE-2026-113897 to read files outside Safari's sandbox. Report URI first saw it in use at 11:17 on 28 December 2026, about 14 hours after working exploit code was posted on GitHub (21:03, 27 December 2026; author not named). Targets iOS 27.0, 27.0.1, 27.2 and 27.2.1; iVerify advises iOS 27.3.1 or later, which includes both fixes. HOL (31 December 2026) also ties the name to both CVEs; CyberScoop (31 December 2026) gives only CVE-2026-132519. The CVE records and Apple's advisories do not use the name.",
+    "moved_from_no_cve_file": false,
+    "unconfirmed_candidate_cves": [],
+    "other_names_same_cve": [],
+    "discoverer_source": "https://www.iverify.com/blog/attackers-build-d0wnp0ur-ios-27-exploit-kit",
+    "exploitation_status": "exploitation_attempts_seen",
+    "threat_actors": [],
+    "malware_or_tools": [],
+    "campaigns": [],
+    "first_seen_exploitation": "2026-12-28",
+    "exploitation_sources": [
+      "https://www.iverify.com/blog/attackers-build-d0wnp0ur-ios-27-exploit-kit",
+      "https://cyberscoop.com/d0wnp0ur-ios-27-safari-exploit-kit-active-attacks-iverify/",
+      "https://hol.org/blog/d0wnp0ur-ios-27-exploit-kit"
+    ],
+    "exploitation_note": "Attempts against real visitors, success not confirmed. iVerify: the kit was loaded from a small number of websites (Turkish-language streaming sites and an Arabic-language adult video site, some possibly compromised); \"We saw no sign that any of these tests succeeded\" and \"We have not seen d0wnp0ur take cookies, messages or passwords from any device.\" The first_seen_exploitation value is Report URI's first sighting (28 December 2026). No threat actor named; iVerify assesses with moderate confidence that the attackers are Turkish-speaking. Public exploit code since 27 December 2026 (GitHub, author not named); HOL says the kit is based on a public exploit it calls sl0pra1n, which iVerify's post as read does not name. On a virtual iPhone running iOS 27.0.1 the kit read one harmless system file and sent it to the attackers' server in 3 of 21 attempts (iVerify). CISA ADP SSVC on the CVE record gives Exploitation: none (3 November 2026). Not in CISA KEV catalog 2026.12.31 (16:00:17 UTC release).",
+    "cwe": [
+      "CWE-693"
+    ],
+    "cwe_source": "https://www.cve.org/CVERecord?id=CVE-2026-113897",
+    "cve_record_affects": "Apple Safari, iOS and iPadOS, macOS and visionOS before 27.2",
+    "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/113xxx/CVE-2026-113897.json",
+    "checked_by": "Proposed by the 31 December 2026 morning sweep. Rechecked 31 December 2026 UTC: CVE record read from cvelistV5 about 19:20 UTC; iVerify post (stored copy 15:12 UTC 31 December 2026), HOL (stored copy 17:59 UTC 31 December 2026), CyberScoop and Apple's iOS 27.2 advisory (stored copy 06:50 UTC 26 December 2026) read through WebFetch; CISA KEV catalog 2026.12.31 (both the 14:44:20 UTC release on the repository's mirror and the 16:00:17 UTC release on CISA's GitHub copy)."
   }
 ]
