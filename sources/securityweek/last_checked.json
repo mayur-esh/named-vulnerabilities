@@ -5,15 +5,15 @@
     "https://www.securityweek.com/category/vulnerabilities/feed/"
   ],
   "mirrored_file": "feed-items.json",
-  "checked_at": "2026-12-30T19:51:35Z",
-  "result": "updated",
-  "last_changed_at": "2026-12-30T19:51:35Z",
+  "checked_at": "2026-12-31T01:16:38Z",
+  "result": "unchanged",
+  "last_changed_at": "2026-12-30T19:51:36Z",
   "sha256": "98b962156ef1b50a5179357519f118d363b696d880f1c6fa37fd800f02db6482",
   "bytes": 43685,
   "entries": 81,
   "newest_item_published": "2026-12-30T17:34:33Z",
   "workflow": "Mirror Vulnerability Garden and security news feeds",
-  "run_number": 64,
-  "run_url": "https://github.com/mayur-esh/named-vulnerabilities/actions/runs/52827502893",
+  "run_number": 65,
+  "run_url": "https://github.com/mayur-esh/named-vulnerabilities/actions/runs/52877253996",
   "note": "checked_at is when this workflow last downloaded the source and found it valid; last_changed_at is when the mirrored file last changed. Written on every successful run."
 }
