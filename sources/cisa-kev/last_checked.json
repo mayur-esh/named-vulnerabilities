@@ -4,7 +4,7 @@
     "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
   ],
   "mirrored_file": "known_exploited_vulnerabilities.json",
-  "checked_at": "2026-12-30T22:14:56Z",
+  "checked_at": "2026-12-31T06:54:44Z",
   "result": "unchanged",
   "last_changed_at": "2026-12-30T16:18:44Z",
   "sha256": "5366a7d791b71dcb12d9b89432ff4c618ac70158e6c0521bcdf8cdcc527aa6fe",
@@ -13,7 +13,7 @@
   "catalog_version": "2026.12.30",
   "date_released": "2026-12-30T15:51:05.4745Z",
   "workflow": "Mirror CISA KEV catalog",
-  "run_number": 54,
-  "run_url": "https://github.com/mayur-esh/named-vulnerabilities/actions/runs/52850982742",
+  "run_number": 55,
+  "run_url": "https://github.com/mayur-esh/named-vulnerabilities/actions/runs/52919296768",
   "note": "checked_at is when this workflow last downloaded the source and found it valid; last_changed_at is when the mirrored file last changed. Written on every successful run."
 }
