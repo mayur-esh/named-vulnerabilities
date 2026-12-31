@@ -276,6 +276,49 @@
       },
       "reference_url_note": {
         "type": "string"
+      },
+      "exploitation_catalogs": {
+        "description": "Exploitation catalogs that list this CVE, as CIRCL Vulnerability-Lookup's KEV API reports them (see sources/evidence/catalogs.json). Written by scripts/exploitation_evidence.py; CISA is kept in in_kev instead.",
+        "type": "array",
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "catalog",
+            "exploited",
+            "status",
+            "first_seen",
+            "signals"
+          ],
+          "properties": {
+            "catalog": {
+              "type": "string",
+              "minLength": 1
+            },
+            "exploited": {
+              "type": "boolean"
+            },
+            "status": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "first_seen": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+            },
+            "signals": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        }
       }
     },
     "allOf": [

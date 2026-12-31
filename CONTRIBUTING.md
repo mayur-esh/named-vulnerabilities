@@ -25,6 +25,12 @@ Thank you for helping keep this dataset accurate. Every entry is a claim that so
 python3 scripts/named_vulns.py kev
 ```
 
+## Fields the workflows write
+
+`exploitation_catalogs` comes from CIRCL Vulnerability-Lookup's KEV API, written by `.github/workflows/exploitation-evidence.yml`. Do not edit it by hand. The same workflow fills `exploitation_status`, `exploitation_sources`, `first_seen_exploitation` and `exploitation_note` only where a row said nothing yet, and puts one sentence in front of a note a person wrote when it changes that row; it never changes any other status a person set, and never takes a status back.
+
+Rows whose `checked_by` says "Added automatically by the name leads workflow" were added by `.github/workflows/after-leads.yml` and are not reviewed yet. To take one out, delete it: `sources/name-leads/auto_added.json` keeps the name from coming back.
+
 ## How date_added is set
 
 `date_added` is the UTC day a row entered the dataset and `added_at` the UTC time, recorded from 14 and 15 December 2026 on. Rows that entered earlier keep both empty; the Vulnerability Garden listing date goes in `feed_listed_date`, never in `date_added`.

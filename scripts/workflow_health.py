@@ -28,6 +28,8 @@ CHECKS = (
     ("securityweek", "sources-mirror.yml", "every 2 hours", 6),
     ("cisa-kev", "kev-mirror.yml", "every 4 hours", 10),
     ("name-leads", "name-leads.yml", "every 6 hours", 13),
+    ("evidence", "exploitation-evidence.yml", "once a day", 50),
+    ("coverage", "after-leads.yml", "after each name leads run", 26),
 )
 
 
