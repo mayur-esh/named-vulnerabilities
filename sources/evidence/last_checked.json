@@ -1,0 +1,19 @@
+{
+  "note": "Written by scripts/exploitation_evidence.py on every run.",
+  "checked_at": "2026-12-31T21:58:36Z",
+  "api": "https://vulnerability.circl.lu/api/kev/",
+  "cves_asked": 1846,
+  "entries_read": 526,
+  "entries_from_unknown_catalogs": 0,
+  "cves_listed_per_catalog": {
+    "CIRCL": 6,
+    "ENISA": 31,
+    "Previdian": 232,
+    "Shadowserver": 51,
+    "SiberKapan": 5
+  },
+  "rows_with_changed_catalogs": 246,
+  "status_changes": 217,
+  "status_changes_for_review": 1,
+  "cves_waiting_for_a_later_run": 0
+}
