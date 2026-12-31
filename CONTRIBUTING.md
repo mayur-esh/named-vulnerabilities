@@ -19,7 +19,7 @@ Thank you for helping keep this dataset accurate. Every entry is a claim that so
 
 ## Fields you should not edit by hand
 
-`in_kev`, `kev_date_added` and `kev_ransomware` come from the CISA Known Exploited Vulnerabilities catalog. The maintainer refreshes them with:
+`in_kev`, `kev_date_added` and `kev_ransomware` come from the CISA Known Exploited Vulnerabilities catalog. The KEV workflow (`.github/workflows/kev-mirror.yml`) refreshes them every 4 hours from its stored copy of the catalog and opens an issue listing the rows it changed. It does not touch `exploitation_status`, `exploitation_note` or `exploitation_sources`; a person rereads those. To refresh by hand:
 
 ```
 python3 scripts/named_vulns.py kev
