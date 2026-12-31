@@ -66207,7 +66207,9 @@
     "cve_link_note": null,
     "moved_from_no_cve_file": false,
     "unconfirmed_candidate_cves": [],
-    "other_names_same_cve": [],
+    "other_names_same_cve": [
+      "Java2Shell"
+    ],
     "discoverer_source": "https://calif.io/java4shell/",
     "exploitation_status": null,
     "threat_actors": [],
@@ -66218,7 +66220,7 @@
     "exploitation_note": null,
     "cwe": [],
     "cwe_source": null,
-    "checked_by": null
+    "checked_by": "Other name Java2Shell added 30 December 2026: the finder (Calif) uses only Java4Shell; the something2shell tracker lists it as Java2Shell, and the GitHub repositories zake1god/java2shell, mylesagnew/java2shell-detection and akshutgoyal/Java4Shell (created 18 to 21 November 2026) describe CVE-2026-114938 by that name."
   },
   {
     "cve": "CVE-2026-115560",
@@ -67745,7 +67747,9 @@
     "cve_link_note": null,
     "moved_from_no_cve_file": false,
     "unconfirmed_candidate_cves": [],
-    "other_names_same_cve": [],
+    "other_names_same_cve": [
+      "IIS2Shell"
+    ],
     "discoverer_source": "https://www.slcyber.io/research/nemesiis",
     "exploitation_status": "exploited_in_wild",
     "threat_actors": [
@@ -67787,7 +67791,7 @@
       "CWE-94"
     ],
     "cwe_source": "https://www.cve.org/CVERecord?id=CVE-2026-142748",
-    "checked_by": "Unit 42 and Huntress pages and CVE record read 2026-12-14; Trend Micro notice read 2026-12-16 by the scheduled sweep; ESET blog (16 December 2026) and Microsoft security blog (last modified 17 December 2026) read 2026-12-21"
+    "checked_by": "Unit 42 and Huntress pages and CVE record read 2026-12-14; Trend Micro notice read 2026-12-16 by the scheduled sweep; ESET blog (16 December 2026) and Microsoft security blog (last modified 17 December 2026) read 2026-12-21; Other name IIS2Shell added 30 December 2026: the finder (Searchlight Cyber) uses only NemesIIS; the something2shell tracker lists it as IIS2Shell, and the GitHub repositories luizviana/iis2shell (created 9 December 2026) and sweetpotatohack/CVE-2026-142748 describe CVE-2026-142748 by that name."
   },
   {
     "cve": "CVE-2026-145705",

@@ -193,6 +193,23 @@ class Settle(unittest.TestCase):
         self.assertEqual(leads["leads"][0]["cves"], ["CVE-2026-145705"])
 
 
+    def test_a_cve_the_row_already_lists_as_a_candidate_is_not_news(self):
+        tmp = Path(tempfile.mkdtemp(prefix="name-leads-test-"))
+        (tmp / "named_cves_merged.json").write_text(json.dumps(
+            [{"alias": "Able2Shell", "cve": "CVE-2026-90436"}]))
+        (tmp / "named_vulns_no_cve.json").write_text(json.dumps(
+            [{"alias": "4EverAble2Shell", "cve": None, "later_cve_unconfirmed_candidates": ["CVE-2026-90436"]}]))
+        k = nl.Known(tmp, None)
+        shutil.rmtree(tmp)
+        now = dt.datetime(2026, 12, 30, tzinfo=dt.timezone.utc)
+        h = {"name": "4EverAble2Shell", "cves": ["CVE-2026-90436"], "url": "https://t", "kind": "name_tracker",
+             "source": "something2shell", "pattern": "tracker_entry", "evidence": "e", "title": "t"}
+        self.assertEqual(nl.merge([h], {}, k, now), [])
+        self.assertEqual(k.by_cve["CVE-2026-90436"], {"Able2Shell"})
+        leads = {"leads": [self.lead("4EverAble2Shell", ["CVE-2026-90436", "CVE-2026-2"], status="known_name_new_cve")]}
+        self.assertEqual(nl.settle(leads, k), [])
+        self.assertEqual(leads["leads"][0]["cves"], ["CVE-2026-2"])
+
 class Trackers(unittest.TestCase):
     MD = """# Something2shell
 

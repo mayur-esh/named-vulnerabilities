@@ -205,11 +205,11 @@
       "CVE-2026-129280",
       "CVE-2026-129286"
     ],
-    "later_cve_unconfirmed_note": "The curated source lists 4EverAble2Shell as an alias of Able2Shell with these CVEs; the Vulnerability Garden feed lists 4EverAble2Shell on its own with no CVE",
+    "later_cve_unconfirmed_note": "The curated source lists 4EverAble2Shell as an alias of Able2Shell with these CVEs; the Vulnerability Garden feed lists 4EverAble2Shell on its own with no CVE. Rapid7 (blog, read 30 December 2026) says a proof of concept that targets N-central, published on 12 November 2026, leverages CVE-2026-90436, and that the Legacy API exposed that Axis attack surface; the 4EverAble2Shell README needs the Legacy API and starts at the anonymous Axis SOAP endpoint, so CVE-2026-90436 is the chain's first stage; no source gives a CVE for the step to root, and the something2shell tracker also says no CVE covers the chain.",
     "cwe": [],
     "cwe_source": null,
-    "checked_by": "reference page read 2026-12-09",
-    "enriched_on": "2026-12-09",
+    "checked_by": "reference page read 2026-12-09; Rapid7 blog on CVE-2026-90436 read 30 December 2026",
+    "enriched_on": "2026-12-30",
     "real_world_attack_source": null,
     "discoverer_source": "https://github.com/MSPNightmare/CVEs/tree/main/0-Days/N-Central%20N-Able/4EverAble2Shell"
   },

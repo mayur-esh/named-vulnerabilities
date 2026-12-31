@@ -149,6 +149,10 @@ class Known:
         self.cves: dict[str, set[str]] = {}
         self.label: dict[str, str] = {}
         self.parts_of_aliases: set[str] = set()
+        # CVEs a row already records as possibly its own (unconfirmed_candidate_cves,
+        # later_cve_unconfirmed_candidates). They are not news for that name, so they raise no
+        # known_name_new_cve lead, but they do not count as the name's CVEs anywhere else.
+        self.listed: dict[str, set[str]] = {}
         for fname in ("named_cves_merged.json", "named_vulns_no_cve.json"):
             for r in load_json(data_dir / fname, []):
                 alias = r.get("alias") or ""
@@ -164,6 +168,8 @@ class Known:
                     s = self.cves.setdefault(k, set())
                     if r.get("cve"):
                         s.add(normalize_cve(r["cve"]))
+                    for c in (r.get("unconfirmed_candidate_cves") or []) + (r.get("later_cve_unconfirmed_candidates") or []):
+                        self.listed.setdefault(k, set()).add(normalize_cve(c))
         self.by_cve: dict[str, set[str]] = {}
         for k, cves in self.cves.items():
             for c in cves:
@@ -718,7 +724,7 @@ def merge(hits: list[dict], leads: dict, known: Known, now: dt.datetime, seen: d
             continue  # part of a longer name in the data, such as PHPocalypse in "PHP2Shell (PHPocalypse)"
         known_as = []
         if has is not None:
-            extra = [c for c in h["cves"] if c not in has]
+            extra = [c for c in h["cves"] if c not in has and c not in known.listed.get(k, ())]
             if not extra:
                 continue  # already in the dataset with these CVEs
             status = "known_name_new_cve"
@@ -785,7 +791,7 @@ def settle(leads: dict, known: Known) -> list[dict]:
             settled.append({"name": lead["name"], "why": "part of a longer name in the data"})
             continue
         if has is not None:
-            missing = sorted(c for c in lead.get("cves", []) if c not in has)
+            missing = sorted(c for c in lead.get("cves", []) if c not in has and c not in known.listed.get(k, ()))
             if not missing:
                 settled.append({"name": lead["name"], "why": "in the data with these CVEs"})
                 continue
