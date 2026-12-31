@@ -5,7 +5,7 @@
     "https://www.helpnetsecurity.com/tag/vulnerability/feed/"
   ],
   "mirrored_file": "feed-items.json",
-  "checked_at": "2026-12-31T18:04:30Z",
+  "checked_at": "2026-12-31T23:51:15Z",
   "result": "unchanged",
   "last_changed_at": "2026-12-31T09:48:26Z",
   "sha256": "df7b699e6dc09ed5791adce0bc5fd2dd8057dcb3fa8667d1e400052c9056d40c",
@@ -13,7 +13,7 @@
   "entries": 112,
   "newest_item_published": "2026-12-31T06:00:49Z",
   "workflow": "Mirror Vulnerability Garden and security news feeds",
-  "run_number": 67,
-  "run_url": "https://github.com/mayur-esh/named-vulnerabilities/actions/runs/53013624137",
+  "run_number": 68,
+  "run_url": "https://github.com/mayur-esh/named-vulnerabilities/actions/runs/53058021827",
   "note": "checked_at is when this workflow last downloaded the source and found it valid; last_changed_at is when the mirrored file last changed. Written on every successful run."
 }
