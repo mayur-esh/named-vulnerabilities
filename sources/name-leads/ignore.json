@@ -80,6 +80,8 @@
     "KSuRoot",
     "DFRoot",
     "DWRoot",
-    "customOpLibrary"
+    "customOpLibrary",
+    "WiFi",
+    "Wi-Fi"
   ]
 }

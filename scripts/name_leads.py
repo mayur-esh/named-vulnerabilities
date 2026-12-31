@@ -287,13 +287,15 @@ def distinctive(token: str, known: Known) -> bool:
 
 
 def find_names(text: str, known: Known, prose: bool = True, title: str | None = None,
-               title_names: bool = False) -> list[dict]:
+               title_names: bool = False, talk_title: bool = False) -> list[dict]:
     """Candidate names in one piece of text, strongest evidence first.
 
     prose is True for news and blog posts and False for CVE records, whose text is full of
     function, parameter and product names, so only the clearest patterns count there.
     title_names also reports any coined-looking word in the title of a post about a flaw; it is
-    meant for researcher and vendor blogs, whose titles often carry the name and little else."""
+    meant for researcher and vendor blogs, whose titles often carry the name and little else.
+    talk_title is for conference talk titles, where "frag8: How One WiFi Driver Bug..." gives the name
+    before the colon even when it is written in lower case with digits, which other text does not."""
     found: dict[str, dict] = {}
     ranks = {"naming_phrase": 0, "name_cve_pair": 1, "title_lead": 1, "quoted_name": 1, "name_before_noun": 2,
              "title_name": 3, "name_shape": 3}
@@ -344,9 +346,12 @@ def find_names(text: str, known: Known, prose: bool = True, title: str | None = 
     if prose:
         if title and flaw_context(0, min(len(text), 400)):
             m = TITLE_LEAD.match(title)
-            if m and not MONTHS & {w.lower() for w in m.group("n").split()} \
-                    and (distinctive(m.group("n").split()[0], known) or name_shaped(m.group("n"), known.parts)):
-                add(m.group("n"), "title_lead", m, title)
+            lead = m.group("n") if m else ""
+            talk_lead = talk_title and len(lead) >= 4 and re.fullmatch(r"[a-z]+\d+[a-z0-9]*", lead) \
+                and name_key(lead) not in known.products
+            if m and not MONTHS & {w.lower() for w in lead.split()} \
+                    and (distinctive(lead.split()[0], known) or name_shaped(lead, known.parts) or talk_lead):
+                add(lead, "title_lead", m, title)
             for m in re.finditer(r"[A-Za-z0-9][\w!]*", title if title_names else ""):
                 tok = m.group(0).rstrip("!")
                 if re.match(r"-(?:SA|ADV|VU|\d)", title[m.end():m.end() + 4], re.I):
@@ -517,8 +522,11 @@ def fetch(url: str, repo: str) -> bytes:
     return body
 
 
-def parse_feed(body: bytes) -> list[dict]:
-    """Items of an RSS 2.0, RSS 1.0 or Atom feed: title, link, published, text."""
+def parse_feed(body: bytes, untitled: bool = False) -> list[dict]:
+    """Items of an RSS 2.0, RSS 1.0 or Atom feed: title, link, published, text.
+
+    untitled is for feeds whose items have no title, such as a Mastodon hashtag feed (format
+    mastodon_rss): the first 200 characters of the post stand in for the title."""
     root = ET.fromstring(body)
     local = lambda el: el.tag.rsplit("}", 1)[-1]
     items = []
@@ -547,6 +555,8 @@ def parse_feed(body: bytes) -> list[dict]:
                 when = parse_date_any(fields[k].text.strip())
                 if when:
                     break
+        if not title and untitled:
+            title = body_text[:200]
         if title and link.startswith("https://"):
             items.append({"title": title, "link": link, "published": iso(when) if when else None,
                           "text": body_text})
@@ -752,7 +762,7 @@ def download_feeds(feeds: list[dict], repo: str, cache: Path | None, offline: bo
                 return f["id"], parse_tracker(body, f), None
             if f.get("format") == "hn_search_json":
                 return f["id"], parse_hn_search(body), None
-            return f["id"], parse_feed(body), None
+            return f["id"], parse_feed(body, untitled=f.get("format") == "mastodon_rss"), None
         except Exception as e:  # one broken feed must not stop the others
             reason = getattr(e, "reason", None)
             detail = f"{e}" if not isinstance(e, urllib.error.URLError) or isinstance(e, urllib.error.HTTPError) \
@@ -774,7 +784,8 @@ def scan_items(items: list[dict], meta: dict, since: dt.datetime | None, known: 
             continue
         text = f"{it['title']}\n{it.get('text') or it.get('excerpt') or ''}"
         for f in find_names(text, known, prose=True, title=it["title"],
-                            title_names=meta["kind"] in ("researcher_feed", "mailing_list")):
+                            title_names=meta["kind"] in ("researcher_feed", "mailing_list", "conference"),
+                            talk_title=meta["kind"] == "conference"):
             if name_key(f["name"]) in own or name_key(f["name"].split("-")[0]) in own:
                 continue
             hits.append({**f, "cves": sorted(set(it.get("cves") or []) | set(cves_in(text))),

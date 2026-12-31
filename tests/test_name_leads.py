@@ -136,6 +136,30 @@ class Feeds(unittest.TestCase):
         with self.assertRaises(KeyError):
             nl.parse_hn_search(b'{"message": "error"}')
 
+    def test_mastodon_items_without_titles(self):
+        body = b"""<?xml version="1.0"?><rss version="2.0"><channel><title>#0day</title>
+          <item><link>https://mastodon.social/@lab/1</link><pubDate>Tue, 29 Dec 2026 12:01:48 +0000</pubDate>
+          <description>&lt;p&gt;We found a kernel flaw we dubbed GhostRing, fixed today.&lt;/p&gt;</description></item>
+          <item><link>http://mastodon.social/@lab/2</link><description>plain http is skipped</description></item>
+        </channel></rss>"""
+        self.assertEqual(nl.parse_feed(body), [])
+        items = nl.parse_feed(body, untitled=True)
+        self.assertEqual([i["link"] for i in items], ["https://mastodon.social/@lab/1"])
+        self.assertTrue(items[0]["title"].startswith("We found a kernel flaw"))
+        hits = nl.scan_items(items, {"kind": "community", "source": "Mastodon #0day"}, None, known())
+        self.assertEqual([h["name"] for h in hits], ["GhostRing"])
+
+    def test_conference_talk_titles(self):
+        titles = ["frag8: How One WiFi Driver Bug Hits Every Router That Ships It", "40C3: Opening Ceremony",
+                  "Notes from AI Hell", "arm64: A Tour of the New Instructions"]
+        items = [{"title": t, "link": f"https://media.ccc.de/v/{i}", "published": None, "text": ""}
+                 for i, t in enumerate(titles)]
+        meta = {"kind": "conference", "source": "media.ccc.de recordings", "id": "media-ccc"}
+        self.assertEqual([h["name"] for h in nl.scan_items(items, meta, None, known())], ["frag8"])
+        # The same title in a news feed does not give a lower-case name such as frag8.
+        news = {"kind": "community", "source": "Hacker News (news.ycombinator.com)"}
+        self.assertEqual([h["name"] for h in nl.scan_items(items, news, None, known())], [])
+
     def test_banned_source_is_skipped(self):
         items = [{"title": "Researchers dubbed it ZeroBleed vulnerability", "link": "https://thehackernews.com/x",
                   "published": "2026-12-28T00:00:00Z"}]
@@ -352,9 +376,11 @@ class Files(unittest.TestCase):
             self.assertTrue(f["url"].startswith("https://"), f["id"])
             self.assertFalse(nl.is_banned(f["url"]), f["id"])
             self.assertIn(f["kind"], ("researcher_feed", "vendor_feed", "mailing_list", "research_papers",
-                                      "community", "name_tracker"))
+                                      "community", "name_tracker", "conference"))
             if f["kind"] == "community":
-                self.assertEqual(f.get("format"), "hn_search_json", f["id"])
+                self.assertIn(f.get("format"), ("hn_search_json", "mastodon_rss"), f["id"])
+            if f.get("format") == "mastodon_rss":
+                self.assertEqual(f["kind"], "community", f["id"])
             if f["kind"] == "name_tracker":
                 self.assertIn(f.get("format"), ("markdown_table", "x2shell_json"), f["id"])
             if f.get("format") == "html_index":
