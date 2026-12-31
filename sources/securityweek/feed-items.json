@@ -7,6 +7,44 @@
   "note": "Title, link, date, categories and a short excerpt of each post from the last 30 days, from the feeds listed. Read the article on securityweek.com for the full text.",
   "items": [
     {
+      "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
+      "link": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
+      "published": "2026-12-31T10:47:21Z",
+      "categories": [
+        "Artificial Intelligence",
+        "Data Breaches",
+        "In Other News"
+      ],
+      "excerpt": "Other noteworthy stories that might have slipped under the radar: Pentagon unveils new cyber strategy, ZeroTier hacked via suspected zero-day, Google adds cryptanalysis safeguards."
+    },
+    {
+      "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
+      "link": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
+      "published": "2026-12-31T10:30:44Z",
+      "categories": [
+        "Vulnerabilities",
+        "CISA KEV",
+        "exploited",
+        "Featured",
+        "VMware",
+        "vulnerability"
+      ],
+      "excerpt": "CVE-2026-149566 is a high-severity authenticated command injection in sendmail workflow that leads to arbitrary command execution."
+    },
+    {
+      "title": "Zoho Customer Data Exfiltrated in Social Engineering Attack",
+      "link": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/",
+      "published": "2026-12-31T10:11:07Z",
+      "categories": [
+        "Data Breaches",
+        "data breach",
+        "Featured",
+        "social engineering",
+        "Zoho"
+      ],
+      "excerpt": "Hackers compromised two employee accounts and used them to copy customer information from Zoho’s systems."
+    },
+    {
       "title": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
       "link": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/",
       "published": "2026-12-31T08:33:19Z",
