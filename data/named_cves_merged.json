@@ -69513,5 +69513,55 @@
     "cve_record_affects": "libdbus (dbus) as shipped in Red Hat Enterprise Linux and other Red Hat products",
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/143xxx/CVE-2026-143951.json",
     "checked_by": "Proposed by the 30 December 2026 evening sweep; Ikotas Labs article (stored copy 09:54 UTC 30 December 2026), D-Bus oss-security announcement, atmarkIT article of 28 December 2026 and Previdian CVE page read through WebFetch; CVE record read from cvelistV5 31 December 2026 UTC; KEV catalog 2026.12.30"
+  },
+  {
+    "cve": "CVE-2026-105519",
+    "alias": "IISplice",
+    "reference_url": "https://www.miggo.io/post/iisplice-cve-2026-105519-iis-authentication-bypass",
+    "real_world_attack": null,
+    "attack_notes": null,
+    "in_kev": true,
+    "kev_date_added": "2026-12-10",
+    "kev_ransomware": "Unknown",
+    "discoverer": null,
+    "feed_listed_date": null,
+    "feed_listed_date_note": "not in the Vulnerability Garden (1,376 entries, read 31 December 2026 UTC); reported by M on 30 December 2026",
+    "date_added": null,
+    "added_at": null,
+    "real_world_attack_source": null,
+    "name_cve_sources": [
+      "researcher_page"
+    ],
+    "cve_link_basis": "stated_by_source",
+    "cve_link_relation": null,
+    "cve_link_sources": [
+      "https://www.miggo.io/post/iisplice-cve-2026-105519-iis-authentication-bypass",
+      "https://www.morado.io/blog/microsoft-iis-aspnet-http-sys-exposure",
+      "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/105xxx/CVE-2026-105519.json"
+    ],
+    "cve_link_note": "Miggo (13 December 2026) and Morado Threat Research (17 December 2026) both use the name IISplice for CVE-2026-105519; neither says who coined it. The CVE record (Microsoft CNA, published 10 December 2026) and CISA KEV do not use the name. IIS path equivalence flaw that lets an unauthenticated request get around ASP.NET Forms authentication with configuration-based access rules. Fixed in the Microsoft out-of-band update of 10 December 2026. Separate from NemesIIS (CVE-2026-142748) and IIS2Bleed (CVE-2026-145705).",
+    "moved_from_no_cve_file": false,
+    "unconfirmed_candidate_cves": [],
+    "other_names_same_cve": [],
+    "discoverer_source": null,
+    "exploitation_status": "exploited_in_wild",
+    "threat_actors": [],
+    "malware_or_tools": [],
+    "campaigns": [],
+    "first_seen_exploitation": "2026-12-09",
+    "exploitation_sources": [
+      "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-105519",
+      "https://www.helpnetsecurity.com/2026/12/11/microsoft-iis-cve-2026-105519-exploitation/",
+      "https://www.miggo.io/post/iisplice-cve-2026-105519-iis-authentication-bypass",
+      "https://previdian.com/CVE-2026-105519"
+    ],
+    "exploitation_note": "CISA added the CVE to KEV on 10 December 2026 (ransomware use Unknown), and Microsoft says it is aware of active exploitation (Help Net Security). The first_seen_exploitation value is the first attempt in GreyNoise telemetry, 07:08 UTC 9 December 2026, as cited by Miggo; Previdian records a third-party exploitation report dated 8 December 2026. Previdian sensors logged 78 attempts from 16 addresses between 12 and 29 December 2026; attempts do not show a successful attack. No threat actor named. Public proof of concept: yes, third-party repositories since 11 December 2026 (for example dinosn/CVE-2026-105519), unverified.",
+    "cwe": [
+      "CWE-41"
+    ],
+    "cwe_source": "https://www.cve.org/CVERecord?id=CVE-2026-105519",
+    "cve_record_affects": "Microsoft Internet Information Services (Windows 10, Windows 11, Windows Server 2016 through 2025) and Visual Studio 2017 through 2026",
+    "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/105xxx/CVE-2026-105519.json",
+    "checked_by": "Reported by M and checked 30 December 2026 (Pacific); Miggo post (stored copy 09:50 UTC 30 December 2026), Morado post, Help Net Security and Previdian CVE page read through WebFetch; CVE record read from cvelistV5 31 December 2026 UTC; KEV catalog 2026.12.30"
   }
 ]
