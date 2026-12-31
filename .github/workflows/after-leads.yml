@@ -1,0 +1,124 @@
+name: Add rows from strong leads and measure coverage
+
+# Runs after each successful name leads run. scripts/auto_rows.py adds a row for each lead strong
+# enough to need no person first (a new name, one published CVE, two web sites that name it, one
+# that ties it to the CVE; at most 5 a run), and records each name in
+# sources/name-leads/auto_added.json so a row a person removes does not come back. Then
+# scripts/coverage.py writes sources/coverage/coverage.json: how complete the data is without
+# Vulnerability Garden. Rebuilds the bundle, runs the same checks as Validate and commits. When rows
+# were added, opens an issue (or comments on the open one) listing them for a person to review.
+
+on:
+  workflow_run:
+    workflows: ["Find named vulnerability leads"]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: after-leads
+  cancel-in-progress: false
+
+jobs:
+  rows:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+      issues: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      ISSUE_TITLE: "Rows added automatically from name leads: please review"
+      LIMIT: "5"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          filter: blob:none
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install jsonschema
+        run: python -m pip install --require-hashes --no-deps -r requirements.lock
+
+      - name: Add rows, measure coverage, check and commit
+        id: apply
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3 4 5; do
+            git fetch --no-tags origin "$GITHUB_REF_NAME"
+            git reset --quiet --hard FETCH_HEAD
+            base=$(git rev-parse HEAD)
+            python scripts/auto_rows.py apply --limit "$LIMIT" --changes "$RUNNER_TEMP/rows.json"
+            python scripts/coverage.py write
+            python scripts/named_vulns.py build
+            python scripts/named_vulns.py validate
+            python scripts/named_vulns.py build --check
+            python scripts/named_vulns.py history --base "$base"
+            python -m unittest discover -s tests
+            added=$(python -I -c 'import json,sys; print(len(json.load(open(sys.argv[1]))["added"]))' "$RUNNER_TEMP/rows.json")
+            if [ "$added" -gt 0 ]; then
+              message="Rows added automatically from name leads: $added"
+            else
+              message="Coverage measured, no rows added"
+            fi
+            git add -u -- data dist CITATION.cff .zenodo.json
+            git add -- sources/coverage/coverage.json sources/coverage/last_checked.json
+            [ -f sources/name-leads/auto_added.json ] && git add -- sources/name-leads/auto_added.json
+            if git diff --cached --quiet; then
+              echo "Nothing to commit."
+              echo "added=0" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+            git commit --quiet -m "$message"
+            if git push origin "HEAD:$GITHUB_REF_NAME"; then
+              echo "Saved: $message."
+              echo "added=$added" >> "$GITHUB_OUTPUT"
+              echo "commit=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+            # Someone pushed in between. Start again from the newest commit rather than rebasing,
+            # because a rebase of the rebuilt bundle can conflict.
+            sleep $((attempt * 10 + RANDOM % 10))
+          done
+          echo "::error::Could not push after 5 tries."
+          exit 1
+
+      - name: Open an issue, or comment on the open one, for the rows added
+        if: steps.apply.outputs.added != '' && steps.apply.outputs.added != '0'
+        env:
+          COMMIT: ${{ steps.apply.outputs.commit }}
+        run: |
+          set -euo pipefail
+          python -I - "$RUNNER_TEMP/rows.json" > "$RUNNER_TEMP/issue.md" <<'PY'
+          import json, os, sys
+          d = json.load(open(sys.argv[1]))
+          server, repo = os.environ["GITHUB_SERVER_URL"], os.environ["GITHUB_REPOSITORY"]
+          print("These rows were added automatically from name leads and are not reviewed yet:")
+          print()
+          for r in d["added"]:
+              print(f"- {r['alias']} ({r['cve']}): {r['reference_url']}")
+          print()
+          print("Check each name and CVE on its source, fill discoverer and exploitation, and set checked_by.")
+          print("To take a row out, delete it; sources/name-leads/auto_added.json keeps the name from coming back.")
+          print()
+          print(f"Commit: {server}/{repo}/commit/{os.environ['COMMIT']}")
+          print(f"Run: {server}/{repo}/actions/runs/{os.environ['GITHUB_RUN_ID']}")
+          PY
+          number=$(gh api -X GET --paginate "repos/$GITHUB_REPOSITORY/issues" -f state=open -f per_page=100 \
+            --jq '.[] | select(.pull_request == null and .title == $ENV.ISSUE_TITLE and .user.login == "github-actions[bot]") | .number' \
+            | head -n 1)
+          if [ -n "$number" ]; then
+            gh api -X POST "repos/$GITHUB_REPOSITORY/issues/$number/comments" -F body=@"$RUNNER_TEMP/issue.md" > /dev/null
+            echo "Commented on issue #$number."
+          else
+            number=$(gh api -X POST "repos/$GITHUB_REPOSITORY/issues" -f title="$ISSUE_TITLE" -F body=@"$RUNNER_TEMP/issue.md" --jq .number)
+            echo "Opened issue #$number."
+          fi
