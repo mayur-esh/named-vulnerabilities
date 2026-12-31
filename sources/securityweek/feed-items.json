@@ -7,6 +7,18 @@
   "note": "Title, link, date, categories and a short excerpt of each post from the last 30 days, from the feeds listed. Read the article on securityweek.com for the full text.",
   "items": [
     {
+      "title": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
+      "link": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/",
+      "published": "2026-12-31T08:33:19Z",
+      "categories": [
+        "Data Protection",
+        "Government",
+        "Featured",
+        "PQC"
+      ],
+      "excerpt": "Agencies say DSA, old Diffie-Hellman groups and pairing-based cryptography need immediate attention, with P-256 and Ed25519 next."
+    },
+    {
       "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
       "link": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
       "published": "2026-12-30T17:34:33Z",
