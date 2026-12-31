@@ -13,6 +13,13 @@ on:
   schedule:
     # Every 6 hours, 20 minutes after the sources mirror so its news copies are fresh.
     - cron: "57 */6 * * *"
+  # GitHub drops scheduled runs when Actions is busy: between 29 and 31 December 2026 this schedule
+  # gave about one run a day instead of four. Running after each successful sources mirror run as
+  # well gives the leads the fresh news copies and more runs a day. The concurrency group below
+  # keeps two runs from overlapping.
+  workflow_run:
+    workflows: ["Mirror Vulnerability Garden and security news feeds"]
+    types: [completed]
   workflow_dispatch:
 
 permissions:
@@ -24,6 +31,7 @@ concurrency:
 
 jobs:
   leads:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     timeout-minutes: 20
     permissions:
