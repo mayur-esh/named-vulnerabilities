@@ -69526,8 +69526,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden (1,376 entries, read 31 December 2026 UTC); reported by M on 30 December 2026",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2026-12-31",
+    "added_at": "2026-12-31T07:29:32Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "researcher_page"
