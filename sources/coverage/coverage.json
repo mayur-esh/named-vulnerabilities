@@ -1,0 +1,213 @@
+{
+  "note": "Written by scripts/coverage.py after each name leads run.",
+  "checked_at": "2026-12-31T22:00:44Z",
+  "garden": {
+    "names": 1372,
+    "same_name": 1079,
+    "other_name_same_cve": 9,
+    "left_out_on_purpose": 278,
+    "gaps": 6
+  },
+  "gaps": [
+    {
+      "name": "Skill Rotsquatting",
+      "garden_date": "2026-12-25",
+      "cves": []
+    },
+    {
+      "name": "GPUScope",
+      "garden_date": "2026-12-22",
+      "cves": []
+    },
+    {
+      "name": "DRAWNAPART",
+      "garden_date": "2026-12-22",
+      "cves": []
+    },
+    {
+      "name": "Hot Pixels",
+      "garden_date": "2026-12-22",
+      "cves": []
+    },
+    {
+      "name": "Etherscape",
+      "garden_date": "2026-12-15",
+      "cves": [
+        "CVE-2024-23497"
+      ]
+    },
+    {
+      "name": "Shell2Doom",
+      "garden_date": "2026-12-10",
+      "cves": []
+    }
+  ],
+  "other_names": [
+    {
+      "garden": "Dynamic Weird Machine Programming",
+      "ours": [
+        "Nginx2Shell",
+        "nginx2root"
+      ]
+    },
+    {
+      "garden": "MTEscape",
+      "ours": [
+        "DirtyCred",
+        "RetSpill",
+        "SLUBStick"
+      ]
+    },
+    {
+      "garden": "TAA",
+      "ours": [
+        "ZombieLoad TAA"
+      ]
+    },
+    {
+      "garden": "L1DES",
+      "ours": [
+        "CacheOut / L1D Eviction Sampling (L1DES)",
+        "SGAxe"
+      ]
+    },
+    {
+      "garden": "TLStorm 2",
+      "ours": [
+        "TLStorm 2.0"
+      ]
+    },
+    {
+      "garden": "Kerberos Bronze Bit Attack",
+      "ours": [
+        "Bronze Bit"
+      ]
+    },
+    {
+      "garden": "CacheOut",
+      "ours": [
+        "CacheOut / L1D Eviction Sampling (L1DES)",
+        "SGAxe"
+      ]
+    },
+    {
+      "garden": "Shellshock (Bashdoor)",
+      "ours": [
+        "Shellshock"
+      ]
+    },
+    {
+      "garden": "Drupalgeddon 2",
+      "ours": [
+        "Drupalgeddon 2.0"
+      ]
+    }
+  ],
+  "only_ours": {
+    "count": 58,
+    "names": [
+      "ArcaneDoor",
+      "BadCam",
+      "Blacksmith",
+      "Bronze Bit",
+      "Brotlipocalypse",
+      "CacheOut / L1D Eviction Sampling (L1DES)",
+      "Chimay-Red",
+      "CHIMERA-FW",
+      "CHIMERA-HW",
+      "CoDe16",
+      "d0wnp0ur",
+      "DARKLANTERN",
+      "DoubleQlik",
+      "Drupalgeddon 2.0",
+      "EclipsedWing",
+      "EmeraldThread",
+      "ENDLESSDOORS",
+      "Escape2Shell",
+      "EskimoRoll",
+      "FakeReply",
+      "Frag Gap",
+      "frag8",
+      "Fruit",
+      "GDM2ROOT",
+      "Gitea2shell",
+      "Glass Cage",
+      "glib*hit",
+      "Hot Potato",
+      "IISplice",
+      "Kroki2Shell",
+      "KSMBDrain",
+      "LazyFP",
+      "Logback",
+      "Mangoose",
+      "movabletype2shell",
+      "n0Auth",
+      "PhantomFix",
+      "PromptJack",
+      "Rat5ak",
+      "RootRelic",
+      "RYZENFALL",
+      "ShadyShader",
+      "Shellshock",
+      "SIP2Shell",
+      "Sleeping Bouncer",
+      "Slowloris",
+      "SonicBoom",
+      "SPEAKINGSTONE",
+      "SyncJack",
+      "SysOwned",
+      "TLStorm 2.0",
+      "Toast Overlay",
+      "Training Solo",
+      "TRAVERTINE",
+      "Windows Downdate",
+      "XZ Utils Backdoor",
+      "ZeroQlik",
+      "ZombieLoad TAA"
+    ]
+  },
+  "since_dated": {
+    "ours_first": 1,
+    "same_day": 4,
+    "garden_first": 11,
+    "garden_first_days": [
+      4,
+      1,
+      1,
+      2,
+      305,
+      4,
+      4,
+      1,
+      1,
+      1,
+      1
+    ],
+    "ours_only": 12,
+    "ours_only_names": [
+      "d0wnp0ur",
+      "Escape2Shell",
+      "FakeReply",
+      "frag8",
+      "Gitea2shell",
+      "glib*hit",
+      "IISplice",
+      "Kroki2Shell",
+      "movabletype2shell",
+      "RootRelic",
+      "SIP2Shell",
+      "SyncJack"
+    ]
+  },
+  "garden_last_30_days": {
+    "names": 32,
+    "missing": [
+      "Skill Rotsquatting",
+      "GPUScope",
+      "DRAWNAPART",
+      "Hot Pixels",
+      "Etherscape",
+      "Shell2Doom"
+    ]
+  }
+}
