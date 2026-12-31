@@ -355,6 +355,11 @@
       "first_seen": "2026-12-29T21:38:23Z",
       "source": "https://www.vulncheck.com/blog/vlogs_tutorial"
     },
+    "weechat": {
+      "name": "WeeChat",
+      "first_seen": "2026-12-31T23:52:13Z",
+      "source": "https://seclists.org/oss-sec/2026/q4/1423"
+    },
     "winbtrfs": {
       "name": "WinBtrfs",
       "first_seen": "2026-12-29T21:38:23Z",
@@ -371,6 +376,6 @@
       "source": "https://github.com/4rthurAI/something2shell#xss2shell"
     }
   },
-  "cvelist_cursor": "2026-12-31T20:16:51.403Z",
-  "feeds_since": "2026-12-31T20:18:18Z"
+  "cvelist_cursor": "2026-12-31T23:49:02.907Z",
+  "feeds_since": "2026-12-31T23:52:13Z"
 }

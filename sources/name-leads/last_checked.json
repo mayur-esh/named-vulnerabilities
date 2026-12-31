@@ -1,14 +1,19 @@
 {
-  "checked_at": "2026-12-31T20:18:18Z",
-  "cve_records_changed": 27,
-  "cve_records_read": 27,
+  "checked_at": "2026-12-31T23:52:13Z",
+  "cve_records_changed": 61,
+  "cve_records_read": 61,
   "cve_records_not_found": 0,
   "deltalog_reaches_last_scan": true,
   "feeds_read": 29,
   "feeds_failed": [],
   "feed_errors": {},
-  "new_or_changed_leads": 0,
+  "new_or_changed_leads": 1,
   "leads_kept": 15,
-  "leads_settled": [],
-  "run_url": "https://github.com/mayur-esh/named-vulnerabilities/actions/runs/53032059660"
+  "leads_settled": [
+    {
+      "name": "iMessage",
+      "why": "on the ignore list"
+    }
+  ],
+  "run_url": "https://github.com/mayur-esh/named-vulnerabilities/actions/runs/53058110893"
 }
