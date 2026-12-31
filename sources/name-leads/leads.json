@@ -332,5 +332,5 @@
     }
   ],
   "note": "Leads for named vulnerabilities, found without Vulnerability Garden. A lead is not data: confirm the name and every CVE from the researcher's write-up or the vendor advisory before adding a row. News sites are leads only. Kept for 60 days after last seen.",
-  "generated_at": "2026-12-31T07:31:14Z"
+  "generated_at": "2026-12-31T08:08:31Z"
 }
