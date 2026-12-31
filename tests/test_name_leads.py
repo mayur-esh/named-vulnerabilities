@@ -10,6 +10,7 @@ from __future__ import annotations
 import datetime as dt
 import importlib.util
 import json
+import re
 import shutil
 import subprocess
 import tempfile
@@ -356,8 +357,45 @@ class Files(unittest.TestCase):
                 self.assertEqual(f.get("format"), "hn_search_json", f["id"])
             if f["kind"] == "name_tracker":
                 self.assertIn(f.get("format"), ("markdown_table", "x2shell_json"), f["id"])
+            if f.get("format") == "html_index":
+                self.assertEqual(f["kind"], "researcher_feed", f["id"])
+                re.compile(f["item_path"])
         json.loads((ROOT / "sources" / "name-leads" / "ignore.json").read_text())
 
+
+
+class NewsPages(unittest.TestCase):
+    FEED = {"id": "lab", "url": "https://lab.example/en/news", "format": "html_index",
+            "item_path": r"/en/news/\d{4}-\d{2}-\d{2}(?:-\d+)?",
+            "labels": ["Research & Development", "Competitions & Events"]}
+    PAGE = b"""<!doctype html><html><body><nav><a href="/en/news">News</a><a href="/en/about">About</a></nav>
+    <ul>
+    <li><a href="/en/news/2026-12-28-2"><time datetime="2026-12-28">2026-12-28</time><span>Research &amp; Development</span>
+      <h3>Lab discovers RootRelic in rsyslog</h3><p>We call it RootRelic (CVE-2026-151656).</p><span>Read more &#8599;</span></a></li>
+    <li><a href="https://lab.example/en/news/2026-12-12"><div>2026-12-12</div><div>Research &amp; Development</div>
+      <div>FakeReply: A D-Bus Vulnerability Allows Privilege Escalation to Root</div><div>Present since 2002.</div></a></li>
+    <li><a href="/en/news/2026-12-12">duplicate link to the same post</a></li>
+    <li><a href="https://elsewhere.example/en/news/2026-12-01">another site</a></li>
+    </ul></body></html>"""
+
+    def test_reads_each_post_link(self):
+        items = nl.parse_html_index(self.PAGE, self.FEED)
+        self.assertEqual([(i["title"], i["link"], i["published"]) for i in items], [
+            ("Lab discovers RootRelic in rsyslog", "https://lab.example/en/news/2026-12-28-2", "2026-12-28T00:00:00Z"),
+            ("FakeReply: A D-Bus Vulnerability Allows Privilege Escalation to Root",
+             "https://lab.example/en/news/2026-12-12", "2026-12-12T00:00:00Z")])
+        self.assertEqual(items[0]["text"], "We call it RootRelic (CVE-2026-151656).")
+        self.assertEqual(items[1]["text"], "Present since 2002.")
+
+    def test_names_come_through_the_usual_scan(self):
+        items = nl.parse_html_index(self.PAGE, self.FEED)
+        hits = nl.scan_items(items, {"id": "lab", "source": "Lab news", "kind": "researcher_feed"}, None, known())
+        self.assertEqual({h["name"] for h in hits} >= {"RootRelic", "FakeReply"}, True)
+        self.assertEqual(next(h for h in hits if h["name"] == "RootRelic")["cves"], ["CVE-2026-151656"])
+
+    def test_a_page_without_post_links_is_an_error(self):
+        with self.assertRaises(ValueError):
+            nl.parse_html_index(b"<html><body><p>Checking your browser</p></body></html>", self.FEED)
 
 if __name__ == "__main__":
     unittest.main()

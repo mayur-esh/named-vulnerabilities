@@ -26,6 +26,7 @@ import argparse
 import concurrent.futures as cf
 import datetime as dt
 import html
+import html.parser
 import http.cookiejar
 import json
 import os
@@ -569,6 +570,81 @@ def parse_hn_search(body: bytes) -> list[dict]:
     return items
 
 
+class _LinkBlocks(html.parser.HTMLParser):
+    """Collects every <a> element's address and the text pieces inside it, with the tag of each piece."""
+
+    BLOCK = {"h1", "h2", "h3", "h4", "h5", "h6", "p", "div", "span", "time", "li", "strong", "em"}
+
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.links, self._open, self._tags = [], None, []
+
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        if tag == "a" and self._open is None:
+            self._open = {"href": a.get("href") or "", "pieces": [], "datetime": None}
+            self._tags = []
+        elif self._open is not None:
+            if tag == "time" and a.get("datetime") and not self._open["datetime"]:
+                self._open["datetime"] = a["datetime"]
+            if tag in self.BLOCK:
+                self._tags.append(tag)
+
+    def handle_endtag(self, tag):
+        if tag == "a" and self._open is not None:
+            self.links.append(self._open)
+            self._open = None
+        elif self._open is not None and self._tags and self._tags[-1] == tag:
+            self._tags.pop()
+
+    def handle_data(self, data):
+        if self._open is not None and data.strip():
+            self._open["pieces"].append((self._tags[-1] if self._tags else "", " ".join(data.split())))
+
+
+ISO_DAY = re.compile(r"\b(\d{4})-(\d{2})-(\d{2})\b")
+
+
+def parse_html_index(body: bytes, feed: dict) -> list[dict]:
+    """News posts from a site that has a news page but no feed (format html_index).
+
+    Every link on the page's own host whose path matches feed["item_path"] is one post. Inside the link, the text of the
+    first heading is the title; without a heading, the first piece of text that is not the date, a
+    label in feed["labels"] or "Read more". The rest of the link's text is the summary. The date comes
+    from a <time datetime> element, a YYYY-MM-DD in the text, or one in the address. A page with no
+    matching link raises an error, so a changed layout shows in feeds_failed instead of as silence."""
+    page = _LinkBlocks()
+    page.feed(body.decode("utf-8", "replace"))
+    item_path = re.compile(feed["item_path"])
+    labels = {name_key(x) for x in feed.get("labels", [])} | {name_key("Read more")}
+    host = urllib.parse.urlsplit(feed["url"]).hostname
+    items, seen = [], set()
+    for link in page.links:
+        url = urllib.parse.urljoin(feed["url"], link["href"].strip())
+        parts = urllib.parse.urlsplit(url)
+        if parts.scheme != "https" or parts.hostname != host or not item_path.fullmatch(parts.path) or url in seen:
+            continue
+        seen.add(url)
+        pieces = [(tag, text) for tag, text in link["pieces"] if text.strip("↗→ ")]
+        heading = next((t for tag, t in pieces if tag in {"h1", "h2", "h3", "h4", "h5", "h6"}), None)
+        rest = [t for _, t in pieces if not ISO_DAY.fullmatch(t) and name_key(t.strip("↗→ ")) not in labels]
+        title = heading or (rest[0] if rest else "")
+        if not title:
+            continue
+        summary = " ".join(t for t in rest if t != title)
+        m = ISO_DAY.search(link["datetime"] or "") or ISO_DAY.search(" ".join(t for _, t in pieces)) or ISO_DAY.search(parts.path)
+        when = None
+        if m:
+            try:
+                when = dt.datetime(int(m[1]), int(m[2]), int(m[3]), tzinfo=dt.timezone.utc)
+            except ValueError:
+                when = None
+        items.append({"title": title, "link": url, "published": iso(when) if when else None, "text": summary})
+    if not items:
+        raise ValueError(f"no links matching {feed['item_path']} on the page; its layout may have changed")
+    return items
+
+
 TRACKER_ROW = re.compile(r"^\|\s*\[(?P<name>[^\]]+)\]\((?P<anchor>#[^)\s]+)\)\s*\|(?P<product>[^|]*)\|(?P<cve>[^|]*)\|"
                          r"(?P<date>[^|]*)\|", re.M)
 CVE_RANGE = re.compile(r"(CVE-\d{4}-)(\d{4,})\s+(?:through|to)\s+CVE-\d{4}-(\d{4,})", re.I)
@@ -667,6 +743,8 @@ def download_feeds(feeds: list[dict], repo: str, cache: Path | None, offline: bo
                 if cached:
                     cached.parent.mkdir(parents=True, exist_ok=True)
                     cached.write_bytes(body)
+            if f.get("format") == "html_index":
+                return f["id"], parse_html_index(body, f), None
             head = body.lstrip()[:300].lower()
             if head.startswith(b"<!doctype html") or head.startswith(b"<html"):
                 raise ValueError("the site sent a web page, not a feed (often a bot check or an error page)")
