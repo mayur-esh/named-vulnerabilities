@@ -7,6 +7,56 @@
   "note": "Title, link, date, categories and a short excerpt of each post from the last 30 days, from the feeds listed. Read the article on helpnetsecurity.com for the full text.",
   "items": [
     {
+      "title": "Chicane: Open-source deception proxy for AI attackers",
+      "link": "https://www.helpnetsecurity.com/2026/12/31/chicane-open-source-deception-proxy-ai-attackers/",
+      "published": "2026-12-31T06:00:49Z",
+      "categories": [
+        "Don't miss",
+        "Hot stuff",
+        "News",
+        "cybersecurity",
+        "GitHub",
+        "open source",
+        "software"
+      ],
+      "excerpt": "Manifold Security’s Chicane is an open-source reverse proxy that sits in front of a web application and hands AI attack agents fake credentials, decoy APIs and false confirmations that their edits went through. Ordinary visitors reach the real application. A 403 response tells an agent its approach failed, so it changes headers or tools and moves to another endpoint. Chicane answers with a 200 OK. An agent that requests /.env, a configuration file that often … More →"
+    },
+    {
+      "title": "The identity security blind spots attackers are counting on",
+      "link": "https://www.helpnetsecurity.com/2026/12/31/identity-security-trends-2026-reports/",
+      "published": "2026-12-31T05:30:46Z",
+      "categories": [
+        "News",
+        "Abnormal AI",
+        "cybersecurity",
+        "Entrust",
+        "Enzoic",
+        "Experian",
+        "HYPR",
+        "identity management",
+        "identity protection",
+        "non-human identities",
+        "report",
+        "TransUnion"
+      ],
+      "excerpt": "What happens when a fraudulent job candidate gets access to company systems, an AI agent has more permissions than it needs, or stolen credentials go unnoticed for months? Over the past year, we’ve covered numerous reports looking at how identity-related threats are changing, where security teams are struggling, and what attackers are taking advantage of. Here’s a look at some of the findings that caught our attention. Fraudsters feed the right face into identity checks … More →"
+    },
+    {
+      "title": "Your AI agent just went rogue, and there’s probably no incident plan",
+      "link": "https://www.helpnetsecurity.com/2026/12/31/ai-incident-response-plan/",
+      "published": "2026-12-31T05:00:21Z",
+      "categories": [
+        "Don't miss",
+        "News",
+        "agentic AI",
+        "cybersecurity",
+        "HPE",
+        "incident response",
+        "report"
+      ],
+      "excerpt": "Ask a room full of IT leaders if they could handle an AI system going off the rails, and nearly every hand goes up. Ask who has a plan for it, and most of those hands come back down. That’s roughly what happened when HPE surveyed 2,450 of them: 93% were confident they could catch a misbehaving AI and recover, but just 38% have incident-response procedures in place. That was easier to live with when … More →"
+    },
+    {
       "title": "Companies gave AI agents power they’re struggling to take back",
       "link": "https://www.helpnetsecurity.com/2026/12/30/ai-agents-ai-agent-security-controls-reports/",
       "published": "2026-12-30T06:30:40Z",
