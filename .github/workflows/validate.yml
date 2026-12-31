@@ -19,7 +19,7 @@ concurrency:
 jobs:
   validate:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
         with:
@@ -35,6 +35,20 @@ jobs:
         run: sleep 360
       - name: Install jsonschema
         run: python -m pip install --require-hashes --no-deps -r requirements.lock
+      - name: Move to the newest commit once the bundle is rebuilt
+        # After a data upload, stamp-dates.yml dates the new rows and commits the rebuilt bundle about
+        # 6 minutes later. Check that commit, not the upload, whose bundle is still the old one. If the
+        # bundle is still out of date after 4 minutes, the checks below fail, as they should.
+        if: github.event_name == 'push'
+        run: |
+          set -euo pipefail
+          for attempt in $(seq 1 16); do
+            git fetch --no-tags --depth=1 origin "$GITHUB_REF_NAME"
+            git checkout --quiet --detach FETCH_HEAD
+            if python scripts/named_vulns.py build --check; then break; fi
+            sleep 15
+          done
+          echo "Checking commit $(git rev-parse --short HEAD)."
       - name: Check the data did not move back to an older copy
         if: github.event_name == 'push' || github.event_name == 'pull_request'
         env:
@@ -60,7 +74,7 @@ jobs:
           ## What to do
 
           - **Check the data did not move back:** an older copy of `data/metadata.json` or `data/named_cves_merged.json` was uploaded over a newer one. Upload the data files from the newest delivery again.
-          - **Check the plugin bundle is current:** `data/`, `dist/named-vulnerabilities.json`, `CITATION.cff` and `.zenodo.json` do not match. They come together in each changes zip; upload all of them in one commit (Add file, Upload files, drop every file and folder from the unzipped changes zip at once).
+          - **Check the plugin bundle is current:** `data/`, `dist/named-vulnerabilities.json`, `CITATION.cff` and `.zenodo.json` do not match. After a data upload, the Date new rows workflow rebuilds them, so look first at whether its latest run failed. Otherwise, they come together in each changes zip; upload all of them in one commit (Add file, Upload files, drop every file and folder from the unzipped changes zip at once).
           - **Validate data files:** a row breaks a dataset rule. The log of that step names the file, the row number and the rule.
           MD
 
