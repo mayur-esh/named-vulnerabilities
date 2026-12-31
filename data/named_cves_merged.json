@@ -69563,5 +69563,55 @@
     "cve_record_affects": "Microsoft Internet Information Services (Windows 10, Windows 11, Windows Server 2016 through 2025) and Visual Studio 2017 through 2026",
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/105xxx/CVE-2026-105519.json",
     "checked_by": "Reported by M and checked 30 December 2026 (Pacific); Miggo post (stored copy 09:50 UTC 30 December 2026), Morado post, Help Net Security and Previdian CVE page read through WebFetch; CVE record read from cvelistV5 31 December 2026 UTC; KEV catalog 2026.12.30"
+  },
+  {
+    "cve": "CVE-2026-79062",
+    "alias": "frag8",
+    "reference_url": "https://media.ccc.de/v/40c3-2843-frag8-how-one-wifi-driver-bug-hits-every-router-that-ships-it",
+    "real_world_attack": null,
+    "attack_notes": null,
+    "in_kev": false,
+    "kev_date_added": null,
+    "kev_ransomware": null,
+    "discoverer": "Daniil Gordeev (modzero)",
+    "feed_listed_date": null,
+    "feed_listed_date_note": "not in the Vulnerability Garden (1,376 entries, read 31 December 2026 UTC); surfaced by Hacker News search",
+    "date_added": null,
+    "added_at": null,
+    "real_world_attack_source": null,
+    "name_cve_sources": [
+      "researcher_page"
+    ],
+    "cve_link_basis": "stated_by_source",
+    "cve_link_relation": null,
+    "cve_link_sources": [
+      "https://media.ccc.de/v/40c3-2843-frag8-how-one-wifi-driver-bug-hits-every-router-that-ships-it",
+      "https://fahrplan.events.ccc.de/congress/2026/fahrplan/event/40c3-2843-frag8-how-one-wifi-driver-bug-hits-every-router-that-ships-it/",
+      "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/79xxx/CVE-2026-79062.json"
+    ],
+    "cve_link_note": "Daniil Gordeev named the flaw frag8 in his 40C3 talk of 27 December 2026, whose page gives CVE-2026-79062 and CERT/CC note VU#171529. The CVE record (published 14 December 2026) and the MediaTek bulletin of December 2026 do not use the name. Unchecked memcpy in the fragment reassembly code of the MediaTek Wi-Fi access point driver: an attacker in radio range can run code in the router kernel without the Wi-Fi password. MediaTek lists MT7613, MT7615, MT7629, MT7915, MT7916, MT7981, MT7986, MT7990, MT7992 and MT7996.",
+    "moved_from_no_cve_file": false,
+    "unconfirmed_candidate_cves": [],
+    "other_names_same_cve": [],
+    "discoverer_source": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/event/40c3-2843-frag8-how-one-wifi-driver-bug-hits-every-router-that-ships-it/",
+    "exploitation_status": "no_report_found",
+    "threat_actors": [],
+    "malware_or_tools": [],
+    "campaigns": [],
+    "first_seen_exploitation": null,
+    "exploitation_sources": [
+      "https://media.ccc.de/v/40c3-2843-frag8-how-one-wifi-driver-bug-hits-every-router-that-ships-it",
+      "https://forethreat.com/news/mediatek-wifi-driver-frag8-cve-2026-79062/",
+      "https://previdian.com/CVE-2026-79062",
+      "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/79xxx/CVE-2026-79062.json"
+    ],
+    "exploitation_note": "No exploitation in the wild reported. CISA ADP SSVC on the CVE record gives Exploitation: none (14 December 2026); Previdian and ForeThreat report none. Public proof of concept: none found; the finder demonstrated working exploits on two routers and ForeThreat found no released code. Not in CISA KEV catalog 2026.12.30.",
+    "cwe": [
+      "CWE-122"
+    ],
+    "cwe_source": "https://www.cve.org/CVERecord?id=CVE-2026-79062",
+    "cve_record_affects": "MediaTek chipset (wlan)",
+    "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/79xxx/CVE-2026-79062.json",
+    "checked_by": "Found 30 December 2026 (Pacific) while testing Hacker News as a source; 40C3 talk page and schedule, MediaTek bulletin, ForeThreat and Previdian read through WebFetch (stored copies of 30 and 31 December 2026); CVE record read from cvelistV5 31 December 2026 UTC; KEV catalog 2026.12.30"
   }
 ]

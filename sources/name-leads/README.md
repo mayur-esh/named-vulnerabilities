@@ -12,6 +12,7 @@ A lead is not data. Before a row goes into `data/`, confirm the name and every C
 | New PoC repositories | Repositories created since the last run, as listed per CVE in [nomi-sec/PoC-in-GitHub](https://github.com/nomi-sec/PoC-in-GitHub) for this year and last year. |
 | Researcher, vendor and mailing list feeds | The feeds in `feeds.json`. |
 | Name trackers | Curated lists of named vulnerabilities with their CVEs: the [something2shell](https://github.com/4rthurAI/something2shell) table and the [x2shell.dev](https://x2shell.dev/) directory (`kind` `name_tracker` in `feeds.json`). Every entry is read each run; entries already in the data are skipped. |
+| Hacker News | Stories submitted to [news.ycombinator.com](https://news.ycombinator.com/) with vulnerability, flaw, exploit or CVE in the title, from its search API (`kind` `community`). Only titles are read. Stories that link to thehackernews.com, a different site, are skipped. |
 | News feeds | The copies in `sources/helpnetsecurity`, `sources/bleepingcomputer` and `sources/securityweek`, kept by the sources mirror. |
 
 ## Files

@@ -552,6 +552,23 @@ def parse_feed(body: bytes) -> list[dict]:
     return items
 
 
+def parse_hn_search(body: bytes) -> list[dict]:
+    """Stories from the Hacker News search API (hn.algolia.com, format hn_search_json), one title each.
+
+    A story without an https address gives its discussion page on news.ycombinator.com. Stories that
+    link to a banned site are left out here, before that fallback could hide the address."""
+    hits = json.loads(body)["hits"]
+    items = []
+    for h in hits:
+        title, url, sid = plain(h.get("title") or ""), (h.get("url") or "").strip(), str(h.get("objectID") or "")
+        if not title or not sid.isdigit() or is_banned(url):
+            continue
+        when = parse_date_any(h.get("created_at") or "")
+        items.append({"title": title, "published": iso(when) if when else None, "text": "",
+                      "link": url if url.startswith("https://") else f"https://news.ycombinator.com/item?id={sid}"})
+    return items
+
+
 TRACKER_ROW = re.compile(r"^\|\s*\[(?P<name>[^\]]+)\]\((?P<anchor>#[^)\s]+)\)\s*\|(?P<product>[^|]*)\|(?P<cve>[^|]*)\|"
                          r"(?P<date>[^|]*)\|", re.M)
 CVE_RANGE = re.compile(r"(CVE-\d{4}-)(\d{4,})\s+(?:through|to)\s+CVE-\d{4}-(\d{4,})", re.I)
@@ -655,6 +672,8 @@ def download_feeds(feeds: list[dict], repo: str, cache: Path | None, offline: bo
                 raise ValueError("the site sent a web page, not a feed (often a bot check or an error page)")
             if f.get("kind") == "name_tracker":
                 return f["id"], parse_tracker(body, f), None
+            if f.get("format") == "hn_search_json":
+                return f["id"], parse_hn_search(body), None
             return f["id"], parse_feed(body), None
         except Exception as e:  # one broken feed must not stop the others
             reason = getattr(e, "reason", None)

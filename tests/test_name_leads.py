@@ -116,6 +116,25 @@ class Feeds(unittest.TestCase):
         finally:
             shutil.rmtree(cache)
 
+    def test_hacker_news_search(self):
+        story = {"title": "PickBucket: Vulnerability in S3 Implementation Let Attackers Steal Private Files",
+                 "url": "https://act.security/resources/pickbucket-s3-vulnerability",
+                 "created_at": "2026-12-15T16:31:14Z", "objectID": "50906943"}
+        body = json.dumps({"hits": [
+            story,
+            {"title": "LiteLLM is being exploited", "created_at": "2026-12-23T17:33:10Z", "objectID": "51026157"},
+            {"title": "Plain http", "url": "http://example.org/", "created_at": None, "objectID": "1"},
+            {"title": "Banned", "url": "http://thehackernews.com/x", "created_at": None, "objectID": "2"},
+            {"title": None, "objectID": "3"}]}).encode()
+        items = nl.parse_hn_search(body)
+        self.assertEqual([i["link"] for i in items], [story["url"], "https://news.ycombinator.com/item?id=51026157",
+                                                      "https://news.ycombinator.com/item?id=1"])
+        self.assertEqual(items[0]["published"], "2026-12-15T16:31:14Z")
+        hits = nl.scan_items(items, {"kind": "community", "source": "Hacker News (news.ycombinator.com)"}, None, known())
+        self.assertEqual([(h["name"], h["url"]) for h in hits], [("PickBucket", story["url"])])
+        with self.assertRaises(KeyError):
+            nl.parse_hn_search(b'{"message": "error"}')
+
     def test_banned_source_is_skipped(self):
         items = [{"title": "Researchers dubbed it ZeroBleed vulnerability", "link": "https://thehackernews.com/x",
                   "published": "2026-12-28T00:00:00Z"}]
@@ -332,7 +351,9 @@ class Files(unittest.TestCase):
             self.assertTrue(f["url"].startswith("https://"), f["id"])
             self.assertFalse(nl.is_banned(f["url"]), f["id"])
             self.assertIn(f["kind"], ("researcher_feed", "vendor_feed", "mailing_list", "research_papers",
-                                      "name_tracker"))
+                                      "community", "name_tracker"))
+            if f["kind"] == "community":
+                self.assertEqual(f.get("format"), "hn_search_json", f["id"])
             if f["kind"] == "name_tracker":
                 self.assertIn(f.get("format"), ("markdown_table", "x2shell_json"), f["id"])
         json.loads((ROOT / "sources" / "name-leads" / "ignore.json").read_text())
