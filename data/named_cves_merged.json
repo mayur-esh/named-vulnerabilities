@@ -65598,11 +65598,15 @@
     ],
     "cve_link_basis": "stated_by_source",
     "cve_link_relation": null,
-    "cve_link_sources": [],
-    "cve_link_note": null,
+    "cve_link_sources": [
+      "https://ikotaslabs.com/en/news/2026-11-27"
+    ],
+    "cve_link_note": "Ikotas Labs found the same flaw independently and calls it TCPanic; its article of 27 November 2026 gives CVE-2026-99288 and says the flaw was first disclosed publicly as NoisyTCP.",
     "moved_from_no_cve_file": false,
     "unconfirmed_candidate_cves": [],
-    "other_names_same_cve": [],
+    "other_names_same_cve": [
+      "TCPanic"
+    ],
     "discoverer_source": "https://seclists.org/oss-sec/2026/q4/715",
     "exploitation_status": null,
     "threat_actors": [],
@@ -68386,9 +68390,12 @@
     "exploitation_sources": [
       "https://www.oracle24shell.com/",
       "https://xint.io/blog/oracle24shell-remote-code-execution",
-      "https://cveawg.mitre.org/api/cve/CVE-2026-127507"
+      "https://cveawg.mitre.org/api/cve/CVE-2026-127507",
+      "https://previdian.com/CVE-2026-127507",
+      "https://securitylabs.datadoghq.com/articles/oracle24shell-pre-authentication-rce-oracle-database/",
+      "https://github.com/dinosn/CVE-2026-127507"
     ],
-    "exploitation_note": "Oracle24Shell site: \"We do not know whether anyone has exploited the flaw in the wild.\" Xint write-up names no exploitation or threat actors. CVE record CISA ADP SSVC (2026-12-15): exploitation none, automatable yes, technical impact total. Not in CISA KEV 2026.12.15. No public exploit code: the site and write-up give a demo video only; a web search found no proof of concept repository (search results only, unconfirmed).",
+    "exploitation_note": "Oracle24Shell site: \"We do not know whether anyone has exploited the flaw in the wild.\" Xint write-up names no exploitation or threat actors. CVE record CISA ADP SSVC (2026-12-15): exploitation none, automatable yes, technical impact total. Public proof of concept: yes; third-party repositories since 16 December 2026 (for example dinosn/CVE-2026-127507), unverified; Xint published none. Previdian lists the CVE in its own KEV catalog from 21 December 2026 on sensor attempts only (14 attempts from 5 addresses, last observed 29 December 2026) and says attempts do not show a successful attack. Not in CISA KEV catalog 2026.12.30.",
     "cwe": [
       "CWE-284"
     ],
@@ -68932,8 +68939,8 @@
     "kev_date_added": null,
     "kev_ransomware": null,
     "discoverer": "Ryosuke Iwahashi, Ikotas Labs",
-    "feed_listed_date": null,
-    "feed_listed_date_note": "not in the Vulnerability Garden mirror (last changed 2026-12-25); surfaced by web search (Cyber Press)",
+    "feed_listed_date": "2026-12-29",
+    "feed_listed_date_note": "date added to the Vulnerability Garden feed (22:11 Eastern, 29 December 2026), not the disclosure date",
     "date_added": "2026-12-29",
     "added_at": "2026-12-29T19:21:58Z",
     "real_world_attack_source": null,
@@ -68976,8 +68983,8 @@
     "kev_date_added": null,
     "kev_ransomware": null,
     "discoverer": "Juan Agustin Niccolini",
-    "feed_listed_date": null,
-    "feed_listed_date_note": "not in the Vulnerability Garden copy (1,374 entries, checked 29 December 2026); surfaced by the name leads workflow from the oss-security list",
+    "feed_listed_date": "2026-12-29",
+    "feed_listed_date_note": "date added to the Vulnerability Garden feed (22:09 Eastern, 29 December 2026), not the disclosure date",
     "date_added": "2026-12-29",
     "added_at": "2026-12-29T22:27:32Z",
     "real_world_attack_source": null,
@@ -68992,7 +68999,7 @@
       "https://seclists.org/oss-sec/2026/q4/1386",
       "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/157xxx/CVE-2026-157840.json"
     ],
-    "cve_link_note": "The researcher names it \"ConfusedTCP\" with CVE-2026-157840 in his oss-security post of 29 December 2026 and in his write-up (\"Disclosed Dec 29, 2026\"). The CVE record (Linux CNA, published 2026-12-29, title \"ipv4: ignore ICMP errors for IPv6 sockets that never send IPv4\") does not use the name. Defect present since 2.6.12-rc2 or earlier; memory corruption possible since v3.6 (2012-09-30). Fixed in v7.4 (2026-12-20, commit 10d1066aa67c) and in stable 7.3.11 and 6.18.71; the author says no fix for the 6.12, 6.6 and 6.1 branches as of 2026-12-29. Bug class per the write-up: type confusion with an out-of-bounds read used as a pointer.",
+    "cve_link_note": "The researcher names it \"ConfusedTCP\" with CVE-2026-157840 in his oss-security post of 29 December 2026 and in his write-up (\"Disclosed Dec 29, 2026\"). The CVE record (Linux CNA, published 2026-12-29, title \"ipv4: ignore ICMP errors for IPv6 sockets that never send IPv4\") does not use the name. Defect present since 2.6.12-rc2 or earlier; memory corruption possible since v3.6 (2012-09-30). Fixed in v7.4 (2026-12-20, commit 10d1066aa67c) and in stable 7.3.11 and 6.18.71; the CVE record (updated 30 December 2026) now also lists fixed 6.12.124, 6.6.167 and 6.1.197. Bug class per the write-up: type confusion with an out-of-bounds read used as a pointer.",
     "moved_from_no_cve_file": false,
     "unconfirmed_candidate_cves": [],
     "other_names_same_cve": [],
@@ -69004,9 +69011,11 @@
     "first_seen_exploitation": null,
     "exploitation_sources": [
       "https://agus.red/ConfusedTCP",
-      "https://seclists.org/oss-sec/2026/q4/1386"
+      "https://seclists.org/oss-sec/2026/q4/1386",
+      "https://github.com/re4/ConfusedTCP-CVE-2026-157840-POC",
+      "https://securityboulevard.com/2026/12/glibhit-confusedtcp-bunkerbuster-and-rootrelic-frequently-asked-questions-about-four-linux-vulnerabilities/"
     ],
-    "exploitation_note": "No exploitation in the wild reported. The author reports remote code execution in his lab and a remote kernel panic under production conditions, from his own tests, and says a proof of concept is not yet provided. Not in CISA KEV catalog 2026.12.29.",
+    "exploitation_note": "No exploitation in the wild reported. The author reports remote code execution in his lab and a remote kernel panic under production conditions, from his own tests, and says a proof of concept is not yet provided. A third-party repository (re4, created 30 December 2026) publishes code described as a memory corruption trigger, not remote code execution; unverified. Not in CISA KEV catalog 2026.12.29.",
     "cwe": [],
     "cwe_source": null,
     "cve_record_affects": "Linux kernel (IPv4 ICMP error handling, tcp_v4_err and udp_err, for IPv6 sockets)",
@@ -69390,9 +69399,12 @@
     "exploitation_sources": [
       "https://glibchit.com/",
       "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/136xxx/CVE-2026-136270.json",
-      "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/"
+      "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+      "https://github.com/oz9un/CVE-2026-136270",
+      "https://securityboulevard.com/2026/12/glibhit-confusedtcp-bunkerbuster-and-rootrelic-frequently-asked-questions-about-four-linux-vulnerabilities/",
+      "https://previdian.com/CVE-2026-136270"
     ],
-    "exploitation_note": "No exploitation in the wild reported. CISA's ADP entry on the CVE record gives Exploitation: none (11 December 2026). Public proof of concept: no; Wakefield describes root access in its own testing but has not released exploit code (BleepingComputer: the proof of concept \"hasn't been released yet\"). Not in CISA KEV catalog 2026.12.30.",
+    "exploitation_note": "No exploitation in the wild reported. CISA's ADP entry on the CVE record gives Exploitation: none (11 December 2026). Public proof of concept: yes, since 30 December 2026. Tenable says co-discoverer Ozgun Kultekin published exploit code that day. The repository is oz9un/CVE-2026-136270, created 18:53 UTC that day; its licence names Ozgun Kultekin. Third-party repositories exist and are unverified. Tenable and Previdian report no exploitation as of 31 December 2026. Not in CISA KEV catalog 2026.12.30.",
     "cwe": [
       "CWE-270",
       "CWE-184"
@@ -69401,5 +69413,105 @@
     "cve_record_affects": "GNU C Library (glibc) 2.2 through 2.44",
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/136xxx/CVE-2026-136270.json",
     "checked_by": "Proposed by the 30 December 2026 morning sweep. Rechecked 30 December 2026 UTC: CVE record read from cvelistV5 about 19:35 UTC; Wakefield page (stored copy 20:43 UTC 29 December 2026), glibc advisory on oss-security (stored copy 21:28 UTC 29 December 2026), Debian tracker (stored copy 02:05 UTC 30 December 2026) and BleepingComputer article read through WebFetch; CISA KEV catalog 2026.12.30 (main mirror)."
+  },
+  {
+    "cve": "CVE-2026-151656",
+    "alias": "RootRelic",
+    "reference_url": "https://ikotaslabs.com/en/news/2026-12-28-2",
+    "real_world_attack": null,
+    "attack_notes": null,
+    "in_kev": false,
+    "kev_date_added": null,
+    "kev_ransomware": null,
+    "discoverer": "Iwancof (Ikotas Labs), using OpenAI Codex; independently Anthropic (Claude OSS Scan)",
+    "feed_listed_date": null,
+    "feed_listed_date_note": "not in the Vulnerability Garden (1,376 entries, read 31 December 2026 UTC); surfaced by web search (Tenable FAQ of 30 December 2026)",
+    "date_added": null,
+    "added_at": null,
+    "real_world_attack_source": null,
+    "name_cve_sources": [
+      "researcher_page"
+    ],
+    "cve_link_basis": "stated_by_source",
+    "cve_link_relation": null,
+    "cve_link_sources": [
+      "https://ikotaslabs.com/en/news/2026-12-28-2",
+      "https://github.com/rsyslog/rsyslog/security/advisories/GHSA-2vfx-pj53-8x2c",
+      "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/151xxx/CVE-2026-151656.json"
+    ],
+    "cve_link_note": "Ikotas Labs writes \"We call it RootRelic\" and gives CVE-2026-151656 (article dated 28 December 2026). The rsyslog advisory GHSA-2vfx-pj53-8x2c (15 December 2026) and the CVE record (Red Hat CNA, published 23 December 2026) do not use the name. The rsyslog omusrmsg module does not check that a login session's terminal is a real terminal, so a local user can make rsyslogd overwrite the start of a file. The maintainers reproduced root code execution on Fedora Server 44; on default Ubuntu the impact is limited to files the syslog user can write. Affects rsyslog 8.2612.15 and earlier with omusrmsg; fixed in 8.2612.16.",
+    "moved_from_no_cve_file": false,
+    "unconfirmed_candidate_cves": [],
+    "other_names_same_cve": [],
+    "discoverer_source": "https://github.com/rsyslog/rsyslog/security/advisories/GHSA-2vfx-pj53-8x2c",
+    "exploitation_status": "no_report_found",
+    "threat_actors": [],
+    "malware_or_tools": [],
+    "campaigns": [],
+    "first_seen_exploitation": null,
+    "exploitation_sources": [
+      "https://ikotaslabs.com/en/news/2026-12-28-2",
+      "https://securityboulevard.com/2026/12/glibhit-confusedtcp-bunkerbuster-and-rootrelic-frequently-asked-questions-about-four-linux-vulnerabilities/",
+      "https://previdian.com/CVE-2026-151656",
+      "https://www.uptycs.com/resources/threat-bulletins/20261229/cve-2026-151656-rootrelic-rsyslog-privilege-escalation-via-arbitrary-file-overwrite",
+      "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/151xxx/CVE-2026-151656.json"
+    ],
+    "exploitation_note": "No confirmed exploitation in the wild. Tenable (30 December 2026) and Previdian report none; CISA ADP SSVC on the CVE record gives Exploitation: none (23 December 2026). An Uptycs bulletin (29 December 2026) is labelled \"Actively exploited\", but its text cites only dark web forum discussion, so it is not counted. Public proof of concept: none found; Ikotas Labs did not publish one. Not in CISA KEV catalog 2026.12.30.",
+    "cwe": [
+      "CWE-73"
+    ],
+    "cwe_source": "https://www.cve.org/CVERecord?id=CVE-2026-151656",
+    "cve_record_affects": "rsyslog as shipped in Red Hat Enterprise Linux 6 through 10",
+    "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/151xxx/CVE-2026-151656.json",
+    "checked_by": "Proposed by the 30 December 2026 evening sweep; Ikotas Labs article (stored copy 05:34 UTC 31 December 2026), rsyslog advisory (stored copy 15 December 2026), Tenable FAQ on Security Boulevard, Uptycs bulletin and Previdian CVE page read through WebFetch; CVE record read from cvelistV5 31 December 2026 UTC; KEV catalog 2026.12.30"
+  },
+  {
+    "cve": "CVE-2026-143951",
+    "alias": "FakeReply",
+    "reference_url": "https://ikotaslabs.com/en/news/2026-12-12",
+    "real_world_attack": null,
+    "attack_notes": null,
+    "in_kev": false,
+    "kev_date_added": null,
+    "kev_ransomware": null,
+    "discoverer": "Ryosuke Iwahashi (Ikotas Labs)",
+    "feed_listed_date": null,
+    "feed_listed_date_note": "not in the Vulnerability Garden (1,376 entries, read 31 December 2026 UTC); surfaced by the Ikotas Labs news index",
+    "date_added": null,
+    "added_at": null,
+    "real_world_attack_source": null,
+    "name_cve_sources": [
+      "researcher_page"
+    ],
+    "cve_link_basis": "stated_by_source",
+    "cve_link_relation": null,
+    "cve_link_sources": [
+      "https://ikotaslabs.com/en/news/2026-12-12",
+      "https://www.openwall.com/lists/oss-security/2026/12/08/13",
+      "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/143xxx/CVE-2026-143951.json"
+    ],
+    "cve_link_note": "Ikotas Labs writes \"We named the vulnerability FakeReply\" and gives CVE-2026-143951 (article dated 12 December 2026). The D-Bus announcement on oss-security (8 December 2026) and the CVE record (Red Hat CNA, published 9 December 2026) do not use the name. libdbus accepts a signal message with a matching reply serial as the reply to a method call, so a local user can forge an authorization answer to a system service and gain root. Ikotas Labs reports root on Ubuntu 26.10 and Fedora Workstation 45. Affects D-Bus before 1.16.6; fixed in 1.16.6 (8 December 2026).",
+    "moved_from_no_cve_file": false,
+    "unconfirmed_candidate_cves": [],
+    "other_names_same_cve": [],
+    "discoverer_source": "https://www.openwall.com/lists/oss-security/2026/12/08/13",
+    "exploitation_status": "no_report_found",
+    "threat_actors": [],
+    "malware_or_tools": [],
+    "campaigns": [],
+    "first_seen_exploitation": null,
+    "exploitation_sources": [
+      "https://ikotaslabs.com/en/news/2026-12-12",
+      "https://previdian.com/CVE-2026-143951",
+      "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/143xxx/CVE-2026-143951.json"
+    ],
+    "exploitation_note": "No exploitation in the wild reported. CISA ADP SSVC on the CVE record gives Exploitation: none (9 December 2026); Previdian reports none. Public proof of concept: Previdian lists one third-party reproduction (pruva.dev, REPRO-2026-00410, 13 December 2026), unverified; Ikotas Labs did not publish one. Not in CISA KEV catalog 2026.12.30.",
+    "cwe": [
+      "CWE-345"
+    ],
+    "cwe_source": "https://www.cve.org/CVERecord?id=CVE-2026-143951",
+    "cve_record_affects": "libdbus (dbus) as shipped in Red Hat Enterprise Linux and other Red Hat products",
+    "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/143xxx/CVE-2026-143951.json",
+    "checked_by": "Proposed by the 30 December 2026 evening sweep; Ikotas Labs article (stored copy 09:54 UTC 30 December 2026), D-Bus oss-security announcement, atmarkIT article of 28 December 2026 and Previdian CVE page read through WebFetch; CVE record read from cvelistV5 31 December 2026 UTC; KEV catalog 2026.12.30"
   }
 ]
