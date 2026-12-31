@@ -29,6 +29,8 @@ python3 scripts/named_vulns.py kev
 
 `exploitation_catalogs` comes from CIRCL Vulnerability-Lookup's KEV API, written by `.github/workflows/exploitation-evidence.yml`. Do not edit it by hand. The same workflow fills `exploitation_status`, `exploitation_sources`, `first_seen_exploitation` and `exploitation_note` only where a row said nothing yet, and puts one sentence in front of a note a person wrote when it changes that row; it never changes any other status a person set, and never takes a status back.
 
+`cvss`, `cve_products`, `cve_description`, `cve_published`, `cve_record_state` and `cve_record_checked` come from the CVE record in CVEProject/cvelistV5, written by `scripts/cve_records.py` in the same workflow. Do not edit them by hand. `cvss` holds the CNA's scores first, then ADP scores such as CISA-ADP, newest CVSS version first; NVD's primary score, from the fkie-cad/nvd-json-data-feeds mirror, is used only when the record has none. `cve_record_state` appears only on a row whose CVE ID was rejected (REJECTED) or has no published record (NOT_PUBLISHED); such a row needs a person to find the right CVE ID.
+
 Rows whose `checked_by` says "Added automatically by the name leads workflow" were added by `.github/workflows/after-leads.yml` and are not reviewed yet. To take one out, delete it: `sources/name-leads/auto_added.json` keeps the name from coming back.
 
 ## How date_added is set

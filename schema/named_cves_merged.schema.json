@@ -277,6 +277,48 @@
       "reference_url_note": {
         "type": "string"
       },
+      "cvss": {
+        "description": "CVSS scores for this CVE, newest version first: from the CVE record's CNA container, then its ADP containers (such as CISA-ADP); NVD's primary score only when the record has none. Written by scripts/cve_records.py.",
+        "type": "array",
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["version", "score", "severity", "vector", "source", "source_type"],
+          "properties": {
+            "version": {"enum": ["2.0", "3.0", "3.1", "4.0"]},
+            "score": {"type": "number", "minimum": 0, "maximum": 10},
+            "severity": {"enum": ["NONE", "LOW", "MEDIUM", "HIGH", "CRITICAL", null]},
+            "vector": {"type": "string", "minLength": 1, "maxLength": 200},
+            "source": {"type": "string", "minLength": 1, "maxLength": 100},
+            "source_type": {"enum": ["cna", "adp", "nvd"]}
+          }
+        }
+      },
+      "cve_products": {
+        "description": "Up to 5 vendor and product names from the CVE record's affected list, then a count of the rest. Written by scripts/cve_records.py.",
+        "type": "array",
+        "items": {"type": "string", "minLength": 1}
+      },
+      "cve_description": {
+        "description": "The CVE record's English description, cut at a sentence end before 600 characters. Written by scripts/cve_records.py.",
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 700
+      },
+      "cve_published": {
+        "description": "The CVE record's datePublished, as a day. Written by scripts/cve_records.py.",
+        "type": "string",
+        "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+      },
+      "cve_record_state": {
+        "description": "Only when the CVE ID has no published record: REJECTED, or NOT_PUBLISHED when cvelistV5 has no record. Written by scripts/cve_records.py.",
+        "enum": ["REJECTED", "NOT_PUBLISHED"]
+      },
+      "cve_record_checked": {
+        "description": "The day scripts/cve_records.py last read the CVE record.",
+        "type": "string",
+        "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+      },
       "exploitation_catalogs": {
         "description": "Exploitation catalogs that list this CVE, as CIRCL Vulnerability-Lookup's KEV API reports them (see sources/evidence/catalogs.json). Written by scripts/exploitation_evidence.py; CISA is kept in in_kev instead.",
         "type": "array",

@@ -64,9 +64,10 @@ CVE_BUNDLE_FIELDS = (
     "cve", "alias", "reference_url", "reference_url_used_instead", "real_world_attack",
     "attack_notes", "in_kev", "kev_date_added", "kev_ransomware",
     "exploitation_status", "threat_actors",
-    "malware_or_tools", "campaigns", "first_seen_exploitation", "exploitation_sources", "exploitation_catalogs",
+    "malware_or_tools", "campaigns", "first_seen_exploitation", "exploitation_sources", "exploitation_note", "exploitation_catalogs",
     "cve_link_relation", "cve_link_sources", "cve_id_as_written_in_source",
     "unconfirmed_candidate_cves", "cve_record_affects", "cwe", "feed_listed_date", "date_added", "added_at",
+    "cvss", "cve_products", "cve_description", "cve_published", "cve_record_state", "discoverer", "other_names_same_cve",
 )
 NO_CVE_BUNDLE_FIELDS = (
     "alias", "reference_url", "exploitation_status", "threat_actors", "malware_or_tools",
@@ -301,12 +302,17 @@ def kev(src: str, check_only: bool) -> int:
     return 0
 
 
+def unreviewed(row: dict) -> dict:
+    """{"unreviewed": True} for a row the name leads workflow added and no person has checked yet."""
+    return {"unreviewed": True} if "not reviewed by a person" in str(row.get("checked_by") or "") else {}
+
+
 def bundle(meta: dict) -> dict:
     cves, no_cves = load(CVE_FILE), load(NO_CVE_FILE)
     return {
         "schema_version": BUNDLE_SCHEMA_VERSION,
         "metadata": meta,
-        "cve_entries": [{k: r[k] for k in CVE_BUNDLE_FIELDS if k in r} for r in cves],
+        "cve_entries": [dict({k: r[k] for k in CVE_BUNDLE_FIELDS if k in r}, **unreviewed(r)) for r in cves],
         "no_cve_entries": [{k: r[k] for k in NO_CVE_BUNDLE_FIELDS if k in r} for r in no_cves],
     }
 
