@@ -69426,8 +69426,8 @@
     "discoverer": "Iwancof (Ikotas Labs), using OpenAI Codex; independently Anthropic (Claude OSS Scan)",
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden (1,376 entries, read 31 December 2026 UTC); surfaced by web search (Tenable FAQ of 30 December 2026)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2026-12-31",
+    "added_at": "2026-12-31T07:20:42Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "researcher_page"
@@ -69477,8 +69477,8 @@
     "discoverer": "Ryosuke Iwahashi (Ikotas Labs)",
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden (1,376 entries, read 31 December 2026 UTC); surfaced by the Ikotas Labs news index",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2026-12-31",
+    "added_at": "2026-12-31T07:20:42Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "researcher_page"

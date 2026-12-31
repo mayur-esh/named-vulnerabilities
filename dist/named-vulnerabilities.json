@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "metadata": {
-    "data_as_of": "2026-12-30",
+    "data_as_of": "2026-12-31",
     "kev_catalog_version": "2026.12.30",
     "kev_date_released": "2026-12-30T15:51:05.4745Z",
     "license": {
@@ -39853,7 +39853,9 @@
       "first_seen_exploitation": null,
       "exploitation_sources": [],
       "cve_link_relation": null,
-      "cve_link_sources": [],
+      "cve_link_sources": [
+        "https://ikotaslabs.com/en/news/2026-11-27"
+      ],
       "unconfirmed_candidate_cves": [],
       "cwe": [],
       "feed_listed_date": "2026-11-15",
@@ -41576,7 +41578,10 @@
       "exploitation_sources": [
         "https://www.oracle24shell.com/",
         "https://xint.io/blog/oracle24shell-remote-code-execution",
-        "https://cveawg.mitre.org/api/cve/CVE-2026-127507"
+        "https://cveawg.mitre.org/api/cve/CVE-2026-127507",
+        "https://previdian.com/CVE-2026-127507",
+        "https://securitylabs.datadoghq.com/articles/oracle24shell-pre-authentication-rce-oracle-database/",
+        "https://github.com/dinosn/CVE-2026-127507"
       ],
       "cve_link_relation": "same_issue",
       "cve_link_sources": [
@@ -41970,7 +41975,7 @@
       "unconfirmed_candidate_cves": [],
       "cve_record_affects": "Linux kernel (netfilter nf_conntrack_reasm, IPv6)",
       "cwe": [],
-      "feed_listed_date": null,
+      "feed_listed_date": "2026-12-29",
       "date_added": "2026-12-29",
       "added_at": "2026-12-29T19:21:58Z"
     },
@@ -41990,7 +41995,9 @@
       "first_seen_exploitation": null,
       "exploitation_sources": [
         "https://agus.red/ConfusedTCP",
-        "https://seclists.org/oss-sec/2026/q4/1386"
+        "https://seclists.org/oss-sec/2026/q4/1386",
+        "https://github.com/re4/ConfusedTCP-CVE-2026-157840-POC",
+        "https://securityboulevard.com/2026/12/glibhit-confusedtcp-bunkerbuster-and-rootrelic-frequently-asked-questions-about-four-linux-vulnerabilities/"
       ],
       "cve_link_relation": null,
       "cve_link_sources": [
@@ -42001,7 +42008,7 @@
       "unconfirmed_candidate_cves": [],
       "cve_record_affects": "Linux kernel (IPv4 ICMP error handling, tcp_v4_err and udp_err, for IPv6 sockets)",
       "cwe": [],
-      "feed_listed_date": null,
+      "feed_listed_date": "2026-12-29",
       "date_added": "2026-12-29",
       "added_at": "2026-12-29T22:27:32Z"
     },
@@ -42251,7 +42258,10 @@
       "exploitation_sources": [
         "https://glibchit.com/",
         "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/136xxx/CVE-2026-136270.json",
-        "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/"
+        "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+        "https://github.com/oz9un/CVE-2026-136270",
+        "https://securityboulevard.com/2026/12/glibhit-confusedtcp-bunkerbuster-and-rootrelic-frequently-asked-questions-about-four-linux-vulnerabilities/",
+        "https://previdian.com/CVE-2026-136270"
       ],
       "cve_link_relation": null,
       "cve_link_sources": [
@@ -42268,6 +42278,76 @@
       "feed_listed_date": null,
       "date_added": "2026-12-30",
       "added_at": "2026-12-30T19:33:21Z"
+    },
+    {
+      "cve": "CVE-2026-151656",
+      "alias": "RootRelic",
+      "reference_url": "https://ikotaslabs.com/en/news/2026-12-28-2",
+      "real_world_attack": null,
+      "attack_notes": null,
+      "in_kev": false,
+      "kev_date_added": null,
+      "kev_ransomware": null,
+      "exploitation_status": "no_report_found",
+      "threat_actors": [],
+      "malware_or_tools": [],
+      "campaigns": [],
+      "first_seen_exploitation": null,
+      "exploitation_sources": [
+        "https://ikotaslabs.com/en/news/2026-12-28-2",
+        "https://securityboulevard.com/2026/12/glibhit-confusedtcp-bunkerbuster-and-rootrelic-frequently-asked-questions-about-four-linux-vulnerabilities/",
+        "https://previdian.com/CVE-2026-151656",
+        "https://www.uptycs.com/resources/threat-bulletins/20261229/cve-2026-151656-rootrelic-rsyslog-privilege-escalation-via-arbitrary-file-overwrite",
+        "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/151xxx/CVE-2026-151656.json"
+      ],
+      "cve_link_relation": null,
+      "cve_link_sources": [
+        "https://ikotaslabs.com/en/news/2026-12-28-2",
+        "https://github.com/rsyslog/rsyslog/security/advisories/GHSA-2vfx-pj53-8x2c",
+        "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/151xxx/CVE-2026-151656.json"
+      ],
+      "unconfirmed_candidate_cves": [],
+      "cve_record_affects": "rsyslog as shipped in Red Hat Enterprise Linux 6 through 10",
+      "cwe": [
+        "CWE-73"
+      ],
+      "feed_listed_date": null,
+      "date_added": "2026-12-31",
+      "added_at": "2026-12-31T07:20:42Z"
+    },
+    {
+      "cve": "CVE-2026-143951",
+      "alias": "FakeReply",
+      "reference_url": "https://ikotaslabs.com/en/news/2026-12-12",
+      "real_world_attack": null,
+      "attack_notes": null,
+      "in_kev": false,
+      "kev_date_added": null,
+      "kev_ransomware": null,
+      "exploitation_status": "no_report_found",
+      "threat_actors": [],
+      "malware_or_tools": [],
+      "campaigns": [],
+      "first_seen_exploitation": null,
+      "exploitation_sources": [
+        "https://ikotaslabs.com/en/news/2026-12-12",
+        "https://previdian.com/CVE-2026-143951",
+        "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/143xxx/CVE-2026-143951.json"
+      ],
+      "cve_link_relation": null,
+      "cve_link_sources": [
+        "https://ikotaslabs.com/en/news/2026-12-12",
+        "https://www.openwall.com/lists/oss-security/2026/12/08/13",
+        "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/143xxx/CVE-2026-143951.json"
+      ],
+      "unconfirmed_candidate_cves": [],
+      "cve_record_affects": "libdbus (dbus) as shipped in Red Hat Enterprise Linux and other Red Hat products",
+      "cwe": [
+        "CWE-345"
+      ],
+      "feed_listed_date": null,
+      "date_added": "2026-12-31",
+      "added_at": "2026-12-31T07:20:42Z"
     }
   ],
   "no_cve_entries": [
