@@ -4,6 +4,13 @@ name: Mirror CISA KEV catalog
 # so tools that can read raw.githubusercontent.com but not www.cisa.gov can use it.
 # Replaces the stored catalog only when the download differs. Writes
 # sources/cisa-kev/last_checked.json on every successful run.
+#
+# Then applies the stored catalog to the data: refreshes in_kev, kev_date_added and kev_ransomware,
+# records the catalog version in data/metadata.json, rebuilds the bundle, runs the same checks as
+# Validate and commits. When any row changes, it opens an issue (or comments on the open one)
+# listing those rows, because their exploitation notes were written against the older catalog and
+# need a person to reread them. Commits made with the workflow token do not start other workflows,
+# so the checks run here.
 
 on:
   schedule:
@@ -13,6 +20,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 concurrency:
   group: kev-mirror
@@ -26,6 +34,10 @@ jobs:
       KEV_URL: https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json
       KEV_PATH: sources/cisa-kev/known_exploited_vulnerabilities.json
       MAX_DROP: "10"
+      # More KEV row changes than this in one run means something unusual: stop and let a person look.
+      MAX_ROW_CHANGES: "25"
+      GH_TOKEN: ${{ github.token }}
+      ISSUE_TITLE: "KEV catalog changed dataset rows: exploitation notes to reread"
     steps:
       - uses: actions/checkout@v4
         with:
@@ -108,3 +120,93 @@ jobs:
           done
           echo "::error::Could not push after 5 tries."
           exit 1
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install jsonschema
+        run: python -m pip install --require-hashes --no-deps -r requirements.lock
+
+      - name: Apply the stored catalog to the data, check and commit
+        id: apply
+        # Runs on every successful mirror run, so the data also catches up when an earlier run
+        # saved the catalog but stopped before this step. Commits nothing when the data already
+        # matches the stored catalog.
+        run: |
+          set -euo pipefail
+          apply() {
+            python scripts/named_vulns.py kev --catalog "$KEV_PATH" | tee "$RUNNER_TEMP/kev.log"
+            grep '^KEV CVE-' "$RUNNER_TEMP/kev.log" > "$RUNNER_TEMP/changes.txt" || true
+            changed=$(wc -l < "$RUNNER_TEMP/changes.txt")
+            if [ "$changed" -gt "$MAX_ROW_CHANGES" ]; then
+              echo "::error::The catalog would change $changed rows (limit $MAX_ROW_CHANGES). Nothing was committed; check the catalog by hand."
+              exit 1
+            fi
+            python scripts/named_vulns.py build
+            python scripts/named_vulns.py validate
+            python scripts/named_vulns.py build --check
+            python -m unittest discover -s tests
+          }
+          for attempt in 1 2 3 4 5; do
+            git fetch --no-tags origin "$GITHUB_REF_NAME"
+            git reset --quiet --hard FETCH_HEAD
+            base=$(git rev-parse HEAD)
+            apply
+            if git diff --quiet -- data dist CITATION.cff .zenodo.json; then
+              echo "The data already matches the stored catalog. Nothing to commit."
+              echo "changed=0" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+            python scripts/named_vulns.py history --base "$base"
+            version=$(jq -r .catalogVersion "$KEV_PATH")
+            if [ "$changed" -gt 0 ]; then
+              message="KEV fields from catalog $version, $changed row(s) changed"
+            else
+              message="KEV catalog version $version recorded, no rows changed"
+            fi
+            git add -u -- data dist CITATION.cff .zenodo.json
+            git commit --quiet -m "$message"
+            if git push origin "HEAD:$GITHUB_REF_NAME"; then
+              echo "Saved: $message."
+              echo "changed=$changed" >> "$GITHUB_OUTPUT"
+              echo "version=$version" >> "$GITHUB_OUTPUT"
+              echo "commit=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+            # Someone pushed in between. Start again from the newest commit rather than rebasing,
+            # because a rebase of the rebuilt bundle can conflict.
+            sleep $((attempt * 10 + RANDOM % 10))
+          done
+          echo "::error::Could not push after 5 tries."
+          exit 1
+
+      - name: Open an issue, or comment on the open one, for rows the catalog changed
+        if: steps.apply.outputs.changed != '' && steps.apply.outputs.changed != '0'
+        env:
+          VERSION: ${{ steps.apply.outputs.version }}
+          COMMIT: ${{ steps.apply.outputs.commit }}
+        run: |
+          set -euo pipefail
+          {
+            echo "CISA KEV catalog $VERSION changed these rows (old value, then new: in KEV, date added, ransomware use):"
+            echo
+            sed 's/^KEV /- /' "$RUNNER_TEMP/changes.txt"
+            echo
+            echo "The KEV fields are updated in $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/commit/$COMMIT."
+            echo "Not updated: exploitation_status, exploitation_note and exploitation_sources. A row that now"
+            echo "enters KEV may still say \"Not in CISA KEV catalog ...\" or no_report_found. Reread each row,"
+            echo "then close this issue."
+            echo
+            echo "Run: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+          } > "$RUNNER_TEMP/issue.md"
+          number=$(gh api -X GET --paginate "repos/$GITHUB_REPOSITORY/issues" -f state=open -f per_page=100 \
+            --jq '.[] | select(.pull_request == null and .title == $ENV.ISSUE_TITLE and .user.login == "github-actions[bot]") | .number' \
+            | head -n 1)
+          if [ -n "$number" ]; then
+            gh api -X POST "repos/$GITHUB_REPOSITORY/issues/$number/comments" -F body=@"$RUNNER_TEMP/issue.md" > /dev/null
+            echo "Commented on issue #$number."
+          else
+            number=$(gh api -X POST "repos/$GITHUB_REPOSITORY/issues" -f title="$ISSUE_TITLE" -F body=@"$RUNNER_TEMP/issue.md" --jq .number)
+            echo "Opened issue #$number."
+          fi
