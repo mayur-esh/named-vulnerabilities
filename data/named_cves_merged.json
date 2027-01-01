@@ -107868,8 +107868,8 @@
     "discoverer": "Bartlomiej Dmitruk (striga.ai)",
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden (1,376 entries, live feed read 1 January 2027 UTC); surfaced by the cve.bz list of named vulnerabilities, found through Hacker News",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "researcher_page"
@@ -107916,7 +107916,7 @@
     "cve_products": [
       "Apache Software Foundation Apache HTTP Server"
     ],
-    "cve_description": "Missing synchronization in mod_http2 in Apache HTTP Server 2.4.17 through 2.4.71 allows a remote attacker to corrupt heap memory and crash a child process, possibly leading to remote code execution, via concurrent HTTP/2 requests to a resource that requires a reverse DNS lookup of the client address. Only servers with HTTP/2 enabled in a configuration which performs reverse DNS lookups of the client address (such as \"Require host\" or \"HostnameLookups On\") are affected. All releases of mod_http2 from GitHub are affected by this issue.\nUsers are recommended to upgrade to version 2.4.72, which fi…",
+    "cve_description": "Missing synchronization in mod_http2 in Apache HTTP Server 2.4.17 through 2.4.71 allows a remote attacker to corrupt heap memory and crash a child process, possibly leading to remote code execution, via concurrent HTTP/2 requests to a resource that requires a reverse DNS lookup of the client address. Only servers with HTTP/2 enabled in a configuration which performs reverse DNS lookups of the client address (such as \"Require host\" or \"HostnameLookups On\") are affected. All releases of mod_http2 from GitHub are affected by this issue.",
     "cve_published": "2026-12-10",
     "cve_record_checked": "2027-01-01"
   },
@@ -107932,8 +107932,8 @@
     "discoverer": "Hyunwoo Kim (@v4bel)",
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden (1,376 entries, live feed read 1 January 2027 UTC); surfaced by the cve.bz list of named vulnerabilities, found through Hacker News",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "researcher_page"
@@ -107979,7 +107979,7 @@
     "cve_products": [
       "Linux"
     ],
-    "cve_description": "In the Linux kernel, the following vulnerability has been resolved:\n\nexec: Cleanup POSIX timers right after de_thread()\n\nA per-thread CPU timer holds a reference to the PID of the thread it is\nattached to and, while it is armed, its node is queued in that thread's\nposix_cputimers. The task is looked up by that PID.\n\nWhen a non-leader thread exec()s, de_thread() changes which task owns\nthat PID. pid_task(timer->it.cpu.pid, PIDTYPE_PID) then returns NULL,\nbut the node is still queued on tsk, which is alive. timer_lock_sighand()\ntakes a failed lookup to mean that the node is already dequeued, so…",
+    "cve_description": "In the Linux kernel, the following vulnerability has been resolved: exec: Cleanup POSIX timers right after de_thread() A per-thread CPU timer holds a reference to the PID of the thread it is attached to and, while it is armed, its node is queued in that thread's posix_cputimers. The task is looked up by that PID. When a non-leader thread exec()s, de_thread() changes which task owns that PID. pid_task(timer->it.cpu.pid, PIDTYPE_PID) then returns NULL, but the node is still queued on tsk, which is alive.",
     "cve_published": "2026-10-06",
     "cve_record_checked": "2027-01-01"
   },
@@ -107995,8 +107995,8 @@
     "discoverer": "Hyunwoo Kim (@v4bel)",
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden (1,376 entries, live feed read 1 January 2027 UTC); surfaced by the cve.bz list of named vulnerabilities, found through Hacker News",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "researcher_page"
@@ -108042,7 +108042,7 @@
     "cve_products": [
       "Linux"
     ],
-    "cve_description": "In the Linux kernel, the following vulnerability has been resolved:\n\nsignal: Prevent exec() race\n\nHyunwoo debugged the following KASAN UAF splat:\n\n  BUG: KASAN: slab-use-after-free in __send_signal_locked+0xb27/0xba0\n  Write of size 8 at addr ffff888007ed80c8 by task poc/79\n  ...\n  Call Trace:\n   __send_signal_locked+0xb27/0xba0\n   do_send_sig_info+0xa7/0x160\n   do_send_specific+0x76/0xa0\n   __x64_sys_tgkill+0x193/0x270\n  ...\n  Allocated by task 80:\n   do_timer_create+0x1a4/0x1030\n   __x64_sys_timer_create+0x145/0x190\n  ...\n  Freed by task 12:\n   kmem_cache_free_bulk+0x1f8/0x4a0\n   kvfree_rcu_…",
+    "cve_description": "In the Linux kernel, the following vulnerability has been resolved: signal: Prevent exec() race Hyunwoo debugged the following KASAN UAF splat: BUG: KASAN: slab-use-after-free in __send_signal_locked+0xb27/0xba0 Write of size 8 at addr ffff888007ed80c8 by task poc/79 ... Call Trace: __send_signal_locked+0xb27/0xba0 do_send_sig_info+0xa7/0x160 do_send_specific+0x76/0xa0 __x64_sys_tgkill+0x193/0x270 ... Allocated by task 80: do_timer_create+0x1a4/0x1030 __x64_sys_timer_create+0x145/0x190 ...",
     "cve_published": "2026-10-06",
     "cve_record_checked": "2027-01-01"
   },
@@ -108058,8 +108058,8 @@
     "discoverer": "Hyunwoo Kim (@v4bel)",
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden (1,376 entries, live feed read 1 January 2027 UTC); surfaced by the cve.bz list of named vulnerabilities, found through Hacker News",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "researcher_page"
@@ -108105,7 +108105,7 @@
     "cve_products": [
       "Linux"
     ],
-    "cve_description": "In the Linux kernel, the following vulnerability has been resolved:\n\nmm/pagewalk: fix stale walk->action escaping walk_pmd_range()\n\nIf ->pmd_entry() sets walk->action = ACTION_AGAIN, the pmd_none() check is\nretried.  The PMD entry may be cleared at the point of retry.\n\nIn this case, if walk->ops->install_pte is not specified, the code\ncontinues to the next PMD entry in the range without resetting\nwalk->action to ACTION_SUBTREE.\n\nThis leaves walk->action erroneously set to ACTION_AGAIN, which is\nincorrect.\n\nThis was incorrect but not problematic up until commit 3b89863c3fa4\n(\"mm/pagewalk: fix r…",
+    "cve_description": "In the Linux kernel, the following vulnerability has been resolved: mm/pagewalk: fix stale walk->action escaping walk_pmd_range() If ->pmd_entry() sets walk->action = ACTION_AGAIN, the pmd_none() check is retried. The PMD entry may be cleared at the point of retry. In this case, if walk->ops->install_pte is not specified, the code continues to the next PMD entry in the range without resetting walk->action to ACTION_SUBTREE. This leaves walk->action erroneously set to ACTION_AGAIN, which is incorrect.",
     "cve_published": "2026-09-11",
     "cve_record_checked": "2027-01-01"
   },
@@ -108121,8 +108121,8 @@
     "discoverer": "Hyunwoo Kim (@v4bel)",
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden (1,376 entries, live feed read 1 January 2027 UTC); surfaced by the cve.bz list of named vulnerabilities, found through Hacker News",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "researcher_page"
@@ -108155,11 +108155,10 @@
     "cve_record_affects": "Linux",
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/80xxx/CVE-2026-80775.json",
     "checked_by": "Evening sweep, 31 December 2026 (America/Los_Angeles): CVE record read from cvelistV5 on 1 January 2027 UTC; oss-security post read live; repository README (stored copy, 16 October 2026) and Corgea read through WebFetch.",
-    "cvss": [],
     "cve_products": [
       "Linux"
     ],
-    "cve_description": "In the Linux kernel, the following vulnerability has been resolved:\n\nfutex: Fix race on the initial mm->futex.phash.ref allocation\n\nfutex_hash_allocate() allocates mm->futex.phash.ref without any locking.\nCommit d9b05321e21e (\"futex: Move futex_hash_free() back to __mmput()\")\nmoved the allocation here and assumed that the process has just a single\nthread at this point.\n\nCommit ee9dce44362b (\"futex: Drop CLONE_THREAD requirement for private\ndefault hash alloc\") widened need_futex_hash_allocate_default() to cover\nany CLONE_VM clone, but left out vfork because the parent is suspended and\ncannot r…",
+    "cve_description": "In the Linux kernel, the following vulnerability has been resolved: futex: Fix race on the initial mm->futex.phash.ref allocation futex_hash_allocate() allocates mm->futex.phash.ref without any locking. Commit d9b05321e21e (\"futex: Move futex_hash_free() back to __mmput()\") moved the allocation here and assumed that the process has just a single thread at this point.",
     "cve_published": "2026-09-04",
     "cve_record_checked": "2027-01-01"
   },
@@ -108175,8 +108174,8 @@
     "discoverer": "Hyunwoo Kim (@v4bel)",
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden (1,376 entries, live feed read 1 January 2027 UTC); surfaced by the cve.bz list of named vulnerabilities, found through Hacker News",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "researcher_page"
@@ -108222,7 +108221,7 @@
     "cve_products": [
       "Linux"
     ],
-    "cve_description": "In the Linux kernel, the following vulnerability has been resolved:\n\nsched/cache: Decouple sched_cache_group from mm to fix UAF\n\nCurrently the sched cache grouping is by mm and the scheduling statistics\nsched_cache_stat lives in the mm structure.  This ties the life cycle\nof scheduling stats with mm.\n\nIn account_mm_sched(), the scheduling stats are accessed by\ntask->mm->sc_stat.  However, a task may be switching mm on one CPU when\nanother CPU is running account_mm_sched(), and possibly accessing the\nold mm that was freed.  This problem was found when running tests with\nKASAN by Hyunwoo:\n\n  htt…",
+    "cve_description": "In the Linux kernel, the following vulnerability has been resolved: sched/cache: Decouple sched_cache_group from mm to fix UAF Currently the sched cache grouping is by mm and the scheduling statistics sched_cache_stat lives in the mm structure. This ties the life cycle of scheduling stats with mm. In account_mm_sched(), the scheduling stats are accessed by task->mm->sc_stat. However, a task may be switching mm on one CPU when another CPU is running account_mm_sched(), and possibly accessing the old mm that was freed.",
     "cve_published": "2026-10-12",
     "cve_record_checked": "2027-01-01"
   },
@@ -108238,8 +108237,8 @@
     "discoverer": "Hyunwoo Kim (@v4bel)",
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden (1,376 entries, live feed read 1 January 2027 UTC); surfaced by the cve.bz list of named vulnerabilities, found through Hacker News",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "researcher_page"
@@ -108285,7 +108284,7 @@
     "cve_products": [
       "Linux"
     ],
-    "cve_description": "In the Linux kernel, the following vulnerability has been resolved:\n\nmm/slab: take n->list_lock in __slab_try_return_freelist() to avoid race\n\nCommit ba7425312607 (\"mm, slab: add an optimistic\n__slab_try_return_freelist()\") incorrectly assumed that nobody has freed\nan object to the slab as long as slab->freelist is NULL and cmpxchg\nsucceeds.\n\nHowever, as reported by Hyunwoo Kim [1], other CPUs might have freed\nan object to the slab, insert the slab to the partial list, then\nallocated an object from the slab, and be in the middle of removing\nthe slab from the list under n->list_lock.\n\nSince __r…",
+    "cve_description": "In the Linux kernel, the following vulnerability has been resolved: mm/slab: take n->list_lock in __slab_try_return_freelist() to avoid race Commit ba7425312607 (\"mm, slab: add an optimistic __slab_try_return_freelist()\") incorrectly assumed that nobody has freed an object to the slab as long as slab->freelist is NULL and cmpxchg succeeds. However, as reported by Hyunwoo Kim [1], other CPUs might have freed an object to the slab, insert the slab to the partial list, then allocated an object from the slab, and be in the middle of removing the slab from the list under n->list_lock.",
     "cve_published": "2026-09-25",
     "cve_record_checked": "2027-01-01"
   },
@@ -108301,8 +108300,8 @@
     "discoverer": "Stealthium (Branislav Brzak); NVIDIA says other researchers found it independently in the same period",
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden (1,376 entries, live feed read 1 January 2027 UTC); surfaced by the cve.bz list of named vulnerabilities, found through Hacker News",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "researcher_page"
@@ -108367,8 +108366,8 @@
     "discoverer": "Pluto Security (Yotam Perkal, author of the write-up)",
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden (1,376 entries, live feed read 1 January 2027 UTC); surfaced by the cve.bz list of named vulnerabilities, found through Hacker News",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "researcher_page"
@@ -108414,7 +108413,7 @@
     "cve_products": [
       "sooperset mcp-atlassian"
     ],
-    "cve_description": "MCP Atlassian is a Model Context Protocol (MCP) server for Atlassian products (Confluence and Jira). Prior to version 0.17.0, the `confluence_download_attachment` MCP tool accepts a `download_path` parameter that is written to without any directory boundary enforcement. An attacker who can call this tool and supply or access a Confluence attachment with malicious content can write arbitrary content to any path the server process has write access to. Because the attacker controls both the write destination and the written content (via an uploaded Confluence attachment), this constitutes for arb…",
+    "cve_description": "MCP Atlassian is a Model Context Protocol (MCP) server for Atlassian products (Confluence and Jira). Prior to version 0.17.0, the `confluence_download_attachment` MCP tool accepts a `download_path` parameter that is written to without any directory boundary enforcement. An attacker who can call this tool and supply or access a Confluence attachment with malicious content can write arbitrary content to any path the server process has write access to.",
     "cve_published": "2026-03-10",
     "cve_record_checked": "2027-01-01"
   },
@@ -108430,8 +108429,8 @@
     "discoverer": "Pluto Security (Yotam Perkal, author of the write-up)",
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden (1,376 entries, live feed read 1 January 2027 UTC); surfaced by the cve.bz list of named vulnerabilities, found through Hacker News",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "researcher_page"
@@ -108476,7 +108475,7 @@
     "cve_products": [
       "sooperset mcp-atlassian"
     ],
-    "cve_description": "MCP Atlassian is a Model Context Protocol (MCP) server for Atlassian products (Confluence and Jira). Prior to version 0.17.0, an unauthenticated attacker who can reach the mcp-atlassian HTTP endpoint can force the server process to make outbound HTTP requests to an arbitrary attacker-controlled URL by supplying two custom HTTP headers without an `Authorization` header. No authentication is required. The vulnerability exists in the HTTP middleware and dependency injection layer — not in any MCP tool handler - making it invisible to tool-level code analysis. In cloud deployments, this could enab…",
+    "cve_description": "MCP Atlassian is a Model Context Protocol (MCP) server for Atlassian products (Confluence and Jira). Prior to version 0.17.0, an unauthenticated attacker who can reach the mcp-atlassian HTTP endpoint can force the server process to make outbound HTTP requests to an arbitrary attacker-controlled URL by supplying two custom HTTP headers without an `Authorization` header. No authentication is required. The vulnerability exists in the HTTP middleware and dependency injection layer — not in any MCP tool handler - making it invisible to tool-level code analysis.",
     "cve_published": "2026-03-10",
     "cve_record_checked": "2027-01-01"
   },
@@ -108492,8 +108491,8 @@
     "discoverer": "Mohamed Lemine Ahmed Jidou (AegisSec Research)",
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden (1,376 entries, live feed read 1 January 2027 UTC); surfaced by the cve.bz list of named vulnerabilities, found through Hacker News",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "researcher_page"
@@ -108554,8 +108553,8 @@
     "discoverer": "Moshe Bernstein (Tenable)",
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden (1,376 entries, live feed read 1 January 2027 UTC); surfaced by the cve.bz list of named vulnerabilities, found through Hacker News",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "researcher_page"
@@ -108603,7 +108602,7 @@
     "cve_products": [
       "Google Cloud Apigee"
     ],
-    "cve_description": "An Improper Input Validation vulnerability in BigQuery DAO in Google Cloud Apigee versions prior to 2026-06-12 on Google Cloud Platform allows an authenticated attacker to exfiltrate cross-tenant data.\n\n\nThis vulnerability was patched on 12 June 2026 on the Apigee Servers, and no customer action is needed.",
+    "cve_description": "An Improper Input Validation vulnerability in BigQuery DAO in Google Cloud Apigee versions prior to 2026-06-12 on Google Cloud Platform allows an authenticated attacker to exfiltrate cross-tenant data. This vulnerability was patched on 12 June 2026 on the Apigee Servers, and no customer action is needed.",
     "cve_published": "2026-07-09",
     "cve_record_checked": "2027-01-01"
   },
@@ -108619,8 +108618,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "researcher_page"
@@ -108687,8 +108686,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "researcher_page"
@@ -108755,8 +108754,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record"
@@ -108798,7 +108797,7 @@
     "cve_products": [
       "SpaceX Starlink Dish"
     ],
-    "cve_description": "SpaceX Starlink Dish devices with firmware 2024.12.04.mr46620 (e.g., on Mini1_prod2) allow administrative actions via unauthenticated LAN gRPC requests, aka MARMALADE 2. The cross-origin policy can be bypassed by omitting a Referer header. In some cases, an attacker's ability to read tilt, rotation, and elevation data via gRPC can make it easier to infer the geographical location of the dish. NOTE: this is disputed by the Supplier because unauthenticated LAN gRPC is intended behavior for certain mobile app integration, and because the cross-origin policy is correctly enforced for gRPC-Web (por…",
+    "cve_description": "SpaceX Starlink Dish devices with firmware 2024.12.04.mr46620 (e.g., on Mini1_prod2) allow administrative actions via unauthenticated LAN gRPC requests, aka MARMALADE 2. The cross-origin policy can be bypassed by omitting a Referer header. In some cases, an attacker's ability to read tilt, rotation, and elevation data via gRPC can make it easier to infer the geographical location of the dish.",
     "cve_published": "2025-12-11",
     "cve_record_checked": "2027-01-01"
   },
@@ -108814,8 +108813,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "researcher_page"
@@ -108843,7 +108842,6 @@
       "CWE-502"
     ],
     "cwe_source": "https://www.cve.org/CVERecord?id=CVE-2025-60455",
-    "cve_record_affects": null,
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2025/60xxx/CVE-2025-60455.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5; name source found by search and read as an excerpt or through WebFetch",
     "cvss": [
@@ -108856,7 +108854,6 @@
         "source_type": "adp"
       }
     ],
-    "cve_products": [],
     "cve_description": "Unsafe Deserialization vulnerability in Modular Max Serve before 25.6, specifically when the \"--experimental-enable-kvcache-agent\" feature is used allowing attackers to execute arbitrary code.",
     "cve_published": "2025-11-18",
     "cve_record_checked": "2027-01-01"
@@ -108873,8 +108870,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "researcher_page"
@@ -108907,7 +108904,7 @@
     "cvss": [
       {
         "version": "3.1",
-        "score": 8,
+        "score": 8.0,
         "severity": "HIGH",
         "vector": "CVSS:3.1/AV:A/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
         "source": "GitHub_M",
@@ -108917,7 +108914,7 @@
     "cve_products": [
       "vllm-project vllm"
     ],
-    "cve_description": "vLLM is an inference and serving engine for large language models. In a multi-node vLLM deployment using the V0 engine, vLLM uses ZeroMQ for some multi-node communication purposes. The secondary vLLM hosts open a `SUB` ZeroMQ socket and connect to an `XPUB` socket on the primary vLLM host. When data is received on this `SUB` socket, it is deserialized with `pickle`. This is unsafe, as it can be abused to execute code on a remote machine. Since the vulnerability exists in a client that connects to the primary vLLM host, this vulnerability serves as an escalation point. If the primary vLLM host…",
+    "cve_description": "vLLM is an inference and serving engine for large language models. In a multi-node vLLM deployment using the V0 engine, vLLM uses ZeroMQ for some multi-node communication purposes. The secondary vLLM hosts open a `SUB` ZeroMQ socket and connect to an `XPUB` socket on the primary vLLM host. When data is received on this `SUB` socket, it is deserialized with `pickle`. This is unsafe, as it can be abused to execute code on a remote machine. Since the vulnerability exists in a client that connects to the primary vLLM host, this vulnerability serves as an escalation point.",
     "cve_published": "2025-05-06",
     "cve_record_checked": "2027-01-01"
   },
@@ -108933,8 +108930,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "researcher_page"
@@ -108993,8 +108990,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "researcher_page"
@@ -109051,8 +109048,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "researcher_page"
@@ -109111,8 +109108,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "researcher_page"
@@ -109171,8 +109168,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "researcher_page"
@@ -109231,8 +109228,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "researcher_page"
@@ -109291,8 +109288,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record"
@@ -109335,7 +109332,7 @@
     "cve_products": [
       "github codeql-action"
     ],
-    "cve_description": "In some circumstances, debug artifacts uploaded by the CodeQL Action after a failed code scanning workflow run may contain the environment variables from the workflow run, including any secrets that were exposed as environment variables to the workflow. Users with read access to the repository would be able to access this artifact, containing any secrets from the environment. This vulnerability is patched in CodeQL Action version 3.28.3 or later, or CodeQL CLI version 2.20.3 or later.\n\nFor some affected workflow runs, the exposed environment variables in the debug artifacts included a valid `G…",
+    "cve_description": "In some circumstances, debug artifacts uploaded by the CodeQL Action after a failed code scanning workflow run may contain the environment variables from the workflow run, including any secrets that were exposed as environment variables to the workflow. Users with read access to the repository would be able to access this artifact, containing any secrets from the environment. This vulnerability is patched in CodeQL Action version 3.28.3 or later, or CodeQL CLI version 2.20.3 or later.",
     "cve_published": "2025-01-24",
     "cve_record_checked": "2027-01-01"
   },
@@ -109351,8 +109348,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "researcher_page"
@@ -109398,18 +109395,7 @@
       "AMD EPYC™ 4005 Series Processors",
       "AMD Ryzen™ 9000HX Series Processors",
       "AMD Ryzen™ AI 300 Series Processors",
-      "AMD Ryzen™ 9000 Series Desktop Processors",
-      "AMD Ryzen™ AI Max 400 Series Processors",
-      "AMD Ryzen™ AI Max 300 Series Processors",
-      "AMD Ryzen™ AI400 Series Desktop Processors",
-      "AMD Ryzen™ AI Z2 Extreme",
-      "AMD Ryzen™ Threadripper™ PRO 9000 WX-Series Processors",
-      "AMD Ryzen™ AI 400 Series Processors",
-      "AMD EPYC™ Embedded 9005 Series Processors",
-      "AMD Ryzen™ Embedded 9000 Series Processors",
-      "AMD Ryzen™ Embedded P100 Series Processors",
-      "AMD EPYC™  Embedded 2005 Series Processors",
-      "AMD EPYC™ Embedded 4005 Series Processors"
+      "and 12 more"
     ],
     "cve_description": "A transient execution vulnerability in some AMD processors may allow an attacker to infer data in the L1D cache, potentially resulting in the leakage of sensitive information across privileged boundaries.",
     "cve_published": "2025-07-08",
@@ -109427,8 +109413,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "researcher_page"
@@ -109474,18 +109460,7 @@
       "AMD EPYC™ 4005 Series Processors",
       "AMD Ryzen™ 9000HX Series Processors",
       "AMD Ryzen™ AI 300 Series Processors",
-      "AMD Ryzen™ 9000 Series Desktop Processors",
-      "AMD Ryzen™ AI Max 400 Series Processors",
-      "AMD Ryzen™ AI Max 300 Series Processors",
-      "AMD Ryzen™ AI400 Series Desktop Processors",
-      "AMD Ryzen™ AI Z2 Extreme",
-      "AMD Ryzen™ Threadripper™ PRO 9000 WX-Series Processors",
-      "AMD Ryzen™ AI 400 Series Processors",
-      "AMD EPYC™ Embedded 4005 Series Processors",
-      "AMD EPYC™ Embedded 9005 Series Processors",
-      "AMD Ryzen™ Embedded 9000 Series Processors",
-      "AMD Ryzen™ Embedded P100 Series Processors",
-      "AMD EPYC™ Embedded 2005 Series Processors"
+      "and 12 more"
     ],
     "cve_description": "A transient execution vulnerability in some AMD processors may allow an attacker to infer data from previous stores, potentially resulting in the leakage of privileged information.",
     "cve_published": "2025-07-08",
@@ -109503,8 +109478,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "researcher_page"
@@ -109550,39 +109525,7 @@
       "AMD EPYC™ 9004 Series Processors",
       "AMD EPYC™ 8004 Series Processors",
       "AMD EPYC™ 4004 Series Processors",
-      "AMD EPYC™ 9V64H Processor",
-      "AMD Ryzen™ 5000 Series Desktop Processors",
-      "AMD Ryzen™ 5000 Series Desktop Processor with Radeon™ Graphics",
-      "AMD Ryzen™ 3000 Series Desktop Processors",
-      "AMD Athlon™ 3000 Series Desktop Processors with Radeon™ Graphics",
-      "AMD Ryzen™ 7000 Series Desktop Processors",
-      "AMD Ryzen™ 4000 Series Desktop Processor with Radeon™ Graphics",
-      "AMD Ryzen™ 8000 Series Processor with Radeon™ Graphics",
-      "AMD Ryzen™ Threadripper™ 3000 Series Processors",
-      "AMD Ryzen™ Threadripper™ PRO 7000 WX-Series Processors",
-      "AMD Ryzen™ Threadripper™ PRO 3000WX Series Processors",
-      "AMD Ryzen™ Threadripper™ PRO 5000WX- Series Desktop Processors",
-      "AMD Ryzen™ 7020 Series Processors with Radeon™ Graphics",
-      "AMD Ryzen™ 6000 Series Processor with Radeon™ Graphics",
-      "AMD Ryzen™ 7035 Series Processor with Radeon™ Graphics",
-      "AMD Ryzen™ 7000 Series Processors with Radeon™ Graphics",
-      "AMD Ryzen™ 7040 Series Processors with Radeon™ Graphics",
-      "AMD Ryzen™ 8040 Series Mobile Processors with Radeon™ Graphics",
-      "AMD Ryzen™ 7000 Series Mobile Processors",
-      "AMD EPYC™ Embedded 7002 Series Processors",
-      "AMD EPYC™ Embedded 7003 Series Processors",
-      "AMD EPYC™ Embedded 8004 Series Processors",
-      "AMD EPYC™ Embedded 9004 Series Processors",
-      "AMD Ryzen™ Embedded 5000 Series Processors",
-      "AMD Ryzen™ Embedded 7000 Series Processors",
-      "AMD Ryzen™ Embedded V2000 Series Processors",
-      "AMD Ryzen™ Embedded V3000 Series Processors",
-      "AMD Athlon™ 3000 Series Mobile  Processors with Radeon™ Graphics",
-      "AMD Ryzen™ 3000 Series Mobile Processor with Radeon™ Graphics",
-      "AMD EPYC™  Embedded 3000 Series Processors",
-      "AMD Ryzen™  Embedded R1000 Series Processors",
-      "AMD Ryzen™  Embedded R2000 Series Processors",
-      "AMD Ryzen™  Embedded V1000 Series Processors"
+      "and 33 more"
     ],
     "cve_description": "A transient execution vulnerability in some AMD processors may allow a user process to infer TSC_AUX even when such a read is disabled, potentially resulting in information leakage.",
     "cve_published": "2025-07-08",
@@ -109600,8 +109543,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "researcher_page"
@@ -109647,33 +109590,7 @@
       "AMD EPYC™ 9004 Series Processors",
       "AMD EPYC™ 8004 Series Processors",
       "AMD EPYC™ 4004 Series Processors",
-      "AMD EPYC™ 9V64H Processor",
-      "AMD Ryzen™ 5000 Series Desktop Processors",
-      "AMD Ryzen™ 5000 Series Desktop Processor with Radeon™ Graphics",
-      "AMD Ryzen™ 3000 Series Desktop Processors",
-      "AMD Athlon™ 3000 Series Desktop Processors with Radeon™ Graphics",
-      "AMD Ryzen™ 7000 Series Desktop Processors",
-      "AMD Ryzen™ 4000 Series Desktop Processor with Radeon™ Graphics",
-      "AMD Ryzen™ 8000 Series Processor with Radeon™ Graphics",
-      "AMD Ryzen™ Threadripper™ 3000 Series Processors",
-      "AMD Ryzen™ Threadripper™ PRO 7000 WX-Series Processors",
-      "AMD Ryzen™ Threadripper™ PRO 3000WX Series Processors",
-      "AMD Ryzen™ Threadripper™ PRO 5000WX- Series Desktop Processors",
-      "AMD Ryzen™ 7020 Series Processors with Radeon™ Graphics",
-      "AMD Ryzen™ 6000 Series Processor with Radeon™ Graphics",
-      "AMD Ryzen™ 7035 Series Processor with Radeon™ Graphics",
-      "AMD Ryzen™ 7000 Series Processors with Radeon™ Graphics",
-      "AMD Ryzen™ 7040 Series Processors with Radeon™ Graphics",
-      "AMD Ryzen™ 8040 Series Mobile Processors with Radeon™ Graphics",
-      "AMD Ryzen™ 7000 Series Mobile Processors",
-      "AMD EPYC™ Embedded 7002 Series Processors",
-      "AMD EPYC™ Embedded 7003 Series Processors",
-      "AMD EPYC™ Embedded 8004 Series Processors",
-      "AMD EPYC™ Embedded 9004 Series Processors",
-      "AMD Ryzen™ Embedded 5000 Series Processors",
-      "AMD Ryzen™ Embedded 7000 Series Processors",
-      "AMD Ryzen™ Embedded V2000 Series Processors",
-      "AMD Ryzen™ Embedded V3000 Series Processors"
+      "and 27 more"
     ],
     "cve_description": "A transient execution vulnerability in some AMD processors may allow a user process to infer the control registers speculatively even if UMIP feature is enabled, potentially resulting in information leakage.",
     "cve_published": "2025-07-08",
@@ -109691,8 +109608,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "researcher_page"
@@ -109719,7 +109636,6 @@
       "CWE-400"
     ],
     "cwe_source": "https://www.cve.org/CVERecord?id=CVE-2023-50868",
-    "cve_record_affects": null,
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2023/50xxx/CVE-2023-50868.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5; name source found by search and read as an excerpt or through WebFetch",
     "cvss": [
@@ -109732,7 +109648,6 @@
         "source_type": "adp"
       }
     ],
-    "cve_products": [],
     "cve_description": "The Closest Encloser Proof aspect of the DNS protocol (in RFC 5155 when RFC 9276 guidance is skipped) allows remote attackers to cause a denial of service (CPU consumption for SHA-1 computations) via DNSSEC responses in a random subdomain attack, aka the \"NSEC3\" issue. The RFC 5155 specification implies that an algorithm must perform thousands of iterations of a hash function in certain situations.",
     "cve_published": "2024-02-14",
     "cve_record_checked": "2027-01-01"
@@ -109749,8 +109664,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "researcher_page"
@@ -109811,8 +109726,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record"
@@ -109838,11 +109753,18 @@
     "exploitation_note": "The CVE record says it was exploited in the wild (2020 through 2022).",
     "cwe": [],
     "cwe_source": null,
-    "cve_record_affects": null,
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2022/37xxx/CVE-2022-37450.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5",
-    "cvss": [],
-    "cve_products": [],
+    "cvss": [
+      {
+        "version": "3.1",
+        "score": 5.9,
+        "severity": "MEDIUM",
+        "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:H/A:N",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
     "cve_description": "Go Ethereum (aka geth) through 1.10.21 allows attackers to increase rewards by mining blocks in certain situations, and using a manipulation of time-difference values to achieve replacement of main-chain blocks, aka Riskless Uncle Making (RUM), as exploited in the wild in 2020 through 2022.",
     "cve_published": "2022-08-05",
     "cve_record_checked": "2027-01-01"
@@ -109859,8 +109781,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "researcher_page"
@@ -109888,11 +109810,20 @@
     "cve_record_affects": "NLnet Labs Unbound",
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2022/30xxx/CVE-2022-30699.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5; name source found by search and read as an excerpt or through WebFetch",
-    "cvss": [],
+    "cvss": [
+      {
+        "version": "3.1",
+        "score": 6.5,
+        "severity": "MEDIUM",
+        "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
     "cve_products": [
       "NLnet Labs Unbound"
     ],
-    "cve_description": "NLnet Labs Unbound, up to and including version 1.16.1, is vulnerable to a novel type of the \"ghost domain names\" attack. The vulnerability works by targeting an Unbound instance. Unbound is queried for a rogue domain name when the cached delegation information is about to expire. The rogue nameserver delays the response so that the cached delegation information is expired. Upon receiving the delayed answer containing the delegation information, Unbound overwrites the now expired entries. This action can be repeated when the delegation information is about to expire making the rogue delegation…",
+    "cve_description": "NLnet Labs Unbound, up to and including version 1.16.1, is vulnerable to a novel type of the \"ghost domain names\" attack. The vulnerability works by targeting an Unbound instance. Unbound is queried for a rogue domain name when the cached delegation information is about to expire. The rogue nameserver delays the response so that the cached delegation information is expired. Upon receiving the delayed answer containing the delegation information, Unbound overwrites the now expired entries.",
     "cve_published": "2022-08-01",
     "cve_record_checked": "2027-01-01"
   },
@@ -109908,8 +109839,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "researcher_page"
@@ -109937,11 +109868,20 @@
     "cve_record_affects": "NLnet Labs Unbound",
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2022/30xxx/CVE-2022-30698.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5; name source found by search and read as an excerpt or through WebFetch",
-    "cvss": [],
+    "cvss": [
+      {
+        "version": "3.1",
+        "score": 6.5,
+        "severity": "MEDIUM",
+        "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
     "cve_products": [
       "NLnet Labs Unbound"
     ],
-    "cve_description": "NLnet Labs Unbound, up to and including version 1.16.1 is vulnerable to a novel type of the \"ghost domain names\" attack. The vulnerability works by targeting an Unbound instance. Unbound is queried for a subdomain of a rogue domain name. The rogue nameserver returns delegation information for the subdomain that updates Unbound's delegation cache. This action can be repeated before expiry of the delegation information by querying Unbound for a second level subdomain which the rogue nameserver provides new delegation information. Since Unbound is a child-centric resolver, the ever-updating child…",
+    "cve_description": "NLnet Labs Unbound, up to and including version 1.16.1 is vulnerable to a novel type of the \"ghost domain names\" attack. The vulnerability works by targeting an Unbound instance. Unbound is queried for a subdomain of a rogue domain name. The rogue nameserver returns delegation information for the subdomain that updates Unbound's delegation cache. This action can be repeated before expiry of the delegation information by querying Unbound for a second level subdomain which the rogue nameserver provides new delegation information.",
     "cve_published": "2022-08-01",
     "cve_record_checked": "2027-01-01"
   },
@@ -109957,8 +109897,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "researcher_page"
@@ -109985,7 +109925,6 @@
       "CWE-706"
     ],
     "cwe_source": "https://www.cve.org/CVERecord?id=CVE-2022-30258",
-    "cve_record_affects": null,
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2022/30xxx/CVE-2022-30258.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5; name source found by search and read as an excerpt or through WebFetch",
     "cvss": [
@@ -109998,7 +109937,6 @@
         "source_type": "adp"
       }
     ],
-    "cve_products": [],
     "cve_description": "An issue was discovered in Technitium DNS Server through 8.0.2 that allows variant V2 of unintended domain name resolution. A revoked domain name can still be resolvable for a long time, including expired domains and taken-down malicious domains. The effects of an exploit would be widespread and highly impactful, because the exploitation conforms to de facto DNS specifications and operational practices, and overcomes current mitigation patches for \"Ghost\" domain names.",
     "cve_published": "2022-11-21",
     "cve_record_checked": "2027-01-01"
@@ -110015,8 +109953,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "researcher_page"
@@ -110043,7 +109981,6 @@
       "CWE-706"
     ],
     "cwe_source": "https://www.cve.org/CVERecord?id=CVE-2022-30257",
-    "cve_record_affects": null,
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2022/30xxx/CVE-2022-30257.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5; name source found by search and read as an excerpt or through WebFetch",
     "cvss": [
@@ -110056,7 +109993,6 @@
         "source_type": "adp"
       }
     ],
-    "cve_products": [],
     "cve_description": "An issue was discovered in Technitium DNS Server through 8.0.2 that allows variant V1 of unintended domain name resolution. A revoked domain name can still be resolvable for a long time, including expired domains and taken-down malicious domains. The effects of an exploit would be widespread and highly impactful, because the exploitation conforms to de facto DNS specifications and operational practices, and overcomes current mitigation patches for \"Ghost\" domain names.",
     "cve_published": "2022-11-21",
     "cve_record_checked": "2027-01-01"
@@ -110073,8 +110009,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "researcher_page"
@@ -110101,7 +110037,6 @@
       "CWE-672"
     ],
     "cwe_source": "https://www.cve.org/CVERecord?id=CVE-2022-30256",
-    "cve_record_affects": null,
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2022/30xxx/CVE-2022-30256.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5; name source found by search and read as an excerpt or through WebFetch",
     "cvss": [
@@ -110114,7 +110049,6 @@
         "source_type": "adp"
       }
     ],
-    "cve_products": [],
     "cve_description": "An issue was discovered in MaraDNS Deadwood through 3.5.0021 that allows variant V1 of unintended domain name resolution. A revoked domain name can still be resolvable for a long time, including expired domains and taken-down malicious domains. The effects of an exploit would be widespread and highly impactful, because the exploitation conforms to de facto DNS specifications and operational practices, and overcomes current mitigation patches for \"Ghost\" domain names.",
     "cve_published": "2022-11-18",
     "cve_record_checked": "2027-01-01"
@@ -110131,8 +110065,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "researcher_page"
@@ -110160,22 +110094,25 @@
     "cve_record_affects": "AMD 1st Gen AMD EPYC™ Processors; AMD 2nd Gen AMD EPYC™ Processors; AMD Athlon™ X4 Processor; AMD Ryzen™ Threadripper™ PRO Processor; AMD 2nd Gen AMD Ryzen™ Threadripper™ Processors; AMD 3rd Gen AMD Ryzen™ Threadripper™ Processors; AMD 7th Generation AMD A-Series APUs; AMD Ryzen™ 2000 Series Processors; AMD Ryzen™ 3000 Series Processors; AMD Ryzen™ 4000 Series Processors; AMD Ryzen™ 5000 Series Processors; AMD Athlon™ Mobile Processors",
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2022/27xxx/CVE-2022-27672.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5; name source found by search and read as an excerpt or through WebFetch",
-    "cvss": [],
+    "cvss": [
+      {
+        "version": "3.1",
+        "score": 4.7,
+        "severity": "MEDIUM",
+        "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:N/A:N",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
     "cve_products": [
       "AMD 1st Gen AMD EPYC™ Processors",
       "AMD 2nd Gen AMD EPYC™ Processors",
       "AMD Athlon™ X4 Processor",
       "AMD Ryzen™ Threadripper™ PRO Processor",
       "AMD 2nd Gen AMD Ryzen™ Threadripper™ Processors",
-      "AMD 3rd Gen AMD Ryzen™ Threadripper™ Processors",
-      "AMD 7th Generation AMD A-Series APUs",
-      "AMD Ryzen™ 2000 Series Processors",
-      "AMD Ryzen™ 3000 Series Processors",
-      "AMD Ryzen™ 4000 Series Processors",
-      "AMD Ryzen™ 5000 Series Processors",
-      "AMD Athlon™ Mobile Processors"
+      "and 7 more"
     ],
-    "cve_description": "When SMT is enabled, certain AMD processors may speculatively execute instructions using a target\nfrom the sibling thread after an SMT mode switch potentially resulting in information disclosure.",
+    "cve_description": "When SMT is enabled, certain AMD processors may speculatively execute instructions using a target from the sibling thread after an SMT mode switch potentially resulting in information disclosure.",
     "cve_published": "2023-02-14",
     "cve_record_checked": "2027-01-01"
   },
@@ -110191,8 +110128,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "researcher_page"
@@ -110249,8 +110186,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record"
@@ -110274,11 +110211,26 @@
     "exploitation_note": "Not in CISA KEV catalog 2026.12.31. Other reports of exploitation were not searched for.",
     "cwe": [],
     "cwe_source": null,
-    "cve_record_affects": null,
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2022/25xxx/CVE-2022-25809.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5",
-    "cvss": [],
-    "cve_products": [],
+    "cvss": [
+      {
+        "version": "3.1",
+        "score": 9.8,
+        "severity": "CRITICAL",
+        "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+        "source": "NVD",
+        "source_type": "nvd"
+      },
+      {
+        "version": "2.0",
+        "score": 9.0,
+        "severity": null,
+        "vector": "AV:N/AC:L/Au:N/C:P/I:P/A:C",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
     "cve_description": "Improper Neutralization of audio output from 3rd and 4th Generation Amazon Echo Dot devices allows arbitrary voice command execution on these devices via a malicious skill (in the case of remote attackers) or by pairing a malicious Bluetooth device (in the case of physically proximate attackers), aka an \"Alexa versus Alexa (AvA)\" attack.",
     "cve_published": "2022-02-23",
     "cve_record_checked": "2027-01-01"
@@ -110295,8 +110247,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "researcher_page"
@@ -110359,8 +110311,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "researcher_page"
@@ -110390,7 +110342,24 @@
     "cve_record_affects": "SAP SE SAP NetWeaver Application Server Java",
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2022/22xxx/CVE-2022-22533.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5; name source found by search and read as an excerpt or through WebFetch",
-    "cvss": [],
+    "cvss": [
+      {
+        "version": "3.1",
+        "score": 7.5,
+        "severity": "HIGH",
+        "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+        "source": "NVD",
+        "source_type": "nvd"
+      },
+      {
+        "version": "2.0",
+        "score": 5.0,
+        "severity": null,
+        "vector": "AV:N/AC:L/Au:N/C:N/I:N/A:P",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
     "cve_products": [
       "SAP SE SAP NetWeaver Application Server Java"
     ],
@@ -110410,8 +110379,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "researcher_page"
@@ -110441,7 +110410,24 @@
     "cve_record_affects": "SAP SE SAP NetWeaver Application Server Java",
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2022/22xxx/CVE-2022-22532.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5; name source found by search and read as an excerpt or through WebFetch",
-    "cvss": [],
+    "cvss": [
+      {
+        "version": "3.1",
+        "score": 9.8,
+        "severity": "CRITICAL",
+        "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+        "source": "NVD",
+        "source_type": "nvd"
+      },
+      {
+        "version": "2.0",
+        "score": 7.5,
+        "severity": null,
+        "vector": "AV:N/AC:L/Au:N/C:P/I:P/A:P",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
     "cve_products": [
       "SAP SE SAP NetWeaver Application Server Java"
     ],
@@ -110461,8 +110447,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "researcher_page"
@@ -110524,8 +110510,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "researcher_page"
@@ -110587,8 +110573,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "researcher_page"
@@ -110650,8 +110636,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record"
@@ -110693,7 +110679,7 @@
     "cve_products": [
       "NLnet Labs Unbound"
     ],
-    "cve_description": "A vulnerability named 'Non-Responsive Delegation Attack' (NRDelegation Attack) has been discovered in various DNS resolving software. The NRDelegation Attack works by having a malicious delegation with a considerable number of non responsive nameservers. The attack starts by querying a resolver for a record that relies on those unresponsive nameservers. The attack can cause a resolver to spend a lot of time/resources resolving records under a malicious delegation point where a considerable number of unresponsive NS records reside. It can trigger high CPU usage in some resolver implementations…",
+    "cve_description": "A vulnerability named 'Non-Responsive Delegation Attack' (NRDelegation Attack) has been discovered in various DNS resolving software. The NRDelegation Attack works by having a malicious delegation with a considerable number of non responsive nameservers. The attack starts by querying a resolver for a record that relies on those unresponsive nameservers. The attack can cause a resolver to spend a lot of time/resources resolving records under a malicious delegation point where a considerable number of unresponsive NS records reside.",
     "cve_published": "2022-09-26",
     "cve_record_checked": "2027-01-01"
   },
@@ -110709,8 +110695,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "researcher_page"
@@ -110754,29 +110740,7 @@
       "Microsoft Windows Server 2019 (Server Core installation)",
       "Microsoft Windows 10 Version 1909",
       "Microsoft Windows 10 Version 21H1",
-      "Microsoft Windows Server 2022",
-      "Microsoft Windows 10 Version 2004",
-      "Microsoft Windows Server version 2004",
-      "Microsoft Windows 10 Version 20H2",
-      "Microsoft Windows Server version 20H2",
-      "Microsoft Windows 11 version 21H2",
-      "Microsoft Windows 10 Version 21H2",
-      "Microsoft Windows 10 Version 1507",
-      "Microsoft Windows 10 Version 1607",
-      "Microsoft Windows Server 2016",
-      "Microsoft Windows Server 2016 (Server Core installation)",
-      "Microsoft Windows 7",
-      "Microsoft Windows 7 Service Pack 1",
-      "Microsoft Windows 8.1",
-      "Microsoft Windows Server 2008 Service Pack 2",
-      "Microsoft Windows Server 2008 Service Pack 2 (Server Core installation)",
-      "Microsoft Windows Server 2008  Service Pack 2",
-      "Microsoft Windows Server 2008 R2 Service Pack 1",
-      "Microsoft Windows Server 2008 R2 Service Pack 1 (Server Core installation)",
-      "Microsoft Windows Server 2012",
-      "Microsoft Windows Server 2012 (Server Core installation)",
-      "Microsoft Windows Server 2012 R2",
-      "Microsoft Windows Server 2012 R2 (Server Core installation)"
+      "and 23 more"
     ],
     "cve_description": "Windows Installer Elevation of Privilege Vulnerability",
     "cve_published": "2021-12-15",
@@ -110794,8 +110758,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "researcher_page"
@@ -110852,8 +110816,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record"
@@ -110878,11 +110842,26 @@
     "exploitation_note": "Not in CISA KEV catalog 2026.12.31. Other reports of exploitation were not searched for.",
     "cwe": [],
     "cwe_source": null,
-    "cve_record_affects": null,
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2021/31xxx/CVE-2021-31615.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5",
-    "cvss": [],
-    "cve_products": [],
+    "cvss": [
+      {
+        "version": "3.1",
+        "score": 5.3,
+        "severity": "MEDIUM",
+        "vector": "CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
+        "source": "NVD",
+        "source_type": "nvd"
+      },
+      {
+        "version": "2.0",
+        "score": 2.9,
+        "severity": null,
+        "vector": "AV:A/AC:M/Au:N/C:N/I:N/A:P",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
     "cve_description": "Unencrypted Bluetooth Low Energy baseband links in Bluetooth Core Specifications 4.0 through 5.2 may permit an adjacent device to inject a crafted packet during the receive window of the listening device before the transmitting device initiates its packet transmission to achieve full MITM status without terminating the link. When applied against devices establishing or using encrypted links, crafted packets may be used to terminate an existing link, but will not compromise the confidentiality or integrity of the link.",
     "cve_published": "2021-06-25",
     "cve_record_checked": "2027-01-01"
@@ -110899,8 +110878,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record"
@@ -110930,7 +110909,24 @@
     "cve_record_affects": "AMD All supported processors",
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2021/26xxx/CVE-2021-26314.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5; name source found by search and read as an excerpt or through WebFetch",
-    "cvss": [],
+    "cvss": [
+      {
+        "version": "3.1",
+        "score": 5.5,
+        "severity": "MEDIUM",
+        "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+        "source": "NVD",
+        "source_type": "nvd"
+      },
+      {
+        "version": "2.0",
+        "score": 2.1,
+        "severity": null,
+        "vector": "AV:L/AC:L/Au:N/C:P/I:N/A:N",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
     "cve_products": [
       "AMD All supported processors"
     ],
@@ -110950,8 +110946,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "researcher_page"
@@ -110979,7 +110975,24 @@
     "cve_record_affects": "Intel(R) Brand Verification Tool",
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2021/0xxx/CVE-2021-0086.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5; name source found by search and read as an excerpt or through WebFetch",
-    "cvss": [],
+    "cvss": [
+      {
+        "version": "3.1",
+        "score": 6.5,
+        "severity": "MEDIUM",
+        "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:N",
+        "source": "NVD",
+        "source_type": "nvd"
+      },
+      {
+        "version": "2.0",
+        "score": 2.1,
+        "severity": null,
+        "vector": "AV:L/AC:L/Au:N/C:P/I:N/A:N",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
     "cve_products": [
       "Intel(R) Brand Verification Tool"
     ],
@@ -110999,8 +111012,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record"
@@ -111030,7 +111043,24 @@
     "cve_record_affects": "AMD All supported processors",
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2021/26xxx/CVE-2021-26313.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5; name source found by search and read as an excerpt or through WebFetch",
-    "cvss": [],
+    "cvss": [
+      {
+        "version": "3.1",
+        "score": 5.5,
+        "severity": "MEDIUM",
+        "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+        "source": "NVD",
+        "source_type": "nvd"
+      },
+      {
+        "version": "2.0",
+        "score": 2.1,
+        "severity": null,
+        "vector": "AV:L/AC:L/Au:N/C:P/I:N/A:N",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
     "cve_products": [
       "AMD All supported processors"
     ],
@@ -111050,8 +111080,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "researcher_page"
@@ -111081,7 +111111,24 @@
     "cve_record_affects": "Intel(R) Processors",
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2021/0xxx/CVE-2021-0089.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5; name source found by search and read as an excerpt or through WebFetch",
-    "cvss": [],
+    "cvss": [
+      {
+        "version": "3.1",
+        "score": 6.5,
+        "severity": "MEDIUM",
+        "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:N",
+        "source": "NVD",
+        "source_type": "nvd"
+      },
+      {
+        "version": "2.0",
+        "score": 2.1,
+        "severity": null,
+        "vector": "AV:L/AC:L/Au:N/C:P/I:N/A:N",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
     "cve_products": [
       "Intel(R) Processors"
     ],
@@ -111101,8 +111148,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record"
@@ -111126,11 +111173,26 @@
     "exploitation_note": "Not in CISA KEV catalog 2026.12.31. Other reports of exploitation were not searched for.",
     "cwe": [],
     "cwe_source": null,
-    "cve_record_affects": null,
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2021/3xxx/CVE-2021-3121.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5",
-    "cvss": [],
-    "cve_products": [],
+    "cvss": [
+      {
+        "version": "3.1",
+        "score": 8.6,
+        "severity": "HIGH",
+        "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:H",
+        "source": "NVD",
+        "source_type": "nvd"
+      },
+      {
+        "version": "2.0",
+        "score": 7.5,
+        "severity": null,
+        "vector": "AV:N/AC:L/Au:N/C:P/I:P/A:P",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
     "cve_description": "An issue was discovered in GoGo Protobuf before 1.3.2. plugin/unmarshal/unmarshal.go lacks certain index validation, aka the \"skippy peanut butter\" issue.",
     "cve_published": "2021-01-11",
     "cve_record_checked": "2027-01-01"
@@ -111147,8 +111209,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record"
@@ -111172,11 +111234,26 @@
     "exploitation_note": "Not in CISA KEV catalog 2026.12.31. Other reports of exploitation were not searched for.",
     "cwe": [],
     "cwe_source": null,
-    "cve_record_affects": null,
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2020/29xxx/CVE-2020-29057.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5",
-    "cvss": [],
-    "cve_products": [],
+    "cvss": [
+      {
+        "version": "3.1",
+        "score": 7.5,
+        "severity": "HIGH",
+        "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+        "source": "NVD",
+        "source_type": "nvd"
+      },
+      {
+        "version": "2.0",
+        "score": 7.8,
+        "severity": null,
+        "vector": "AV:N/AC:L/Au:N/C:N/I:N/A:C",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
     "cve_description": "An issue was discovered on CDATA 72408A, 9008A, 9016A, 92408A, 92416A, 9288, 97016, 97024P, 97028P, 97042P, 97084P, 97168P, FD1002S, FD1104, FD1104B, FD1104S, FD1104SN, FD1108S, FD1204S-R2, FD1204SN, FD1204SN-R2, FD1208S-R2, FD1216S-R1, FD1608GS, FD1608SN, FD1616GS, FD1616SN, and FD8000 devices. It allows remote attackers to cause a denial of service (reboot) by sending random bytes to the telnet server on port 23, aka a \"shawarma\" attack.",
     "cve_published": "2020-11-24",
     "cve_record_checked": "2027-01-01"
@@ -111193,8 +111270,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record"
@@ -111219,11 +111296,26 @@
     "exploitation_note": "Not in CISA KEV catalog 2026.12.31. Other reports of exploitation were not searched for.",
     "cwe": [],
     "cwe_source": null,
-    "cve_record_affects": null,
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2020/10xxx/CVE-2020-10188.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5",
-    "cvss": [],
-    "cve_products": [],
+    "cvss": [
+      {
+        "version": "3.1",
+        "score": 9.8,
+        "severity": "CRITICAL",
+        "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+        "source": "NVD",
+        "source_type": "nvd"
+      },
+      {
+        "version": "2.0",
+        "score": 10.0,
+        "severity": null,
+        "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
     "cve_description": "utility.c in telnetd in netkit telnet through 0.17 allows remote attackers to execute arbitrary code via short writes or urgent data, because of a buffer overflow involving the netclear and nextitem functions.",
     "cve_published": "2020-03-06",
     "cve_record_checked": "2027-01-01"
@@ -111240,8 +111332,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "researcher_page"
@@ -111269,7 +111361,24 @@
     "cve_record_affects": "Apple iOS",
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2020/9xxx/CVE-2020-9770.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5; name source found by search and read as an excerpt or through WebFetch",
-    "cvss": [],
+    "cvss": [
+      {
+        "version": "3.1",
+        "score": 6.5,
+        "severity": "MEDIUM",
+        "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+        "source": "NVD",
+        "source_type": "nvd"
+      },
+      {
+        "version": "2.0",
+        "score": 4.0,
+        "severity": null,
+        "vector": "AV:N/AC:L/Au:S/C:P/I:N/A:N",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
     "cve_products": [
       "Apple iOS"
     ],
@@ -111289,8 +111398,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "researcher_page"
@@ -111318,7 +111427,24 @@
     "cve_record_affects": "Intel Snoop Assisted L1D Sampling Advisory",
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2020/0xxx/CVE-2020-0550.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5; name source found by search and read as an excerpt or through WebFetch",
-    "cvss": [],
+    "cvss": [
+      {
+        "version": "3.1",
+        "score": 5.6,
+        "severity": "MEDIUM",
+        "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:C/C:H/I:N/A:N",
+        "source": "NVD",
+        "source_type": "nvd"
+      },
+      {
+        "version": "2.0",
+        "score": 1.9,
+        "severity": null,
+        "vector": "AV:L/AC:M/Au:N/C:P/I:N/A:N",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
     "cve_products": [
       "Intel Snoop Assisted L1D Sampling Advisory"
     ],
@@ -111338,8 +111464,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "researcher_page"
@@ -111400,8 +111526,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record"
@@ -111426,11 +111552,18 @@
     "exploitation_note": "Not in CISA KEV catalog 2026.12.31. Other reports of exploitation were not searched for.",
     "cwe": [],
     "cwe_source": null,
-    "cve_record_affects": null,
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2019/25xxx/CVE-2019-25076.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5",
-    "cvss": [],
-    "cve_products": [],
+    "cvss": [
+      {
+        "version": "3.1",
+        "score": 5.8,
+        "severity": "MEDIUM",
+        "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:L",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
     "cve_description": "The TSS (Tuple Space Search) algorithm in Open vSwitch 2.x through 2.17.2 and 3.0.0 allows remote attackers to cause a denial of service (delays of legitimate traffic) via crafted packet data that requires excessive evaluation time within the packet classification algorithm for the MegaFlow cache, aka a Tuple Space Explosion (TSE) attack.",
     "cve_published": "2022-09-08",
     "cve_record_checked": "2027-01-01"
@@ -111447,8 +111580,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record"
@@ -111472,11 +111605,26 @@
     "exploitation_note": "Not in CISA KEV catalog 2026.12.31. Other reports of exploitation were not searched for.",
     "cwe": [],
     "cwe_source": null,
-    "cve_record_affects": null,
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2019/13xxx/CVE-2019-13232.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5",
-    "cvss": [],
-    "cve_products": [],
+    "cvss": [
+      {
+        "version": "3.1",
+        "score": 3.3,
+        "severity": "LOW",
+        "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L",
+        "source": "NVD",
+        "source_type": "nvd"
+      },
+      {
+        "version": "2.0",
+        "score": 2.1,
+        "severity": null,
+        "vector": "AV:L/AC:L/Au:N/C:N/I:N/A:P",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
     "cve_description": "Info-ZIP UnZip 6.0 mishandles the overlapping of files inside a ZIP container, leading to denial of service (resource consumption), aka a \"better zip bomb\" issue.",
     "cve_published": "2019-07-04",
     "cve_record_checked": "2027-01-01"
@@ -111493,8 +111641,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record"
@@ -111519,11 +111667,26 @@
     "exploitation_note": "Not in CISA KEV catalog 2026.12.31. Other reports of exploitation were not searched for.",
     "cwe": [],
     "cwe_source": null,
-    "cve_record_affects": null,
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2019/12xxx/CVE-2019-12762.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5",
-    "cvss": [],
-    "cve_products": [],
+    "cvss": [
+      {
+        "version": "3.1",
+        "score": 4.2,
+        "severity": "MEDIUM",
+        "vector": "CVSS:3.1/AV:P/AC:H/PR:N/UI:N/S:U/C:N/I:H/A:N",
+        "source": "NVD",
+        "source_type": "nvd"
+      },
+      {
+        "version": "2.0",
+        "score": 1.9,
+        "severity": null,
+        "vector": "AV:L/AC:M/Au:N/C:N/I:P/A:N",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
     "cve_description": "Xiaomi Mi 5s Plus devices allow attackers to trigger touchscreen anomalies via a radio signal between 198 kHz and 203 kHz, as demonstrated by a transmitter and antenna hidden just beneath the surface of a coffee-shop table, aka Ghost Touch.",
     "cve_published": "2019-06-06",
     "cve_record_checked": "2027-01-01"
@@ -111540,8 +111703,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "researcher_page"
@@ -111568,7 +111731,6 @@
       "CWE-400"
     ],
     "cwe_source": "https://www.cve.org/CVERecord?id=CVE-2019-9517",
-    "cve_record_affects": null,
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2019/9xxx/CVE-2019-9517.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5; name source found by search and read as an excerpt or through WebFetch",
     "cvss": [
@@ -111581,7 +111743,6 @@
         "source_type": "cna"
       }
     ],
-    "cve_products": [],
     "cve_description": "Some HTTP/2 implementations are vulnerable to unconstrained interal data buffering, potentially leading to a denial of service. The attacker opens the HTTP/2 window so the peer can send without constraint; however, they leave the TCP window closed so the peer cannot actually write (many of) the bytes on the wire. The attacker then sends a stream of requests for a large response object. Depending on how the servers queue the responses, this can consume excess memory, CPU, or both.",
     "cve_published": "2019-08-13",
     "cve_record_checked": "2027-01-01"
@@ -111598,8 +111759,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "researcher_page"
@@ -111626,7 +111787,6 @@
       "CWE-400"
     ],
     "cwe_source": "https://www.cve.org/CVERecord?id=CVE-2019-9516",
-    "cve_record_affects": null,
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2019/9xxx/CVE-2019-9516.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5; name source found by search and read as an excerpt or through WebFetch",
     "cvss": [
@@ -111639,7 +111799,6 @@
         "source_type": "cna"
       }
     ],
-    "cve_products": [],
     "cve_description": "Some HTTP/2 implementations are vulnerable to a header leak, potentially leading to a denial of service. The attacker sends a stream of headers with a 0-length header name and 0-length header value, optionally Huffman encoded into 1-byte or greater headers. Some implementations allocate memory for these headers and keep the allocation alive until the session dies. This can consume excess memory.",
     "cve_published": "2019-08-13",
     "cve_record_checked": "2027-01-01"
@@ -111656,8 +111815,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record"
@@ -111683,11 +111842,26 @@
     "exploitation_note": "Not in CISA KEV catalog 2026.12.31. Other reports of exploitation were not searched for.",
     "cwe": [],
     "cwe_source": null,
-    "cve_record_affects": null,
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2018/17xxx/CVE-2018-17145.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5",
-    "cvss": [],
-    "cve_products": [],
+    "cvss": [
+      {
+        "version": "3.1",
+        "score": 7.5,
+        "severity": "HIGH",
+        "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+        "source": "NVD",
+        "source_type": "nvd"
+      },
+      {
+        "version": "2.0",
+        "score": 5.0,
+        "severity": null,
+        "vector": "AV:N/AC:L/Au:N/C:N/I:N/A:P",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
     "cve_description": "Bitcoin Core 0.16.x before 0.16.2 and Bitcoin Knots 0.16.x before 0.16.2 allow remote denial of service via a flood of multiple transaction inv messages with random hashes, aka INVDoS. NOTE: this can also affect other cryptocurrencies, e.g., if they were forked from Bitcoin Core after 2017-11-15.",
     "cve_published": "2020-09-10",
     "cve_record_checked": "2027-01-01"
@@ -111704,8 +111878,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record"
@@ -111766,8 +111940,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record"
@@ -111827,8 +112001,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record"
@@ -111887,8 +112061,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record"
@@ -111913,11 +112087,26 @@
     "exploitation_note": "Not in CISA KEV catalog 2026.12.31. Other reports of exploitation were not searched for.",
     "cwe": [],
     "cwe_source": null,
-    "cve_record_affects": null,
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2018/12xxx/CVE-2018-12907.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5",
-    "cvss": [],
-    "cve_products": [],
+    "cvss": [
+      {
+        "version": "3.0",
+        "score": 7.5,
+        "severity": "HIGH",
+        "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+        "source": "NVD",
+        "source_type": "nvd"
+      },
+      {
+        "version": "2.0",
+        "score": 5.0,
+        "severity": null,
+        "vector": "AV:N/AC:L/Au:N/C:P/I:N/A:N",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
     "cve_description": "In Rclone 1.42, use of \"rclone sync\" to migrate data between two Google Cloud Storage buckets might allow attackers to trigger the transmission of any URL's content to Google, because there is no validation of a URL field received from the Google Cloud Storage API server, aka a \"RESTLESS\" issue.",
     "cve_published": "2018-06-27",
     "cve_record_checked": "2027-01-01"
@@ -111934,8 +112123,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "researcher_page"
@@ -111960,11 +112149,26 @@
     "exploitation_note": "Not in CISA KEV catalog 2026.12.31. Other reports of exploitation were not searched for.",
     "cwe": [],
     "cwe_source": null,
-    "cve_record_affects": null,
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2018/12xxx/CVE-2018-12020.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5; name source found by search and read as an excerpt or through WebFetch",
-    "cvss": [],
-    "cve_products": [],
+    "cvss": [
+      {
+        "version": "3.1",
+        "score": 7.5,
+        "severity": "HIGH",
+        "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+        "source": "NVD",
+        "source_type": "nvd"
+      },
+      {
+        "version": "2.0",
+        "score": 5.0,
+        "severity": null,
+        "vector": "AV:N/AC:L/Au:N/C:N/I:P/A:N",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
     "cve_description": "mainproc.c in GnuPG before 2.2.8 mishandles the original filename during decryption and verification actions, which allows remote attackers to spoof the output that GnuPG sends on file descriptor 2 to other programs that use the \"--status-fd 2\" option. For example, the OpenPGP data might represent an original filename that contains line feed characters in conjunction with GOODSIG or VALIDSIG status codes.",
     "cve_published": "2018-06-08",
     "cve_record_checked": "2027-01-01"
@@ -111981,8 +112185,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record"
@@ -112009,11 +112213,26 @@
     "exploitation_note": "The CVE record says it was exploited in the wild (May 2018).",
     "cwe": [],
     "cwe_source": null,
-    "cve_record_affects": null,
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2018/11xxx/CVE-2018-11329.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5",
-    "cvss": [],
-    "cve_products": [],
+    "cvss": [
+      {
+        "version": "3.1",
+        "score": 7.5,
+        "severity": "HIGH",
+        "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+        "source": "NVD",
+        "source_type": "nvd"
+      },
+      {
+        "version": "2.0",
+        "score": 5.0,
+        "severity": null,
+        "vector": "AV:N/AC:L/Au:N/C:N/I:P/A:N",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
     "cve_description": "The DrugDealer function of a smart contract implementation for Ether Cartel, an Ethereum game, allows attackers to take over the contract's ownership, aka ceoAnyone. After that, all the digital assets (including Ether balance and tokens) might be manipulated by the attackers, as exploited in the wild in May 2018.",
     "cve_published": "2018-05-22",
     "cve_record_checked": "2027-01-01"
@@ -112030,8 +112249,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "researcher_page"
@@ -112092,8 +112311,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "researcher_page"
@@ -112126,7 +112345,7 @@
     "cvss": [
       {
         "version": "3.0",
-        "score": 8,
+        "score": 8.0,
         "severity": "HIGH",
         "vector": "CVSS:3.0/AV:A/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:N",
         "source": "certcc",
@@ -112154,8 +112373,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "researcher_page"
@@ -112183,7 +112402,24 @@
     "cve_record_affects": "Intel Corporation Most Modern Operating Systems",
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2018/3xxx/CVE-2018-3693.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5; name source found by search and read as an excerpt or through WebFetch",
-    "cvss": [],
+    "cvss": [
+      {
+        "version": "3.1",
+        "score": 5.6,
+        "severity": "MEDIUM",
+        "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:C/C:H/I:N/A:N",
+        "source": "NVD",
+        "source_type": "nvd"
+      },
+      {
+        "version": "2.0",
+        "score": 4.7,
+        "severity": null,
+        "vector": "AV:L/AC:M/Au:N/C:C/I:N/A:N",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
     "cve_products": [
       "Intel Corporation Most Modern Operating Systems"
     ],
@@ -112203,8 +112439,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record"
@@ -112231,7 +112467,24 @@
     "cve_record_affects": "Intel Corporation Multiple",
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2018/3xxx/CVE-2018-3640.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5",
-    "cvss": [],
+    "cvss": [
+      {
+        "version": "3.0",
+        "score": 5.6,
+        "severity": "MEDIUM",
+        "vector": "CVSS:3.0/AV:L/AC:H/PR:L/UI:N/S:C/C:H/I:N/A:N",
+        "source": "NVD",
+        "source_type": "nvd"
+      },
+      {
+        "version": "2.0",
+        "score": 4.7,
+        "severity": null,
+        "vector": "AV:L/AC:M/Au:N/C:C/I:N/A:N",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
     "cve_products": [
       "Intel Corporation Multiple"
     ],
@@ -112251,8 +112504,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record"
@@ -112310,8 +112563,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record"
@@ -112338,7 +112591,24 @@
     "cve_record_affects": "APT 1.6.x before 1.6.4 and 1.7.x before 1.7.0~alpha3",
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2018/0xxx/CVE-2018-0501.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5",
-    "cvss": [],
+    "cvss": [
+      {
+        "version": "3.0",
+        "score": 5.9,
+        "severity": "MEDIUM",
+        "vector": "CVSS:3.0/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:H/A:N",
+        "source": "NVD",
+        "source_type": "nvd"
+      },
+      {
+        "version": "2.0",
+        "score": 4.3,
+        "severity": null,
+        "vector": "AV:N/AC:M/Au:N/C:N/I:P/A:N",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
     "cve_products": [
       "APT 1.6.x before 1.6.4 and 1.7.x before 1.7.0~alpha3"
     ],
@@ -112358,8 +112628,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record"
@@ -112384,12 +112654,27 @@
     "exploitation_note": "Not in CISA KEV catalog 2026.12.31. Other reports of exploitation were not searched for.",
     "cwe": [],
     "cwe_source": null,
-    "cve_record_affects": null,
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2017/17xxx/CVE-2017-17435.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5",
-    "cvss": [],
-    "cve_products": [],
-    "cve_description": "An issue was discovered in the software on Vaultek Gun Safe VT20i products, aka BlueSteal. An attacker can remotely unlock any safe in this product line without a valid PIN code. Even though the phone application requires it and there is a field to supply the PIN code in an authorization request, the safe does not check the PIN code, so an attacker can obtain authorization using any value. Once an attacker sees the Bluetooth Low Energy (BLE) advertisement for the safe, they need only to write a BLE characteristic to enable notifications, and send a crafted getAuthor packet that returns a tempo…",
+    "cvss": [
+      {
+        "version": "3.0",
+        "score": 8.8,
+        "severity": "HIGH",
+        "vector": "CVSS:3.0/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+        "source": "NVD",
+        "source_type": "nvd"
+      },
+      {
+        "version": "2.0",
+        "score": 8.3,
+        "severity": null,
+        "vector": "AV:A/AC:L/Au:N/C:C/I:C/A:C",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
+    "cve_description": "An issue was discovered in the software on Vaultek Gun Safe VT20i products, aka BlueSteal. An attacker can remotely unlock any safe in this product line without a valid PIN code. Even though the phone application requires it and there is a field to supply the PIN code in an authorization request, the safe does not check the PIN code, so an attacker can obtain authorization using any value.",
     "cve_published": "2017-12-07",
     "cve_record_checked": "2027-01-01"
   },
@@ -112405,8 +112690,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record"
@@ -112432,11 +112717,26 @@
     "exploitation_note": "Not in CISA KEV catalog 2026.12.31. Other reports of exploitation were not searched for.",
     "cwe": [],
     "cwe_source": null,
-    "cve_record_affects": null,
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2017/16xxx/CVE-2017-16541.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5",
-    "cvss": [],
-    "cve_products": [],
+    "cvss": [
+      {
+        "version": "3.1",
+        "score": 6.5,
+        "severity": "MEDIUM",
+        "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N",
+        "source": "NVD",
+        "source_type": "nvd"
+      },
+      {
+        "version": "2.0",
+        "score": 4.3,
+        "severity": null,
+        "vector": "AV:N/AC:M/Au:N/C:P/I:N/A:N",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
     "cve_description": "Tor Browser before 7.0.9 on macOS and Linux allows remote attackers to bypass the intended anonymity feature and discover a client IP address via vectors involving a crafted web site that leverages file:// mishandling in Firefox, aka TorMoil. NOTE: Tails is unaffected.",
     "cve_published": "2017-11-04",
     "cve_record_checked": "2027-01-01"
@@ -112453,8 +112753,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record"
@@ -112480,7 +112780,6 @@
       "CWE-200"
     ],
     "cwe_source": "https://www.cve.org/CVERecord?id=CVE-2017-16539",
-    "cve_record_affects": null,
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2017/16xxx/CVE-2017-16539.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5",
     "cvss": [
@@ -112493,7 +112792,6 @@
         "source_type": "adp"
       }
     ],
-    "cve_products": [],
     "cve_description": "The DefaultLinuxSpec function in oci/defaults.go in Docker Moby through 17.03.2-ce does not block /proc/scsi pathnames, which allows attackers to trigger data loss (when certain older Linux kernels are used) by leveraging Docker container access to write a \"scsi remove-single-device\" line to /proc/scsi/scsi, aka SCSI MICDROP.",
     "cve_published": "2017-11-04",
     "cve_record_checked": "2027-01-01"
@@ -112510,8 +112808,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record"
@@ -112536,11 +112834,26 @@
     "exploitation_note": "Not in CISA KEV catalog 2026.12.31. Other reports of exploitation were not searched for.",
     "cwe": [],
     "cwe_source": null,
-    "cve_record_affects": null,
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2017/9xxx/CVE-2017-9758.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5",
-    "cvss": [],
-    "cve_products": [],
+    "cvss": [
+      {
+        "version": "3.0",
+        "score": 7.4,
+        "severity": "HIGH",
+        "vector": "CVSS:3.0/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+        "source": "NVD",
+        "source_type": "nvd"
+      },
+      {
+        "version": "2.0",
+        "score": 5.8,
+        "severity": null,
+        "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:N",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
     "cve_description": "Savitech driver packages for Windows silently install a self-signed certificate into the Trusted Root Certification Authorities store, aka \"Inaudible Subversion.\"",
     "cve_published": "2017-11-09",
     "cve_record_checked": "2027-01-01"
@@ -112557,8 +112870,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "researcher_page"
@@ -112583,11 +112896,26 @@
     "exploitation_note": "Not in CISA KEV catalog 2026.12.31. Other reports of exploitation were not searched for.",
     "cwe": [],
     "cwe_source": null,
-    "cve_record_affects": null,
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2017/9xxx/CVE-2017-9077.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5; name source found by search and read as an excerpt or through WebFetch",
-    "cvss": [],
-    "cve_products": [],
+    "cvss": [
+      {
+        "version": "3.1",
+        "score": 7.8,
+        "severity": "HIGH",
+        "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+        "source": "NVD",
+        "source_type": "nvd"
+      },
+      {
+        "version": "2.0",
+        "score": 7.2,
+        "severity": null,
+        "vector": "AV:L/AC:L/Au:N/C:C/I:C/A:C",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
     "cve_description": "The tcp_v6_syn_recv_sock function in net/ipv6/tcp_ipv6.c in the Linux kernel through 4.11.1 mishandles inheritance, which allows local users to cause a denial of service or possibly have unspecified other impact via crafted system calls, a related issue to CVE-2017-8890.",
     "cve_published": "2017-05-19",
     "cve_record_checked": "2027-01-01"
@@ -112604,8 +112932,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "researcher_page"
@@ -112630,11 +112958,26 @@
     "exploitation_note": "Not in CISA KEV catalog 2026.12.31. Other reports of exploitation were not searched for.",
     "cwe": [],
     "cwe_source": null,
-    "cve_record_affects": null,
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2017/9xxx/CVE-2017-9076.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5; name source found by search and read as an excerpt or through WebFetch",
-    "cvss": [],
-    "cve_products": [],
+    "cvss": [
+      {
+        "version": "3.1",
+        "score": 7.8,
+        "severity": "HIGH",
+        "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+        "source": "NVD",
+        "source_type": "nvd"
+      },
+      {
+        "version": "2.0",
+        "score": 7.2,
+        "severity": null,
+        "vector": "AV:L/AC:L/Au:N/C:C/I:C/A:C",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
     "cve_description": "The dccp_v6_request_recv_sock function in net/dccp/ipv6.c in the Linux kernel through 4.11.1 mishandles inheritance, which allows local users to cause a denial of service or possibly have unspecified other impact via crafted system calls, a related issue to CVE-2017-8890.",
     "cve_published": "2017-05-19",
     "cve_record_checked": "2027-01-01"
@@ -112651,8 +112994,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "researcher_page"
@@ -112677,11 +113020,26 @@
     "exploitation_note": "Not in CISA KEV catalog 2026.12.31. Other reports of exploitation were not searched for.",
     "cwe": [],
     "cwe_source": null,
-    "cve_record_affects": null,
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2017/9xxx/CVE-2017-9075.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5; name source found by search and read as an excerpt or through WebFetch",
-    "cvss": [],
-    "cve_products": [],
+    "cvss": [
+      {
+        "version": "3.1",
+        "score": 7.8,
+        "severity": "HIGH",
+        "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+        "source": "NVD",
+        "source_type": "nvd"
+      },
+      {
+        "version": "2.0",
+        "score": 7.2,
+        "severity": null,
+        "vector": "AV:L/AC:L/Au:N/C:C/I:C/A:C",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
     "cve_description": "The sctp_v6_create_accept_sk function in net/sctp/ipv6.c in the Linux kernel through 4.11.1 mishandles inheritance, which allows local users to cause a denial of service or possibly have unspecified other impact via crafted system calls, a related issue to CVE-2017-8890.",
     "cve_published": "2017-05-19",
     "cve_record_checked": "2027-01-01"
@@ -112698,8 +113056,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "researcher_page"
@@ -112724,11 +113082,26 @@
     "exploitation_note": "Not in CISA KEV catalog 2026.12.31. Other reports of exploitation were not searched for.",
     "cwe": [],
     "cwe_source": null,
-    "cve_record_affects": null,
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2017/8xxx/CVE-2017-8890.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5; name source found by search and read as an excerpt or through WebFetch",
-    "cvss": [],
-    "cve_products": [],
+    "cvss": [
+      {
+        "version": "3.1",
+        "score": 7.8,
+        "severity": "HIGH",
+        "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+        "source": "NVD",
+        "source_type": "nvd"
+      },
+      {
+        "version": "2.0",
+        "score": 7.2,
+        "severity": null,
+        "vector": "AV:L/AC:L/Au:N/C:C/I:C/A:C",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
     "cve_description": "The inet_csk_clone_lock function in net/ipv4/inet_connection_sock.c in the Linux kernel through 4.10.15 allows attackers to cause a denial of service (double free) or possibly have unspecified other impact by leveraging use of the accept system call.",
     "cve_published": "2017-05-10",
     "cve_record_checked": "2027-01-01"
@@ -112745,8 +113118,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record"
@@ -112772,11 +113145,26 @@
     "exploitation_note": "Not in CISA KEV catalog 2026.12.31. Other reports of exploitation were not searched for.",
     "cwe": [],
     "cwe_source": null,
-    "cve_record_affects": null,
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2017/8xxx/CVE-2017-8779.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5",
-    "cvss": [],
-    "cve_products": [],
+    "cvss": [
+      {
+        "version": "3.0",
+        "score": 7.5,
+        "severity": "HIGH",
+        "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+        "source": "NVD",
+        "source_type": "nvd"
+      },
+      {
+        "version": "2.0",
+        "score": 7.8,
+        "severity": null,
+        "vector": "AV:N/AC:L/Au:N/C:N/I:N/A:C",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
     "cve_description": "rpcbind through 0.2.4, LIBTIRPC through 1.0.1 and 1.0.2-rc through 1.0.2-rc3, and NTIRPC through 1.4.3 do not consider the maximum RPC data size during memory allocation for XDR strings, which allows remote attackers to cause a denial of service (memory consumption with no subsequent free) via a crafted UDP packet to port 111, aka rpcbomb.",
     "cve_published": "2017-05-04",
     "cve_record_checked": "2027-01-01"
@@ -112793,8 +113181,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record"
@@ -112855,8 +113243,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record"
@@ -112883,7 +113271,24 @@
     "cve_record_affects": "Lenovo Group Ltd. Enterprise Network Operating System affecting Lenovo and IBM RackSwitch and BladeCenter Products",
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2017/3xxx/CVE-2017-3765.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5",
-    "cvss": [],
+    "cvss": [
+      {
+        "version": "3.0",
+        "score": 7.0,
+        "severity": "HIGH",
+        "vector": "CVSS:3.0/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+        "source": "NVD",
+        "source_type": "nvd"
+      },
+      {
+        "version": "2.0",
+        "score": 6.2,
+        "severity": null,
+        "vector": "AV:L/AC:H/Au:N/C:C/I:C/A:C",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
     "cve_products": [
       "Lenovo Group Ltd. Enterprise Network Operating System affecting Lenovo and IBM RackSwitch and BladeCenter Products"
     ],
@@ -112903,8 +113308,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record"
@@ -112932,7 +113337,24 @@
     "cve_record_affects": "Microsoft Windows Server 2003 SP1, SP2 Windows XP - SP3",
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2017/0xxx/CVE-2017-0176.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5",
-    "cvss": [],
+    "cvss": [
+      {
+        "version": "3.0",
+        "score": 8.1,
+        "severity": "HIGH",
+        "vector": "CVSS:3.0/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+        "source": "NVD",
+        "source_type": "nvd"
+      },
+      {
+        "version": "2.0",
+        "score": 9.3,
+        "severity": null,
+        "vector": "AV:N/AC:M/Au:N/C:C/I:C/A:C",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
     "cve_products": [
       "Microsoft Windows Server 2003 SP1, SP2 Windows XP - SP3"
     ],
@@ -112952,8 +113374,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record"
@@ -112981,7 +113403,6 @@
       "CWE-22"
     ],
     "cwe_source": "https://www.cve.org/CVERecord?id=CVE-2016-6321",
-    "cve_record_affects": null,
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2016/6xxx/CVE-2016-6321.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5",
     "cvss": [
@@ -112994,7 +113415,6 @@
         "source_type": "adp"
       }
     ],
-    "cve_products": [],
     "cve_description": "Directory traversal vulnerability in the safer_name_suffix function in GNU tar 1.14 through 1.29 might allow remote attackers to bypass an intended protection mechanism and write to arbitrary files via vectors related to improper sanitization of the file_name parameter, aka POINTYFEATHER.",
     "cve_published": "2016-12-09",
     "cve_record_checked": "2027-01-01"
@@ -113011,8 +113431,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record"
@@ -113041,7 +113461,6 @@
       "CWE-787"
     ],
     "cwe_source": "https://www.cve.org/CVERecord?id=CVE-2016-4657",
-    "cve_record_affects": null,
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2016/4xxx/CVE-2016-4657.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5",
     "cvss": [
@@ -113054,7 +113473,6 @@
         "source_type": "adp"
       }
     ],
-    "cve_products": [],
     "cve_description": "WebKit in Apple iOS before 9.3.5 allows remote attackers to execute arbitrary code or cause a denial of service (memory corruption) via a crafted web site.",
     "cve_published": "2016-08-25",
     "cve_record_checked": "2027-01-01"
@@ -113071,8 +113489,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record"
@@ -113101,7 +113519,6 @@
       "CWE-787"
     ],
     "cwe_source": "https://www.cve.org/CVERecord?id=CVE-2016-4656",
-    "cve_record_affects": null,
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2016/4xxx/CVE-2016-4656.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5",
     "cvss": [
@@ -113114,7 +113531,6 @@
         "source_type": "adp"
       }
     ],
-    "cve_products": [],
     "cve_description": "The kernel in Apple iOS before 9.3.5 allows attackers to execute arbitrary code in a privileged context or cause a denial of service (memory corruption) via a crafted app.",
     "cve_published": "2016-08-25",
     "cve_record_checked": "2027-01-01"
@@ -113131,8 +113547,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record"
@@ -113159,7 +113575,6 @@
     "exploitation_note": "In CISA KEV since 2022-05-24 (catalog 2026.12.31).",
     "cwe": [],
     "cwe_source": null,
-    "cve_record_affects": null,
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2016/4xxx/CVE-2016-4655.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5",
     "cvss": [
@@ -113172,7 +113587,6 @@
         "source_type": "adp"
       }
     ],
-    "cve_products": [],
     "cve_description": "The kernel in Apple iOS before 9.3.5 allows attackers to obtain sensitive information from memory via a crafted app.",
     "cve_published": "2016-08-25",
     "cve_record_checked": "2027-01-01"
@@ -113189,8 +113603,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record"
@@ -113215,11 +113629,26 @@
     "exploitation_note": "Not in CISA KEV catalog 2026.12.31. Other reports of exploitation were not searched for.",
     "cwe": [],
     "cwe_source": null,
-    "cve_record_affects": null,
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2016/0xxx/CVE-2016-0702.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5",
-    "cvss": [],
-    "cve_products": [],
+    "cvss": [
+      {
+        "version": "3.1",
+        "score": 5.1,
+        "severity": "MEDIUM",
+        "vector": "CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N",
+        "source": "NVD",
+        "source_type": "nvd"
+      },
+      {
+        "version": "2.0",
+        "score": 1.9,
+        "severity": null,
+        "vector": "AV:L/AC:M/Au:N/C:P/I:N/A:N",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
     "cve_description": "The MOD_EXP_CTIME_COPY_FROM_PREBUF function in crypto/bn/bn_exp.c in OpenSSL 1.0.1 before 1.0.1s and 1.0.2 before 1.0.2g does not properly consider cache-bank access times during modular exponentiation, which makes it easier for local users to discover RSA keys by running a crafted application on the same Intel Sandy Bridge CPU core as a victim and leveraging cache-bank conflicts, aka a \"CacheBleed\" attack.",
     "cve_published": "2016-03-03",
     "cve_record_checked": "2027-01-01"
@@ -113236,8 +113665,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record"
@@ -113261,11 +113690,26 @@
     "exploitation_note": "Not in CISA KEV catalog 2026.12.31. Other reports of exploitation were not searched for.",
     "cwe": [],
     "cwe_source": null,
-    "cve_record_affects": null,
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2015/8xxx/CVE-2015-8780.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5",
-    "cvss": [],
-    "cve_products": [],
+    "cvss": [
+      {
+        "version": "3.0",
+        "score": 6.4,
+        "severity": "MEDIUM",
+        "vector": "CVSS:3.0/AV:P/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+        "source": "NVD",
+        "source_type": "nvd"
+      },
+      {
+        "version": "2.0",
+        "score": 6.9,
+        "severity": null,
+        "vector": "AV:L/AC:M/Au:N/C:C/I:C/A:C",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
     "cve_description": "Samsung wssyncmlnps before 2015-10-31 allows directory traversal in a Kies restore, aka ZipFury.",
     "cve_published": "2017-04-13",
     "cve_record_checked": "2027-01-01"
@@ -113282,8 +113726,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record"
@@ -113308,11 +113752,18 @@
     "exploitation_note": "Not in CISA KEV catalog 2026.12.31. Other reports of exploitation were not searched for.",
     "cwe": [],
     "cwe_source": null,
-    "cve_record_affects": null,
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2014/4xxx/CVE-2014-4671.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5",
-    "cvss": [],
-    "cve_products": [],
+    "cvss": [
+      {
+        "version": "2.0",
+        "score": 4.3,
+        "severity": null,
+        "vector": "AV:N/AC:M/Au:N/C:P/I:N/A:N",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
     "cve_description": "Adobe Flash Player before 13.0.0.231 and 14.x before 14.0.0.145 on Windows and OS X and before 11.2.202.394 on Linux, Adobe AIR before 14.0.0.137 on Android, Adobe AIR SDK before 14.0.0.137, and Adobe AIR SDK & Compiler before 14.0.0.137 do not properly restrict the SWF file format, which allows remote attackers to conduct cross-site request forgery (CSRF) attacks against JSONP endpoints, and obtain sensitive information, via a crafted OBJECT element with SWF content satisfying the character-set requirements of a callback API.",
     "cve_published": "2014-07-09",
     "cve_record_checked": "2027-01-01"
@@ -113329,8 +113780,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record"
@@ -113354,11 +113805,18 @@
     "exploitation_note": "Not in CISA KEV catalog 2026.12.31. Other reports of exploitation were not searched for.",
     "cwe": [],
     "cwe_source": null,
-    "cve_record_affects": null,
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2014/2xxx/CVE-2014-2829.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5",
-    "cvss": [],
-    "cve_products": [],
+    "cvss": [
+      {
+        "version": "2.0",
+        "score": 7.8,
+        "severity": null,
+        "vector": "AV:N/AC:L/Au:N/C:N/I:N/A:C",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
     "cve_description": "Erlang Solutions MongooseIM through 1.3.1 rev. 2 does not properly restrict the processing of compressed XML elements, which allows remote attackers to cause a denial of service (resource consumption) via a crafted XMPP stream, aka an \"xmppbomb\" attack.",
     "cve_published": "2014-04-11",
     "cve_record_checked": "2027-01-01"
@@ -113375,8 +113833,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record"
@@ -113400,11 +113858,18 @@
     "exploitation_note": "Not in CISA KEV catalog 2026.12.31. Other reports of exploitation were not searched for.",
     "cwe": [],
     "cwe_source": null,
-    "cve_record_affects": null,
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2014/2xxx/CVE-2014-2746.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5",
-    "cvss": [],
-    "cve_products": [],
+    "cvss": [
+      {
+        "version": "2.0",
+        "score": 7.8,
+        "severity": null,
+        "vector": "AV:N/AC:L/Au:N/C:N/I:N/A:C",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
     "cve_description": "net/IOService.java in Tigase before 5.2.1 does not properly restrict the processing of compressed XML elements, which allows remote attackers to cause a denial of service (resource consumption) via a crafted XMPP stream, aka an \"xmppbomb\" attack.",
     "cve_published": "2014-04-11",
     "cve_record_checked": "2027-01-01"
@@ -113421,8 +113886,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record"
@@ -113446,11 +113911,18 @@
     "exploitation_note": "Not in CISA KEV catalog 2026.12.31. Other reports of exploitation were not searched for.",
     "cwe": [],
     "cwe_source": null,
-    "cve_record_affects": null,
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2014/2xxx/CVE-2014-2745.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5",
-    "cvss": [],
-    "cve_products": [],
+    "cvss": [
+      {
+        "version": "2.0",
+        "score": 7.8,
+        "severity": null,
+        "vector": "AV:N/AC:L/Au:N/C:N/I:N/A:C",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
     "cve_description": "Prosody before 0.9.4 does not properly restrict the processing of compressed XML elements, which allows remote attackers to cause a denial of service (resource consumption) via a crafted XMPP stream, aka an \"xmppbomb\" attack, related to core/portmanager.lua and util/xmppstream.lua.",
     "cve_published": "2014-04-11",
     "cve_record_checked": "2027-01-01"
@@ -113467,8 +113939,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record"
@@ -113492,11 +113964,18 @@
     "exploitation_note": "Not in CISA KEV catalog 2026.12.31. Other reports of exploitation were not searched for.",
     "cwe": [],
     "cwe_source": null,
-    "cve_record_affects": null,
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2014/2xxx/CVE-2014-2744.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5",
-    "cvss": [],
-    "cve_products": [],
+    "cvss": [
+      {
+        "version": "2.0",
+        "score": 7.8,
+        "severity": null,
+        "vector": "AV:N/AC:L/Au:N/C:N/I:N/A:C",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
     "cve_description": "plugins/mod_compression.lua in (1) Prosody before 0.9.4 and (2) Lightwitch Metronome through 3.4 negotiates stream compression while a session is unauthenticated, which allows remote attackers to cause a denial of service (resource consumption) via compressed XML elements in an XMPP stream, aka an \"xmppbomb\" attack.",
     "cve_published": "2014-04-11",
     "cve_record_checked": "2027-01-01"
@@ -113513,8 +113992,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record"
@@ -113538,11 +114017,18 @@
     "exploitation_note": "Not in CISA KEV catalog 2026.12.31. Other reports of exploitation were not searched for.",
     "cwe": [],
     "cwe_source": null,
-    "cve_record_affects": null,
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2014/2xxx/CVE-2014-2743.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5",
-    "cvss": [],
-    "cve_products": [],
+    "cvss": [
+      {
+        "version": "2.0",
+        "score": 7.8,
+        "severity": null,
+        "vector": "AV:N/AC:L/Au:N/C:N/I:N/A:C",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
     "cve_description": "plugins/mod_compression.lua in Lightwitch Metronome through 3.4 does not properly restrict the processing of compressed XML elements, which allows remote attackers to cause a denial of service (resource consumption) via a crafted XMPP stream, aka an \"xmppbomb\" attack.",
     "cve_published": "2014-04-11",
     "cve_record_checked": "2027-01-01"
@@ -113559,8 +114045,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record"
@@ -113584,11 +114070,18 @@
     "exploitation_note": "Not in CISA KEV catalog 2026.12.31. Other reports of exploitation were not searched for.",
     "cwe": [],
     "cwe_source": null,
-    "cve_record_affects": null,
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2014/2xxx/CVE-2014-2742.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5",
-    "cvss": [],
-    "cve_products": [],
+    "cvss": [
+      {
+        "version": "2.0",
+        "score": 7.8,
+        "severity": null,
+        "vector": "AV:N/AC:L/Au:N/C:N/I:N/A:C",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
     "cve_description": "Isode M-Link before 16.0v7 does not properly restrict the processing of compressed XML elements, which allows remote attackers to cause a denial of service (resource consumption) via a crafted XMPP stream, aka an \"xmppbomb\" attack.",
     "cve_published": "2014-04-11",
     "cve_record_checked": "2027-01-01"
@@ -113605,8 +114098,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record"
@@ -113630,11 +114123,18 @@
     "exploitation_note": "Not in CISA KEV catalog 2026.12.31. Other reports of exploitation were not searched for.",
     "cwe": [],
     "cwe_source": null,
-    "cve_record_affects": null,
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2014/2xxx/CVE-2014-2741.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5",
-    "cvss": [],
-    "cve_products": [],
+    "cvss": [
+      {
+        "version": "2.0",
+        "score": 7.8,
+        "severity": null,
+        "vector": "AV:N/AC:L/Au:N/C:N/I:N/A:C",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
     "cve_description": "nio/XMLLightweightParser.java in Ignite Realtime Openfire before 3.9.2 does not properly restrict the processing of compressed XML elements, which allows remote attackers to cause a denial of service (resource consumption) via a crafted XMPP stream, aka an \"xmppbomb\" attack.",
     "cve_published": "2014-04-11",
     "cve_record_checked": "2027-01-01"
@@ -113651,8 +114151,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record"
@@ -113676,11 +114176,18 @@
     "exploitation_note": "Not in CISA KEV catalog 2026.12.31. Other reports of exploitation were not searched for.",
     "cwe": [],
     "cwe_source": null,
-    "cve_record_affects": null,
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2014/1xxx/CVE-2014-1295.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5",
-    "cvss": [],
-    "cve_products": [],
+    "cvss": [
+      {
+        "version": "2.0",
+        "score": 6.8,
+        "severity": null,
+        "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:P",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
     "cve_description": "Secure Transport in Apple iOS before 7.1.1, Apple OS X 10.8.x and 10.9.x through 10.9.2, and Apple TV before 6.1.1 does not ensure that a server's X.509 certificate is the same during renegotiation as it was before renegotiation, which allows man-in-the-middle attackers to obtain sensitive information or modify TLS session data via a \"triple handshake attack.\"",
     "cve_published": "2014-04-23",
     "cve_record_checked": "2027-01-01"
@@ -113697,8 +114204,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record"
@@ -113722,11 +114229,18 @@
     "exploitation_note": "Not in CISA KEV catalog 2026.12.31. Other reports of exploitation were not searched for.",
     "cwe": [],
     "cwe_source": null,
-    "cve_record_affects": null,
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2013/1xxx/CVE-2013-1927.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5",
-    "cvss": [],
-    "cve_products": [],
+    "cvss": [
+      {
+        "version": "2.0",
+        "score": 6.8,
+        "severity": null,
+        "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:P",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
     "cve_description": "The IcedTea-Web plugin before 1.2.3 and 1.3.x before 1.3.2 allows remote attackers to execute arbitrary code via a crafted file that validates as both a GIF and a Java JAR file, aka \"GIFAR.\"",
     "cve_published": "2013-04-29",
     "cve_record_checked": "2027-01-01"
@@ -113743,8 +114257,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record"
@@ -113769,11 +114283,18 @@
     "exploitation_note": "Not in CISA KEV catalog 2026.12.31. Other reports of exploitation were not searched for.",
     "cwe": [],
     "cwe_source": null,
-    "cve_record_affects": null,
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2008/5xxx/CVE-2008-5343.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5",
-    "cvss": [],
-    "cve_products": [],
+    "cvss": [
+      {
+        "version": "2.0",
+        "score": 9.0,
+        "severity": null,
+        "vector": "AV:N/AC:L/Au:N/C:C/I:P/A:P",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
     "cve_description": "Java Web Start (JWS) and Java Plug-in with Sun JDK and JRE 6 Update 10 and earlier; JDK and JRE 5.0 Update 16 and earlier; and SDK and JRE 1.4.2_18 and earlier allows remote attackers to make unauthorized network connections and hijack HTTP sessions via a crafted file that validates as both a GIF and a Java JAR file, aka \"GIFAR\" and CR 6707535.",
     "cve_published": "2008-12-05",
     "cve_record_checked": "2027-01-01"
@@ -113790,8 +114311,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record"
@@ -113817,11 +114338,18 @@
     "exploitation_note": "Not in CISA KEV catalog 2026.12.31. Other reports of exploitation were not searched for.",
     "cwe": [],
     "cwe_source": null,
-    "cve_record_affects": null,
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2012/1xxx/CVE-2012-1675.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5",
-    "cvss": [],
-    "cve_products": [],
+    "cvss": [
+      {
+        "version": "2.0",
+        "score": 7.5,
+        "severity": null,
+        "vector": "AV:N/AC:L/Au:N/C:P/I:P/A:P",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
     "cve_description": "The TNS Listener, as used in Oracle Database 11g 11.1.0.7, 11.2.0.2, and 11.2.0.3, and 10g 10.2.0.3, 10.2.0.4, and 10.2.0.5, as used in Oracle Fusion Middleware, Enterprise Manager, E-Business Suite, and possibly other products, allows remote attackers to execute arbitrary database commands by performing a remote registration of a database (1) instance or (2) service name that already exists, then conducting a man-in-the-middle (MITM) attack to hijack database connections, aka \"TNS Poison.\"",
     "cve_published": "2012-05-08",
     "cve_record_checked": "2027-01-01"
@@ -113838,8 +114366,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record"
@@ -113863,11 +114391,18 @@
     "exploitation_note": "Not in CISA KEV catalog 2026.12.31. Other reports of exploitation were not searched for.",
     "cwe": [],
     "cwe_source": null,
-    "cve_record_affects": null,
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2012/0xxx/CVE-2012-0056.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5",
-    "cvss": [],
-    "cve_products": [],
+    "cvss": [
+      {
+        "version": "2.0",
+        "score": 6.9,
+        "severity": null,
+        "vector": "AV:L/AC:M/Au:N/C:C/I:C/A:C",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
     "cve_description": "The mem_write function in the Linux kernel before 3.2.2, when ASLR is disabled, does not properly check permissions when writing to /proc/<pid>/mem, which allows local users to gain privileges by modifying process memory, as demonstrated by Mempodipper.",
     "cve_published": "2012-01-27",
     "cve_record_checked": "2027-01-01"
@@ -113884,8 +114419,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record"
@@ -113914,20 +114449,18 @@
       "CWE-306"
     ],
     "cwe_source": "https://www.cve.org/CVERecord?id=CVE-2010-5326",
-    "cve_record_affects": null,
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2010/5xxx/CVE-2010-5326.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5",
     "cvss": [
       {
         "version": "3.1",
-        "score": 10,
+        "score": 10.0,
         "severity": "CRITICAL",
         "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
         "source": "CISA-ADP",
         "source_type": "adp"
       }
     ],
-    "cve_products": [],
     "cve_description": "The Invoker Servlet on SAP NetWeaver Application Server Java platforms, possibly before 7.3, does not require authentication, which allows remote attackers to execute arbitrary code via an HTTP or HTTPS request, as exploited in the wild in 2013 through 2016, aka a \"Detour\" attack.",
     "cve_published": "2016-05-13",
     "cve_record_checked": "2027-01-01"
@@ -113944,8 +114477,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record"
@@ -113971,7 +114504,6 @@
       "CWE-300"
     ],
     "cwe_source": "https://www.cve.org/CVERecord?id=CVE-2009-3555",
-    "cve_record_affects": null,
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2009/3xxx/CVE-2009-3555.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5",
     "cvss": [
@@ -113984,8 +114516,7 @@
         "source_type": "adp"
       }
     ],
-    "cve_products": [],
-    "cve_description": "The TLS protocol, and the SSL protocol 3.0 and possibly earlier, as used in Microsoft Internet Information Services (IIS) 7.0, mod_ssl in the Apache HTTP Server 2.2.14 and earlier, OpenSSL before 0.9.8l, GnuTLS 2.8.5 and earlier, Mozilla Network Security Services (NSS) 3.12.4 and earlier, multiple Cisco products, and other products, does not properly associate renegotiation handshakes with an existing connection, which allows man-in-the-middle attackers to insert data into HTTPS sessions, and possibly other types of sessions protected by TLS or SSL, by sending an unauthenticated request that i…",
+    "cve_description": "The TLS protocol, and the SSL protocol 3.0 and possibly earlier, as used in Microsoft Internet Information Services (IIS) 7.0, mod_ssl in the Apache HTTP Server 2.2.14 and earlier, OpenSSL before 0.9.8l, GnuTLS 2.8.5 and earlier, Mozilla Network Security Services (NSS) 3.12.4 and earlier, multiple Cisco products, and other products, does not properly associate renegotiation handshakes with an existing connection, which allows man-in-the-middle attackers to insert data into HTTPS sessions, and possibly other types of sessions protected by TLS or SSL, by sending an unauthenticated request that …",
     "cve_published": "2009-11-09",
     "cve_record_checked": "2027-01-01"
   },
@@ -114001,8 +114532,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record"
@@ -114027,12 +114558,19 @@
     "exploitation_note": "Not in CISA KEV catalog 2026.12.31. Other reports of exploitation were not searched for.",
     "cwe": [],
     "cwe_source": null,
-    "cve_record_affects": null,
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2008/2xxx/CVE-2008-2540.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5",
-    "cvss": [],
-    "cve_products": [],
-    "cve_description": "Apple Safari on Mac OS X, and before 3.1.2 on Windows, does not prompt the user before downloading an object that has an unrecognized content type, which allows remote attackers to place malware into the (1) Desktop directory on Windows or (2) Downloads directory on Mac OS X, and subsequently allows remote attackers to execute arbitrary code on Windows by leveraging an untrusted search path vulnerability in (a) Internet Explorer 7 on Windows XP or (b) the SearchPath function in Windows XP, Vista, and Server 2003 and 2008, aka a \"Carpet Bomb\" and a \"Blended Threat Elevation of Privilege Vulnera…",
+    "cvss": [
+      {
+        "version": "2.0",
+        "score": 9.3,
+        "severity": null,
+        "vector": "AV:N/AC:M/Au:N/C:C/I:C/A:C",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
+    "cve_description": "Apple Safari on Mac OS X, and before 3.1.2 on Windows, does not prompt the user before downloading an object that has an unrecognized content type, which allows remote attackers to place malware into the (1) Desktop directory on Windows or (2) Downloads directory on Mac OS X, and subsequently allows remote attackers to execute arbitrary code on Windows by leveraging an untrusted search path vulnerability in (a) Internet Explorer 7 on Windows XP or (b) the SearchPath function in Windows XP, Vista, and Server 2003 and 2008, aka a \"Carpet Bomb\" and a \"Blended Threat Elevation of Privilege …",
     "cve_published": "2008-06-03",
     "cve_record_checked": "2027-01-01"
   },
@@ -114048,8 +114586,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record"
@@ -114075,11 +114613,18 @@
     "exploitation_note": "Not in CISA KEV catalog 2026.12.31. Other reports of exploitation were not searched for.",
     "cwe": [],
     "cwe_source": null,
-    "cve_record_affects": null,
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2008/1xxx/CVE-2008-1436.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5",
-    "cvss": [],
-    "cve_products": [],
+    "cvss": [
+      {
+        "version": "2.0",
+        "score": 9.0,
+        "severity": null,
+        "vector": "AV:N/AC:L/Au:S/C:C/I:C/A:C",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
     "cve_description": "Microsoft Windows XP Professional SP2, Vista, and Server 2003 and 2008 does not properly assign activities to the (1) NetworkService and (2) LocalService accounts, which might allow context-dependent attackers to gain privileges by using one service process to capture a resource from a second service process that has a LocalSystem privilege-escalation ability, related to improper management of the SeImpersonatePrivilege user right, as originally reported for Internet Information Services (IIS), aka Token Kidnapping.",
     "cve_published": "2008-04-21",
     "cve_record_checked": "2027-01-01"
@@ -114096,8 +114641,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record"
@@ -114121,11 +114666,18 @@
     "exploitation_note": "Not in CISA KEV catalog 2026.12.31. Other reports of exploitation were not searched for.",
     "cwe": [],
     "cwe_source": null,
-    "cve_record_affects": null,
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2007/3xxx/CVE-2007-3304.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5",
-    "cvss": [],
-    "cve_products": [],
+    "cvss": [
+      {
+        "version": "2.0",
+        "score": 4.7,
+        "severity": null,
+        "vector": "AV:L/AC:M/Au:N/C:N/I:N/A:C",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
     "cve_description": "Apache httpd 1.3.37, 2.0.59, and 2.2.4 with the Prefork MPM module, allows local users to cause a denial of service by modifying the worker_score and process_score arrays to reference an arbitrary process ID, which is sent a SIGUSR1 signal from the master process, aka \"SIGUSR1 killer.\"",
     "cve_published": "2007-06-20",
     "cve_record_checked": "2027-01-01"
@@ -114142,8 +114694,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record"
@@ -114167,11 +114719,18 @@
     "exploitation_note": "Not in CISA KEV catalog 2026.12.31. Other reports of exploitation were not searched for.",
     "cwe": [],
     "cwe_source": null,
-    "cve_record_affects": null,
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2006/1xxx/CVE-2006-1552.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5",
-    "cvss": [],
-    "cve_products": [],
+    "cvss": [
+      {
+        "version": "2.0",
+        "score": 5.0,
+        "severity": null,
+        "vector": "AV:N/AC:L/Au:N/C:N/I:N/A:P",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
     "cve_description": "Integer overflow in ImageIO in Apple Mac OS X 10.4 up to 10.4.5 allows remote attackers to cause a denial of service (crash) via a crafted JPEG image with malformed JPEG metadata, as demonstrated using Safari, aka \"Deja-Doom\".",
     "cve_published": "2006-03-31",
     "cve_record_checked": "2027-01-01"
@@ -114188,8 +114747,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record"
@@ -114215,12 +114774,19 @@
     "exploitation_note": "Not in CISA KEV catalog 2026.12.31. Other reports of exploitation were not searched for.",
     "cwe": [],
     "cwe_source": null,
-    "cve_record_affects": null,
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2006/1xxx/CVE-2006-1367.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5",
-    "cvss": [],
-    "cve_products": [],
-    "cve_description": "The Motorola PEBL U6 08.83.76R, the Motorola V600, and possibly the Motorola E398 and other Motorola P2K-based phones does not require pairing for a connection related to the Headset Audio Gateway service, which allows user-assisted remote attackers to obtain AT level access and view phonebook entries and saved SMS messages by connecting on Bluetooth channel 3 and tricking the user into pressing Grant, aka a \"Blueline\" attack.  NOTE: while user-assisted, the attack is made more feasible because of a GUI misrepresentation issue that allows a default message to be replaced by an attacker-specifi…",
+    "cvss": [
+      {
+        "version": "2.0",
+        "score": 6.8,
+        "severity": null,
+        "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:P",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
+    "cve_description": "The Motorola PEBL U6 08.83.76R, the Motorola V600, and possibly the Motorola E398 and other Motorola P2K-based phones does not require pairing for a connection related to the Headset Audio Gateway service, which allows user-assisted remote attackers to obtain AT level access and view phonebook entries and saved SMS messages by connecting on Bluetooth channel 3 and tricking the user into pressing Grant, aka a \"Blueline\" attack.",
     "cve_published": "2006-03-23",
     "cve_record_checked": "2027-01-01"
   },
@@ -114236,8 +114802,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record"
@@ -114262,11 +114828,18 @@
     "exploitation_note": "Not in CISA KEV catalog 2026.12.31. Other reports of exploitation were not searched for.",
     "cwe": [],
     "cwe_source": null,
-    "cve_record_affects": null,
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2006/1xxx/CVE-2006-1365.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5",
-    "cvss": [],
-    "cve_products": [],
+    "cvss": [
+      {
+        "version": "2.0",
+        "score": 5.0,
+        "severity": null,
+        "vector": "AV:N/AC:L/Au:N/C:N/I:P/A:N",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
     "cve_description": "The Motorola PEBL U6, the Motorola V600, and possibly the Motorola E398 and other Motorola phones allow remote attackers to add an entry for their own Bluetooth device to a target device's list of trusted devices (aka Device History), and possibly obtain AT level access to the target device, by initiating and interrupting an OBEX Push Profile that pretends to send a vCard, aka a \"HeloMoto\" attack.",
     "cve_published": "2006-03-23",
     "cve_record_checked": "2027-01-01"
@@ -114283,8 +114856,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record"
@@ -114310,11 +114883,18 @@
     "exploitation_note": "Not in CISA KEV catalog 2026.12.31. Other reports of exploitation were not searched for.",
     "cwe": [],
     "cwe_source": null,
-    "cve_record_affects": null,
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2005/3xxx/CVE-2005-3899.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5",
-    "cvss": [],
-    "cve_products": [],
+    "cvss": [
+      {
+        "version": "2.0",
+        "score": 5.4,
+        "severity": null,
+        "vector": "AV:N/AC:H/Au:N/C:N/I:N/A:C",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
     "cve_description": "The automatic update feature in Google Talk allows remote attackers to cause a denial of service (CPU and memory consumption) by poisoning a target's DNS cache and causing a large update file to be sent, which consumes large amounts of CPU and memory during the signature verification, aka BenjiBug.",
     "cve_published": "2005-11-29",
     "cve_record_checked": "2027-01-01"
@@ -114331,8 +114911,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record"
@@ -114357,11 +114937,18 @@
     "exploitation_note": "Not in CISA KEV catalog 2026.12.31. Other reports of exploitation were not searched for.",
     "cwe": [],
     "cwe_source": null,
-    "cve_record_affects": null,
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2005/2xxx/CVE-2005-2262.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5",
-    "cvss": [],
-    "cve_products": [],
+    "cvss": [
+      {
+        "version": "2.0",
+        "score": 5.1,
+        "severity": null,
+        "vector": "AV:N/AC:H/Au:N/C:P/I:P/A:P",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
     "cve_description": "Firefox 1.0.3 and 1.0.4, and Netscape 8.0.2, allows remote attackers to execute arbitrary code by tricking the user into using the \"Set As Wallpaper\" (in Firefox) or \"Set as Background\" (in Netscape) context menu on an image URL that is really a javascript: URL with an eval statement, aka \"Firewalling.\"",
     "cve_published": "2005-07-13",
     "cve_record_checked": "2027-01-01"
@@ -114378,8 +114965,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record"
@@ -114403,11 +114990,18 @@
     "exploitation_note": "Not in CISA KEV catalog 2026.12.31. Other reports of exploitation were not searched for.",
     "cwe": [],
     "cwe_source": null,
-    "cve_record_affects": null,
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2005/1xxx/CVE-2005-1157.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5",
-    "cvss": [],
-    "cve_products": [],
+    "cvss": [
+      {
+        "version": "2.0",
+        "score": 7.5,
+        "severity": null,
+        "vector": "AV:N/AC:L/Au:N/C:P/I:P/A:P",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
     "cve_description": "Firefox before 1.0.3, Mozilla Suite before 1.7.7, and Netscape 7.2 allows remote attackers to replace existing search plugins with malicious ones using sidebar.addSearchEngine and the same filename as the target engine, which may not be displayed in the GUI, which could then be used to execute malicious script, aka \"Firesearching 2.\"",
     "cve_published": "2005-04-18",
     "cve_record_checked": "2027-01-01"
@@ -114424,8 +115018,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record"
@@ -114449,11 +115043,18 @@
     "exploitation_note": "Not in CISA KEV catalog 2026.12.31. Other reports of exploitation were not searched for.",
     "cwe": [],
     "cwe_source": null,
-    "cve_record_affects": null,
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2005/1xxx/CVE-2005-1156.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5",
-    "cvss": [],
-    "cve_products": [],
+    "cvss": [
+      {
+        "version": "2.0",
+        "score": 7.5,
+        "severity": null,
+        "vector": "AV:N/AC:L/Au:N/C:P/I:P/A:P",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
     "cve_description": "Firefox before 1.0.3, Mozilla Suite before 1.7.7, and Netscape 7.2 allows remote attackers to execute arbitrary script and code via a new search plugin using sidebar.addSearchEngine, aka \"Firesearching 1.\"",
     "cve_published": "2005-04-18",
     "cve_record_checked": "2027-01-01"
@@ -114470,8 +115071,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record"
@@ -114496,11 +115097,18 @@
     "exploitation_note": "Not in CISA KEV catalog 2026.12.31. Other reports of exploitation were not searched for.",
     "cwe": [],
     "cwe_source": null,
-    "cve_record_affects": null,
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2005/1xxx/CVE-2005-1155.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5",
-    "cvss": [],
-    "cve_products": [],
+    "cvss": [
+      {
+        "version": "2.0",
+        "score": 7.5,
+        "severity": null,
+        "vector": "AV:N/AC:L/Au:N/C:P/I:P/A:P",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
     "cve_description": "The favicon functionality in Firefox before 1.0.3 and Mozilla Suite before 1.7.7 allows remote attackers to execute arbitrary code via a <LINK rel=\"icon\"> tag with a javascript: URL in the href attribute, aka \"Firelinking.\"",
     "cve_published": "2005-04-18",
     "cve_record_checked": "2027-01-01"
@@ -114517,8 +115125,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record"
@@ -114543,11 +115151,18 @@
     "exploitation_note": "Not in CISA KEV catalog 2026.12.31. Other reports of exploitation were not searched for.",
     "cwe": [],
     "cwe_source": null,
-    "cve_record_affects": null,
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2005/0xxx/CVE-2005-0527.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5",
-    "cvss": [],
-    "cve_products": [],
+    "cvss": [
+      {
+        "version": "2.0",
+        "score": 5.1,
+        "severity": null,
+        "vector": "AV:N/AC:H/Au:N/C:P/I:P/A:P",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
     "cve_description": "Firefox 1.0 allows remote attackers to execute arbitrary code via plugins that load \"privileged content\" into frames, as demonstrated using certain XUL events when a user drags a scrollbar two times, aka \"Firescrolling.\"",
     "cve_published": "2005-02-25",
     "cve_record_checked": "2027-01-01"
@@ -114564,8 +115179,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record"
@@ -114591,11 +115206,18 @@
     "exploitation_note": "Not in CISA KEV catalog 2026.12.31. Other reports of exploitation were not searched for.",
     "cwe": [],
     "cwe_source": null,
-    "cve_record_affects": null,
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2005/0xxx/CVE-2005-0401.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5",
-    "cvss": [],
-    "cve_products": [],
+    "cvss": [
+      {
+        "version": "2.0",
+        "score": 5.1,
+        "severity": null,
+        "vector": "AV:N/AC:H/Au:N/C:P/I:P/A:P",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
     "cve_description": "FireFox 1.0.1 and Mozilla before 1.7.6 do not sufficiently address all attack vectors for loading chrome files and hijacking drag and drop events, which allows remote attackers to execute arbitrary XUL code by tricking a user into dragging a scrollbar, a variant of CVE-2005-0527, aka \"Firescrolling 2.\"",
     "cve_published": "2005-03-24",
     "cve_record_checked": "2027-01-01"
@@ -114612,8 +115234,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record"
@@ -114639,11 +115261,18 @@
     "exploitation_note": "Not in CISA KEV catalog 2026.12.31. Other reports of exploitation were not searched for.",
     "cwe": [],
     "cwe_source": null,
-    "cve_record_affects": null,
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2005/0xxx/CVE-2005-0232.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5",
-    "cvss": [],
-    "cve_products": [],
+    "cvss": [
+      {
+        "version": "2.0",
+        "score": 2.6,
+        "severity": null,
+        "vector": "AV:N/AC:H/Au:N/C:N/I:P/A:N",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
     "cve_description": "Firefox 1.0 allows remote attackers to modify Boolean configuration parameters for the about:config site by using a plugin such as Flash, and the -moz-opacity filter, to display the about:config site then cause the user to double-click at a certain screen position, aka \"Fireflashing.\"",
     "cve_published": "2005-02-08",
     "cve_record_checked": "2027-01-01"
@@ -114660,8 +115289,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record"
@@ -114687,11 +115316,18 @@
     "exploitation_note": "Not in CISA KEV catalog 2026.12.31. Other reports of exploitation were not searched for.",
     "cwe": [],
     "cwe_source": null,
-    "cve_record_affects": null,
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2005/0xxx/CVE-2005-0231.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5",
-    "cvss": [],
-    "cve_products": [],
+    "cvss": [
+      {
+        "version": "2.0",
+        "score": 2.6,
+        "severity": null,
+        "vector": "AV:N/AC:H/Au:N/C:N/I:P/A:N",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
     "cve_description": "Firefox 1.0 does not invoke the Javascript Security Manager when a user drags a javascript: or data: URL to a tab, which allows remote attackers to bypass the security model, aka \"firetabbing.\"",
     "cve_published": "2005-02-08",
     "cve_record_checked": "2027-01-01"
@@ -114708,8 +115344,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record"
@@ -114735,11 +115371,18 @@
     "exploitation_note": "Not in CISA KEV catalog 2026.12.31. Other reports of exploitation were not searched for.",
     "cwe": [],
     "cwe_source": null,
-    "cve_record_affects": null,
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2005/0xxx/CVE-2005-0230.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5",
-    "cvss": [],
-    "cve_products": [],
+    "cvss": [
+      {
+        "version": "2.0",
+        "score": 5.1,
+        "severity": null,
+        "vector": "AV:N/AC:H/Au:N/C:P/I:P/A:P",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
     "cve_description": "Firefox 1.0 does not prevent the user from dragging an executable file to the desktop when it has an image/gif content type but has a dangerous extension such as .bat or .exe, which allows remote attackers to bypass the intended restriction and execute arbitrary commands via malformed GIF files that can still be parsed by the Windows batch file parser, aka \"firedragging.\"",
     "cve_published": "2005-02-10",
     "cve_record_checked": "2027-01-01"
@@ -114756,8 +115399,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record"
@@ -114783,11 +115426,18 @@
     "exploitation_note": "Not in CISA KEV catalog 2026.12.31. Other reports of exploitation were not searched for.",
     "cwe": [],
     "cwe_source": null,
-    "cve_record_affects": null,
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2004/2xxx/CVE-2004-2219.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5",
-    "cvss": [],
-    "cve_products": [],
+    "cvss": [
+      {
+        "version": "2.0",
+        "score": 2.6,
+        "severity": null,
+        "vector": "AV:N/AC:H/Au:N/C:N/I:P/A:N",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
     "cve_description": "Microsoft Internet Explorer 6 allows remote attackers to spoof the address bar to facilitate phishing attacks via Javascript that uses an invalid URI, modifies the Location field, then uses history.back to navigate to the previous domain, aka NullyFake.",
     "cve_published": "2005-07-17",
     "cve_record_checked": "2027-01-01"
@@ -114804,8 +115454,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record"
@@ -114830,11 +115480,18 @@
     "exploitation_note": "Not in CISA KEV catalog 2026.12.31. Other reports of exploitation were not searched for.",
     "cwe": [],
     "cwe_source": null,
-    "cve_record_affects": null,
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2000/0xxx/CVE-2000-0305.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5",
-    "cvss": [],
-    "cve_products": [],
+    "cvss": [
+      {
+        "version": "2.0",
+        "score": 7.8,
+        "severity": null,
+        "vector": "AV:N/AC:L/Au:N/C:N/I:N/A:C",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
     "cve_description": "Windows 95, Windows 98, Windows 2000, Windows NT 4.0, and Terminal Server systems allow a remote attacker to cause a denial of service by sending a large number of identical fragmented IP packets, aka jolt2 or the \"IP Fragment Reassembly\" vulnerability.",
     "cve_published": "2000-07-12",
     "cve_record_checked": "2027-01-01"
@@ -114851,8 +115508,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "researcher_page"
@@ -114877,11 +115534,18 @@
     "exploitation_note": "Not in CISA KEV catalog 2026.12.31. Other reports of exploitation were not searched for.",
     "cwe": [],
     "cwe_source": null,
-    "cve_record_affects": null,
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/1999/1xxx/CVE-1999-1476.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5; name source found by search and read as an excerpt or through WebFetch",
-    "cvss": [],
-    "cve_products": [],
+    "cvss": [
+      {
+        "version": "2.0",
+        "score": 2.1,
+        "severity": null,
+        "vector": "AV:L/AC:L/Au:N/C:N/I:N/A:P",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
     "cve_description": "A bug in Intel Pentium processor (MMX and Overdrive) allows local users to cause a denial of service (hang) in Intel-based operating systems such as Windows NT and Windows 95, via an invalid instruction, aka the \"Invalid Operand with Locked CMPXCHG8B Instruction\" problem.",
     "cve_published": "2002-03-09",
     "cve_record_checked": "2027-01-01"
@@ -114898,8 +115562,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record"
@@ -114924,11 +115588,18 @@
     "exploitation_note": "Not in CISA KEV catalog 2026.12.31. Other reports of exploitation were not searched for.",
     "cwe": [],
     "cwe_source": null,
-    "cve_record_affects": null,
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/1999/1xxx/CVE-1999-1201.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5",
-    "cvss": [],
-    "cve_products": [],
+    "cvss": [
+      {
+        "version": "2.0",
+        "score": 5.0,
+        "severity": null,
+        "vector": "AV:N/AC:L/Au:N/C:N/I:N/A:P",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
     "cve_description": "Windows 95 and Windows 98 systems, when configured with multiple TCP/IP stacks bound to the same MAC address, allow remote attackers to cause a denial of service (traffic amplification) via a certain ICMP echo (ping) packet, which causes all stacks to send a ping response, aka TCP Chorusing.",
     "cve_published": "2004-09-01",
     "cve_record_checked": "2027-01-01"
@@ -114945,8 +115616,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record"
@@ -114971,11 +115642,18 @@
     "exploitation_note": "Not in CISA KEV catalog 2026.12.31. Other reports of exploitation were not searched for.",
     "cwe": [],
     "cwe_source": null,
-    "cve_record_affects": null,
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/1999/1xxx/CVE-1999-1199.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5",
-    "cvss": [],
-    "cve_products": [],
+    "cvss": [
+      {
+        "version": "2.0",
+        "score": 10.0,
+        "severity": null,
+        "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
     "cve_description": "Apache WWW server 1.3.1 and earlier allows remote attackers to cause a denial of service (resource exhaustion) via a large number of MIME headers with the same name, aka the \"sioux\" vulnerability.",
     "cve_published": "2004-09-01",
     "cve_record_checked": "2027-01-01"
@@ -114992,8 +115670,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record"
@@ -115017,11 +115695,18 @@
     "exploitation_note": "Not in CISA KEV catalog 2026.12.31. Other reports of exploitation were not searched for.",
     "cwe": [],
     "cwe_source": null,
-    "cve_record_affects": null,
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/1999/0xxx/CVE-1999-0969.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5",
-    "cvss": [],
-    "cve_products": [],
+    "cvss": [
+      {
+        "version": "2.0",
+        "score": 5.0,
+        "severity": null,
+        "vector": "AV:N/AC:L/Au:N/C:N/I:N/A:P",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
     "cve_description": "The Windows NT RPC service allows remote attackers to conduct a denial of service using spoofed malformed RPC packets which generate an error message that is sent to the spoofed host, potentially setting up a loop, aka Snork.",
     "cve_published": "2000-01-04",
     "cve_record_checked": "2027-01-01"
@@ -115038,8 +115723,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record"
@@ -115063,11 +115748,18 @@
     "exploitation_note": "Not in CISA KEV catalog 2026.12.31. Other reports of exploitation were not searched for.",
     "cwe": [],
     "cwe_source": null,
-    "cve_record_affects": null,
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/1999/0xxx/CVE-1999-0496.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5",
-    "cvss": [],
-    "cve_products": [],
+    "cvss": [
+      {
+        "version": "2.0",
+        "score": 7.2,
+        "severity": null,
+        "vector": "AV:L/AC:L/Au:N/C:C/I:C/A:C",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
     "cve_description": "A Windows NT 4.0 user can gain administrative rights by forcing NtOpenProcessToken to succeed regardless of the user's permissions, aka GetAdmin.",
     "cve_published": "1999-09-29",
     "cve_record_checked": "2027-01-01"
@@ -115084,8 +115776,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record"
@@ -115109,11 +115801,18 @@
     "exploitation_note": "Not in CISA KEV catalog 2026.12.31. Other reports of exploitation were not searched for.",
     "cwe": [],
     "cwe_source": null,
-    "cve_record_affects": null,
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/1999/0xxx/CVE-1999-0258.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5",
-    "cvss": [],
-    "cve_products": [],
+    "cvss": [
+      {
+        "version": "2.0",
+        "score": 5.0,
+        "severity": null,
+        "vector": "AV:N/AC:L/Au:N/C:N/I:N/A:P",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
     "cve_description": "Bonk variation of teardrop IP fragmentation denial of service.",
     "cve_published": "2000-02-04",
     "cve_record_checked": "2027-01-01"
@@ -115130,8 +115829,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record"
@@ -115155,11 +115854,18 @@
     "exploitation_note": "Not in CISA KEV catalog 2026.12.31. Other reports of exploitation were not searched for.",
     "cwe": [],
     "cwe_source": null,
-    "cve_record_affects": null,
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/1999/0xxx/CVE-1999-0257.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5",
-    "cvss": [],
-    "cve_products": [],
+    "cvss": [
+      {
+        "version": "2.0",
+        "score": 5.0,
+        "severity": null,
+        "vector": "AV:N/AC:L/Au:N/C:N/I:N/A:P",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
     "cve_description": "Nestea variation of teardrop IP fragmentation denial of service.",
     "cve_published": "2000-02-04",
     "cve_record_checked": "2027-01-01"
@@ -115176,8 +115882,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record"
@@ -115201,11 +115907,18 @@
     "exploitation_note": "Not in CISA KEV catalog 2026.12.31. Other reports of exploitation were not searched for.",
     "cwe": [],
     "cwe_source": null,
-    "cve_record_affects": null,
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/1999/0xxx/CVE-1999-0153.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5",
-    "cvss": [],
-    "cve_products": [],
+    "cvss": [
+      {
+        "version": "2.0",
+        "score": 5.0,
+        "severity": null,
+        "vector": "AV:N/AC:L/Au:N/C:N/I:N/A:P",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
     "cve_description": "Windows 95/NT out of band (OOB) data denial of service through NETBIOS port, aka WinNuke.",
     "cve_published": "1999-09-29",
     "cve_record_checked": "2027-01-01"
@@ -115222,8 +115935,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record"
@@ -115247,11 +115960,18 @@
     "exploitation_note": "Not in CISA KEV catalog 2026.12.31. Other reports of exploitation were not searched for.",
     "cwe": [],
     "cwe_source": null,
-    "cve_record_affects": null,
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/1999/0xxx/CVE-1999-0128.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5",
-    "cvss": [],
-    "cve_products": [],
+    "cvss": [
+      {
+        "version": "2.0",
+        "score": 5.0,
+        "severity": null,
+        "vector": "AV:N/AC:L/Au:N/C:N/I:N/A:P",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
     "cve_description": "Oversized ICMP ping packets can result in a denial of service, aka Ping o' Death.",
     "cve_published": "1999-09-29",
     "cve_record_checked": "2027-01-01"
@@ -115268,8 +115988,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record"
@@ -115293,11 +116013,18 @@
     "exploitation_note": "Not in CISA KEV catalog 2026.12.31. Other reports of exploitation were not searched for.",
     "cwe": [],
     "cwe_source": null,
-    "cve_record_affects": null,
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/1999/0xxx/CVE-1999-0104.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5",
-    "cvss": [],
-    "cve_products": [],
+    "cvss": [
+      {
+        "version": "2.0",
+        "score": 5.0,
+        "severity": null,
+        "vector": "AV:N/AC:L/Au:N/C:N/I:N/A:P",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
     "cve_description": "A later variation on the Teardrop IP denial of service attack, a.k.a. Teardrop-2.",
     "cve_published": "2000-02-04",
     "cve_record_checked": "2027-01-01"
@@ -115314,8 +116041,8 @@
     "discoverer": null,
     "feed_listed_date": null,
     "feed_listed_date_note": "not in the Vulnerability Garden under this name; surfaced by the cve.bz list of named vulnerabilities (https://cve.bz/cve/named)",
-    "date_added": null,
-    "added_at": null,
+    "date_added": "2027-01-01",
+    "added_at": "2027-01-01T23:19:05Z",
     "real_world_attack_source": null,
     "name_cve_sources": [
       "cve_record"
@@ -115339,11 +116066,18 @@
     "exploitation_note": "Not in CISA KEV catalog 2026.12.31. Other reports of exploitation were not searched for.",
     "cwe": [],
     "cwe_source": null,
-    "cve_record_affects": null,
     "cve_record_source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/1999/0xxx/CVE-1999-0015.json",
     "checked_by": "cve.bz leads check, 2027-01-01: CVE record read from cvelistV5",
-    "cvss": [],
-    "cve_products": [],
+    "cvss": [
+      {
+        "version": "2.0",
+        "score": 5.0,
+        "severity": null,
+        "vector": "AV:N/AC:L/Au:N/C:N/I:N/A:P",
+        "source": "NVD",
+        "source_type": "nvd"
+      }
+    ],
     "cve_description": "Teardrop IP denial of service.",
     "cve_published": "2000-02-04",
     "cve_record_checked": "2027-01-01"
