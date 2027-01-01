@@ -1,6 +1,6 @@
 {
   "note": "Written by scripts/coverage.py after each name leads run.",
-  "checked_at": "2026-12-31T23:52:35Z",
+  "checked_at": "2027-01-01T07:33:35Z",
   "garden": {
     "names": 1372,
     "same_name": 1079,
@@ -200,7 +200,7 @@
     ]
   },
   "garden_last_30_days": {
-    "names": 32,
+    "names": 31,
     "missing": [
       "Skill Rotsquatting",
       "GPUScope",
