@@ -13391,7 +13391,7 @@
     ],
     "cve_description": "A security vulnerability has been identified with certain HP Inkjet printers. A maliciously crafted file sent to an affected device can cause a stack buffer overflow, which could allow remote code execution.",
     "cve_published": "2018-08-13",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-5925",
@@ -13452,7 +13452,7 @@
     ],
     "cve_description": "A security vulnerability has been identified with certain HP Inkjet printers. A maliciously crafted file sent to an affected device can cause a static buffer overflow, which could allow remote code execution.",
     "cve_published": "2018-08-13",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-6555",
@@ -13512,7 +13512,7 @@
     ],
     "cve_description": "The irda_setsockopt function in net/irda/af_irda.c and later in drivers/staging/irda/net/af_irda.c in the Linux kernel before 4.17 allows local users to cause a denial of service (ias_object use-after-free and system crash) or possibly have unspecified other impact via an AF_IRDA socket.",
     "cve_published": "2018-09-04",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-7080",
@@ -13573,7 +13573,7 @@
     ],
     "cve_description": "A vulnerability exists in the firmware of embedded BLE radios that are part of some Aruba Access points. An attacker who is able to exploit the vulnerability could install new, potentially malicious firmware into the AP's BLE radio and could then gain access to the AP's console port. This vulnerability is applicable only if the BLE radio has been enabled in affected access points. The BLE radio is disabled by default. Note - Aruba products are NOT affected by a similar vulnerability being tracked as CVE-2018-16986.",
     "cve_published": "2018-12-07",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-7600",
@@ -13647,7 +13647,7 @@
     ],
     "cve_description": "Drupal before 7.58, 8.x before 8.3.9, 8.4.x before 8.4.6, and 8.5.x before 8.5.1 allows remote attackers to execute arbitrary code because of an issue affecting multiple subsystems with default or common module configurations.",
     "cve_published": "2018-03-29",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-8008",
@@ -13708,7 +13708,7 @@
     ],
     "cve_description": "Apache Storm version 1.0.6 and earlier, 1.2.1 and earlier, and version 1.1.2 and earlier expose an arbitrary file write vulnerability, that can be achieved using a specially crafted zip archive (affects other archives as well, bzip2, tar, xz, war, cpio, 7z), that holds path traversal filenames. So when the filename gets concatenated to the target extraction directory, the final path ends up outside of the target folder.",
     "cve_published": "2018-06-05",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-8009",
@@ -13768,7 +13768,7 @@
     ],
     "cve_description": "Apache Hadoop 3.1.0, 3.0.0-alpha to 3.0.2, 2.9.0 to 2.9.1, 2.8.0 to 2.8.4, 2.0.0-alpha to 2.7.6, 0.23.0 to 0.23.11 is exploitable via the zip slip vulnerability in places that accept a zip file.",
     "cve_published": "2018-11-13",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-8174",
@@ -13838,7 +13838,7 @@
     ],
     "cve_description": "A remote code execution vulnerability exists in the way that the VBScript engine handles objects in memory, aka \"Windows VBScript Engine Remote Code Execution Vulnerability.\" This affects Windows 7, Windows Server 2012 R2, Windows RT 8.1, Windows Server 2008, Windows Server 2012, Windows 8.1, Windows Server 2016, Windows Server 2008 R2, Windows 10, Windows 10 Servers.",
     "cve_published": "2018-05-09",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-8235",
@@ -13898,7 +13898,7 @@
     ],
     "cve_description": "A security feature bypass vulnerability exists when Microsoft Edge improperly handles requests of different origins, aka \"Microsoft Edge Security Feature Bypass Vulnerability.\" This affects Microsoft Edge.",
     "cve_published": "2018-06-14",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-8930",
@@ -13955,7 +13955,7 @@
     ],
     "cve_description": "The AMD EPYC Server, Ryzen, Ryzen Pro, and Ryzen Mobile processor chips have insufficient enforcement of Hardware Validated Boot, aka MASTERKEY-1, MASTERKEY-2, and MASTERKEY-3.",
     "cve_published": "2018-03-22",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-8931",
@@ -14012,7 +14012,7 @@
     ],
     "cve_description": "The AMD Ryzen, Ryzen Pro, and Ryzen Mobile processor chips have insufficient access control for the Secure Processor, aka RYZENFALL-1.",
     "cve_published": "2018-03-22",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-8932",
@@ -14069,7 +14069,7 @@
     ],
     "cve_description": "The AMD Ryzen and Ryzen Pro processor chips have insufficient access control for the Secure Processor, aka RYZENFALL-2, RYZENFALL-3, and RYZENFALL-4.",
     "cve_published": "2018-03-22",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-8933",
@@ -14126,7 +14126,7 @@
     ],
     "cve_description": "The AMD EPYC Server processor chips have insufficient access control for protected memory regions, aka FALLOUT-1, FALLOUT-2, and FALLOUT-3.",
     "cve_published": "2018-03-22",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-8934",
@@ -14183,7 +14183,7 @@
     ],
     "cve_description": "The Promontory chipset, as used in AMD Ryzen and Ryzen Pro platforms, has a backdoor in firmware, aka CHIMERA-FW.",
     "cve_published": "2018-03-22",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-8935",
@@ -14240,7 +14240,7 @@
     ],
     "cve_description": "The Promontory chipset, as used in AMD Ryzen and Ryzen Pro platforms, has a backdoor in the ASIC, aka CHIMERA-HW.",
     "cve_published": "2018-03-22",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-9056",
@@ -14303,7 +14303,7 @@
     ],
     "cve_description": "Systems with microprocessors utilizing speculative execution may allow unauthorized disclosure of information to an attacker with local user access via a side-channel attack on the directional branch predictor, as demonstrated by a pattern history table (PHT), aka BranchScope.",
     "cve_published": "2018-03-27",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-9192",
@@ -14363,7 +14363,7 @@
     ],
     "cve_description": "A plaintext recovery of encrypted messages or a Man-in-the-middle (MiTM) attack on RSA PKCS #1 v1.5 encryption may be possible without knowledge of the server's private key. Fortinet FortiOS 5.4.6 to 5.4.9, 6.0.0 and 6.0.1 are vulnerable by such attack under SSL Deep Inspection feature when CPx being used.",
     "cve_published": "2018-09-05",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-9194",
@@ -14423,7 +14423,7 @@
     ],
     "cve_description": "A plaintext recovery of encrypted messages or a Man-in-the-middle (MiTM) attack on RSA PKCS #1 v1.5 encryption may be possible without knowledge of the server's private key. Fortinet FortiOS 5.4.6 to 5.4.9, 6.0.0 and 6.0.1 are vulnerable by such attack under VIP SSL feature when CPx being used.",
     "cve_published": "2018-09-05",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-9442",
@@ -14461,7 +14461,7 @@
     "cwe_source": null,
     "checked_by": null,
     "cve_record_state": "NOT_PUBLISHED",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-10229",
@@ -18447,7 +18447,7 @@
     ],
     "cve_description": "Memory access in virtual memory mapping for some microprocessors may allow an authenticated user to potentially enable information disclosure via local access.",
     "cve_published": "2019-04-17",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-0174",
@@ -18508,7 +18508,7 @@
     ],
     "cve_description": "Logic condition in specific microprocessors may allow an authenticated user to potentially enable partial physical address information disclosure via local access.",
     "cve_published": "2019-06-13",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-0211",
@@ -18573,7 +18573,7 @@
     ],
     "cve_description": "In Apache HTTP Server 2.4 releases 2.4.17 to 2.4.38, with MPM event, worker or prefork, code executing in less-privileged child processes or threads (including scripts executed by an in-process scripting interpreter) could execute arbitrary code with the privileges of the parent process (usually root) by manipulating the scoreboard. Non-Unix systems are not affected.",
     "cve_published": "2019-04-08",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-0683",
@@ -18634,7 +18634,7 @@
     ],
     "cve_description": "An elevation of privilege vulnerability exists in Active Directory Forest trusts due to a default setting that lets an attacker in the trusting forest request delegation of a TGT for an identity from the trusted forest, aka 'Active Directory Elevation of Privilege Vulnerability'.",
     "cve_published": "2019-04-08",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-0708",
@@ -18702,7 +18702,7 @@
     ],
     "cve_description": "A remote code execution vulnerability exists in Remote Desktop Services formerly known as Terminal Services when an unauthenticated attacker connects to the target system using RDP and sends specially crafted requests, aka 'Remote Desktop Services Remote Code Execution Vulnerability'.",
     "cve_published": "2019-05-16",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-0863",
@@ -18772,7 +18772,7 @@
     ],
     "cve_description": "An elevation of privilege vulnerability exists in the way Windows Error Reporting (WER) handles files, aka 'Windows Error Reporting Elevation of Privilege Vulnerability'.",
     "cve_published": "2019-05-16",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-0941",
@@ -18829,7 +18829,7 @@
     ],
     "cve_description": "A denial of service exists in Microsoft IIS Server when the optional request filtering feature improperly handles requests. An attacker who successfully exploited this vulnerability could perform a temporary denial of service against pages configured to use request filtering. To exploit this vulnerability, an attacker could send a specially crafted request to a page utilizing request filtering. The update addresses the vulnerability by changing the way certain requests are processed by the filter.",
     "cve_published": "2019-06-12",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-1040",
@@ -18887,7 +18887,7 @@
     ],
     "cve_description": "A tampering vulnerability exists in Microsoft Windows when a man-in-the-middle attacker is able to successfully bypass the NTLM MIC (Message Integrity Check) protection. An attacker who successfully exploited this vulnerability could gain the ability to downgrade NTLM security features. To exploit this vulnerability, the attacker would need to tamper with the NTLM exchange. The attacker could then modify flags of the NTLM packet without invalidating the signature. The update addresses the vulnerability by hardening NTLM MIC protection on the server-side.",
     "cve_published": "2019-06-12",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-1125",
@@ -18945,7 +18945,7 @@
     ],
     "cve_description": "An information disclosure vulnerability exists when certain central processing units (CPU) speculatively access memory. An attacker who successfully exploited the vulnerability could read privileged data across trust boundaries. To exploit this vulnerability, an attacker would have to log on to an affected system and run a specially crafted application. The vulnerability would not allow an attacker to elevate user rights directly, but it could be used to obtain information that could be used to try to compromise the affected system further.",
     "cve_published": "2019-09-03",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-1166",
@@ -19011,7 +19011,7 @@
     ],
     "cve_description": "A tampering vulnerability exists in Microsoft Windows when a man-in-the-middle attacker is able to successfully bypass the NTLM MIC (Message Integrity Check) protection, aka 'Windows NTLM Tampering Vulnerability'.",
     "cve_published": "2019-10-10",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-1181",
@@ -19069,7 +19069,7 @@
     ],
     "cve_description": "A remote code execution vulnerability exists in Remote Desktop Services – formerly known as Terminal Services – when an unauthenticated attacker connects to the target system using RDP and sends specially crafted requests. This vulnerability is pre-authentication and requires no user interaction. An attacker who successfully exploited this vulnerability could execute arbitrary code on the target system. An attacker could then install programs; view, change, or delete data; or create new accounts with full user rights.",
     "cve_published": "2019-08-14",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-1182",
@@ -19127,7 +19127,7 @@
     ],
     "cve_description": "A remote code execution vulnerability exists in Remote Desktop Services – formerly known as Terminal Services – when an unauthenticated attacker connects to the target system using RDP and sends specially crafted requests. This vulnerability is pre-authentication and requires no user interaction. An attacker who successfully exploited this vulnerability could execute arbitrary code on the target system. An attacker could then install programs; view, change, or delete data; or create new accounts with full user rights.",
     "cve_published": "2019-08-14",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-1384",
@@ -19193,7 +19193,7 @@
     ],
     "cve_description": "A security feature bypass vulnerability exists where a NETLOGON message is able to obtain the session key and sign messages.To exploit this vulnerability, an attacker could send a specially crafted authentication request, aka 'Microsoft Windows Security Feature Bypass Vulnerability'.",
     "cve_published": "2019-11-12",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-1463",
@@ -19254,7 +19254,7 @@
     ],
     "cve_description": "An information disclosure vulnerability exists in Microsoft Access software when the software fails to properly handle objects in memory, aka 'Microsoft Access Information Disclosure Vulnerability'. This CVE ID is unique from CVE-2019-1400.",
     "cve_published": "2019-12-10",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-1649",
@@ -19306,7 +19306,7 @@
     ],
     "cve_description": "A vulnerability in the logic that handles access control to one of the hardware components in Cisco's proprietary Secure Boot implementation could allow an authenticated, local attacker to write a modified firmware image to the component. This vulnerability affects multiple Cisco products that support hardware-based Secure Boot functionality. The vulnerability is due to an improper check on the area of code that manages on-premise updates to a Field Programmable Gate Array (FPGA) part of the Secure Boot hardware implementation.",
     "cve_published": "2019-05-13",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-1862",
@@ -19358,7 +19358,7 @@
     ],
     "cve_description": "A vulnerability in the web-based user interface (Web UI) of Cisco IOS XE Software could allow an authenticated, remote attacker to execute commands on the underlying Linux shell of an affected device with root privileges. The vulnerability occurs because the affected software improperly sanitizes user-supplied input. An attacker who has valid administrator access to an affected device could exploit this vulnerability by supplying a crafted input parameter on a form in the Web UI and then submitting that form.",
     "cve_published": "2019-05-13",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-1999",
@@ -19418,7 +19418,7 @@
     ],
     "cve_description": "In binder_alloc_free_page of binder_alloc.c, there is a possible double free due to improper locking. This could lead to local escalation of privilege in the kernel with no additional execution privileges needed. User interaction is not needed for exploitation. Product: Android. Versions: Android kernel. Android ID: A-120025196.",
     "cve_published": "2019-02-28",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-2025",
@@ -19478,7 +19478,7 @@
     ],
     "cve_description": "In binder_thread_read of binder.c, there is a possible use-after-free due to improper locking. This could lead to local escalation of privilege in the kernel with no additional execution privileges needed. User interaction is not needed for exploitation.Product: AndroidVersions: Android kernelAndroid ID: A-116855682References: Upstream kernel",
     "cve_published": "2019-06-19",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-2215",
@@ -19545,7 +19545,7 @@
     ],
     "cve_description": "A use-after-free in binder.c allows an elevation of privilege from an application to the Linux Kernel. No user interaction is required to exploit this vulnerability, however exploitation does require either the installation of a malicious local application or a separate vulnerability in a network facing application.Product: AndroidAndroid ID: A-141720095",
     "cve_published": "2019-10-11",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-2215",
@@ -19613,7 +19613,7 @@
     ],
     "cve_description": "A use-after-free in binder.c allows an elevation of privilege from an application to the Linux Kernel. No user interaction is required to exploit this vulnerability, however exploitation does require either the installation of a malicious local application or a separate vulnerability in a network facing application.Product: AndroidAndroid ID: A-141720095",
     "cve_published": "2019-10-11",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-2233",
@@ -19673,7 +19673,7 @@
     ],
     "cve_description": "In getUserCount and getCount of UserSwitcherController.java, there is possible new user creation due to a logic error. This could lead to local escalation of privilege for an attacker who has physical access to the device with no additional execution privileges needed. User interaction is not needed for exploitation.Product: AndroidVersions: Android-10Android ID: A-140486529",
     "cve_published": "2019-11-13",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-2238",
@@ -19733,7 +19733,7 @@
     ],
     "cve_description": "Lack of check of data type can lead to subsequent loop-expression potentially go negative and the condition will still evaluate to true leading to buffer underflow. in Snapdragon Auto, Snapdragon Compute, Snapdragon Consumer Electronics Connectivity, Snapdragon Consumer IOT, Snapdragon Industrial IOT, Snapdragon Mobile in MDM9206, MDM9607, MDM9650, MDM9655, QCS605, SD 210/SD 212/SD 205, SD 410/12, SD 675, SD 712 / SD 710 / SD 670, SD 730, SD 8CX, SXR1130",
     "cve_published": "2019-07-25",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-2633",
@@ -19793,7 +19793,7 @@
     ],
     "cve_description": "Vulnerability in the Oracle Work in Process component of Oracle E-Business Suite (subcomponent: Messages). Supported versions that are affected are 12.1.1, 12.1.2, 12.1.3, 12.2.3, 12.2.4, 12.2.5, 12.2.6, 12.2.7 and 12.2.8. Easily exploitable vulnerability allows low privileged attacker with network access via HTTP to compromise Oracle Work in Process.",
     "cve_published": "2019-04-23",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-2638",
@@ -19853,7 +19853,7 @@
     ],
     "cve_description": "Vulnerability in the Oracle General Ledger component of Oracle E-Business Suite (subcomponent: Consolidation Hierarchy Viewer). Supported versions that are affected are 12.1.1, 12.1.2, 12.1.3, 12.2.3, 12.2.4, 12.2.5, 12.2.6, 12.2.7 and 12.2.8. Easily exploitable vulnerability allows low privileged attacker with network access via HTTP to compromise Oracle General Ledger.",
     "cve_published": "2019-04-23",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-2894",
@@ -19913,7 +19913,7 @@
     ],
     "cve_description": "Vulnerability in the Java SE, Java SE Embedded product of Oracle Java SE (component: Security). Supported versions that are affected are Java SE: 7u231, 8u221, 11.0.4 and 13; Java SE Embedded: 8u221. Difficult to exploit vulnerability allows unauthenticated attacker with network access via multiple protocols to compromise Java SE, Java SE Embedded. Successful attacks of this vulnerability can result in unauthorized read access to a subset of Java SE, Java SE Embedded accessible data.",
     "cve_published": "2019-10-16",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-5599",
@@ -19973,7 +19973,7 @@
     ],
     "cve_description": "In FreeBSD 12.0-STABLE before r349197 and 12.0-RELEASE before 12.0-RELEASE-p6, a bug in the non-default RACK TCP stack can allow an attacker to cause several linked lists to grow unbounded and cause an expensive list traversal on every packet being processed, leading to resource exhaustion and a denial of service.",
     "cve_published": "2019-07-02",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-5736",
@@ -20030,7 +20030,7 @@
     ],
     "cve_description": "runc through 1.0-rc6, as used in Docker before 18.09.2 and other products, allows attackers to overwrite the host runc binary (and consequently obtain host root access) by leveraging the ability to execute a command as root within one of these types of containers: (1) a new container with an attacker-controlled image, or (2) an existing container, to which the attacker previously had write access, that can be attached with docker exec. This occurs because of file-descriptor mishandling, related to /proc/self/exe.",
     "cve_published": "2019-02-11",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-6260",
@@ -20087,7 +20087,7 @@
     ],
     "cve_description": "The ASPEED ast2400 and ast2500 Baseband Management Controller (BMC) hardware and firmware implement Advanced High-performance Bus (AHB) bridges, which allow arbitrary read and write access to the BMC's physical address space from the host (or from the network in unusual cases where the BMC console uart is attached to a serial concentrator). This CVE applies to the specific cases of iLPC2AHB bridge Pt I, iLPC2AHB bridge Pt II, PCIe VGA P2A bridge, DMA from/to arbitrary BMC memory via X-DMA, UART-based SoC Debug interface, LPC2AHB bridge, PCIe BMC P2A bridge, and Watchdog setup.",
     "cve_published": "2019-01-22",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-6485",
@@ -20144,7 +20144,7 @@
     ],
     "cve_description": "Citrix NetScaler Gateway 12.1 before build 50.31, 12.0 before build 60.9, 11.1 before build 60.14, 11.0 before build 72.17, and 10.5 before build 69.5 and Application Delivery Controller (ADC) 12.1 before build 50.31, 12.0 before build 60.9, 11.1 before build 60.14, 11.0 before build 72.17, and 10.5 before build 69.5 allow remote attackers to obtain sensitive plaintext information because of a TLS Padding Oracle Vulnerability when CBC-based cipher suites are enabled.",
     "cve_published": "2019-02-22",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-6593",
@@ -20204,7 +20204,7 @@
     ],
     "cve_description": "On BIG-IP 11.5.1-11.5.4, 11.6.1, and 12.1.0, a virtual server configured with a Client SSL profile may be vulnerable to a chosen ciphertext attack against CBC ciphers. When exploited, this may result in plaintext recovery of encrypted messages through a man-in-the-middle (MITM) attack, despite the attacker not having gained access to the server's private key itself. (CVE-2019-6593 also known as Zombie POODLE and GOLDENDOODLE.)",
     "cve_published": "2019-02-26",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-7304",
@@ -20256,7 +20256,7 @@
     ],
     "cve_description": "Canonical snapd before version 2.37.1 incorrectly performed socket owner validation, allowing an attacker to run arbitrary commands as root. This issue affects: Canonical snapd versions prior to 2.37.1.",
     "cve_published": "2019-04-23",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-8605",
@@ -20325,7 +20325,7 @@
     ],
     "cve_description": "A use after free issue was addressed with improved memory management. This issue is fixed in iOS 12.3, macOS Mojave 10.14.5, tvOS 12.3, watchOS 5.2.1. A malicious application may be able to execute arbitrary code with system privileges.",
     "cve_published": "2019-12-18",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-8791",
@@ -20387,7 +20387,7 @@
     ],
     "cve_description": "An issue existed in the parsing of URL schemes. This issue was addressed with improved URL validation. This issue is fixed in Shazam Android App Version 9.25.0, Shazam iOS App Version 12.11.0. Processing a maliciously crafted URL may lead to an open redirect.",
     "cve_published": "2019-12-18",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-8792",
@@ -20449,7 +20449,7 @@
     ],
     "cve_description": "An injection issue was addressed with improved validation. This issue is fixed in Shazam Android App Version 9.25.0, Shazam iOS App Version 12.11.0. Processing a maliciously crafted URL may lead to arbitrary javascript code execution.",
     "cve_published": "2019-12-18",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-8900",
@@ -20501,7 +20501,7 @@
     ],
     "cve_description": "A vulnerability in the SecureROM of some Apple devices can be exploited by an unauthenticated local attacker to execute arbitrary code upon booting those devices. This vulnerability allows arbitrary code to be executed on the device. Exploiting the vulnerability requires physical access to the device: the device must be plugged in to a computer upon booting, and it must be put into Device Firmware Update (DFU) mode. The exploit is not persistent; rebooting the device overrides any changes to the device's software that were made during an exploited session on the device.",
     "cve_published": "2025-02-21",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-9494",
@@ -20562,7 +20562,7 @@
     ],
     "cve_description": "The implementations of SAE in hostapd and wpa_supplicant are vulnerable to side channel attacks as a result of observable timing differences and cache access patterns. An attacker may be able to gain leaked information from a side channel attack that can be used for full password recovery. Both hostapd with SAE support and wpa_supplicant with SAE support prior to and including version 2.7 are affected.",
     "cve_published": "2019-04-17",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-9495",
@@ -20623,7 +20623,7 @@
     ],
     "cve_description": "The implementations of EAP-PWD in hostapd and wpa_supplicant are vulnerable to side-channel attacks as a result of cache access patterns. All versions of hostapd and wpa_supplicant with EAP-PWD support are vulnerable. The ability to install and execute applications is necessary for a successful attack. Memory access patterns are visible in a shared cache. Weak passwords may be cracked. Versions of hostapd/wpa_supplicant 2.7 and newer, are not vulnerable to the timing attack described in CVE-2019-9494.",
     "cve_published": "2019-04-17",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-9496",
@@ -20684,7 +20684,7 @@
     ],
     "cve_description": "An invalid authentication sequence could result in the hostapd process terminating due to missing state validation steps when processing the SAE confirm message when in hostapd/AP mode. All version of hostapd with SAE support are vulnerable. An attacker may force the hostapd process to terminate, performing a denial of service attack. Both hostapd with SAE support and wpa_supplicant with SAE support prior to and including version 2.7 are affected.",
     "cve_published": "2019-04-17",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-9497",
@@ -20747,7 +20747,7 @@
     ],
     "cve_description": "The implementations of EAP-PWD in hostapd EAP Server and wpa_supplicant EAP Peer do not validate the scalar and element values in EAP-pwd-Commit. This vulnerability may allow an attacker to complete EAP-PWD authentication without knowing the password. However, unless the crypto library does not implement additional checks for the EC point, the attacker will not be able to derive the session key or complete the key exchange. Both hostapd with SAE support and wpa_supplicant with SAE support prior to and including version 2.4 are affected.",
     "cve_published": "2019-04-17",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-9498",
@@ -20810,7 +20810,7 @@
     ],
     "cve_description": "The implementations of EAP-PWD in hostapd EAP Server, when built against a crypto library missing explicit validation on imported elements, do not validate the scalar and element values in EAP-pwd-Commit. An attacker may be able to use invalid scalar/element values to complete authentication, gaining session key and network access without needing or learning the password. Both hostapd with SAE support and wpa_supplicant with SAE support prior to and including version 2.4 are affected.",
     "cve_published": "2019-04-17",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-9499",
@@ -20873,7 +20873,7 @@
     ],
     "cve_description": "The implementations of EAP-PWD in wpa_supplicant EAP Peer, when built against a crypto library missing explicit validation on imported elements, do not validate the scalar and element values in EAP-pwd-Commit. An attacker may complete authentication, session key and control of the data connection with a client. Both hostapd with SAE support and wpa_supplicant with SAE support prior to and including version 2.4 are affected. Both hostapd with EAP-pwd support and wpa_supplicant with EAP-pwd support prior to and including version 2.7 are affected.",
     "cve_published": "2019-04-17",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-9506",
@@ -20926,7 +20926,7 @@
     ],
     "cve_description": "The Bluetooth BR/EDR specification up to and including version 5.1 permits sufficiently low encryption key length and does not prevent an attacker from influencing the key length negotiation. This allows practical brute-force attacks (aka \"KNOB\") that can decrypt traffic and inject arbitrary ciphertext without the victim noticing.",
     "cve_published": "2019-08-14",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-9511",
@@ -20975,7 +20975,7 @@
     ],
     "cve_description": "Some HTTP/2 implementations are vulnerable to window size manipulation and stream prioritization manipulation, potentially leading to a denial of service. The attacker requests a large amount of data from a specified resource over multiple streams. They manipulate window size and stream priority to force the server to queue the data in 1-byte chunks. Depending on how efficiently this data is queued, this can consume excess CPU, memory, or both.",
     "cve_published": "2019-08-13",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-9512",
@@ -21024,7 +21024,7 @@
     ],
     "cve_description": "Some HTTP/2 implementations are vulnerable to ping floods, potentially leading to a denial of service. The attacker sends continual pings to an HTTP/2 peer, causing the peer to build an internal queue of responses. Depending on how efficiently this data is queued, this can consume excess CPU, memory, or both.",
     "cve_published": "2019-08-13",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-9513",
@@ -21073,7 +21073,7 @@
     ],
     "cve_description": "Some HTTP/2 implementations are vulnerable to resource loops, potentially leading to a denial of service. The attacker creates multiple request streams and continually shuffles the priority of the streams in a way that causes substantial churn to the priority tree. This can consume excess CPU.",
     "cve_published": "2019-08-13",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-9514",
@@ -21122,7 +21122,7 @@
     ],
     "cve_description": "Some HTTP/2 implementations are vulnerable to a reset flood, potentially leading to a denial of service. The attacker opens a number of streams and sends an invalid request over each stream that should solicit a stream of RST_STREAM frames from the peer. Depending on how the peer queues the RST_STREAM frames, this can consume excess memory, CPU, or both.",
     "cve_published": "2019-08-13",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-9515",
@@ -21171,7 +21171,7 @@
     ],
     "cve_description": "Some HTTP/2 implementations are vulnerable to a settings flood, potentially leading to a denial of service. The attacker sends a stream of SETTINGS frames to the peer. Since the RFC requires that the peer reply with one acknowledgement per SETTINGS frame, an empty SETTINGS frame is almost equivalent in behavior to a ping. Depending on how efficiently this data is queued, this can consume excess CPU, memory, or both.",
     "cve_published": "2019-08-13",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-9518",
@@ -21220,7 +21220,7 @@
     ],
     "cve_description": "Some HTTP/2 implementations are vulnerable to a flood of empty frames, potentially leading to a denial of service. The attacker sends a stream of frames with an empty payload and without the end-of-stream flag. These frames can be DATA, HEADERS, CONTINUATION and/or PUSH_PROMISE. The peer spends time processing each frame disproportionate to attack bandwidth. This can consume excess CPU.",
     "cve_published": "2019-08-13",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-9536",
@@ -21278,7 +21278,7 @@
     ],
     "cve_description": "Apple iPhone 3GS bootrom malloc implementation returns a non-NULL pointer when unable to allocate memory, aka 'alloc8'. An attacker with physical access to the device can install arbitrary firmware.",
     "cve_published": "2019-11-22",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-10149",
@@ -21343,7 +21343,7 @@
     ],
     "cve_description": "A flaw was found in Exim versions 4.87 to 4.91 (inclusive). Improper validation of recipient address in deliver_message() function in /src/deliver.c may lead to remote command execution.",
     "cve_published": "2019-06-05",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-10743",
@@ -21403,7 +21403,7 @@
     ],
     "cve_description": "All versions of archiver allow attacker to perform a Zip Slip attack via the \"unarchive\" functions. It is exploited using a specially crafted zip archive, that holds path traversal filenames. When exploited, a filename in a malicious archive is concatenated to the target extraction directory, which results in the final path ending up outside of the target folder. For instance, a zip may hold a file with a \"../../file.exe\" location and thus break out of the target folder.",
     "cve_published": "2019-10-28",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-11090",
@@ -21463,7 +21463,7 @@
     ],
     "cve_description": "Cryptographic timing conditions in the subsystem for Intel(R) PTT before versions 11.8.70, 11.11.70, 11.22.70, 12.0.45, 13.0.0 and 14.0.10; Intel(R) TXE 3.1.70 and 4.0.20; Intel(R) SPS before versions SPS_E5_04.01.04.305.0, SPS_SoC-X_04.00.04.108.0, SPS_SoC-A_04.00.04.191.0, SPS_E3_04.01.04.086.0, SPS_E3_04.08.04.047.0 may allow an unauthenticated user to potentially enable information disclosure via network access.",
     "cve_published": "2019-12-18",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-11091",
@@ -21516,7 +21516,7 @@
     ],
     "cve_description": "Microarchitectural Data Sampling Uncacheable Memory (MDSUM): Uncacheable memory on some microprocessors utilizing speculative execution may allow an authenticated user to potentially enable information disclosure via a side channel with local access. A list of impacted products can be found here: https://www.intel.com/content/dam/www/public/us/en/documents/corporate-information/SA00233-microcode-update-guidance_05132019.pdf",
     "cve_published": "2019-05-30",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-11135",
@@ -21568,7 +21568,7 @@
     ],
     "cve_description": "TSX Asynchronous Abort condition on some CPUs utilizing speculative execution may allow an authenticated user to potentially enable information disclosure via a side channel with local access.",
     "cve_published": "2019-11-14",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-11157",
@@ -21632,7 +21632,7 @@
     ],
     "cve_description": "Improper conditions check in voltage settings for some Intel(R) Processors may allow a privileged user to potentially enable escalation of privilege and/or information disclosure via local access.",
     "cve_published": "2019-12-16",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-11157",
@@ -21695,7 +21695,7 @@
     ],
     "cve_description": "Improper conditions check in voltage settings for some Intel(R) Processors may allow a privileged user to potentially enable escalation of privilege and/or information disclosure via local access.",
     "cve_published": "2019-12-16",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-11157",
@@ -21758,7 +21758,7 @@
     ],
     "cve_description": "Improper conditions check in voltage settings for some Intel(R) Processors may allow a privileged user to potentially enable escalation of privilege and/or information disclosure via local access.",
     "cve_published": "2019-12-16",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-11184",
@@ -21819,7 +21819,7 @@
     ],
     "cve_description": "A race condition in specific microprocessors using Intel (R) DDIO cache allocation and RDMA may allow an authenticated user to potentially enable partial information disclosure via adjacent access.",
     "cve_published": "2019-09-16",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-11477",
@@ -21872,7 +21872,7 @@
     ],
     "cve_description": "Jonathan Looney discovered that the TCP_SKB_CB(skb)->tcp_gso_segs value was subject to an integer overflow in the Linux kernel when handling TCP Selective Acknowledgments (SACKs). A remote attacker could use this to cause a denial of service. This has been fixed in stable kernel releases 4.4.182, 4.9.182, 4.14.127, 4.19.52, 5.1.11, and is fixed in commit 3b4929f65b0d8249f19a50245cd88ed1a2f78cff.",
     "cve_published": "2019-06-18",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-11478",
@@ -21924,7 +21924,7 @@
     ],
     "cve_description": "Jonathan Looney discovered that the TCP retransmission queue implementation in tcp_fragment in the Linux kernel could be fragmented when handling certain TCP Selective Acknowledgment (SACK) sequences. A remote attacker could use this to cause a denial of service. This has been fixed in stable kernel releases 4.4.182, 4.9.182, 4.14.127, 4.19.52, 5.1.11, and is fixed in commit f070ef2ac66716357066b683fb0baf55f8191a2e.",
     "cve_published": "2019-06-18",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-11683",
@@ -21981,7 +21981,7 @@
     ],
     "cve_description": "udp_gro_receive_segment in net/ipv4/udp_offload.c in the Linux kernel 5.x before 5.0.13 allows remote attackers to cause a denial of service (slab-out-of-bounds memory corruption) or possibly have unspecified other impact via UDP packets with a 0 payload, because of mishandling of padded packets, aka the \"GRO packet of death\" issue.",
     "cve_published": "2019-05-02",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-12255",
@@ -22039,7 +22039,7 @@
     ],
     "cve_description": "Wind River VxWorks has a Buffer Overflow in the TCP component (issue 1 of 4). This is a IPNET security vulnerability: TCP Urgent Pointer = 0 that leads to an integer underflow.",
     "cve_published": "2019-08-09",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-12256",
@@ -22096,7 +22096,7 @@
     ],
     "cve_description": "Wind River VxWorks 6.9 and vx7 has a Buffer Overflow in the IPv4 component. There is an IPNET security vulnerability: Stack overflow in the parsing of IPv4 packets’ IP options.",
     "cve_published": "2019-08-09",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-12257",
@@ -22153,7 +22153,7 @@
     ],
     "cve_description": "Wind River VxWorks 6.6 through 6.9 has a Buffer Overflow in the DHCP client component. There is an IPNET security vulnerability: Heap overflow in DHCP Offer/ACK parsing inside ipdhcpc.",
     "cve_published": "2019-08-09",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-12258",
@@ -22211,7 +22211,7 @@
     ],
     "cve_description": "Wind River VxWorks 6.6 through vx7 has Session Fixation in the TCP component. This is a IPNET security vulnerability: DoS of TCP connection via malformed TCP options.",
     "cve_published": "2019-08-09",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-12259",
@@ -22268,7 +22268,7 @@
     ],
     "cve_description": "Wind River VxWorks 6.6, 6.7, 6.8, 6.9 and vx7 has an array index error in the IGMPv3 client component. There is an IPNET security vulnerability: DoS via NULL dereference in IGMP parsing.",
     "cve_published": "2019-08-09",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-12260",
@@ -22325,7 +22325,7 @@
     ],
     "cve_description": "Wind River VxWorks 6.9 and vx7 has a Buffer Overflow in the TCP component (issue 2 of 4). This is an IPNET security vulnerability: TCP Urgent Pointer state confusion caused by a malformed TCP AO option.",
     "cve_published": "2019-08-09",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-12261",
@@ -22382,7 +22382,7 @@
     ],
     "cve_description": "Wind River VxWorks 6.7 though 6.9 and vx7 has a Buffer Overflow in the TCP component (issue 3 of 4). This is an IPNET security vulnerability: TCP Urgent Pointer state confusion during connect() to a remote host.",
     "cve_published": "2019-08-09",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-12262",
@@ -22439,7 +22439,7 @@
     ],
     "cve_description": "Wind River VxWorks 6.6, 6.7, 6.8, 6.9 and 7 has Incorrect Access Control in the RARP client component. IPNET security vulnerability: Handling of unsolicited Reverse ARP replies (Logical Flaw).",
     "cve_published": "2019-08-14",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-12263",
@@ -22496,7 +22496,7 @@
     ],
     "cve_description": "Wind River VxWorks 6.9.4 and vx7 has a Buffer Overflow in the TCP component (issue 4 of 4). There is an IPNET security vulnerability: TCP Urgent Pointer state confusion due to race condition.",
     "cve_published": "2019-08-09",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-12264",
@@ -22553,7 +22553,7 @@
     ],
     "cve_description": "Wind River VxWorks 6.6, 6.7, 6.8, 6.9.3, 6.9.4, and Vx7 has Incorrect Access Control in IPv4 assignment by the ipdhcpc DHCP client component.",
     "cve_published": "2019-08-05",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-12265",
@@ -22610,7 +22610,7 @@
     ],
     "cve_description": "Wind River VxWorks 6.5, 6.6, 6.7, 6.8, 6.9.3 and 6.9.4 has a Memory Leak in the IGMPv3 client component. There is an IPNET security vulnerability: IGMP Information leak via IGMPv3 specific membership report.",
     "cve_published": "2019-08-09",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-13377",
@@ -22667,7 +22667,7 @@
     ],
     "cve_description": "The implementations of SAE and EAP-pwd in hostapd and wpa_supplicant 2.x through 2.8 are vulnerable to side-channel attacks as a result of observable timing differences and cache access patterns when Brainpool curves are used. An attacker may be able to gain leaked information from a side-channel attack that can be used for full password recovery.",
     "cve_published": "2019-08-15",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-13456",
@@ -22724,7 +22724,7 @@
     ],
     "cve_description": "In FreeRADIUS 3.0 through 3.0.19, on average 1 in every 2048 EAP-pwd handshakes fails because the password element cannot be found within 10 iterations of the hunting and pecking loop. This leaks information that an attacker can use to recover the password of any user. This information leakage is similar to the \"Dragonblood\" attack and CVE-2019-9494.",
     "cve_published": "2019-12-03",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-13627",
@@ -22781,7 +22781,7 @@
     ],
     "cve_description": "It was discovered that there was a ECDSA timing attack in the libgcrypt20 cryptographic library. Version affected: 1.8.4-5, 1.7.6-2+deb9u3, and 1.6.3-2+deb8u4. Versions fixed: 1.8.5-2 and 1.6.3-2+deb8u7.",
     "cve_published": "2019-09-25",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-13628",
@@ -22838,7 +22838,7 @@
     ],
     "cve_description": "wolfSSL and wolfCrypt 4.0.0 and earlier (when configured without --enable-fpecc, --enable-sp, or --enable-sp-math) contain a timing side channel in ECDSA signature generation. This allows a local attacker, able to precisely measure the duration of signature operations, to infer information about the nonces used and potentially mount a lattice attack to recover the private key used. The issue occurs because ecc.c scalar multiplication might leak the bit length.",
     "cve_published": "2019-10-03",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-13629",
@@ -22895,7 +22895,7 @@
     ],
     "cve_description": "MatrixSSL 4.2.1 and earlier contains a timing side channel in ECDSA signature generation. This allows a local or a remote attacker, able to measure the duration of hundreds to thousands of signing operations, to compute the private key used. The issue occurs because crypto/pubkey/ecc_math.c scalar multiplication leaks the bit length of the scalar.",
     "cve_published": "2019-10-03",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-13734",
@@ -22956,7 +22956,7 @@
     ],
     "cve_description": "Out of bounds write in SQLite in Google Chrome prior to 79.0.3945.79 allowed a remote attacker to potentially exploit heap corruption via a crafted HTML page.",
     "cve_published": "2019-12-10",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-13750",
@@ -23017,7 +23017,7 @@
     ],
     "cve_description": "Insufficient data validation in SQLite in Google Chrome prior to 79.0.3945.79 allowed a remote attacker to bypass defense-in-depth measures via a crafted HTML page.",
     "cve_published": "2019-12-10",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-13751",
@@ -23078,7 +23078,7 @@
     ],
     "cve_description": "Uninitialized data in SQLite in Google Chrome prior to 79.0.3945.79 allowed a remote attacker to obtain potentially sensitive information from process memory via a crafted HTML page.",
     "cve_published": "2019-12-10",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-13752",
@@ -23139,7 +23139,7 @@
     ],
     "cve_description": "Out of bounds read in SQLite in Google Chrome prior to 79.0.3945.79 allowed a remote attacker to obtain potentially sensitive information from process memory via a crafted HTML page.",
     "cve_published": "2019-12-10",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-13753",
@@ -23200,7 +23200,7 @@
     ],
     "cve_description": "Out of bounds read in SQLite in Google Chrome prior to 79.0.3945.79 allowed a remote attacker to obtain potentially sensitive information from process memory via a crafted HTML page.",
     "cve_published": "2019-12-10",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-14318",
@@ -23257,7 +23257,7 @@
     ],
     "cve_description": "Crypto++ 8.3.0 and earlier contains a timing side channel in ECDSA signature generation. This allows a local or remote attacker, able to measure the duration of hundreds to thousands of signing operations, to compute the private key used. The issue occurs because scalar multiplication in ecp.cpp (prime field curves, small leakage) and algebra.cpp (binary field curves, large leakage) is not constant time and leaks the bit length of the scalar among other information.",
     "cve_published": "2019-07-30",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-14855",
@@ -23309,7 +23309,7 @@
     ],
     "cve_description": "A flaw was found in the way certificate signatures could be forged using collisions found in the SHA-1 algorithm. An attacker could use this weakness to create forged certificate signatures. This issue affects GnuPG versions before 2.2.18.",
     "cve_published": "2020-03-20",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-15063",
@@ -23348,7 +23348,7 @@
     "cwe_source": null,
     "checked_by": null,
     "cve_record_state": "NOT_PUBLISHED",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-15126",
@@ -23406,7 +23406,7 @@
     ],
     "cve_description": "An issue was discovered on Broadcom Wi-Fi client devices. Specifically timed and handcrafted traffic can cause internal errors (related to state transitions) in a WLAN device that lead to improper layer 2 Wi-Fi encryption with a consequent possibility of information disclosure over the air for a discrete set of traffic, a different vulnerability than CVE-2019-9500, CVE-2019-9501, CVE-2019-9502, and CVE-2019-9503.",
     "cve_published": "2020-02-05",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-15809",
@@ -23463,7 +23463,7 @@
     ],
     "cve_description": "Smart cards from the Athena SCS manufacturer, based on the Atmel Toolbox 00.03.11.05 and the AT90SC chip, contain a timing side channel in ECDSA signature generation. This allows a local attacker, able to measure the duration of hundreds to thousands of signing operations, to compute the private key used. The issue occurs because the Atmel Toolbox 00.03.11.05 contains two versions of ECDSA signature functions, described as fast and secure, but the affected cards chose to use the fast version, which leaks the bit length of the random nonce via timing.",
     "cve_published": "2019-10-03",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-16256",
@@ -23529,7 +23529,7 @@
     ],
     "cve_description": "Some Samsung devices include the SIMalliance Toolbox Browser (aka S@T Browser) on the UICC, which might allow remote attackers to retrieve location and IMEI information, or retrieve other data or execute certain commands, via SIM Toolkit (STK) instructions in an SMS message, aka Simjacker.",
     "cve_published": "2019-09-12",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-16257",
@@ -23592,7 +23592,7 @@
     ],
     "cve_description": "Some Motorola devices include the SIMalliance Toolbox Browser (aka S@T Browser) on the UICC, which might allow remote attackers to retrieve location and IMEI information, or retrieve other data or execute certain commands, via SIM Toolkit (STK) instructions in an SMS message, aka Simjacker.",
     "cve_published": "2019-09-12",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-16336",
@@ -23650,7 +23650,7 @@
     ],
     "cve_description": "The Bluetooth Low Energy implementation in Cypress PSoC 4 BLE component 3.61 and earlier processes data channel frames with a payload length larger than the configured link layer maximum RX payload size, which allows attackers (in radio range) to cause a denial of service (crash) via a crafted BLE Link Layer frame.",
     "cve_published": "2020-02-12",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-16511",
@@ -23707,7 +23707,7 @@
     ],
     "cve_description": "An issue was discovered in DTF in FireGiant WiX Toolset before 3.11.2. Microsoft.Deployment.Compression.Cab.dll and Microsoft.Deployment.Compression.Zip.dll allow directory traversal during CAB or ZIP archive extraction, because the full name of an archive file (even with a ../ sequence) is concatenated with the destination path.",
     "cve_published": "2019-09-19",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-16863",
@@ -23764,7 +23764,7 @@
     ],
     "cve_description": "STMicroelectronics ST33TPHF2ESPI TPM devices before 2019-09-12 allow attackers to extract the ECDSA private key via a side-channel timing attack because ECDSA scalar multiplication is mishandled, aka TPM-FAIL.",
     "cve_published": "2019-11-14",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-17060",
@@ -23821,7 +23821,7 @@
     ],
     "cve_description": "The Bluetooth Low Energy (BLE) stack implementation on the NXP KW41Z (based on the MCUXpresso SDK with Bluetooth Low Energy Driver 2.2.1 and earlier) does not properly restrict the BLE Link Layer header and executes certain memory contents upon receiving a packet with a Link Layer ID (LLID) equal to zero. This allows attackers within radio range to cause deadlocks, cause anomalous behavior in the BLE state machine, or trigger a buffer overflow via a crafted BLE Link Layer frame.",
     "cve_published": "2020-02-10",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-17061",
@@ -23878,7 +23878,7 @@
     ],
     "cve_description": "The Bluetooth Low Energy (BLE) stack implementation on Cypress PSoC 4 through 3.62 devices does not properly restrict the BLE Link Layer header and executes certain memory contents upon receiving a packet with a Link Layer ID (LLID) equal to zero. This allows attackers within radio range to cause deadlocks, cause anomalous behavior in the BLE state machine, or trigger a buffer overflow via a crafted BLE Link Layer frame.",
     "cve_published": "2020-02-10",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-17517",
@@ -23935,7 +23935,7 @@
     ],
     "cve_description": "The Bluetooth Low Energy implementation on Dialog Semiconductor SDK through 5.0.4 for DA14580/1/2/3 devices does not properly restrict the L2CAP payload length, allowing attackers in radio range to cause a buffer overflow via a crafted Link Layer packet.",
     "cve_published": "2020-02-10",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-17518",
@@ -23992,7 +23992,7 @@
     ],
     "cve_description": "The Bluetooth Low Energy implementation on Dialog Semiconductor SDK through 1.0.14.1081 for DA1468x devices responds to link layer packets with a payload length larger than expected, allowing attackers in radio range to cause a buffer overflow via a crafted packet. This affects, for example, August Smart Lock.",
     "cve_published": "2020-02-10",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-17519",
@@ -24049,7 +24049,7 @@
     ],
     "cve_description": "The Bluetooth Low Energy implementation on NXP SDK through 2.2.1 for KW41Z devices does not properly restrict the Link Layer payload length, allowing attackers in radio range to cause a buffer overflow via a crafted packet.",
     "cve_published": "2020-02-12",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-17520",
@@ -24106,7 +24106,7 @@
     ],
     "cve_description": "The Bluetooth Low Energy implementation on Texas Instruments SDK through 3.30.00.20 for CC2640R2 devices does not properly restrict the SM Public Key packet on reception, allowing attackers in radio range to cause a denial of service (crash) via crafted packets.",
     "cve_published": "2020-02-10",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-18194",
@@ -24165,7 +24165,7 @@
     ],
     "cve_description": "TotalAV 2020 4.14.31 has a quarantine flaw that allows privilege escalation. Exploitation uses an NTFS directory junction to restore a malicious DLL from quarantine into the system32 folder.",
     "cve_published": "2020-01-10",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-19192",
@@ -24222,7 +24222,7 @@
     ],
     "cve_description": "The Bluetooth Low Energy implementation on STMicroelectronics BLE Stack through 1.3.1 for STM32WB5x devices does not properly handle consecutive Attribute Protocol (ATT) requests on reception, allowing attackers in radio range to cause an event deadlock or crash via crafted packets.",
     "cve_published": "2020-02-12",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-19193",
@@ -24279,7 +24279,7 @@
     ],
     "cve_description": "The Bluetooth Low Energy peripheral implementation on Texas Instruments SIMPLELINK-CC2640R2-SDK through 3.30.00.20 and BLE-STACK through 1.5.0 before Q4 2019 for CC2640R2 and CC2540/1 devices does not properly restrict the advertisement connection request packet on reception, allowing attackers in radio range to cause a denial of service (crash) via a crafted packet.",
     "cve_published": "2020-02-10",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-19194",
@@ -24336,7 +24336,7 @@
     ],
     "cve_description": "The Bluetooth Low Energy Secure Manager Protocol (SMP) implementation on Telink Semiconductor BLE SDK versions before November 2019 for TLSR8x5x through 3.4.0, TLSR823x through 1.3.0, and TLSR826x through 3.3 devices installs a zero long term key (LTK) if an out-of-order link-layer encryption request is received during Secure Connections pairing. An attacker in radio range can have arbitrary read/write access to protected GATT service data, cause a device crash, or possibly control a device's function by establishing an encrypted session with the zero LTK.",
     "cve_published": "2020-02-12",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-19195",
@@ -24393,7 +24393,7 @@
     ],
     "cve_description": "The Bluetooth Low Energy implementation on Microchip Technology BluSDK Smart through 6.2 for ATSAMB11 devices does not properly restrict link-layer data length on reception, allowing attackers in radio range to cause a denial of service (crash) via a crafted packet.",
     "cve_published": "2020-02-10",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-19196",
@@ -24450,7 +24450,7 @@
     ],
     "cve_description": "The Bluetooth Low Energy Secure Manager Protocol (SMP) implementation on Telink Semiconductor BLE SDK versions before November 2019 for TLSR8x5x through 3.4.0, TLSR823x through 1.3.0, and TLSR826x through 3.3 devices accepts a pairing request with a key size greater than 16 bytes, allowing an attacker in radio range to cause a buffer overflow and denial of service (crash) via crafted packets.",
     "cve_published": "2020-02-12",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-19494",
@@ -24508,7 +24508,7 @@
     ],
     "cve_description": "Broadcom based cable modems across multiple vendors are vulnerable to a buffer overflow, which allows a remote attacker to execute arbitrary code at the kernel level via JavaScript run in a victim's browser. Examples of affected products include Sagemcom F@st 3890 prior to 50.10.21_T4, Sagemcom F@st 3890 prior to 05.76.6.3f, Sagemcom F@st 3686 3.428.0, Sagemcom F@st 3686 4.83.0, NETGEAR CG3700EMR 2.01.05, NETGEAR CG3700EMR 2.01.03, NETGEAR C6250EMR 2.01.05, NETGEAR C6250EMR 2.01.03, Technicolor TC7230 STEB 01.25, COMPAL 7284E 5.510.5.11, and COMPAL 7486E 5.510.5.11.",
     "cve_published": "2020-01-09",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-19495",
@@ -24566,7 +24566,7 @@
     ],
     "cve_description": "The web interface on the Technicolor TC7230 STEB 01.25 is vulnerable to DNS rebinding, which allows a remote attacker to configure the cable modem via JavaScript in a victim's browser. The attacker can then configure the cable modem to port forward the modem's internal TELNET server, allowing external access to a root shell.",
     "cve_published": "2020-01-08",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-19781",
@@ -24647,7 +24647,7 @@
     ],
     "cve_description": "An issue was discovered in Citrix Application Delivery Controller (ADC) and Gateway 10.5, 11.1, 12.0, 12.1, and 13.0. They allow Directory Traversal.",
     "cve_published": "2019-12-27",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-0022",
@@ -24700,7 +24700,7 @@
     ],
     "cve_description": "In reassemble_and_dispatch of packet_fragmenter.cc, there is possible out of bounds write due to an incorrect bounds calculation. This could lead to remote code execution over Bluetooth with no additional execution privileges needed. User interaction is not needed for exploitation.Product: AndroidVersions: Android-8.0 Android-8.1 Android-9 Android-10Android ID: A-143894715",
     "cve_published": "2020-02-13",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-0096",
@@ -24760,7 +24760,7 @@
     ],
     "cve_description": "In startActivities of ActivityStartController.java, there is a possible escalation of privilege due to a confused deputy. This could lead to local escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation.Product: AndroidVersions: Android-8.0 Android-8.1 Android-9Android ID: A-145669109",
     "cve_published": "2020-05-14",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-0543",
@@ -24821,7 +24821,7 @@
     ],
     "cve_description": "Incomplete cleanup from specific special register read operations in some Intel(R) Processors may allow an authenticated user to potentially enable information disclosure via local access.",
     "cve_published": "2020-06-15",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-0548",
@@ -24883,7 +24883,7 @@
     ],
     "cve_description": "Cleanup errors in some Intel(R) Processors may allow an authenticated user to potentially enable information disclosure via local access.",
     "cve_published": "2020-01-28",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-0548",
@@ -24945,7 +24945,7 @@
     ],
     "cve_description": "Cleanup errors in some Intel(R) Processors may allow an authenticated user to potentially enable information disclosure via local access.",
     "cve_published": "2020-01-28",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-0549",
@@ -25008,7 +25008,7 @@
     ],
     "cve_description": "Cleanup errors in some data cache evictions for some Intel(R) Processors may allow an authenticated user to potentially enable information disclosure via local access.",
     "cve_published": "2020-01-28",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-0549",
@@ -25074,7 +25074,7 @@
     ],
     "cve_description": "Cleanup errors in some data cache evictions for some Intel(R) Processors may allow an authenticated user to potentially enable information disclosure via local access.",
     "cve_published": "2020-01-28",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-0551",
@@ -25135,7 +25135,7 @@
     ],
     "cve_description": "Load value injection in some Intel(R) Processors utilizing speculative execution may allow an authenticated user to potentially enable information disclosure via a side channel with local access. The list of affected products is provided in intel-sa-00334: https://www.intel.com/content/www/us/en/security-center/advisory/intel-sa-00334.html",
     "cve_published": "2020-03-12",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-0601",
@@ -25207,7 +25207,7 @@
     ],
     "cve_description": "A spoofing vulnerability exists in the way Windows CryptoAPI (Crypt32.dll) validates Elliptic Curve Cryptography (ECC) certificates.An attacker could exploit the vulnerability by using a spoofed code-signing certificate to sign a malicious executable, making it appear the file was from a trusted, legitimate source, aka 'Windows CryptoAPI Spoofing Vulnerability'.",
     "cve_published": "2020-01-14",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-0609",
@@ -25268,7 +25268,7 @@
     ],
     "cve_description": "A remote code execution vulnerability exists in Windows Remote Desktop Gateway (RD Gateway) when an unauthenticated attacker connects to the target system using RDP and sends specially crafted requests, aka 'Windows Remote Desktop Gateway (RD Gateway) Remote Code Execution Vulnerability'. This CVE ID is unique from CVE-2020-0610.",
     "cve_published": "2020-01-14",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-0610",
@@ -25329,7 +25329,7 @@
     ],
     "cve_description": "A remote code execution vulnerability exists in Windows Remote Desktop Gateway (RD Gateway) when an unauthenticated attacker connects to the target system using RDP and sends specially crafted requests, aka 'Windows Remote Desktop Gateway (RD Gateway) Remote Code Execution Vulnerability'. This CVE ID is unique from CVE-2020-0609.",
     "cve_published": "2020-01-14",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-0796",
@@ -25400,7 +25400,7 @@
     ],
     "cve_description": "A remote code execution vulnerability exists in the way that the Microsoft Server Message Block 3.1.1 (SMBv3) protocol handles certain requests, aka 'Windows SMBv3 Client/Server Remote Code Execution Vulnerability'.",
     "cve_published": "2020-03-12",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-1048",
@@ -25458,7 +25458,7 @@
     ],
     "cve_description": "An elevation of privilege vulnerability exists when the Windows Print Spooler service improperly allows arbitrary writing to the file system. An attacker who successfully exploited this vulnerability could run arbitrary code with elevated system privileges. An attacker could then install programs; view, change, or delete data; or create new accounts with full user rights. To exploit this vulnerability, an attacker would have to log on to an affected system and run a specially crafted script or application.",
     "cve_published": "2020-05-21",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-1206",
@@ -27816,7 +27816,7 @@
     ],
     "cve_description": "Improper handling of the full-buffer case in the Zephyr Bluetooth implementation can result in memory corruption. This issue affects: zephyrproject-rtos zephyr version 2.2.0 and later versions, and version 1.14.0 and later versions.",
     "cve_published": "2020-06-05",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-10069",
@@ -27868,7 +27868,7 @@
     ],
     "cve_description": "Zephyr Bluetooth unchecked packet data results in denial of service. Zephyr versions >= v1.14.2, >= v2.2.0 contain Improper Handling of Parameters (CWE-233). For more information, see https://github.com/zephyrproject-rtos/zephyr/security/advisories/GHSA-f6vh-7v4x-8fjp",
     "cve_published": "2021-05-24",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-10135",
@@ -27921,7 +27921,7 @@
     ],
     "cve_description": "Legacy pairing and secure-connections pairing authentication in Bluetooth BR/EDR Core Specification v5.2 and earlier may allow an unauthenticated user to complete authentication without pairing credentials via adjacent access. An unauthenticated, adjacent attacker could impersonate a Bluetooth BR/EDR master or slave to pair with a previously paired remote device to successfully complete the authentication procedure without knowing the link key.",
     "cve_published": "2020-05-19",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-10255",
@@ -27978,7 +27978,7 @@
     ],
     "cve_description": "Modern DRAM chips (DDR4 and LPDDR4 after 2015) are affected by a vulnerability in deployment of internal mitigations against RowHammer attacks known as Target Row Refresh (TRR), aka the TRRespass issue. To exploit this vulnerability, the attacker needs to create certain access patterns to trigger bit flips on affected memory modules, aka a Many-sided RowHammer attack.",
     "cve_published": "2020-03-10",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-10367",
@@ -28027,7 +28027,7 @@
     ],
     "cve_description": "Certain Cypress (and Broadcom) Wireless Combo chips, when a January 2021 firmware update is not present, allow memory access via a \"Spectra\" attack.",
     "cve_published": "2024-11-10",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-10368",
@@ -28076,7 +28076,7 @@
     ],
     "cve_description": "Certain Cypress (and Broadcom) Wireless Combo chips, when a January 2021 firmware update is not present, allow memory read access via a \"Spectra\" attack.",
     "cve_published": "2024-11-10",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-10369",
@@ -28126,7 +28126,7 @@
     ],
     "cve_description": "Certain Cypress (and Broadcom) Wireless Combo chips, when a January 2021 firmware update is not present, allow inferences about memory content via a \"Spectra\" attack.",
     "cve_published": "2024-11-10",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-10370",
@@ -28176,7 +28176,7 @@
     ],
     "cve_description": "Certain Cypress (and Broadcom) Wireless Combo chips such as CYW43455, when a 2021-01-26 Bluetooth firmware update is not present, allow a Bluetooth outage via a \"Spectra\" attack.",
     "cve_published": "2024-11-10",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-10713",
@@ -28237,7 +28237,7 @@
     ],
     "cve_description": "A flaw was found in grub2, prior to version 2.06. An attacker may use the GRUB 2 flaw to hijack and tamper the GRUB verification process. This flaw also allows the bypass of Secure Boot protections. In order to load an untrusted or modified kernel, an attacker would first need to establish access to the system such as gaining physical access, obtain the ability to alter a pxe-boot network, or have remote access to a networked system with root access.",
     "cve_published": "2020-07-30",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-10995",
@@ -28294,7 +28294,7 @@
     ],
     "cve_description": "PowerDNS Recursor from 4.1.0 up to and including 4.3.0 does not sufficiently defend against amplification attacks. An issue in the DNS protocol has been found that allow malicious parties to use recursive DNS services to attack third party authoritative name servers. The attack uses a crafted reply by an authoritative name server to amplify the resulting traffic between the recursive and other authoritative name servers. Both types of service can suffer degraded performance as an effect. This is triggered by random subdomains in the NSDNAME in NS records.",
     "cve_published": "2020-05-19",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-11201",
@@ -28355,7 +28355,7 @@
     ],
     "cve_description": "Arbitrary access to DSP memory due to improper check in loaded library for data received from CPU side' in Snapdragon Auto, Snapdragon Compute, Snapdragon Consumer IOT, Snapdragon Industrial IOT, Snapdragon Mobile in QCM6125, QCS410, QCS603, QCS605, QCS610, QCS6125, SA6145P, SA6155, SA6155P, SA8155, SA8155P, SDA640, SDA845, SDM640, SDM830, SDM845, SDX50M, SDX55, SDX55M, SM6125, SM6150, SM6250, SM6250P, SM7125, SM7150, SM7150P, SM8150, SM8150P",
     "cve_published": "2020-11-12",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-11202",
@@ -28416,7 +28416,7 @@
     ],
     "cve_description": "Buffer overflow/underflow occurs when typecasting the buffer passed by CPU internally in the library which is not aligned with the actual size of the structure' in Snapdragon Auto, Snapdragon Compute, Snapdragon Consumer IOT, Snapdragon Industrial IOT, Snapdragon Mobile in QCM6125, QCS410, QCS603, QCS605, QCS610, QCS6125, SA6145P, SA6155, SA6155P, SA8155, SA8155P, SDA640, SDA670, SDA845, SDM640, SDM670, SDM710, SDM830, SDM845, SDX50M, SDX55, SDX55M, SM6125, SM6150, SM6150P, SM6250, SM6250P, SM7125, SM7150, SM7150P, SM8150, SM8150P",
     "cve_published": "2020-11-12",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-11206",
@@ -28477,7 +28477,7 @@
     ],
     "cve_description": "Possible buffer overflow in Fastrpc while handling received parameters due to lack of validation on input parameters' in Snapdragon Auto, Snapdragon Compute, Snapdragon Consumer IOT, Snapdragon Industrial IOT, Snapdragon Mobile in APQ8098, MSM8998, QCM4290, QCM6125, QCS410, QCS4290, QCS610, QCS6125, QSM8250, QSM8350, SA6145P, SA6150P, SA6155, SA6155P, SA8150P, SA8155, SA8155P, SA8195P, SC7180, SDA640, SDA660, SDA845, SDA855, SDM640, SDM660, SDM830, SDM845, SDM850, SDX50M, SDX55, SDX55M, SM4250, SM4250P, SM6115, SM6115P, SM6125, SM6150, SM6150P, SM6250, SM6250P, SM6350, SM7125, SM7150, …",
     "cve_published": "2020-11-12",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-11207",
@@ -28538,7 +28538,7 @@
     ],
     "cve_description": "Buffer overflow in LibFastCV library due to improper size checks with respect to buffer length' in Snapdragon Auto, Snapdragon Compute, Snapdragon Consumer IOT, Snapdragon Industrial IOT, Snapdragon Mobile in APQ8052, APQ8056, APQ8076, APQ8096, APQ8096SG, APQ8098, MDM9655, MSM8952, MSM8956, MSM8976, MSM8976SG, MSM8996, MSM8996SG, MSM8998, QCM4290, QCM6125, QCS410, QCS4290, QCS610, QCS6125, QSM8250, SA6145P, SA6150P, SA6155, SA6155P, SA8150P, SA8155, SA8155P, SA8195P, SC7180, SDA640, SDA660, SDA845, SDA855, SDM640, SDM660, SDM830, SDM845, SDM850, SDX50M, SDX55, SDX55M, SM4250, SM4250P, SM6115, …",
     "cve_published": "2020-11-12",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-11208",
@@ -28599,7 +28599,7 @@
     ],
     "cve_description": "Out of Bound issue in DSP services while processing received arguments due to improper validation of length received as an argument' in SD820, SD821, SD820, QCS603, QCS605, SDA855, SA6155P, SA6145P, SA6155, SA6155P, SD855, SD 675, SD660, SD429, SD439",
     "cve_published": "2020-11-12",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-11209",
@@ -107194,7 +107194,7 @@
     ],
     "cve_description": "The Linux kernel 4.x (starting from 4.1) and 5.x before 5.0.8 allows Information Exposure (partial kernel address disclosure), leading to a KASLR bypass. Specifically, it is possible to extract the KASLR kernel image offset using the IP ID values the kernel produces for connection-less protocols (e.g., UDP and ICMP). When such traffic is sent to multiple destination IP addresses, it is possible to obtain hash collisions (of indices to the counter array) and thereby obtain the hashing key (via enumeration).",
     "cve_published": "2019-07-05",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2026-116779",
