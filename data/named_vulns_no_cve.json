@@ -103,8 +103,10 @@
       "https://git.projectnightcrawler.dev/NightmareEclipse/FastUnlock"
     ],
     "exploitation_note": "Public proof of concept by Nightmare Eclipse that bypasses the Windows 11 lock screen and BitLocker; search titles say no patch was available at release. No report of attacker use found. Recheck: Reference page describes only the author's own testing; it does not mention use in the wild. No CVE or CWE.",
-    "later_cve_unconfirmed_candidates": [],
-    "later_cve_unconfirmed_note": null,
+    "later_cve_unconfirmed_candidates": [
+      "CVE-2026-135312"
+    ],
+    "later_cve_unconfirmed_note": "Windows Narrator lock screen bypass fixed by Microsoft on 8 December 2026 (CWE-288). BleepingComputer says it \"appears to be\" FastUnlock, and cve.bz files the name under it. The CVE record does not use the name, and Microsoft credits an anonymous researcher (per BleepingComputer). M to decide whether to move this row to the CVE file.",
     "cwe": [],
     "cwe_source": null,
     "checked_by": "reference page read 2026-12-09",
@@ -290,8 +292,10 @@
       "https://github.com/forcequitOS/worse_query"
     ],
     "exploitation_note": "iOS 26.0 to 26.7.2 and 27.2 sandbox escape; no exploitation, CVE or fix stated.",
-    "later_cve_unconfirmed_candidates": [],
-    "later_cve_unconfirmed_note": null,
+    "later_cve_unconfirmed_candidates": [
+      "CVE-2026-132413"
+    ],
+    "later_cve_unconfirmed_note": "TCC race condition that lets an app break out of its sandbox, fixed in iOS 27.3 on 14 December 2026 (CWE-362). Apple credits, among others, Taj C (@forcequitOS) and Johnny Franks (@0xjohnny), the people behind worse_query, and Flawharbor ties the name to this CVE. Neither Apple nor the README as read ties them by name. M to decide whether to move this row to the CVE file.",
     "cwe": [],
     "cwe_source": null,
     "checked_by": "reference page read 2026-12-09",
@@ -7945,5 +7949,66 @@
     "enriched_on": "2026-12-22",
     "real_world_attack_source": null,
     "discoverer_source": "https://cirriustech.co.uk/blog/i-am-gitroot/"
+  },
+  {
+    "cve": null,
+    "alias": "Minecraft2Shell",
+    "reference_url": "https://github.com/bikini/minecraft2shell",
+    "real_world_attack": null,
+    "attack_notes": null,
+    "discoverer": "bikini (GitHub account that published it)",
+    "feed_listed_date": null,
+    "feed_listed_date_note": "not in the Vulnerability Garden (1,376 entries, live feed read 1 January 2027 UTC); surfaced by Flawharbor's post on named vulnerabilities without a CVE (29 December 2026)",
+    "date_added": null,
+    "exploitation_status": "no_report_found",
+    "threat_actors": [],
+    "malware_or_tools": [],
+    "campaigns": [],
+    "first_seen_exploitation": null,
+    "exploitation_sources": [
+      "https://www.wurst.wiki/minecraft2shell",
+      "https://squidservers.com/en/blog/minecraft2shell",
+      "https://minecraft.pl/en/news/minecraft2shell-unpatched-rce-vulnerability-in-minecraft-java"
+    ],
+    "exploitation_note": "Code execution in Minecraft Java Edition through a font in a server resource pack, published 22 November 2026 with a public proof of concept. Cause: an out-of-bounds write in FreeType (issue 1419), fixed in FreeType 2.15.0. The Wurst wiki (modified 26 November 2026) says 26.1 to 26.3 are patched, 1.20.5 to 1.21.11 are uncertain and 1.20.4 and older are not affected. SquidServers and minecraft.pl, written earlier, say no fix was out. None of the pages states exploitation in the wild.",
+    "later_cve_unconfirmed_candidates": [
+      "CVE-2026-10701"
+    ],
+    "later_cve_unconfirmed_note": "The Wurst wiki and SquidServers say the same FreeType flaw received CVE-2026-10701 in Firefox. That record covers only Firefox and does not mention FreeType or Minecraft; Flawharbor says no public page confirms the link. No CVE was assigned for Minecraft.",
+    "cwe": [],
+    "cwe_source": null,
+    "checked_by": "Wurst wiki, SquidServers, minecraft.pl and Flawharbor read 2027-01-01 UTC; CVE-2026-10701 record read from cvelistV5; the GitHub repository itself could not be read",
+    "enriched_on": "2026-12-31",
+    "real_world_attack_source": null,
+    "discoverer_source": "https://www.wurst.wiki/minecraft2shell"
+  },
+  {
+    "cve": null,
+    "alias": "deno2shell",
+    "reference_url": "https://opensec.in/blog/deno2shell",
+    "real_world_attack": null,
+    "attack_notes": null,
+    "discoverer": "OpenSec Intelligence",
+    "feed_listed_date": null,
+    "feed_listed_date_note": "not in the Vulnerability Garden (1,376 entries, live feed read 1 January 2027 UTC); surfaced by Flawharbor's post on named vulnerabilities without a CVE (29 December 2026)",
+    "date_added": null,
+    "exploitation_status": "no_report_found",
+    "threat_actors": [],
+    "malware_or_tools": [],
+    "campaigns": [],
+    "first_seen_exploitation": null,
+    "exploitation_sources": [
+      "https://opensec.in/blog/deno2shell",
+      "https://helix.ml/threat-watch/i/deno-deno2shell-zero-permission-sandbox-escape"
+    ],
+    "exploitation_note": "Sandbox escape in Deno 2.8.3 to 2.9.8 (double free and use-after-free): a script run with no permissions reaches a shell. Published 1 December 2026; reported to Deno on 20 November 2026 with no reply by then. No fixed release, CVE or advisory in the pages read. Exploit code withheld. No exploitation in the wild reported.",
+    "later_cve_unconfirmed_candidates": [],
+    "later_cve_unconfirmed_note": null,
+    "cwe": [],
+    "cwe_source": null,
+    "checked_by": "OpenSec post and Helix page read 2027-01-01 UTC (stored copies)",
+    "enriched_on": "2026-12-31",
+    "real_world_attack_source": null,
+    "discoverer_source": "https://opensec.in/blog/deno2shell"
   }
 ]
