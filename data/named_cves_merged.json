@@ -47,7 +47,7 @@
     ],
     "cve_description": "FTP PASV \"Pizza Thief\" denial of service and unauthorized data access. Attackers can steal data by connecting to a port that was intended for use by a client.",
     "cve_published": "1999-09-29",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2000-1039",
@@ -96,7 +96,7 @@
     ],
     "cve_description": "Various TCP/IP stacks and network applications allow remote attackers to cause a denial of service by flooding a target host with TCP connection attempts and completing the TCP/IP handshake without maintaining the connection state on the attacker host, aka the \"NAPTHA\" class of vulnerabilities. NOTE: this candidate may change significantly as the security community discusses the technical nature of NAPTHA and learns more about the affected applications. This candidate is at a higher level of abstraction than is typical for CVE.",
     "cve_published": "2000-12-19",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2002-20001",
@@ -153,7 +153,7 @@
     ],
     "cve_description": "The Diffie-Hellman Key Agreement Protocol allows remote attackers (from the client side) to send arbitrary numbers that are actually not public keys, and trigger expensive server-side DHE modular-exponentiation calculations, aka a D(HE)at or D(HE)ater attack. The client needs very little CPU resources and network bandwidth. The attack may be more disruptive in cases where a client can require a server to select its largest supported key size. The basic attack scenario is that the client must claim that it can only communicate with DHE, and the server must be configured to allow DHE.",
     "cve_published": "2021-11-11",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2003-0001",
@@ -203,7 +203,7 @@
     ],
     "cve_description": "Multiple ethernet Network Interface Card (NIC) device drivers do not pad frames with null bytes, which allows remote attackers to obtain information from previous packets or kernel memory by using malformed packets, as demonstrated by Etherleak.",
     "cve_published": "2003-01-08",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2003-1564",
@@ -260,7 +260,7 @@
     ],
     "cve_description": "libxml2, possibly before 2.5.0, does not properly detect recursion during entity expansion, which allows context-dependent attackers to cause a denial of service (memory and CPU consumption) via a crafted XML document containing a large number of nested entity references, aka the \"billion laughs attack.\"",
     "cve_published": "2008-09-02",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2004-2451",
@@ -309,7 +309,7 @@
     ],
     "cve_description": "Roger Wilco 1.4.1.6 and earlier, or Roger Wilco Base Station 0.30a or earlier, allows remote attackers to send audio to arbitrary channels, aka the \"Voices from the deep\" bug.",
     "cve_published": "2005-08-20",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2006-3942",
@@ -358,7 +358,7 @@
     ],
     "cve_description": "The server driver (srv.sys) in Microsoft Windows NT 4.0, 2000, XP, and Server 2003 allows remote attackers to cause a denial of service (system crash) via an SMB_COM_TRANSACTION SMB message that contains a string without null character termination, which leads to a NULL dereference in the ExecuteTransaction function, possibly related to an \"SMB PIPE,\" aka the \"Mailslot DOS\" vulnerability. NOTE: the name \"Mailslot DOS\" was derived from incomplete initial research; the vulnerability is not associated with a mailslot.",
     "cve_published": "2006-07-31",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2006-4304",
@@ -407,7 +407,7 @@
     ],
     "cve_description": "Buffer overflow in the sppp driver in FreeBSD 4.11 through 6.1, NetBSD 2.0 through 4.0 beta before 20060823, and OpenBSD 3.8 and 3.9 before 20060902 allows remote attackers to cause a denial of service (panic), obtain sensitive information, and possibly execute arbitrary code via crafted Link Control Protocol (LCP) packets with an option length that exceeds the overall length, which triggers the overflow in (1) pppoe and (2) ippp. NOTE: this issue was originally incorrectly reported for the ppp driver.",
     "cve_published": "2006-08-24",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2006-4833",
@@ -456,7 +456,7 @@
     ],
     "cve_description": "Verso NetPerformer FRAD ACT SDM-95xx 7.xx (R1) and earlier, SDM-93xx 10.x.x (R2) and earlier, and SDM-92xx 9.x.x (R1) and earlier allow remote attackers to cause a denial of service (hang or reboot) via an ICMP packet with the same destination and source address and port, aka the \"Land\" vulnerability.",
     "cve_published": "2006-09-15",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2007-0192",
@@ -505,7 +505,7 @@
     ],
     "cve_description": "Cross-site request forgery (CSRF) vulnerability in the save_main operation in the ad_perms section in admin.php in MKPortal allows remote attackers to modify privilege settings, as demonstrated using a getURL of admin.php within a .swf file contained in an IFRAME element, aka the \"All Guests are Admin\" attack.",
     "cve_published": "2007-01-11",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2007-1528",
@@ -554,7 +554,7 @@
     ],
     "cve_description": "The LLTD Mapper in Microsoft Windows Vista allows remote attackers to spoof hosts, and nonexistent bridge relationships, into the network topology map by using a MAC address that differs from the MAC address provided in the Real Source field of the LLTD BASE header of a HELLO packet, aka the \"Spoof on Bridge\" attack.",
     "cve_published": "2007-03-20",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2007-1529",
@@ -603,7 +603,7 @@
     ],
     "cve_description": "The LLTD Responder in Microsoft Windows Vista does not send the Mapper a response to a DISCOVERY packet if another host has sent a spoofed response first, which allows remote attackers to spoof arbitrary hosts via a network-based race condition, aka the \"Total Spoof\" attack.",
     "cve_published": "2007-03-20",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2007-4559",
@@ -652,7 +652,7 @@
     ],
     "cve_description": "Directory traversal vulnerability in the (1) extract and (2) extractall functions in the tarfile module in Python allows user-assisted remote attackers to overwrite arbitrary files via a .. (dot dot) sequence in filenames in a TAR archive, a related issue to CVE-2001-1267.",
     "cve_published": "2007-08-28",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2007-6750",
@@ -701,7 +701,7 @@
     ],
     "cve_description": "The Apache HTTP Server 1.x and 2.x allows remote attackers to cause a denial of service (daemon outage) via partial HTTP requests, as demonstrated by Slowloris, related to the lack of the mod_reqtimeout module in versions before 2.2.15.",
     "cve_published": "2011-12-27",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2008-1447",
@@ -764,7 +764,7 @@
     ],
     "cve_description": "The DNS protocol, as implemented in (1) BIND 8 and 9 before 9.5.0-P1, 9.4.2-P1, and 9.3.5-P1; (2) Microsoft DNS in Windows 2000 SP4, XP SP2 and SP3, and Server 2003 SP1 and SP2; and other implementations allow remote attackers to spoof DNS traffic via a birthday attack that uses in-bailiwick referrals to conduct cache poisoning against recursive resolvers, related to insufficient randomness of DNS transaction IDs and source ports, aka \"DNS Insufficient Socket Entropy Vulnerability\" or \"the Kaminsky bug.\"",
     "cve_published": "2008-07-08",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2008-1447",
@@ -823,7 +823,7 @@
     ],
     "cve_description": "The DNS protocol, as implemented in (1) BIND 8 and 9 before 9.5.0-P1, 9.4.2-P1, and 9.3.5-P1; (2) Microsoft DNS in Windows 2000 SP4, XP SP2 and SP3, and Server 2003 SP1 and SP2; and other implementations allow remote attackers to spoof DNS traffic via a birthday attack that uses in-bailiwick referrals to conduct cache poisoning against recursive resolvers, related to insufficient randomness of DNS transaction IDs and source ports, aka \"DNS Insufficient Socket Entropy Vulnerability\" or \"the Kaminsky bug.\"",
     "cve_published": "2008-07-08",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2008-4250",
@@ -885,7 +885,7 @@
     ],
     "cve_description": "The Server service in Microsoft Windows 2000 SP4, XP SP2 and SP3, Server 2003 SP1 and SP2, Vista Gold and SP1, Server 2008, and 7 Pre-Beta allows remote attackers to execute arbitrary code via a crafted RPC request that triggers the overflow during path canonicalization, as exploited in the wild by Gimmiv.A in October 2008, aka \"Server Service Vulnerability.\"",
     "cve_published": "2008-10-23",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2008-4304",
@@ -934,7 +934,7 @@
     ],
     "cve_description": "general/login.php in phpCollab 2.5 rc3 and earlier allows remote attackers to execute arbitrary commands via shell metacharacters in unspecified input related to the SSL_CLIENT_CERT environment variable. NOTE: in some environments, SSL_CLIENT_CERT always has a base64-encoded string value, which may impose constraints on injection for typical shells.",
     "cve_published": "2008-12-23",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2009-1244",
@@ -987,7 +987,7 @@
     ],
     "cve_description": "Unspecified vulnerability in the virtual machine display function in VMware Workstation 6.5.1 and earlier; VMware Player 2.5.1 and earlier; VMware ACE 2.5.1 and earlier; VMware Server 1.x before 1.0.9 build 156507 and 2.x before 2.0.1 build 156745; VMware Fusion before 2.0.4 build 159196; VMware ESXi 3.5; and VMware ESX 3.0.2, 3.0.3, and 3.5 allows guest OS users to execute arbitrary code on the host OS via unknown vectors, a different vulnerability than CVE-2008-4916.",
     "cve_published": "2009-04-13",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2009-2526",
@@ -1036,7 +1036,7 @@
     ],
     "cve_description": "Microsoft Windows Vista Gold, SP1, and SP2 and Server 2008 Gold and SP2 do not properly validate fields in SMBv2 packets, which allows remote attackers to cause a denial of service (infinite loop and system hang) via a crafted packet to the Server service, aka \"SMBv2 Infinite Loop Vulnerability.\"",
     "cve_published": "2009-10-14",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2009-2532",
@@ -1086,7 +1086,7 @@
     ],
     "cve_description": "Microsoft Windows Vista Gold, SP1, and SP2, Windows Server 2008 Gold and SP2, and Windows 7 RC do not properly process the command value in an SMB Multi-Protocol Negotiate Request packet, which allows remote attackers to execute arbitrary code via a crafted SMBv2 packet to the Server service, aka \"SMBv2 Command Value Vulnerability.\"",
     "cve_published": "2009-10-14",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2009-2861",
@@ -1135,7 +1135,7 @@
     ],
     "cve_description": "The Over-the-Air Provisioning (OTAP) functionality on Cisco Aironet Lightweight Access Point 1100 and 1200 devices does not properly implement access-point association, which allows remote attackers to spoof a controller and cause a denial of service (service outage) via crafted remote radio management (RRM) packets, aka \"SkyJack\" or Bug ID CSCtb56664.",
     "cve_published": "2009-08-27",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2009-3103",
@@ -1185,7 +1185,7 @@
     ],
     "cve_description": "Array index error in the SMBv2 protocol implementation in srv2.sys in Microsoft Windows Vista Gold, SP1, and SP2, Windows Server 2008 Gold and SP2, and Windows 7 RC allows remote attackers to execute arbitrary code or cause a denial of service (system crash) via an & (ampersand) character in a Process ID High header field in a NEGOTIATE PROTOCOL REQUEST packet, which triggers an attempted dereference of an out-of-bounds memory location, aka \"SMBv2 Negotiation Vulnerability.\" NOTE: some of these details are obtained from third party information.",
     "cve_published": "2009-09-08",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2010-2729",
@@ -1247,7 +1247,7 @@
     ],
     "cve_description": "The Print Spooler service in Microsoft Windows XP SP2 and SP3, Windows Server 2003 SP2, Windows Vista SP1 and SP2, Windows Server 2008 Gold, SP2, and R2, and Windows 7, when printer sharing is enabled, does not properly validate spooler access permissions, which allows remote attackers to create files in a system directory, and consequently execute arbitrary code, by sending a crafted print request over RPC, as exploited in the wild in September 2010, aka \"Print Spooler Service Impersonation Vulnerability.\"",
     "cve_published": "2010-09-15",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2010-2959",
@@ -1298,7 +1298,7 @@
     ],
     "cve_description": "Integer overflow in net/can/bcm.c in the Controller Area Network (CAN) implementation in the Linux kernel before 2.6.27.53, 2.6.32.x before 2.6.32.21, 2.6.34.x before 2.6.34.6, and 2.6.35.x before 2.6.35.4 allows attackers to execute arbitrary code or cause a denial of service (system crash) via crafted CAN traffic.",
     "cve_published": "2010-09-08",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2010-2959",
@@ -1349,7 +1349,7 @@
     ],
     "cve_description": "Integer overflow in net/can/bcm.c in the Controller Area Network (CAN) implementation in the Linux kernel before 2.6.27.53, 2.6.32.x before 2.6.32.21, 2.6.34.x before 2.6.34.6, and 2.6.35.x before 2.6.35.4 allows attackers to execute arbitrary code or cause a denial of service (system crash) via crafted CAN traffic.",
     "cve_published": "2010-09-08",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2010-3301",
@@ -1398,7 +1398,7 @@
     ],
     "cve_description": "The IA32 system call emulation functionality in arch/x86/ia32/ia32entry.S in the Linux kernel before 2.6.36-rc4-git2 on the x86_64 platform does not zero extend the %eax register after the 32-bit entry path to ptrace is used, which allows local users to gain privileges by triggering an out-of-bounds access to the system call table using the %rax register. NOTE: this vulnerability exists because of a CVE-2007-4573 regression.",
     "cve_published": "2010-09-22",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2010-3437",
@@ -1447,7 +1447,7 @@
     ],
     "cve_description": "Integer signedness error in the pkt_find_dev_from_minor function in drivers/block/pktcdvd.c in the Linux kernel before 2.6.36-rc6 allows local users to obtain sensitive information from kernel memory or cause a denial of service (invalid pointer dereference and system crash) via a crafted index value in a PKT_CTRL_CMD_STATUS ioctl call.",
     "cve_published": "2010-10-04",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2010-3904",
@@ -1509,7 +1509,7 @@
     ],
     "cve_description": "The rds_page_copy_user function in net/rds/page.c in the Reliable Datagram Sockets (RDS) protocol implementation in the Linux kernel before 2.6.36 does not properly validate addresses obtained from user space, which allows local users to gain privileges via crafted use of the sendmsg and recvmsg system calls.",
     "cve_published": "2010-12-06",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2010-4258",
@@ -1558,7 +1558,7 @@
     ],
     "cve_description": "The do_exit function in kernel/exit.c in the Linux kernel before 2.6.36.2 does not properly handle a KERNEL_DS get_fs value, which allows local users to bypass intended access_ok restrictions, overwrite arbitrary kernel memory locations, and gain privileges by leveraging a (1) BUG, (2) NULL pointer dereference, or (3) page fault, as demonstrated by vectors involving the clear_child_tid feature and the splice system call.",
     "cve_published": "2010-12-30",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2011-3192",
@@ -1630,7 +1630,7 @@
     ],
     "cve_description": "The byterange filter in the Apache HTTP Server 1.3.x, 2.0.x through 2.0.64, and 2.2.x through 2.2.19 allows remote attackers to cause a denial of service (memory and CPU consumption) via a Range header that expresses multiple overlapping ranges, as exploited in the wild in August 2011, a different vulnerability than CVE-2007-0086.",
     "cve_published": "2011-08-29",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2011-3389",
@@ -1680,7 +1680,7 @@
     ],
     "cve_description": "The SSL protocol, as used in certain configurations in Microsoft Windows and Microsoft Internet Explorer, Mozilla Firefox, Google Chrome, Opera, and other products, encrypts data by using CBC mode with chained initialization vectors, which allows man-in-the-middle attackers to obtain plaintext HTTP headers via a blockwise chosen-boundary attack (BCBA) on an HTTPS session, in conjunction with JavaScript code that uses (1) the HTML5 WebSocket API, (2) the Java URLConnection API, or (3) the Silverlight WebClient API, aka a \"BEAST\" attack.",
     "cve_published": "2011-09-06",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2012-4929",
@@ -1730,7 +1730,7 @@
     ],
     "cve_description": "The TLS protocol 1.2 and earlier, as used in Mozilla Firefox, Google Chrome, Qt, and other products, can encrypt compressed data without properly obfuscating the length of the unencrypted data, which allows man-in-the-middle attackers to obtain plaintext HTTP headers by observing length differences during a series of guesses in which a string in an HTTP request potentially matches an unknown string in an HTTP header, aka a \"CRIME\" attack.",
     "cve_published": "2012-09-15",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2012-5081",
@@ -1780,7 +1780,7 @@
     ],
     "cve_description": "Unspecified vulnerability in the Java Runtime Environment (JRE) component in Oracle Java SE 7 Update 7 and earlier, 6 Update 35 and earlier, 5.0 Update 36 and earlier, and 1.4.2_38 and earlier allows remote attackers to affect availability, related to JSSE.",
     "cve_published": "2012-10-16",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2013-0169",
@@ -1829,7 +1829,7 @@
     ],
     "cve_description": "The TLS protocol 1.1 and 1.2 and the DTLS protocol 1.0 and 1.2, as used in OpenSSL, OpenJDK, PolarSSL, and other products, do not properly consider timing side-channel attacks on a MAC check requirement during the processing of malformed CBC padding, which allows remote attackers to conduct distinguishing attacks and plaintext-recovery attacks via statistical analysis of timing data for crafted packets, aka the \"Lucky Thirteen\" issue.",
     "cve_published": "2013-02-08",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2013-0268",
@@ -1878,7 +1878,7 @@
     ],
     "cve_description": "The msr_open function in arch/x86/kernel/msr.c in the Linux kernel before 3.7.6 allows local users to bypass intended capability restrictions by executing a crafted application as root, as demonstrated by msr32.c.",
     "cve_published": "2013-02-18",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2013-1763",
@@ -1927,7 +1927,7 @@
     ],
     "cve_description": "Array index error in the __sock_diag_rcv_msg function in net/core/sock_diag.c in the Linux kernel before 3.7.10 allows local users to gain privileges via a large family value in a Netlink message.",
     "cve_published": "2013-02-28",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2013-2094",
@@ -1989,7 +1989,7 @@
     ],
     "cve_description": "The perf_swevent_init function in kernel/events/core.c in the Linux kernel before 3.8.9 uses an incorrect integer data type, which allows local users to gain privileges via a crafted perf_event_open system call.",
     "cve_published": "2013-05-14",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2013-2853",
@@ -2038,7 +2038,7 @@
     ],
     "cve_description": "The HTTPS implementation in Google Chrome before 28.0.1500.71 does not ensure that headers are terminated by \\r\\n\\r\\n (carriage return, newline, carriage return, newline), which allows man-in-the-middle attackers to have an unspecified impact via vectors that trigger header truncation.",
     "cve_published": "2013-07-10",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2013-3587",
@@ -2104,7 +2104,7 @@
     ],
     "cve_description": "The HTTPS protocol, as used in unspecified web applications, can encrypt compressed data without properly obfuscating the length of the unencrypted data, which makes it easier for man-in-the-middle attackers to obtain plaintext secret values by observing length differences during a series of guesses in which a string in an HTTP request URL potentially matches an unknown string in an HTTP response body, aka a \"BREACH\" attack, a different issue than CVE-2012-4929.",
     "cve_published": "2020-02-21",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2013-4242",
@@ -2159,7 +2159,7 @@
     ],
     "cve_description": "GnuPG before 1.4.14, and Libgcrypt before 1.5.3 as used in GnuPG 2.0.x and possibly other products, allows local users to obtain private RSA keys via a cache side-channel attack involving the L3 cache, aka Flush+Reload.",
     "cve_published": "2013-08-19",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2013-4787",
@@ -2208,7 +2208,7 @@
     ],
     "cve_description": "Android 1.6 Donut through 4.2 Jelly Bean does not properly check cryptographic signatures for applications, which allows attackers to execute arbitrary code via an application package file (APK) that is modified in a way that does not violate the cryptographic signature, probably involving multiple entries in a Zip file with the same name in which one entry is validated but the other entry is installed, aka Android security bug 8219321 and the \"Master Key\" vulnerability.",
     "cve_published": "2013-07-09",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2013-6628",
@@ -2257,7 +2257,7 @@
     ],
     "cve_description": "net/socket/ssl_client_socket_nss.cc in the TLS implementation in Google Chrome before 31.0.1650.48 does not ensure that a server's X.509 certificate is the same during renegotiation as it was before renegotiation, which might allow remote web servers to interfere with trust relationships by renegotiating a session.",
     "cve_published": "2013-11-13",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2013-20003",
@@ -2318,7 +2318,7 @@
     ],
     "cve_description": "Z-Wave devices from Sierra Designs (circa 2013) and Silicon Labs (using S0 security) may use a known, shared network key of all zeros, allowing an attacker within radio range to spoof Z-Wave traffic.",
     "cve_published": "2022-02-04",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2014-0160",
@@ -2381,7 +2381,7 @@
     ],
     "cve_description": "The (1) TLS and (2) DTLS implementations in OpenSSL 1.0.1 before 1.0.1g do not properly handle Heartbeat Extension packets, which allows remote attackers to obtain sensitive information from process memory via crafted packets that trigger a buffer over-read, as demonstrated by reading private keys, related to d1_both.c and t1_lib.c, aka the Heartbleed bug.",
     "cve_published": "2014-04-07",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2014-0224",
@@ -2438,7 +2438,7 @@
     ],
     "cve_description": "OpenSSL before 0.9.8za, 1.0.0 before 1.0.0m, and 1.0.1 before 1.0.1h does not properly restrict processing of ChangeCipherSpec messages, which allows man-in-the-middle attackers to trigger use of a zero-length master key in certain OpenSSL-to-OpenSSL communications, and consequently hijack sessions or obtain sensitive information, via a crafted TLS handshake, aka the \"CCS Injection\" vulnerability.",
     "cve_published": "2014-06-05",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2014-1266",
@@ -2496,7 +2496,7 @@
     ],
     "cve_description": "The SSLVerifySignedServerKeyExchange function in libsecurity_ssl/lib/sslKeyExchange.c in the Secure Transport feature in the Data Security component in Apple iOS 6.x before 6.1.6 and 7.x before 7.0.6, Apple TV 6.x before 6.0.2, and Apple OS X 10.9.x before 10.9.2 does not check the signature in a TLS Server Key Exchange message, which allows man-in-the-middle attackers to spoof SSL servers by (1) using an arbitrary private key for the signing step or (2) omitting the signing step.",
     "cve_published": "2014-02-22",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2014-1276",
@@ -2545,7 +2545,7 @@
     ],
     "cve_description": "IOKit HID Event in Apple iOS before 7.1 allows attackers to conduct user-action monitoring attacks against arbitrary apps via a crafted app that accesses an IOKit framework interface.",
     "cve_published": "2014-03-14",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2014-1568",
@@ -2594,7 +2594,7 @@
     ],
     "cve_description": "Mozilla Network Security Services (NSS) before 3.16.2.1, 3.16.x before 3.16.5, and 3.17.x before 3.17.1, as used in Mozilla Firefox before 32.0.3, Mozilla Firefox ESR 24.x before 24.8.1 and 31.x before 31.1.1, Mozilla Thunderbird before 24.8.1 and 31.x before 31.1.2, Mozilla SeaMonkey before 2.29.1, Google Chrome before 37.0.2062.124 on Windows and OS X, and Google Chrome OS before 37.0.2062.120, does not properly parse ASN.1 values in X.509 certificates, which makes it easier for remote attackers to spoof RSA signatures via a crafted certificate, aka a \"signature malleability\" issue.",
     "cve_published": "2014-09-25",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2014-3153",
@@ -2656,7 +2656,7 @@
     ],
     "cve_description": "The futex_requeue function in kernel/futex.c in the Linux kernel through 3.14.5 does not ensure that calls have two different futex addresses, which allows local users to gain privileges via a crafted FUTEX_REQUEUE command that facilitates unsafe waiter modification.",
     "cve_published": "2014-06-07",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2014-3566",
@@ -2706,7 +2706,7 @@
     ],
     "cve_description": "The SSL protocol 3.0, as used in OpenSSL through 1.0.1i and other products, uses nondeterministic CBC padding, which makes it easier for man-in-the-middle attackers to obtain cleartext data via a padding-oracle attack, aka the \"POODLE\" issue.",
     "cve_published": "2014-10-15",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2014-3704",
@@ -2769,7 +2769,7 @@
     ],
     "cve_description": "The expandArguments function in the database abstraction API in Drupal core 7.x before 7.32 does not properly construct prepared statements, which allows remote attackers to conduct SQL injection attacks via an array containing crafted keys.",
     "cve_published": "2014-10-16",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2014-4114",
@@ -2831,7 +2831,7 @@
     ],
     "cve_description": "Microsoft Windows Vista SP2, Windows Server 2008 SP2 and R2 SP1, Windows 7 SP1, Windows 8, Windows 8.1, Windows Server 2012 Gold and R2, and Windows RT Gold and 8.1 allow remote attackers to execute arbitrary code via a crafted OLE object in an Office document, as exploited in the wild with a \"Sandworm\" attack in June through October 2014, aka \"Windows OLE Remote Code Execution Vulnerability.\"",
     "cve_published": "2014-10-15",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2014-4115",
@@ -2880,7 +2880,7 @@
     ],
     "cve_description": "fastfat.sys (aka the FASTFAT driver) in the kernel-mode drivers in Microsoft Windows Server 2003 SP2, Vista SP2, and Server 2008 SP2 does not properly allocate memory, which allows physically proximate attackers to execute arbitrary code or cause a denial of service (reserved-memory write) by connecting a crafted USB device, aka \"Microsoft Windows Disk Partition Driver Elevation of Privilege Vulnerability.\"",
     "cve_published": "2014-10-15",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2014-4498",
@@ -2930,7 +2930,7 @@
     ],
     "cve_description": "The CPU Software in Apple OS X before 10.10.2 allows physically proximate attackers to modify firmware during the EFI update process by inserting a Thunderbolt device with crafted code in an Option ROM, aka the \"Thunderstrike\" issue.",
     "cve_published": "2015-01-30",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2014-6271",
@@ -3007,7 +3007,7 @@
     ],
     "cve_description": "GNU Bash through 4.3 processes trailing strings after function definitions in the values of environment variables, which allows remote attackers to execute arbitrary code via a crafted environment, as demonstrated by vectors involving the ForceCommand feature in OpenSSH sshd, the mod_cgi and mod_cgid modules in the Apache HTTP Server, scripts executed by unspecified DHCP clients, and other situations in which setting the environment occurs across a privilege boundary from Bash execution, aka \"ShellShock.\" NOTE: the original fix for this issue was incorrect; CVE-2014-7169 has been assigned to …",
     "cve_published": "2014-09-24",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2014-6321",
@@ -3057,7 +3057,7 @@
     ],
     "cve_description": "Schannel in Microsoft Windows Server 2003 SP2, Windows Vista SP2, Windows Server 2008 SP2 and R2 SP1, Windows 7 SP1, Windows 8, Windows 8.1, Windows Server 2012 Gold and R2, and Windows RT Gold and 8.1 allows remote attackers to execute arbitrary code via crafted packets, aka \"Microsoft Schannel Remote Code Execution Vulnerability.\"",
     "cve_published": "2014-11-11",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2014-6324",
@@ -3119,7 +3119,7 @@
     ],
     "cve_description": "The Kerberos Key Distribution Center (KDC) in Microsoft Windows Server 2003 SP2, Windows Vista SP2, Windows Server 2008 SP2 and R2 SP1, Windows 7 SP1, Windows 8, Windows 8.1, and Windows Server 2012 Gold and R2 allows remote authenticated domain users to obtain domain administrator privileges via a forged signature in a ticket, as exploited in the wild in November 2014, aka \"Kerberos Checksum Vulnerability.\"",
     "cve_published": "2014-11-18",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2014-6593",
@@ -3168,7 +3168,7 @@
     ],
     "cve_description": "Unspecified vulnerability in Oracle Java SE 5.0u75, 6u85, 7u72, and 8u25; Java SE Embedded 7u71 and 8u6; and JRockit 27.8.4 and 28.3.4 allows remote attackers to affect confidentiality and integrity via vectors related to JSSE.",
     "cve_published": "2015-01-21",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2014-7169",
@@ -3233,7 +3233,7 @@
     ],
     "cve_description": "GNU Bash through 4.3 bash43-025 processes trailing strings after certain malformed function definitions in the values of environment variables, which allows remote attackers to write to files or possibly have unknown other impact via a crafted environment, as demonstrated by vectors involving the ForceCommand feature in OpenSSH sshd, the mod_cgi and mod_cgid modules in the Apache HTTP Server, scripts executed by unspecified DHCP clients, and other situations in which setting the environment occurs across a privilege boundary from Bash execution.",
     "cve_published": "2014-09-25",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2014-8730",
@@ -3282,7 +3282,7 @@
     ],
     "cve_description": "The SSL profiles component in F5 BIG-IP LTM, APM, and ASM 10.0.0 through 10.2.4 and 11.0.0 through 11.5.1, AAM 11.4.0 through 11.5.1, AFM 11.3.0 through 11.5.1, Analytics 11.0.0 through 11.5.1, Edge Gateway, WebAccelerator, and WOM 10.1.0 through 10.2.4 and 11.0.0 through 11.3.0, PEM 11.3.0 through 11.6.0, and PSM 10.0.0 through 10.2.4 and 11.0.0 through 11.4.1 and BIG-IQ Cloud and Security 4.0.0 through 4.4.0 and Device 4.2.0 through 4.4.0, when using TLS 1.x before TLS 1.2, does not properly check CBC padding bytes when terminating connections, which makes it easier for man-in-the-middle …",
     "cve_published": "2014-12-10",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2014-9222",
@@ -3332,7 +3332,7 @@
     ],
     "cve_description": "AllegroSoft RomPager 4.34 and earlier, as used in Huawei Home Gateway products and other vendors and products, allows remote attackers to gain privileges via a crafted cookie that triggers memory corruption, aka the \"Misfortune Cookie\" vulnerability.",
     "cve_published": "2014-12-24",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2015-0008",
@@ -3382,7 +3382,7 @@
     ],
     "cve_description": "The UNC implementation in Microsoft Windows Server 2003 SP2, Windows Vista SP2, Windows Server 2008 SP2 and R2 SP1, Windows 7 SP1, Windows 8, Windows 8.1, Windows Server 2012 Gold and R2, and Windows RT Gold and 8.1 does not include authentication from the server to the client, which allows remote attackers to execute arbitrary code by making crafted data available on a UNC share, as demonstrated by Group Policy data from a spoofed domain controller, aka \"Group Policy Remote Code Execution Vulnerability.\"",
     "cve_published": "2015-02-11",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2015-0057",
@@ -3431,7 +3431,7 @@
     ],
     "cve_description": "win32k.sys in the kernel-mode drivers in Microsoft Windows Server 2003 SP2, Windows Vista SP2, Windows Server 2008 SP2 and R2 SP1, Windows 7 SP1, Windows 8, Windows 8.1, Windows Server 2012 Gold and R2, and Windows RT Gold and 8.1 allows local users to gain privileges via a crafted application, aka \"Win32k Elevation of Privilege Vulnerability.\"",
     "cve_published": "2015-02-11",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2015-0204",
@@ -3481,7 +3481,7 @@
     ],
     "cve_description": "The ssl3_get_key_exchange function in s3_clnt.c in OpenSSL before 0.9.8zd, 1.0.0 before 1.0.0p, and 1.0.1 before 1.0.1k allows remote SSL servers to conduct RSA-to-EXPORT_RSA downgrade attacks and facilitate brute-force decryption by offering a weak ephemeral RSA key in a noncompliant role, related to the \"FREAK\" issue. NOTE: the scope of this CVE is only client code based on OpenSSL, not EXPORT_RSA issues associated with servers or other TLS implementations.",
     "cve_published": "2015-01-09",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2015-0205",
@@ -3530,7 +3530,7 @@
     ],
     "cve_description": "The ssl3_get_cert_verify function in s3_srvr.c in OpenSSL 1.0.0 before 1.0.0p and 1.0.1 before 1.0.1k accepts client authentication with a Diffie-Hellman (DH) certificate without requiring a CertificateVerify message, which allows remote attackers to obtain access without knowledge of a private key via crafted TLS Handshake Protocol traffic to a server that recognizes a Certification Authority with DH support.",
     "cve_published": "2015-01-09",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2015-0235",
@@ -3580,7 +3580,7 @@
     ],
     "cve_description": "Heap-based buffer overflow in the __nss_hostname_digits_dots function in glibc 2.2, and other 2.x versions before 2.18, allows context-dependent attackers to execute arbitrary code via vectors related to the (1) gethostbyname or (2) gethostbyname2 function, aka \"GHOST.\"",
     "cve_published": "2015-01-28",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2015-1067",
@@ -3629,7 +3629,7 @@
     ],
     "cve_description": "Secure Transport in Apple iOS before 8.2, Apple OS X through 10.10.2, and Apple TV before 7.1 does not properly restrict TLS state transitions, which makes it easier for remote attackers to conduct cipher-downgrade attacks to EXPORT_RSA ciphers via crafted TLS traffic, related to the \"FREAK\" issue, a different vulnerability than CVE-2015-0204 and CVE-2015-1637.",
     "cve_published": "2015-03-11",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2015-1130",
@@ -3692,7 +3692,7 @@
     ],
     "cve_description": "The XPC implementation in Admin Framework in Apple OS X before 10.10.3 allows local users to bypass authentication and obtain admin privileges via unspecified vectors.",
     "cve_published": "2015-04-10",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2015-1538",
@@ -3742,7 +3742,7 @@
     ],
     "cve_description": "Integer overflow in the SampleTable::setSampleToChunkParams function in SampleTable.cpp in libstagefright in Android before 5.1.1 LMY48I allows remote attackers to execute arbitrary code via crafted atoms in MP4 data that trigger an unchecked multiplication, aka internal bug 20139950, a related issue to CVE-2015-4496.",
     "cve_published": "2015-10-01",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2015-1539",
@@ -3791,7 +3791,7 @@
     ],
     "cve_description": "Multiple integer underflows in the ESDS::parseESDescriptor function in ESDS.cpp in libstagefright in Android before 5.1.1 LMY48I allow remote attackers to execute arbitrary code via crafted ESDS atoms, aka internal bug 20139950, a related issue to CVE-2015-4493.",
     "cve_published": "2015-10-01",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2015-1637",
@@ -3840,7 +3840,7 @@
     ],
     "cve_description": "Schannel (aka Secure Channel) in Microsoft Windows Server 2003 SP2, Windows Vista SP2, Windows Server 2008 SP2 and R2 SP1, Windows 7 SP1, Windows 8, Windows 8.1, Windows Server 2012 Gold and R2, and Windows RT Gold and 8.1 does not properly restrict TLS state transitions, which makes it easier for remote attackers to conduct cipher-downgrade attacks to EXPORT_RSA ciphers via crafted TLS traffic, related to the \"FREAK\" issue, a different vulnerability than CVE-2015-0204 and CVE-2015-1067.",
     "cve_published": "2015-03-06",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2015-2077",
@@ -3889,7 +3889,7 @@
     ],
     "cve_description": "The SDK for Komodia Redirector with SSL Digestor, as used in Lavasoft Ad-Aware Web Companion 1.1.885.1766 and Ad-Aware AdBlocker (alpha) 1.3.69.1, Qustodio for Windows, Atom Security, Inc. StaffCop 5.8, and other products, uses the same X.509 certificate private key for a root CA certificate across different customers' installations, which makes it easier for man-in-the-middle attackers to spoof SSL servers by leveraging knowledge of this key, as originally reported for Superfish VisualDiscovery on certain Lenovo Notebook laptop products.",
     "cve_published": "2015-02-24",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2015-2235",
@@ -3927,7 +3927,7 @@
     "cwe_source": null,
     "checked_by": null,
     "cve_record_state": "REJECTED",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2015-2370",
@@ -3976,7 +3976,7 @@
     ],
     "cve_description": "The authentication implementation in the RPC subsystem in Microsoft Windows Server 2003 SP2 and R2 SP2, Windows Vista SP2, Windows Server 2008 SP2 and R2 SP1, Windows 7 SP1, Windows 8, Windows 8.1, Windows Server 2012 Gold and R2, and Windows RT Gold and 8.1 does not prevent DCE/RPC connection reflection, which allows local users to gain privileges via a crafted application, aka \"Windows RPC Elevation of Privilege Vulnerability.\"",
     "cve_published": "2015-07-14",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2015-2808",
@@ -4025,7 +4025,7 @@
     ],
     "cve_description": "The RC4 algorithm, as used in the TLS protocol and SSL protocol, does not properly combine state data with key data during the initialization phase, which makes it easier for remote attackers to conduct plaintext-recovery attacks against the initial bytes of a stream by sniffing network traffic that occasionally relies on keys affected by the Invariance Weakness, and then using a brute-force approach involving LSB values, aka the \"Bar Mitzvah\" issue.",
     "cve_published": "2015-04-01",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2015-2877",
@@ -4082,7 +4082,7 @@
     ],
     "cve_description": "Kernel Samepage Merging (KSM) in the Linux kernel 2.6.32 through 4.x does not prevent use of a write-timing side channel, which allows guest OS users to defeat the ASLR protection mechanism on other guest OS instances via a Cross-VM ASL INtrospection (CAIN) attack. NOTE: the vendor states \"Basically if you care about this attack vector, disable deduplication.\" Share-until-written approaches for memory conservation among mutually untrusting tenants are inherently detectable for information disclosure, and can be classified as potentially misunderstood behaviors rather than vulnerabilities",
     "cve_published": "2017-03-03",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2015-3152",
@@ -4139,7 +4139,7 @@
     ],
     "cve_description": "Oracle MySQL before 5.7.3, Oracle MySQL Connector/C (aka libmysqlclient) before 6.1.3, and MariaDB before 5.5.44 use the --ssl option to mean that SSL is optional, which allows man-in-the-middle attackers to spoof servers via a cleartext-downgrade attack, aka a \"BACKRONYM\" attack.",
     "cve_published": "2016-05-16",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2015-3456",
@@ -4189,7 +4189,7 @@
     ],
     "cve_description": "The Floppy Disk Controller (FDC) in QEMU, as used in Xen 4.5.x and earlier and KVM, allows local guest users to cause a denial of service (out-of-bounds write and guest crash) or possibly execute arbitrary code via the (1) FD_CMD_READ_ID, (2) FD_CMD_DRIVE_SPECIFICATION_COMMAND, or other unspecified commands, aka VENOM.",
     "cve_published": "2015-05-13",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2015-3692",
@@ -4239,7 +4239,7 @@
     ],
     "cve_description": "Apple Mac EFI before 2015-001, as used in OS X before 10.10.4 and other products, does not enforce a locking protection mechanism upon being woken from sleep, which allows local users to conduct EFI flash attacks by leveraging root privileges.",
     "cve_published": "2015-07-03",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2015-3693",
@@ -4289,7 +4289,7 @@
     ],
     "cve_description": "Apple Mac EFI before 2015-001, as used in OS X before 10.10.4 and other products, does not properly set refresh rates for DDR3 RAM, which might make it easier for remote attackers to conduct row-hammer attacks, and consequently gain privileges or cause a denial of service (memory corruption), by triggering certain patterns of access to memory locations.",
     "cve_published": "2015-07-03",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2015-3824",
@@ -4338,7 +4338,7 @@
     ],
     "cve_description": "The MPEG4Extractor::parseChunk function in MPEG4Extractor.cpp in libstagefright in Android before 5.1.1 LMY48I does not properly restrict size addition, which allows remote attackers to execute arbitrary code or cause a denial of service (integer overflow and memory corruption) via a crafted MPEG-4 tx3g atom, aka internal bug 20923261.",
     "cve_published": "2015-10-01",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2015-3826",
@@ -4387,7 +4387,7 @@
     ],
     "cve_description": "The MPEG4Extractor::parse3GPPMetaData function in MPEG4Extractor.cpp in libstagefright in Android before 5.1.1 LMY48I does not enforce a minimum size for UTF-16 strings containing a Byte Order Mark (BOM), which allows remote attackers to cause a denial of service (integer underflow, buffer over-read, and mediaserver process crash) via crafted 3GPP metadata, aka internal bug 20923261, a related issue to CVE-2015-3828.",
     "cve_published": "2015-10-01",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2015-3827",
@@ -4436,7 +4436,7 @@
     ],
     "cve_description": "The MPEG4Extractor::parseChunk function in MPEG4Extractor.cpp in libstagefright in Android before 5.1.1 LMY48I does not validate the relationship between chunk sizes and skip sizes, which allows remote attackers to execute arbitrary code or cause a denial of service (integer underflow and memory corruption) via crafted MPEG-4 covr atoms, aka internal bug 20923261.",
     "cve_published": "2015-10-01",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2015-3828",
@@ -4485,7 +4485,7 @@
     ],
     "cve_description": "The MPEG4Extractor::parse3GPPMetaData function in MPEG4Extractor.cpp in libstagefright in Android before 5.1.1 LMY48I does not enforce a minimum size for UTF-16 strings containing a Byte Order Mark (BOM), which allows remote attackers to execute arbitrary code or cause a denial of service (integer underflow and memory corruption) via crafted 3GPP metadata, aka internal bug 20923261, a related issue to CVE-2015-3826.",
     "cve_published": "2015-10-01",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2015-3829",
@@ -4534,7 +4534,7 @@
     ],
     "cve_description": "Off-by-one error in the MPEG4Extractor::parseChunk function in MPEG4Extractor.cpp in libstagefright in Android before 5.1.1 LMY48I allows remote attackers to execute arbitrary code or cause a denial of service (integer overflow and memory corruption) via crafted MPEG-4 covr atoms with a size equal to SIZE_MAX, aka internal bug 20923261.",
     "cve_published": "2015-10-01",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2015-3864",
@@ -4583,7 +4583,7 @@
     ],
     "cve_description": "Integer underflow in the MPEG4Extractor::parseChunk function in MPEG4Extractor.cpp in libstagefright in mediaserver in Android before 5.1.1 LMY48M allows remote attackers to execute arbitrary code via crafted MPEG-4 data, aka internal bug 23034759. NOTE: this vulnerability exists because of an incomplete fix for CVE-2015-3824.",
     "cve_published": "2015-10-01",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2015-4000",
@@ -4633,7 +4633,7 @@
     ],
     "cve_description": "The TLS protocol 1.2 and earlier, when a DHE_EXPORT ciphersuite is enabled on a server but not on a client, does not properly convey a DHE_EXPORT choice, which allows man-in-the-middle attackers to conduct cipher-downgrade attacks by rewriting a ClientHello with DHE replaced by DHE_EXPORT and then rewriting a ServerHello with DHE_EXPORT replaced by DHE, aka the \"Logjam\" issue.",
     "cve_published": "2015-05-21",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2015-5621",
@@ -4682,7 +4682,7 @@
     ],
     "cve_description": "The snmp_pdu_parse function in snmp_api.c in net-snmp 5.7.2 and earlier does not remove the varBind variable in a netsnmp_variable_list item when parsing of the SNMP PDU fails, which allows remote attackers to cause a denial of service (crash) and possibly execute arbitrary code via a crafted packet.",
     "cve_published": "2015-08-19",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2015-6172",
@@ -4731,7 +4731,7 @@
     ],
     "cve_description": "Microsoft Word 2007 SP3, Office 2010 SP2, Word 2010 SP2, Word 2013 SP1, Word 2016, Word 2013 RT SP1, and Office Compatibility Pack SP3 allow remote attackers to execute arbitrary code via a crafted email message processed by Outlook, aka \"Microsoft Office RCE Vulnerability.\"",
     "cve_published": "2015-12-09",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2015-6602",
@@ -4780,7 +4780,7 @@
     ],
     "cve_description": "libutils in Android through 5.1.1 LMY48M allows remote attackers to execute arbitrary code via crafted metadata in a (1) MP3 or (2) MP4 file, as demonstrated by an attack against use of libutils by libstagefright in Android 5.x.",
     "cve_published": "2015-10-02",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2015-7266",
@@ -4837,7 +4837,7 @@
     ],
     "cve_description": "The Interactive Advertising Bureau (IAB) OpenRTB 2.3 protocol implementation might allow remote attackers to conceal the status of ad transactions and potentially compromise bid integrity by leveraging failure to limit the time between bid responses and impression notifications, aka the Amnesia Bug.",
     "cve_published": "2018-10-30",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2015-7575",
@@ -4894,7 +4894,7 @@
     ],
     "cve_description": "Mozilla Network Security Services (NSS) before 3.20.2, as used in Mozilla Firefox before 43.0.2 and Firefox ESR 38.x before 38.5.2, does not reject MD5 signatures in Server Key Exchange messages in TLS 1.2 Handshake Protocol traffic, which makes it easier for man-in-the-middle attackers to spoof servers by triggering a collision.",
     "cve_published": "2016-01-09",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2016-0128",
@@ -4951,7 +4951,7 @@
     ],
     "cve_description": "The SAM and LSAD protocol implementations in Microsoft Windows Vista SP2, Windows Server 2008 SP2 and R2 SP1, Windows 7 SP1, Windows 8.1, Windows Server 2012 Gold and R2, Windows RT 8.1, and Windows 10 Gold and 1511 do not properly establish an RPC channel, which allows man-in-the-middle attackers to perform protocol-downgrade attacks and impersonate users by modifying the client-server data stream, aka \"Windows SAM and LSAD Downgrade Vulnerability\" or \"BADLOCK.\"",
     "cve_published": "2016-04-12",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2016-0728",
@@ -5008,7 +5008,7 @@
     ],
     "cve_description": "The join_session_keyring function in security/keys/process_keys.c in the Linux kernel before 4.4.1 mishandles object references in a certain error case, which allows local users to gain privileges or cause a denial of service (integer overflow and use-after-free) via crafted keyctl commands.",
     "cve_published": "2016-02-08",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2016-0800",
@@ -5066,7 +5066,7 @@
     ],
     "cve_description": "The SSLv2 protocol, as used in OpenSSL before 1.0.1s and 1.0.2 before 1.0.2g and other products, requires a server to send a ServerVerify message before establishing that a client possesses certain plaintext RSA data, which makes it easier for remote attackers to decrypt TLS ciphertext data by leveraging a Bleichenbacher RSA padding oracle, aka a \"DROWN\" attack.",
     "cve_published": "2016-03-01",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2016-1544",
@@ -5126,7 +5126,7 @@
     ],
     "cve_description": "nghttp2 before 1.7.1 allows remote attackers to cause a denial of service (memory exhaustion).",
     "cve_published": "2020-02-06",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2016-2059",
@@ -5183,7 +5183,7 @@
     ],
     "cve_description": "The msm_ipc_router_bind_control_port function in net/ipc_router/ipc_router_core.c in the IPC router kernel module for the Linux kernel 3.x, as used in Qualcomm Innovation Center (QuIC) Android contributions for MSM devices and other products, does not verify that a port is a client port, which allows attackers to gain privileges or cause a denial of service (race condition and list corruption) by making many BIND_CONTROL_PORT ioctl calls.",
     "cve_published": "2016-05-05",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2016-2118",
@@ -5241,7 +5241,7 @@
     ],
     "cve_description": "The MS-SAMR and MS-LSAD protocol implementations in Samba 3.x and 4.x before 4.2.11, 4.3.x before 4.3.8, and 4.4.x before 4.4.2 mishandle DCERPC connections, which allows man-in-the-middle attackers to perform protocol-downgrade attacks and impersonate users by modifying the client-server data stream, aka \"BADLOCK.\"",
     "cve_published": "2016-04-12",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2016-2183",
@@ -5291,7 +5291,7 @@
     ],
     "cve_description": "The DES and Triple DES ciphers, as used in the TLS, SSH, and IPSec protocols and other protocols and products, have a birthday bound of approximately four billion blocks, which makes it easier for remote attackers to obtain cleartext data via a birthday attack against a long-duration encrypted session, as demonstrated by an HTTPS session using Triple DES in CBC mode, aka a \"Sweet32\" attack.",
     "cve_published": "2016-09-01",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2016-2503",
@@ -5348,7 +5348,7 @@
     ],
     "cve_description": "The Qualcomm GPU driver in Android before 2016-07-05 on Nexus 5X and 6P devices allows attackers to gain privileges via a crafted application, aka Android internal bug 28084795 and Qualcomm internal bug CR1006067.",
     "cve_published": "2016-07-11",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2016-2504",
@@ -5408,7 +5408,7 @@
     ],
     "cve_description": "The Qualcomm GPU driver in Android before 2016-08-05 on Nexus 5, 5X, 6, 6P, and 7 (2013) devices allows attackers to gain privileges via a crafted application, aka Android internal bug 28026365 and Qualcomm internal bug CR1002974.",
     "cve_published": "2016-08-05",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2016-2525",
@@ -5465,7 +5465,7 @@
     ],
     "cve_description": "epan/dissectors/packet-http2.c in the HTTP/2 dissector in Wireshark 2.0.x before 2.0.2 does not limit the amount of header data, which allows remote attackers to cause a denial of service (memory consumption or application crash) via a crafted packet.",
     "cve_published": "2016-02-28",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2016-3225",
@@ -5523,7 +5523,7 @@
     ],
     "cve_description": "The SMB server component in Microsoft Windows Vista SP2, Windows Server 2008 SP2 and R2 SP1, Windows 7 SP1, Windows 8.1, Windows Server 2012 Gold and R2, Windows RT 8.1, and Windows 10 Gold and 1511 allows local users to gain privileges via a crafted application that forwards an authentication request to an unintended service, aka \"Windows SMB Server Elevation of Privilege Vulnerability.\"",
     "cve_published": "2016-06-16",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2016-3710",
@@ -5580,7 +5580,7 @@
     ],
     "cve_description": "The VGA module in QEMU improperly performs bounds checking on banked access to video memory, which allows local guest OS administrators to execute arbitrary code on the host by changing access modes after setting the bank register, aka the \"Dark Portal\" issue.",
     "cve_published": "2016-05-11",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2016-3714",
@@ -5643,7 +5643,7 @@
     ],
     "cve_description": "The (1) EPHEMERAL, (2) HTTPS, (3) MVG, (4) MSL, (5) TEXT, (6) SHOW, (7) WIN, and (8) PLT coders in ImageMagick before 6.9.3-10 and 7.x before 7.0.1-1 allow remote attackers to execute arbitrary code via shell metacharacters in a crafted image, aka \"ImageTragick.\"",
     "cve_published": "2016-05-05",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2016-5195",
@@ -5706,7 +5706,7 @@
     ],
     "cve_description": "Race condition in mm/gup.c in the Linux kernel 2.x through 4.x before 4.8.3 allows local users to gain privileges by leveraging incorrect handling of a copy-on-write (COW) feature to write to a read-only memory mapping, as exploited in the wild in October 2016, aka \"Dirty COW.\"",
     "cve_published": "2016-11-10",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2016-5247",
@@ -5763,7 +5763,7 @@
     ],
     "cve_description": "The BIOS for Lenovo ThinkCentre E93, M6500t/s, M6600, M6600q, M6600t/s, M73p, M800, M83, M8500t/s, M8600t/s, M900, M93, and M93P devices; ThinkServer RQ940, RS140, TS140, TS240, TS440, and TS540 devices; and ThinkStation E32, P300, and P310 devices might allow local users or physically proximate attackers to bypass the Secure Boot protection mechanism by leveraging an AMI test key.",
     "cve_published": "2016-09-22",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2016-5340",
@@ -5820,7 +5820,7 @@
     ],
     "cve_description": "The is_ashmem_file function in drivers/staging/android/ashmem.c in a certain Qualcomm Innovation Center (QuIC) Android patch for the Linux kernel 3.x mishandles pointer validation within the KGSL Linux Graphics Module, which allows attackers to bypass intended access restrictions by using the /ashmem string as the dentry name.",
     "cve_published": "2016-08-07",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2016-5349",
@@ -5880,7 +5880,7 @@
     ],
     "cve_description": "The high level operating systems (HLOS) was not providing sufficient memory address information to ensure that secure applications inside Qualcomm Secure Execution Environment (QSEE) only write to legitimate memory ranges related to the QSEE secure application's HLOS client.",
     "cve_published": "2017-04-06",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2016-5385",
@@ -5937,7 +5937,7 @@
     ],
     "cve_description": "PHP through 7.0.8 does not attempt to address RFC 3875 section 4.1.18 namespace conflicts and therefore does not protect applications from the presence of untrusted client data in the HTTP_PROXY environment variable, which might allow remote attackers to redirect an application's outbound HTTP traffic to an arbitrary proxy server via a crafted Proxy header in an HTTP request, as demonstrated by (1) an application that makes a getenv('HTTP_PROXY') call or (2) a CGI configuration of PHP, aka an \"httpoxy\" issue.",
     "cve_published": "2016-07-19",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2016-5386",
@@ -5994,7 +5994,7 @@
     ],
     "cve_description": "The net/http package in Go through 1.6 does not attempt to address RFC 3875 section 4.1.18 namespace conflicts and therefore does not protect CGI applications from the presence of untrusted client data in the HTTP_PROXY environment variable, which might allow remote attackers to redirect a CGI application's outbound HTTP traffic to an arbitrary proxy server via a crafted Proxy header in an HTTP request, aka an \"httpoxy\" issue.",
     "cve_published": "2016-07-19",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2016-5387",
@@ -6051,7 +6051,7 @@
     ],
     "cve_description": "The Apache HTTP Server through 2.4.23 follows RFC 3875 section 4.1.18 and therefore does not protect applications from the presence of untrusted client data in the HTTP_PROXY environment variable, which might allow remote attackers to redirect an application's outbound HTTP traffic to an arbitrary proxy server via a crafted Proxy header in an HTTP request, aka an \"httpoxy\" issue. NOTE: the vendor states \"This mitigation has been assigned the identifier CVE-2016-5387\"; in other words, this is not a CVE ID for a vulnerability.",
     "cve_published": "2016-07-19",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2016-5388",
@@ -6108,7 +6108,7 @@
     ],
     "cve_description": "Apache Tomcat 7.x through 7.0.70 and 8.x through 8.5.4, when the CGI Servlet is enabled, follows RFC 3875 section 4.1.18 and therefore does not protect applications from the presence of untrusted client data in the HTTP_PROXY environment variable, which might allow remote attackers to redirect an application's outbound HTTP traffic to an arbitrary proxy server via a crafted Proxy header in an HTTP request, aka an \"httpoxy\" issue. NOTE: the vendor states \"A mitigation is planned for future releases of Tomcat, tracked as CVE-2016-5388\"; in other words, this is not a CVE ID for a vulnerability.",
     "cve_published": "2016-07-19",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2016-6329",
@@ -6166,7 +6166,7 @@
     ],
     "cve_description": "OpenVPN, when using a 64-bit block cipher, makes it easier for remote attackers to obtain cleartext data via a birthday attack against a long-duration encrypted session, as demonstrated by an HTTP-over-OpenVPN session using Blowfish in CBC mode, aka a \"Sweet32\" attack.",
     "cve_published": "2017-01-31",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2016-6366",
@@ -6228,7 +6228,7 @@
     ],
     "cve_description": "Buffer overflow in Cisco Adaptive Security Appliance (ASA) Software through 9.4.2.3 on ASA 5500, ASA 5500-X, ASA Services Module, ASA 1000V, ASAv, Firepower 9300 ASA Security Module, PIX, and FWSM devices allows remote authenticated users to execute arbitrary code via crafted IPv4 SNMP packets, aka Bug ID CSCva92151 or EXTRABACON.",
     "cve_published": "2016-08-18",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2016-6367",
@@ -6290,7 +6290,7 @@
     ],
     "cve_description": "Cisco Adaptive Security Appliance (ASA) Software before 8.4(1) on ASA 5500, ASA 5500-X, PIX, and FWSM devices allows local users to gain privileges via invalid CLI commands, aka Bug ID CSCtu74257 or EPICBANANA.",
     "cve_published": "2016-08-18",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2016-6415",
@@ -6352,7 +6352,7 @@
     ],
     "cve_description": "The server IKEv1 implementation in Cisco IOS 12.2 through 12.4 and 15.0 through 15.6, IOS XE through 3.18S, IOS XR 4.3.x and 5.0.x through 5.2.x, and PIX before 7.0 allows remote attackers to obtain sensitive information from device memory via a Security Association (SA) negotiation request, aka Bug IDs CSCvb29204 and CSCvb36055 or BENIGNCERTAIN.",
     "cve_published": "2016-09-19",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2016-6581",
@@ -6409,7 +6409,7 @@
     ],
     "cve_description": "A HTTP/2 implementation built using any version of the Python HPACK library between v1.0.0 and v2.2.0 could be targeted for a denial of service attack, specifically a so-called \"HPACK Bomb\" attack. This attack occurs when an attacker inserts a header field that is exactly the size of the HPACK dynamic header table into the dynamic header table. The attacker can then send a header block that is simply repeated requests to expand that field in the dynamic table.",
     "cve_published": "2017-01-10",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2016-6728",
@@ -6470,7 +6470,7 @@
     ],
     "cve_description": "An elevation of privilege vulnerability in the kernel ION subsystem in Android before 2016-11-05 could enable a local malicious application to execute arbitrary code within the context of the kernel. This issue is rated as Critical due to the possibility of a local permanent device compromise, which may require reflashing the operating system to repair the device. Android ID: A-30400942.",
     "cve_published": "2016-11-25",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2016-6883",
@@ -6528,7 +6528,7 @@
     ],
     "cve_description": "MatrixSSL before 3.8.3 configured with RSA Cipher Suites allows remote attackers to obtain sensitive information via a Bleichenbacher variant attack.",
     "cve_published": "2017-03-03",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2016-6909",
@@ -6585,7 +6585,7 @@
     ],
     "cve_description": "Buffer overflow in the Cookie parser in Fortinet FortiOS 4.x before 4.1.11, 4.2.x before 4.2.13, and 4.3.x before 4.3.9 and FortiSwitch before 3.4.3 allows remote attackers to execute arbitrary code via a crafted HTTP request, aka EGREGIOUSBLUNDER.",
     "cve_published": "2016-08-24",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2016-7089",
@@ -6642,7 +6642,7 @@
     ],
     "cve_description": "WatchGuard RapidStream appliances allow local users to gain privileges and execute arbitrary commands via a crafted ifconfig command, aka ESCALATEPLOWMAN.",
     "cve_published": "2016-08-24",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2016-7152",
@@ -6700,7 +6700,7 @@
     ],
     "cve_description": "The HTTPS protocol does not consider the role of the TCP congestion window in providing information about content length, which makes it easier for remote attackers to obtain cleartext data by leveraging a web-browser configuration in which third-party cookies are sent, aka a \"HEIST\" attack.",
     "cve_published": "2016-09-06",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2016-8492",
@@ -6761,7 +6761,7 @@
     ],
     "cve_description": "The implementation of an ANSI X9.31 RNG in Fortinet FortiGate allows attackers to gain unauthorized read access to data handled by the device via IPSec/TLS decryption.",
     "cve_published": "2017-02-08",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2016-8762",
@@ -6821,7 +6821,7 @@
     ],
     "cve_description": "The TrustZone driver in Huawei P9 phones with software Versions earlier than EVA-AL10C00B352 and P9 Lite with software VNS-L21C185B130 and earlier versions and P8 Lite with software ALE-L02C636B150 and earlier versions has an input validation vulnerability, which allows attackers to cause the system to restart.",
     "cve_published": "2017-04-02",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2016-8763",
@@ -6881,7 +6881,7 @@
     ],
     "cve_description": "The TrustZone driver in Huawei P9 phones with software Versions earlier than EVA-AL10C00B352 and P9 Lite with software VNS-L21C185B130 and earlier versions and P8 Lite with software ALE-L02C636B150 and earlier versions has an improper resource release vulnerability, which allows attackers to cause a system restart or privilege elevation.",
     "cve_published": "2017-04-02",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2016-8764",
@@ -6941,7 +6941,7 @@
     ],
     "cve_description": "The TrustZone driver in Huawei P9 phones with software Versions earlier than EVA-AL10C00B352 and P9 Lite with software VNS-L21C185B130 and earlier versions and P8 Lite with software ALE-L02C636B150 and earlier versions has an input validation vulnerability, which allows attackers to read and write user-mode memory data anywhere in the TrustZone driver.",
     "cve_published": "2017-04-02",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2016-9244",
@@ -7001,7 +7001,7 @@
     ],
     "cve_description": "A BIG-IP virtual server configured with a Client SSL profile that has the non-default Session Tickets option enabled may leak up to 31 bytes of uninitialized memory. A remote attacker may exploit this vulnerability to obtain Secure Sockets Layer (SSL) session IDs from other sessions. It is possible that other data from uninitialized memory may be returned as well.",
     "cve_published": "2017-02-09",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2016-10033",
@@ -7063,7 +7063,7 @@
     ],
     "cve_description": "The mailSend function in the isMail transport in PHPMailer before 5.2.18 might allow remote attackers to pass extra parameters to the mail command and consequently execute arbitrary code via a \\\" (backslash double quote) in a crafted Sender property.",
     "cve_published": "2016-12-30",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2016-10034",
@@ -7120,7 +7120,7 @@
     ],
     "cve_description": "The setFrom function in the Sendmail adapter in the zend-mail component before 2.4.11, 2.5.x, 2.6.x, and 2.7.x before 2.7.2, and Zend Framework before 2.4.11 might allow remote attackers to pass extra parameters to the mail command and consequently execute arbitrary code via a \\\" (backslash double quote) in a crafted e-mail address.",
     "cve_published": "2016-12-30",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2016-10045",
@@ -7177,7 +7177,7 @@
     ],
     "cve_description": "The isMail transport in PHPMailer before 5.2.20 might allow remote attackers to pass extra parameters to the mail command and consequently execute arbitrary code by leveraging improper interaction between the escapeshellarg function and internal escaping performed in the mail function in PHP. NOTE: this vulnerability exists because of an incorrect fix for CVE-2016-10033.",
     "cve_published": "2016-12-30",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2016-10074",
@@ -7234,7 +7234,7 @@
     ],
     "cve_description": "The mail transport (aka Swift_Transport_MailTransport) in Swift Mailer before 5.4.5 might allow remote attackers to pass extra parameters to the mail command and consequently execute arbitrary code via a \\\" (backslash double quote) in a crafted e-mail address in the (1) From, (2) ReturnPath, or (3) Sender header.",
     "cve_published": "2016-12-30",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2016-10761",
@@ -7294,7 +7294,7 @@
     ],
     "cve_description": "Logitech Unifying devices before 2016-02-26 allow keystroke injection, bypassing encryption, aka MouseJack.",
     "cve_published": "2019-06-29",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2016-20009",
@@ -7352,7 +7352,7 @@
     ],
     "cve_description": "A DNS client stack-based buffer overflow in ipdnsc_decode_name() affects Wind River VxWorks 6.5 through 7. NOTE: This vulnerability only affects products that are no longer supported by the maintainer",
     "cve_published": "2021-03-11",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2016-1000031",
@@ -7401,7 +7401,7 @@
     ],
     "cve_description": "Apache Commons FileUpload before 1.3.3 DiskFileItem File Manipulation Remote Code Execution",
     "cve_published": "2016-10-25",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-0005",
@@ -7466,7 +7466,7 @@
     ],
     "cve_description": "The Graphics Device Interface (GDI) in Microsoft Windows Vista SP2; Windows Server 2008 SP2 and R2 SP1; Windows 7 SP1; Windows 8.1; Windows Server 2012 Gold and R2; Windows RT 8.1; and Windows 10 Gold, 1511, and 1607 allows local users to gain privileges via a crafted application, aka \"Windows GDI Elevation of Privilege Vulnerability.\" This vulnerability is different from those described in CVE-2017-0001, CVE-2017-0025, and CVE-2017-0047.",
     "cve_published": "2017-03-17",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-0143",
@@ -7531,7 +7531,7 @@
     ],
     "cve_description": "The SMBv1 server in Microsoft Windows Vista SP2; Windows Server 2008 SP2 and R2 SP1; Windows 7 SP1; Windows 8.1; Windows Server 2012 Gold and R2; Windows RT 8.1; and Windows 10 Gold, 1511, and 1607; and Windows Server 2016 allows remote attackers to execute arbitrary code via crafted packets, aka \"Windows SMB Remote Code Execution Vulnerability.\" This vulnerability is different from those described in CVE-2017-0144, CVE-2017-0145, CVE-2017-0146, and CVE-2017-0148.",
     "cve_published": "2017-03-17",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-0144",
@@ -7606,7 +7606,7 @@
     ],
     "cve_description": "The SMBv1 server in Microsoft Windows Vista SP2; Windows Server 2008 SP2 and R2 SP1; Windows 7 SP1; Windows 8.1; Windows Server 2012 Gold and R2; Windows RT 8.1; and Windows 10 Gold, 1511, and 1607; and Windows Server 2016 allows remote attackers to execute arbitrary code via crafted packets, aka \"Windows SMB Remote Code Execution Vulnerability.\" This vulnerability is different from those described in CVE-2017-0143, CVE-2017-0145, CVE-2017-0146, and CVE-2017-0148.",
     "cve_published": "2017-03-17",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-0145",
@@ -7672,7 +7672,7 @@
     ],
     "cve_description": "The SMBv1 server in Microsoft Windows Vista SP2; Windows Server 2008 SP2 and R2 SP1; Windows 7 SP1; Windows 8.1; Windows Server 2012 Gold and R2; Windows RT 8.1; and Windows 10 Gold, 1511, and 1607; and Windows Server 2016 allows remote attackers to execute arbitrary code via crafted packets, aka \"Windows SMB Remote Code Execution Vulnerability.\" This vulnerability is different from those described in CVE-2017-0143, CVE-2017-0144, CVE-2017-0146, and CVE-2017-0148.",
     "cve_published": "2017-03-17",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-0146",
@@ -7740,7 +7740,7 @@
     ],
     "cve_description": "The SMBv1 server in Microsoft Windows Vista SP2; Windows Server 2008 SP2 and R2 SP1; Windows 7 SP1; Windows 8.1; Windows Server 2012 Gold and R2; Windows RT 8.1; and Windows 10 Gold, 1511, and 1607; and Windows Server 2016 allows remote attackers to execute arbitrary code via crafted packets, aka \"Windows SMB Remote Code Execution Vulnerability.\" This vulnerability is different from those described in CVE-2017-0143, CVE-2017-0144, CVE-2017-0145, and CVE-2017-0148.",
     "cve_published": "2017-03-17",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-0146",
@@ -7807,7 +7807,7 @@
     ],
     "cve_description": "The SMBv1 server in Microsoft Windows Vista SP2; Windows Server 2008 SP2 and R2 SP1; Windows 7 SP1; Windows 8.1; Windows Server 2012 Gold and R2; Windows RT 8.1; and Windows 10 Gold, 1511, and 1607; and Windows Server 2016 allows remote attackers to execute arbitrary code via crafted packets, aka \"Windows SMB Remote Code Execution Vulnerability.\" This vulnerability is different from those described in CVE-2017-0143, CVE-2017-0144, CVE-2017-0145, and CVE-2017-0148.",
     "cve_published": "2017-03-17",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-0147",
@@ -7875,7 +7875,7 @@
     ],
     "cve_description": "The SMBv1 server in Microsoft Windows Vista SP2; Windows Server 2008 SP2 and R2 SP1; Windows 7 SP1; Windows 8.1; Windows Server 2012 Gold and R2; Windows RT 8.1; and Windows 10 Gold, 1511, and 1607; and Windows Server 2016 allows remote attackers to obtain sensitive information from process memory via a crafted packets, aka \"Windows SMB Information Disclosure Vulnerability.\"",
     "cve_published": "2017-03-17",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-0147",
@@ -7942,7 +7942,7 @@
     ],
     "cve_description": "The SMBv1 server in Microsoft Windows Vista SP2; Windows Server 2008 SP2 and R2 SP1; Windows 7 SP1; Windows 8.1; Windows Server 2012 Gold and R2; Windows RT 8.1; and Windows 10 Gold, 1511, and 1607; and Windows Server 2016 allows remote attackers to obtain sensitive information from process memory via a crafted packets, aka \"Windows SMB Information Disclosure Vulnerability.\"",
     "cve_published": "2017-03-17",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-0561",
@@ -8002,7 +8002,7 @@
     ],
     "cve_description": "A remote code execution vulnerability in the Broadcom Wi-Fi firmware could enable a remote attacker to execute arbitrary code within the context of the Wi-Fi SoC. This issue is rated as Critical due to the possibility of remote code execution in the context of the Wi-Fi SoC. Product: Android. Versions: Kernel-3.10, Kernel-3.18. Android ID: A-34199105. References: B-RB#110814.",
     "cve_published": "2017-04-07",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-0752",
@@ -8062,7 +8062,7 @@
     ],
     "cve_description": "A elevation of privilege vulnerability in the Android framework (windowmanager). Product: Android. Versions: 4.4.4, 5.0.2, 5.1.1, 6.0, 6.0.1, 7.0, 7.1.1, 7.1.2. Android ID: A-62196835.",
     "cve_published": "2017-09-08",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-0781",
@@ -8122,7 +8122,7 @@
     ],
     "cve_description": "A remote code execution vulnerability in the Android system (bluetooth). Product: Android. Versions: 4.4.4, 5.0.2, 5.1.1, 6.0, 6.0.1, 7.0, 7.1.1, 7.1.2, 8.0. Android ID: A-63146105.",
     "cve_published": "2017-09-14",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-0782",
@@ -8182,7 +8182,7 @@
     ],
     "cve_description": "A remote code execution vulnerability in the Android system (bluetooth). Product: Android. Versions: 4.4.4, 5.0.2, 5.1.1, 6.0, 6.0.1, 7.0, 7.1.1, 7.1.2, 8.0. Android ID: A-63146237.",
     "cve_published": "2017-09-14",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-0783",
@@ -8242,7 +8242,7 @@
     ],
     "cve_description": "A information disclosure vulnerability in the Android system (bluetooth). Product: Android. Versions: 4.4.4, 5.0.2, 5.1.1, 6.0, 6.0.1, 7.0, 7.1.1, 7.1.2, 8.0. Android ID: A-63145701.",
     "cve_published": "2017-09-14",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-0785",
@@ -8302,7 +8302,7 @@
     ],
     "cve_description": "A information disclosure vulnerability in the Android system (bluetooth). Product: Android. Versions: 4.4.4, 5.0.2, 5.1.1, 6.0, 6.0.1, 7.0, 7.1.1, 7.1.2, 8.0. Android ID: A-63146698.",
     "cve_published": "2017-09-14",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-2636",
@@ -12045,7 +12045,7 @@
     ],
     "cve_description": "All versions of the SDP server in BlueZ 5.46 and earlier are vulnerable to an information disclosure vulnerability which allows remote attackers to obtain sensitive information from the bluetoothd process memory. This vulnerability lies in the processing of SDP search attribute requests.",
     "cve_published": "2017-09-12",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-1000251",
@@ -12102,7 +12102,7 @@
     ],
     "cve_description": "The native Bluetooth stack in the Linux Kernel (BlueZ), starting at the Linux kernel version 2.6.32 and up to and including 4.13.1, are vulnerable to a stack overflow vulnerability in the processing of L2CAP configuration responses resulting in Remote code execution in kernel space.",
     "cve_published": "2017-09-12",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-1000364",
@@ -12160,7 +12160,7 @@
     ],
     "cve_description": "An issue was discovered in the size of the stack guard page on Linux, specifically a 4k stack guard page is not sufficiently large and can be \"jumped\" over (the stack guard page is bypassed), this affects Linux Kernel versions 4.11.5 and earlier (the stackguard page was introduced in 2010).",
     "cve_published": "2017-06-19",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-1000365",
@@ -12217,7 +12217,7 @@
     ],
     "cve_description": "The Linux Kernel imposes a size restriction on the arguments and environmental strings passed through RLIMIT_STACK/RLIM_INFINITY (1/4 of the size), but does not take the argument and environment pointers into account, which allows attackers to bypass this limitation. This affects Linux Kernel versions 4.11.5 and earlier. It appears that this feature was introduced in the Linux Kernel version 2.6.23.",
     "cve_published": "2017-06-19",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-1000367",
