@@ -83,6 +83,7 @@
     "customOpLibrary",
     "WiFi",
     "Wi-Fi",
-    "iMessage"
+    "iMessage",
+    "WeeChat"
   ]
 }
