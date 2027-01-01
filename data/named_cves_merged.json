@@ -25524,7 +25524,7 @@
     ],
     "cve_description": "An information disclosure vulnerability exists in the way that the Microsoft Server Message Block 3.1.1 (SMBv3) protocol handles certain requests, aka 'Windows SMBv3 Client/Server Information Disclosure Vulnerability'.",
     "cve_published": "2020-06-09",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-1300",
@@ -25590,7 +25590,7 @@
     ],
     "cve_description": "A remote code execution vulnerability exists when Microsoft Windows fails to properly handle cabinet files.To exploit the vulnerability, an attacker would have to convince a user to either open a specially crafted cabinet file or spoof a network printer and trick a user into installing a malicious cabinet file disguised as a printer driver.The update addresses the vulnerability by correcting how Windows handles cabinet files., aka 'Windows Remote Code Execution Vulnerability'.",
     "cve_published": "2020-06-09",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-1301",
@@ -25656,7 +25656,7 @@
     ],
     "cve_description": "A remote code execution vulnerability exists in the way that the Microsoft Server Message Block 1.0 (SMBv1) server handles certain requests, aka 'Windows SMB Remote Code Execution Vulnerability'.",
     "cve_published": "2020-06-09",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-1350",
@@ -25726,7 +25726,7 @@
     ],
     "cve_description": "A remote code execution vulnerability exists in Windows Domain Name System servers when they fail to properly handle requests, aka 'Windows DNS Server Remote Code Execution Vulnerability'.",
     "cve_published": "2020-07-14",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-1464",
@@ -25797,7 +25797,7 @@
     ],
     "cve_description": "A spoofing vulnerability exists when Windows incorrectly validates file signatures. An attacker who successfully exploited this vulnerability could bypass security features and load improperly signed files. In an attack scenario, an attacker could bypass security features intended to prevent improperly signed files from being loaded. The update addresses the vulnerability by correcting how Windows validates file signatures.",
     "cve_published": "2020-08-17",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-1472",
@@ -25878,7 +25878,7 @@
     ],
     "cve_description": "An elevation of privilege vulnerability exists when an attacker establishes a vulnerable Netlogon secure channel connection to a domain controller, using the Netlogon Remote Protocol (MS-NRPC). An attacker who successfully exploited the vulnerability could run a specially crafted application on a device on the network. To exploit the vulnerability, an unauthenticated attacker would be required to use MS-NRPC to connect to a domain controller to obtain domain administrator access. Microsoft is addressing the vulnerability in a phased two-part rollout.",
     "cve_published": "2020-08-17",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-1596",
@@ -25935,7 +25935,7 @@
     ],
     "cve_description": "<p>A information disclosure vulnerability exists when TLS components use weak hash algorithms. An attacker who successfully exploited this vulnerability could obtain information to further compromise a users's encrypted transmission channel.</p> <p>To exploit the vulnerability, an attacker would have to conduct a man-in-the-middle attack.</p> <p>The update addresses the vulnerability by correcting how TLS components use hash algorithms.</p>",
     "cve_published": "2020-09-11",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-1938",
@@ -26001,7 +26001,7 @@
     ],
     "cve_description": "When using the Apache JServ Protocol (AJP), care must be taken when trusting incoming connections to Apache Tomcat. Tomcat treats AJP connections as having higher trust than, for example, a similar HTTP connection. If such connections are available to an attacker, they can be exploited in ways that may be surprising. In Apache Tomcat 9.0.0.M1 to 9.0.0.30, 8.5.0 to 8.5.50 and 7.0.0 to 7.0.99, Tomcat shipped with an AJP Connector enabled by default that listened on all configured IP addresses.",
     "cve_published": "2020-02-24",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-1968",
@@ -26054,7 +26054,7 @@
     ],
     "cve_description": "The Raccoon attack exploits a flaw in the TLS specification which can lead to an attacker being able to compute the pre-master secret in connections which have used a Diffie-Hellman (DH) based ciphersuite. In such a case this would result in the attacker being able to eavesdrop on all encrypted communications sent over that TLS connection. The attack can only be exploited if an implementation re-uses a DH secret across multiple TLS connections. Note that this issue only impacts DH ciphersuites and not ECDH ciphersuites.",
     "cve_published": "2020-09-09",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-2586",
@@ -26107,7 +26107,7 @@
     ],
     "cve_description": "Vulnerability in the Oracle Human Resources product of Oracle E-Business Suite (component: Hierarchy Diagrammers). Supported versions that are affected are 12.1.1-12.1.3 and 12.2.3-12.2.9. Easily exploitable vulnerability allows low privileged attacker with network access via HTTPS to compromise Oracle Human Resources. While the vulnerability is in Oracle Human Resources, attacks may significantly impact additional products.",
     "cve_published": "2020-01-15",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-2587",
@@ -26160,7 +26160,7 @@
     ],
     "cve_description": "Vulnerability in the Oracle Human Resources product of Oracle E-Business Suite (component: Hierarchy Diagrammers). Supported versions that are affected are 12.1.1-12.1.3 and 12.2.3-12.2.9. Easily exploitable vulnerability allows low privileged attacker with network access via HTTPS to compromise Oracle Human Resources. While the vulnerability is in Oracle Human Resources, attacks may significantly impact additional products.",
     "cve_published": "2020-01-15",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-3110",
@@ -28660,7 +28660,7 @@
     ],
     "cve_description": "Improper authorization in DSP process could allow unauthorized users to downgrade the library versions in SD820, SD821, SD820, QCS603, QCS605, SDA855, SA6155P, SA6145P, SA6155, SA6155P, SD855, SD 675, SD660, SD429, SD439",
     "cve_published": "2020-11-12",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-11896",
@@ -28718,7 +28718,7 @@
     ],
     "cve_description": "The Treck TCP/IP stack before 6.0.1.66 allows Remote Code Execution, related to IPv4 tunneling.",
     "cve_published": "2020-06-17",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-11897",
@@ -28776,7 +28776,7 @@
     ],
     "cve_description": "The Treck TCP/IP stack before 5.0.1.35 has an Out-of-Bounds Write via multiple malformed IPv6 packets.",
     "cve_published": "2020-06-17",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-11898",
@@ -28834,7 +28834,7 @@
     ],
     "cve_description": "The Treck TCP/IP stack before 6.0.1.66 improperly handles an IPv4/ICMPv4 Length Parameter Inconsistency, which might allow remote attackers to trigger an information leak.",
     "cve_published": "2020-06-17",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-11899",
@@ -28896,7 +28896,7 @@
     ],
     "cve_description": "The Treck TCP/IP stack before 6.0.1.66 has an IPv6 Out-of-bounds Read.",
     "cve_published": "2020-06-17",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-11900",
@@ -28953,7 +28953,7 @@
     ],
     "cve_description": "The Treck TCP/IP stack before 6.0.1.41 has an IPv4 tunneling Double Free.",
     "cve_published": "2020-06-17",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-11901",
@@ -29010,7 +29010,7 @@
     ],
     "cve_description": "The Treck TCP/IP stack before 6.0.1.66 allows Remote Code execution via a single invalid DNS response.",
     "cve_published": "2020-06-17",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-11902",
@@ -29067,7 +29067,7 @@
     ],
     "cve_description": "The Treck TCP/IP stack before 6.0.1.66 has an IPv6OverIPv4 tunneling Out-of-bounds Read.",
     "cve_published": "2020-06-17",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-11903",
@@ -29124,7 +29124,7 @@
     ],
     "cve_description": "The Treck TCP/IP stack before 6.0.1.28 has a DHCP Out-of-bounds Read.",
     "cve_published": "2020-06-17",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-11904",
@@ -29181,7 +29181,7 @@
     ],
     "cve_description": "The Treck TCP/IP stack before 6.0.1.66 has an Integer Overflow during Memory Allocation that causes an Out-of-Bounds Write.",
     "cve_published": "2020-06-17",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-11905",
@@ -29238,7 +29238,7 @@
     ],
     "cve_description": "The Treck TCP/IP stack before 6.0.1.66 has a DHCPv6 Out-of-bounds Read.",
     "cve_published": "2020-06-17",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-11906",
@@ -29295,7 +29295,7 @@
     ],
     "cve_description": "The Treck TCP/IP stack before 6.0.1.66 has an Ethernet Link Layer Integer Underflow.",
     "cve_published": "2020-06-17",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-11907",
@@ -29352,7 +29352,7 @@
     ],
     "cve_description": "The Treck TCP/IP stack before 6.0.1.66 improperly handles a Length Parameter Inconsistency in TCP.",
     "cve_published": "2020-06-17",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-11908",
@@ -29409,7 +29409,7 @@
     ],
     "cve_description": "The Treck TCP/IP stack before 4.7.1.27 mishandles '\\0' termination in DHCP.",
     "cve_published": "2020-06-17",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-11909",
@@ -29458,7 +29458,7 @@
     ],
     "cve_description": "The Treck TCP/IP stack before 6.0.1.66 has an IPv4 Integer Underflow.",
     "cve_published": "2020-06-17",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-11910",
@@ -29507,7 +29507,7 @@
     ],
     "cve_description": "The Treck TCP/IP stack before 6.0.1.66 has an ICMPv4 Out-of-bounds Read.",
     "cve_published": "2020-06-17",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-11911",
@@ -29564,7 +29564,7 @@
     ],
     "cve_description": "The Treck TCP/IP stack before 6.0.1.66 has Improper ICMPv4 Access Control.",
     "cve_published": "2020-06-17",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-11912",
@@ -29621,7 +29621,7 @@
     ],
     "cve_description": "The Treck TCP/IP stack before 6.0.1.66 has a TCP Out-of-bounds Read.",
     "cve_published": "2020-06-17",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-11913",
@@ -29678,7 +29678,7 @@
     ],
     "cve_description": "The Treck TCP/IP stack before 6.0.1.66 has an IPv6 Out-of-bounds Read.",
     "cve_published": "2020-06-17",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-11914",
@@ -29735,7 +29735,7 @@
     ],
     "cve_description": "The Treck TCP/IP stack before 6.0.1.66 has an ARP Out-of-bounds Read.",
     "cve_published": "2020-06-17",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-12119",
@@ -29792,7 +29792,7 @@
     ],
     "cve_description": "Ledger Live before 2.7.0 does not handle Bitcoin's Replace-By-Fee (RBF). It increases the user's balance with the value of an unconfirmed transaction as soon as it is received (before the transaction is confirmed) and does not decrease the balance when it is canceled. As a result, users are exposed to basic double spending attacks, amplified double spending attacks, and DoS attacks without user consent.",
     "cve_published": "2020-07-02",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-12351",
@@ -29855,7 +29855,7 @@
     ],
     "cve_description": "Improper input validation in BlueZ may allow an unauthenticated user to potentially enable escalation of privilege via adjacent access.",
     "cve_published": "2020-11-23",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-12351",
@@ -29917,7 +29917,7 @@
     ],
     "cve_description": "Improper input validation in BlueZ may allow an unauthenticated user to potentially enable escalation of privilege via adjacent access.",
     "cve_published": "2020-11-23",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-12352",
@@ -29980,7 +29980,7 @@
     ],
     "cve_description": "Improper access control in BlueZ may allow an unauthenticated user to potentially enable information disclosure via adjacent access.",
     "cve_published": "2020-11-23",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-12352",
@@ -30042,7 +30042,7 @@
     ],
     "cve_description": "Improper access control in BlueZ may allow an unauthenticated user to potentially enable information disclosure via adjacent access.",
     "cve_published": "2020-11-23",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-12413",
@@ -30096,7 +30096,7 @@
     ],
     "cve_description": "The Raccoon attack is a timing attack on DHE ciphersuites inherit in the TLS specification. To mitigate this vulnerability, Firefox disabled support for DHE ciphersuites.",
     "cve_published": "2023-02-16",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-12662",
@@ -30153,7 +30153,7 @@
     ],
     "cve_description": "Unbound before 1.10.1 has Insufficient Control of Network Message Volume, aka an \"NXNSAttack\" issue. This is triggered by random subdomains in the NSDNAME in NS records.",
     "cve_published": "2020-05-19",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-12695",
@@ -30211,7 +30211,7 @@
     ],
     "cve_description": "The Open Connectivity Foundation UPnP specification before 2020-04-17 does not forbid the acceptance of a subscription request with a delivery URL on a different network segment than the fully qualified event-subscription URL, aka the CallStranger issue.",
     "cve_published": "2020-06-08",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-12828",
@@ -30269,7 +30269,7 @@
     ],
     "cve_description": "An issue was discovered in AnchorFree VPN SDK before 1.3.3.218. The VPN SDK service takes certain executable locations over a socket bound to localhost. Binding to the socket and providing a path where a malicious executable file resides leads to executing the malicious executable file with SYSTEM privileges.",
     "cve_published": "2020-05-21",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-12965",
@@ -30329,7 +30329,7 @@
     ],
     "cve_description": "When combined with specific software sequences, AMD CPUs may transiently execute non-canonical loads and store using only the lower 48 address bits potentially resulting in data leakage.",
     "cve_published": "2022-02-04",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-12966",
@@ -30389,7 +30389,7 @@
     ],
     "cve_description": "AMD EPYC™ Processors contain an information disclosure vulnerability in the Secure Encrypted Virtualization with Encrypted State (SEV-ES) and Secure Encrypted Virtualization with Secure Nested Paging (SEV-SNP). A local authenticated attacker could potentially exploit this vulnerability leading to leaking guest data by the malicious hypervisor.",
     "cve_published": "2022-02-04",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-13593",
@@ -30446,7 +30446,7 @@
     ],
     "cve_description": "The Bluetooth Low Energy Secure Manager Protocol (SMP) implementation in Texas Instruments SimpleLink SIMPLELINK-CC2640R2-SDK through 2.2.3 allows the Diffie-Hellman check during the Secure Connection pairing to be skipped if the Link Layer encryption setup is performed earlier. An attacker in radio range can achieve arbitrary read/write access to protected GATT service data, cause a denial of service, or possibly control a device's function by establishing an encrypted session with an unauthenticated Long Term Key (LTK).",
     "cve_published": "2020-08-31",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-13594",
@@ -30503,7 +30503,7 @@
     ],
     "cve_description": "The Bluetooth Low Energy (BLE) controller implementation in Espressif ESP-IDF 4.2 and earlier (for ESP32 devices) does not properly restrict the channel map field of the connection request packet on reception, allowing attackers in radio range to cause a denial of service (crash) via a crafted packet.",
     "cve_published": "2020-08-31",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-13595",
@@ -30561,7 +30561,7 @@
     ],
     "cve_description": "The Bluetooth Low Energy (BLE) controller implementation in Espressif ESP-IDF 4.0 through 4.2 (for ESP32 devices) returns the wrong number of completed BLE packets and triggers a reachable assertion on the host stack when receiving a packet with an MIC failure. An attacker within radio range can silently trigger the assertion (which disables the target's BLE stack) by sending a crafted sequence of BLE packets.",
     "cve_published": "2020-08-31",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-13603",
@@ -30613,7 +30613,7 @@
     ],
     "cve_description": "Integer Overflow in memory allocating functions. Zephyr versions >= 1.14.2, >= 2.4.0 contain Integer Overflow or Wraparound (CWE-190). For more information, see https://github.com/zephyrproject-rtos/zephyr/security/advisories/GHSA-94vp-8gc2-rm45",
     "cve_published": "2021-05-24",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-13844",
@@ -30671,7 +30671,7 @@
     ],
     "cve_description": "Arm Armv8-A core implementations utilizing speculative execution past unconditional changes in control flow may allow unauthorized disclosure of information to an attacker with local user access via a side-channel analysis, aka \"straight-line speculation.\"",
     "cve_published": "2020-06-08",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-13984",
@@ -30728,7 +30728,7 @@
     ],
     "cve_description": "An issue was discovered in Contiki through 3.0. An infinite loop exists in the uIP TCP/IP stack component when processing IPv6 extension headers in ext_hdr_options_process in net/ipv6/uip6.c.",
     "cve_published": "2020-12-11",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-13985",
@@ -30785,7 +30785,7 @@
     ],
     "cve_description": "An issue was discovered in Contiki through 3.0. A memory corruption vulnerability exists in the uIP TCP/IP stack component when handling RPL extension headers of IPv6 network packets in rpl_remove_header in net/rpl/rpl-ext-header.c.",
     "cve_published": "2020-12-11",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-13986",
@@ -30842,7 +30842,7 @@
     ],
     "cve_description": "An issue was discovered in Contiki through 3.0. An infinite loop exists in the uIP TCP/IP stack component when handling RPL extension headers of IPv6 network packets in rpl_remove_header in net/rpl/rpl-ext-header.c.",
     "cve_published": "2020-12-11",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-13987",
@@ -30899,7 +30899,7 @@
     ],
     "cve_description": "An issue was discovered in Contiki through 3.0. An Out-of-Bounds Read vulnerability exists in the uIP TCP/IP Stack component when calculating the checksums for IP packets in upper_layer_chksum in net/ipv4/uip.c.",
     "cve_published": "2020-12-11",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-13988",
@@ -30956,7 +30956,7 @@
     ],
     "cve_description": "An issue was discovered in Contiki through 3.0. An Integer Overflow exists in the uIP TCP/IP Stack component when parsing TCP MSS options of IPv4 network packets in uip_process in net/ipv4/uip.c.",
     "cve_published": "2020-12-11",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-15157",
@@ -31009,7 +31009,7 @@
     ],
     "cve_description": "In containerd (an industry-standard container runtime) before version 1.2.14 there is a credential leaking vulnerability. If a container image manifest in the OCI Image format or Docker Image V2 Schema 2 format includes a URL for the location of a specific image layer (otherwise known as a “foreign layer”), the default containerd resolver will follow that URL to attempt to download it.",
     "cve_published": "2020-10-16",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-15415",
@@ -31089,7 +31089,7 @@
     ],
     "cve_description": "On DrayTek Vigor3900, Vigor2960, and Vigor300B devices before 1.5.1, cgi-bin/mainfunction.cgi/cvmcfgupload allows remote command execution via shell metacharacters in a filename when the text/x-python-script content type is used, a different issue than CVE-2020-14472.",
     "cve_published": "2020-06-30",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-15795",
@@ -31147,7 +31147,7 @@
     ],
     "cve_description": "A vulnerability has been identified in APOGEE PXC Compact (BACnet) (All versions < V3.5.5), APOGEE PXC Compact (P2 Ethernet) (All versions < V2.8.20), APOGEE PXC Modular (BACnet) (All versions < V3.5.5), APOGEE PXC Modular (P2 Ethernet) (All versions < V2.8.20), Nucleus NET (All versions < V5.2), Nucleus Source Code (Versions including affected DNS modules), TALON TC Compact (BACnet) (All versions < V3.5.5), TALON TC Modular (BACnet) (All versions < V3.5.5). The DNS domain name label parsing functionality does not properly validate the names in DNS-responses.",
     "cve_published": "2021-04-22",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-15802",
@@ -31205,7 +31205,7 @@
     ],
     "cve_description": "Devices supporting Bluetooth before 5.1 may allow man-in-the-middle attacks, aka BLURtooth. Cross Transport Key Derivation in Bluetooth Core Specification v4.2 and v5.0 may permit an unauthenticated user to establish a bonding with one transport, either LE or BR/EDR, and replace a bonding already established on the opposing transport, BR/EDR or LE, potentially overwriting an authenticated key with an unauthenticated key, or a key with greater entropy with one with less.",
     "cve_published": "2020-09-11",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-16043",
@@ -31265,7 +31265,7 @@
     ],
     "cve_description": "Insufficient data validation in networking in Google Chrome prior to 87.0.4280.141 allowed a remote attacker to bypass discretionary access control via malicious network traffic.",
     "cve_published": "2021-01-08",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-16898",
@@ -31323,7 +31323,7 @@
     ],
     "cve_description": "<p>A remote code execution vulnerability exists when the Windows TCP/IP stack improperly handles ICMPv6 Router Advertisement packets. An attacker who successfully exploited this vulnerability could gain the ability to execute code on the target server or client.</p> <p>To exploit this vulnerability, an attacker would have to send specially crafted ICMPv6 Router Advertisement packets to a remote Windows computer.</p> <p>The update addresses the vulnerability by correcting how the Windows TCP/IP stack handles ICMPv6 Router Advertisement packets.</p>",
     "cve_published": "2020-10-16",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-16899",
@@ -31380,7 +31380,7 @@
     ],
     "cve_description": "<p>A denial of service vulnerability exists when the Windows TCP/IP stack improperly handles ICMPv6 Router Advertisement packets. An attacker who successfully exploited this vulnerability could cause a target system to stop responding.</p> <p>To exploit this vulnerability, an attacker would have to send specially crafted ICMPv6 Router Advertisement packets to a remote Windows computer.",
     "cve_published": "2020-10-16",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-16938",
@@ -31433,7 +31433,7 @@
     ],
     "cve_description": "<p>An information disclosure vulnerability exists when the Windows kernel improperly handles objects in memory. An attacker who successfully exploited this vulnerability could obtain information to further compromise the user’s system.</p> <p>To exploit this vulnerability, an attacker would have to log on to an affected system and run a specially crafted application.",
     "cve_published": "2020-10-16",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-17049",
@@ -31490,7 +31490,7 @@
     ],
     "cve_description": "A security feature bypass vulnerability exists in the way Key Distribution Center (KDC) determines if a service ticket can be used for delegation via Kerberos Constrained Delegation (KCD). To exploit the vulnerability, a compromised service that is configured to use KCD could tamper with a service ticket that is not valid for delegation to force the KDC to accept it. The update addresses this vulnerability by changing how the KDC validates service tickets used with KCD.",
     "cve_published": "2020-11-11",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-17103",
@@ -31547,7 +31547,7 @@
     ],
     "cve_description": "Windows Cloud Files Mini Filter Driver Elevation of Privilege Vulnerability",
     "cve_published": "2020-12-09",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-17437",
@@ -31604,7 +31604,7 @@
     ],
     "cve_description": "An issue was discovered in uIP 1.0, as used in Contiki 3.0 and other products. When the Urgent flag is set in a TCP packet, and the stack is configured to ignore the urgent data, the stack attempts to use the value of the Urgent pointer bytes to separate the Urgent data from the normal data, by calculating the offset at which the normal data should be present in the global buffer. However, the length of this offset is not checked; therefore, for large values of the Urgent pointer bytes, the data pointer can point to memory that is way beyond the data buffer in uip_process in uip.c.",
     "cve_published": "2020-12-11",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-17438",
@@ -31661,7 +31661,7 @@
     ],
     "cve_description": "An issue was discovered in uIP 1.0, as used in Contiki 3.0 and other products. The code that reassembles fragmented packets fails to properly validate the total length of an incoming packet specified in its IP header, as well as the fragmentation offset value specified in the IP header.",
     "cve_published": "2020-12-11",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-17439",
@@ -31718,7 +31718,7 @@
     ],
     "cve_description": "An issue was discovered in uIP 1.0, as used in Contiki 3.0 and other products. The code that parses incoming DNS packets does not validate that the incoming DNS replies match outgoing DNS queries in newdata() in resolv.c. Also, arbitrary DNS replies are parsed if there was any outgoing DNS query with a transaction ID that matches the transaction ID of an incoming reply. Provided that the default DNS cache is quite small (only four records) and that the transaction ID has a very limited set of values that is quite easy to guess, this can lead to DNS cache poisoning.",
     "cve_published": "2020-12-11",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-17440",
@@ -31775,7 +31775,7 @@
     ],
     "cve_description": "An issue was discovered in uIP 1.0, as used in Contiki 3.0 and other products. The code that parses incoming DNS packets does not validate that domain names present in the DNS responses have '\\0' termination. This results in errors when calculating the offset of the pointer that jumps over domain name bytes in DNS response packets when a name lacks this termination, and eventually leads to dereferencing the pointer at an invalid/arbitrary address, within newdata() and parse_name() in resolv.c.",
     "cve_published": "2020-12-11",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-17441",
@@ -31832,7 +31832,7 @@
     ],
     "cve_description": "An issue was discovered in picoTCP 1.7.0. The code for processing the IPv6 headers does not validate whether the IPv6 payload length field is equal to the actual size of the payload, which leads to an Out-of-Bounds read during the ICMPv6 checksum calculation, resulting in either Denial-of-Service or Information Disclosure. This affects pico_ipv6_extension_headers and pico_checksum_adder (in pico_ipv6.c and pico_frame.c).",
     "cve_published": "2020-12-11",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-17442",
@@ -31889,7 +31889,7 @@
     ],
     "cve_description": "An issue was discovered in picoTCP 1.7.0. The code for parsing the hop-by-hop IPv6 extension headers does not validate the bounds of the extension header length value, which may result in Integer Wraparound. Therefore, a crafted extension header length value may cause Denial-of-Service because it affects the loop in which the extension headers are parsed in pico_ipv6_process_hopbyhop() in pico_ipv6.c.",
     "cve_published": "2020-12-11",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-17443",
@@ -31946,7 +31946,7 @@
     ],
     "cve_description": "An issue was discovered in picoTCP 1.7.0. The code for creating an ICMPv6 echo replies doesn't check whether the ICMPv6 echo request packet's size is shorter than 8 bytes. If the size of the incoming ICMPv6 request packet is shorter than this, the operation that calculates the size of the ICMPv6 echo replies has an integer wrap around, leading to memory corruption and, eventually, Denial-of-Service in pico_icmp6_send_echoreply_not_frag in pico_icmp6.c.",
     "cve_published": "2020-12-11",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-17444",
@@ -32003,7 +32003,7 @@
     ],
     "cve_description": "An issue was discovered in picoTCP 1.7.0. The routine for processing the next header field (and deducing whether the IPv6 extension headers are valid) doesn't check whether the header extension length field would overflow. Therefore, if it wraps around to zero, iterating through the extension headers will not increment the current data pointer. This leads to an infinite loop and Denial-of-Service in pico_ipv6_check_headers_sequence() in pico_ipv6.c.",
     "cve_published": "2020-12-11",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-17445",
@@ -32060,7 +32060,7 @@
     ],
     "cve_description": "An issue was discovered in picoTCP 1.7.0. The code for processing the IPv6 destination options does not check for a valid length of the destination options header. This results in an Out-of-Bounds Read, and, depending on the memory protection mechanism, this may result in Denial-of-Service in pico_ipv6_process_destopt() in pico_ipv6.c.",
     "cve_published": "2020-12-11",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-17467",
@@ -32117,7 +32117,7 @@
     ],
     "cve_description": "An issue was discovered in FNET through 4.6.4. The code for processing the hostname from an LLMNR request doesn't check for '\\0' termination. Therefore, the deduced length of the hostname doesn't reflect the correct length of the actual data. This may lead to Information Disclosure in _fnet_llmnr_poll in fnet_llmnr.c during a response to a malicious request of the DNS class IN.",
     "cve_published": "2020-12-11",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-17468",
@@ -32174,7 +32174,7 @@
     ],
     "cve_description": "An issue was discovered in FNET through 4.6.4. The code for processing the hop-by-hop header (in the IPv6 extension headers) doesn't check for a valid length of an extension header, and therefore an out-of-bounds read can occur in _fnet_ip6_ext_header_handler_options in fnet_ip6.c, leading to Denial-of-Service.",
     "cve_published": "2020-12-11",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-17469",
@@ -32231,7 +32231,7 @@
     ],
     "cve_description": "An issue was discovered in FNET through 4.6.4. The code for IPv6 fragment reassembly tries to access a previous fragment starting from a network incoming fragment that still doesn't have a reference to the previous one (which supposedly resides in the reassembly list). When faced with an incoming fragment that belongs to a non-empty fragment list, IPv6 reassembly must check that there are no empty holes between the fragments: this leads to an uninitialized pointer dereference in _fnet_ip6_reassembly in fnet_ip6.c, and causes Denial-of-Service.",
     "cve_published": "2020-12-11",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-17470",
@@ -32288,7 +32288,7 @@
     ],
     "cve_description": "An issue was discovered in FNET through 4.6.4. The code that initializes the DNS client interface structure does not set sufficiently random transaction IDs (they are always set to 1 in _fnet_dns_poll in fnet_dns.c). This significantly simplifies DNS cache poisoning attacks.",
     "cve_published": "2020-12-11",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-24334",
@@ -32345,7 +32345,7 @@
     ],
     "cve_description": "The code that processes DNS responses in uIP through 1.0, as used in Contiki and Contiki-NG, does not check whether the number of responses specified in the DNS packet header corresponds to the response data available in the DNS packet, leading to an out-of-bounds read and Denial-of-Service in resolv.c.",
     "cve_published": "2020-12-11",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-24335",
@@ -32402,7 +32402,7 @@
     ],
     "cve_description": "An issue was discovered in uIP through 1.0, as used in Contiki and Contiki-NG. Domain name parsing lacks bounds checks, allowing an attacker to corrupt memory with crafted DNS packets.",
     "cve_published": "2021-02-02",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-24336",
@@ -32460,7 +32460,7 @@
     ],
     "cve_description": "An issue was discovered in Contiki through 3.0 and Contiki-NG through 4.5. The code for parsing Type A domain name answers in ip64-dns64.c doesn't verify whether the address in the answer's length is sane. Therefore, when copying an address of an arbitrary length, a buffer overflow can occur. This bug can be exploited whenever NAT64 is enabled.",
     "cve_published": "2020-12-11",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-24337",
@@ -32517,7 +32517,7 @@
     ],
     "cve_description": "An issue was discovered in picoTCP and picoTCP-NG through 1.7.0. When an unsupported TCP option with zero length is provided in an incoming TCP packet, it is possible to cause a Denial-of-Service by achieving an infinite loop in the code that parses TCP options, aka tcp_parse_options() in pico_tcp.c.",
     "cve_published": "2020-12-11",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-24338",
@@ -32575,7 +32575,7 @@
     ],
     "cve_description": "An issue was discovered in picoTCP through 1.7.0. The DNS domain name record decompression functionality in pico_dns_decompress_name() in pico_dns_common.c does not validate the compression pointer offset values with respect to the actual data present in a DNS response packet, causing out-of-bounds writes that lead to Denial-of-Service and Remote Code Execution.",
     "cve_published": "2020-12-11",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-24339",
@@ -32632,7 +32632,7 @@
     ],
     "cve_description": "An issue was discovered in picoTCP and picoTCP-NG through 1.7.0. The DNS domain name record decompression functionality in pico_dns_decompress_name() in pico_dns_common.c does not validate the compression pointer offset values with respect to the actual data present in a DNS response packet, causing out-of-bounds reads that lead to Denial-of-Service.",
     "cve_published": "2020-12-11",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-24340",
@@ -32689,7 +32689,7 @@
     ],
     "cve_description": "An issue was discovered in picoTCP and picoTCP-NG through 1.7.0. The code that processes DNS responses in pico_mdns_handle_data_as_answers_generic() in pico_mdns.c does not check whether the number of answers/responses specified in a DNS packet header corresponds to the response data available in the packet, leading to an out-of-bounds read, invalid pointer dereference, and Denial-of-Service.",
     "cve_published": "2020-12-11",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-24341",
@@ -32746,7 +32746,7 @@
     ],
     "cve_description": "An issue was discovered in picoTCP and picoTCP-NG through 1.7.0. The TCP input data processing function in pico_tcp.c does not validate the length of incoming TCP packets, which leads to an out-of-bounds read when assembling received packets into a data segment, eventually causing Denial-of-Service or an information leak.",
     "cve_published": "2020-12-11",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-24383",
@@ -32803,7 +32803,7 @@
     ],
     "cve_description": "An issue was discovered in FNET through 4.6.4. The code for processing resource records in mDNS queries doesn't check for proper '\\0' termination of the resource record name string, leading to an out-of-bounds read, and potentially causing information leak or Denial-or-Service.",
     "cve_published": "2020-12-11",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-24490",
@@ -32866,7 +32866,7 @@
     ],
     "cve_description": "Improper buffer restrictions in BlueZ may allow an unauthenticated user to potentially enable denial of service via adjacent access. This affects all Linux kernel versions that support BlueZ.",
     "cve_published": "2021-02-02",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-24490",
@@ -32928,7 +32928,7 @@
     ],
     "cve_description": "Improper buffer restrictions in BlueZ may allow an unauthenticated user to potentially enable denial of service via adjacent access. This affects all Linux kernel versions that support BlueZ.",
     "cve_published": "2021-02-02",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-24586",
@@ -32986,7 +32986,7 @@
     ],
     "cve_description": "The 802.11 standard that underpins Wi-Fi Protected Access (WPA, WPA2, and WPA3) and Wired Equivalent Privacy (WEP) doesn't require that received fragments be cleared from memory after (re)connecting to a network. Under the right circumstances, when another device sends fragmented frames encrypted using WEP, CCMP, or GCMP, this can be abused to inject arbitrary network packets and/or exfiltrate user data.",
     "cve_published": "2021-05-11",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-24587",
@@ -33044,7 +33044,7 @@
     ],
     "cve_description": "The 802.11 standard that underpins Wi-Fi Protected Access (WPA, WPA2, and WPA3) and Wired Equivalent Privacy (WEP) doesn't require that all fragments of a frame are encrypted under the same key. An adversary can abuse this to decrypt selected fragments when another device sends fragmented frames and the WEP, CCMP, or GCMP encryption key is periodically renewed.",
     "cve_published": "2021-05-11",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-24588",
@@ -33102,7 +33102,7 @@
     ],
     "cve_description": "The 802.11 standard that underpins Wi-Fi Protected Access (WPA, WPA2, and WPA3) and Wired Equivalent Privacy (WEP) doesn't require that the A-MSDU flag in the plaintext QoS header field is authenticated. Against devices that support receiving non-SSP A-MSDU frames (which is mandatory as part of 802.11n), an adversary can abuse this to inject arbitrary network packets.",
     "cve_published": "2021-05-11",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-25107",
@@ -33159,7 +33159,7 @@
     ],
     "cve_description": "An issue was discovered in the DNS implementation in Ethernut in Nut/OS 5.1. There is no check on whether a domain name has '\\0' termination. This may lead to successful Denial-of-Service, and possibly Remote Code Execution.",
     "cve_published": "2020-12-11",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-25108",
@@ -33216,7 +33216,7 @@
     ],
     "cve_description": "An issue was discovered in the DNS implementation in Ethernut in Nut/OS 5.1. The DNS response data length is not checked (it can be set to an arbitrary value from a packet). This may lead to successful Denial-of-Service, and possibly Remote Code Execution.",
     "cve_published": "2020-12-11",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-25109",
@@ -33273,7 +33273,7 @@
     ],
     "cve_description": "An issue was discovered in the DNS implementation in Ethernut in Nut/OS 5.1. The number of DNS queries/responses (set in a DNS header) is not checked against the data present. This may lead to successful Denial-of-Service, and possibly Remote Code Execution.",
     "cve_published": "2020-12-11",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-25110",
@@ -33330,7 +33330,7 @@
     ],
     "cve_description": "An issue was discovered in the DNS implementation in Ethernut in Nut/OS 5.1. The length byte of a domain name in a DNS query/response is not checked, and is used for internal memory operations. This may lead to successful Denial-of-Service, and possibly Remote Code Execution.",
     "cve_published": "2020-12-11",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-25111",
@@ -33388,7 +33388,7 @@
     ],
     "cve_description": "An issue was discovered in the IPv6 stack in Contiki through 3.0. There is an insufficient check for the IPv6 header length. This leads to Denial-of-Service and potential Remote Code Execution via a crafted ICMPv6 echo packet.",
     "cve_published": "2020-12-11",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-25112",
@@ -33445,7 +33445,7 @@
     ],
     "cve_description": "An issue was discovered in the IPv6 stack in Contiki through 3.0. There are inconsistent checks for IPv6 header extension lengths. This leads to Denial-of-Service and potential Remote Code Execution via a crafted ICMPv6 echo packet.",
     "cve_published": "2020-12-11",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-25176",
@@ -33497,7 +33497,7 @@
     ],
     "cve_description": "Some commands used by the Rockwell Automation ISaGRAF Runtime Versions 4.x and 5.x eXchange Layer (IXL) protocol perform various file operations in the file system. Since the parameter pointing to the file name is not checked for reserved characters, it is possible for a remote, unauthenticated attacker to traverse an application’s directory, which could lead to remote code execution.",
     "cve_published": "2022-03-18",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-25180",
@@ -33549,7 +33549,7 @@
     ],
     "cve_description": "Rockwell Automation ISaGRAF Runtime Versions 4.x and 5.x includes the functionality of setting a password that is required to execute privileged commands. The password value passed to ISaGRAF Runtime is the result of encryption performed with a fixed key value using the tiny encryption algorithm (TEA) on an entered or saved password. A remote, unauthenticated attacker could pass their own encrypted password to the ISaGRAF 5 Runtime, which may result in information disclosure on the device.",
     "cve_published": "2022-03-18",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-25182",
@@ -33601,7 +33601,7 @@
     ],
     "cve_description": "Rockwell Automation ISaGRAF Runtime Versions 4.x and 5.x searches for and loads DLLs as dynamic libraries. Uncontrolled loading of dynamic libraries could allow a local, unauthenticated attacker to execute arbitrary code. This vulnerability only affects ISaGRAF Runtime when running on Microsoft Windows systems.",
     "cve_published": "2022-03-18",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-25681",
@@ -33662,7 +33662,7 @@
     ],
     "cve_description": "A flaw was found in dnsmasq before version 2.83. A heap-based buffer overflow was discovered in the way RRSets are sorted before validating with DNSSEC data. An attacker on the network, who can forge DNS replies such as that they are accepted as valid, could use this flaw to cause a buffer overflow with arbitrary data in a heap memory segment, possibly executing code on the machine. The highest threat from this vulnerability is to data confidentiality and integrity as well as system availability.",
     "cve_published": "2021-01-20",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-25682",
@@ -33723,7 +33723,7 @@
     ],
     "cve_description": "A flaw was found in dnsmasq before 2.83. A buffer overflow vulnerability was discovered in the way dnsmasq extract names from DNS packets before validating them with DNSSEC data. An attacker on the network, who can create valid DNS replies, could use this flaw to cause an overflow with arbitrary data in a heap-allocated memory, possibly executing code on the machine. The flaw is in the rfc1035.c:extract_name() function, which writes data to the memory pointed by name assuming MAXDNAME*2 bytes are available in the buffer.",
     "cve_published": "2021-01-20",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-25683",
@@ -33784,7 +33784,7 @@
     ],
     "cve_description": "A flaw was found in dnsmasq before version 2.83. A heap-based buffer overflow was discovered in dnsmasq when DNSSEC is enabled and before it validates the received DNS entries. A remote attacker, who can create valid DNS replies, could use this flaw to cause an overflow in a heap-allocated memory. This flaw is caused by the lack of length checks in rfc1035.c:extract_name(), which could be abused to make the code execute memcpy() with a negative size in get_rdata() and cause a crash in dnsmasq, resulting in a denial of service.",
     "cve_published": "2021-01-20",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-25684",
@@ -33845,7 +33845,7 @@
     ],
     "cve_description": "A flaw was found in dnsmasq before version 2.83. When getting a reply from a forwarded query, dnsmasq checks in the forward.c:reply_query() if the reply destination address/port is used by the pending forwarded queries. However, it does not use the address/port to retrieve the exact forwarded query, substantially reducing the number of attempts an attacker on the network would have to perform to forge a reply and get it accepted by dnsmasq. This issue contrasts with RFC5452, which specifies a query's attributes that all must be used to match a reply.",
     "cve_published": "2021-01-20",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-25685",
@@ -33906,7 +33906,7 @@
     ],
     "cve_description": "A flaw was found in dnsmasq before version 2.83. When getting a reply from a forwarded query, dnsmasq checks in forward.c:reply_query(), which is the forwarded query that matches the reply, by only using a weak hash of the query name. Due to the weak hash (CRC32 when dnsmasq is compiled without DNSSEC, SHA-1 when it is) this flaw allows an off-path attacker to find several different domains all having the same hash, substantially reducing the number of attempts they would have to perform to forge a reply and get it accepted by dnsmasq.",
     "cve_published": "2021-01-20",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-25686",
@@ -33967,7 +33967,7 @@
     ],
     "cve_description": "A flaw was found in dnsmasq before version 2.83. When receiving a query, dnsmasq does not check for an existing pending request for the same name and forwards a new request. By default, a maximum of 150 pending queries can be sent to upstream servers, so there can be at most 150 queries for the same name. This flaw allows an off-path attacker on the network to substantially reduce the number of attempts that it would have to perform to forge a reply and have it accepted by dnsmasq. This issue is mentioned in the \"Birthday Attacks\" section of RFC5452.",
     "cve_published": "2021-01-20",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-25687",
@@ -34028,7 +34028,7 @@
     ],
     "cve_description": "A flaw was found in dnsmasq before version 2.83. A heap-based buffer overflow was discovered in dnsmasq when DNSSEC is enabled and before it validates the received DNS entries. This flaw allows a remote attacker, who can create valid DNS replies, to cause an overflow in a heap-allocated memory. This flaw is caused by the lack of length checks in rfc1035.c:extract_name(), which could be abused to make the code execute memcpy() with a negative size in sort_rrset() and cause a crash in dnsmasq, resulting in a denial of service. The highest threat from this vulnerability is to system availability.",
     "cve_published": "2021-01-20",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-25705",
@@ -34088,7 +34088,7 @@
     ],
     "cve_description": "A flaw in ICMP packets in the Linux kernel may allow an attacker to quickly scan open UDP ports. This flaw allows an off-path remote attacker to effectively bypass source port UDP randomization. Software that relies on UDP source port randomization are indirectly affected as well on the Linux Based Products (RUGGEDCOM RM1224: All versions between v5.0 and v6.4, SCALANCE M-800: All versions between v5.0 and v6.4, SCALANCE S615: All versions between v5.0 and v6.4, SCALANCE SC-600: All versions prior to v2.1.3, SCALANCE W1750D: v8.3.0.1, v8.6.0, and v8.7.0, SIMATIC Cloud Connect 7: All versions, …",
     "cve_published": "2020-11-17",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-25767",
@@ -34145,7 +34145,7 @@
     ],
     "cve_description": "An issue was discovered in HCC Embedded NicheStack IPv4 4.1. The dnc_copy_in routine for parsing DNS domain names does not check whether a domain name compression pointer is pointing within the bounds of the packet (e.g., forward compression pointer jumps are allowed), which leads to an Out-of-bounds Read, and a Denial-of-Service as a consequence.",
     "cve_published": "2021-08-18",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-25926",
@@ -34202,7 +34202,7 @@
     ],
     "cve_description": "The DNS client in InterNiche NicheStack TCP/IP 4.0.1 is affected by: Insufficient entropy in the DNS transaction id. The impact is: DNS cache poisoning (remote). The component is: dns_query_type(). The attack vector is: a specific DNS response packet.",
     "cve_published": "2021-08-18",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-25927",
@@ -34259,7 +34259,7 @@
     ],
     "cve_description": "The DNS feature in InterNiche NicheStack TCP/IP 4.0.1 is affected by: Out-of-bounds Read. The impact is: a denial of service (remote). The component is: DNS response processing in function: dns_upcall(). The attack vector is: a specific DNS response packet. The code does not check whether the number of queries/responses specified in the DNS packet header corresponds to the query/response data available in the DNS packet.",
     "cve_published": "2021-08-18",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-25928",
@@ -34317,7 +34317,7 @@
     ],
     "cve_description": "The DNS feature in InterNiche NicheStack TCP/IP 4.0.1 is affected by: Buffer Overflow. The impact is: execute arbitrary code (remote). The component is: DNS response processing functions: dns_upcall(), getoffset(), dnc_set_answer(). The attack vector is: a specific DNS response packet. The code does not check the \"response data length\" field of individual DNS answers, which may cause out-of-bounds read/write operations, leading to Information leak, Denial-or-Service, or Remote Code Execution, depending on the context.",
     "cve_published": "2021-08-18",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-26139",
@@ -34374,7 +34374,7 @@
     ],
     "cve_description": "An issue was discovered in the kernel in NetBSD 7.1. An Access Point (AP) forwards EAPOL frames to other clients even though the sender has not yet successfully authenticated to the AP. This might be abused in projected Wi-Fi networks to launch denial-of-service attacks against connected clients and makes it easier to exploit other vulnerabilities in connected clients.",
     "cve_published": "2021-05-11",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-26140",
@@ -34431,7 +34431,7 @@
     ],
     "cve_description": "An issue was discovered in the ALFA Windows 10 driver 6.1316.1209 for AWUS036H. The WEP, WPA, WPA2, and WPA3 implementations accept plaintext frames in a protected Wi-Fi network. An adversary can abuse this to inject arbitrary data frames independent of the network configuration.",
     "cve_published": "2021-05-11",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-26141",
@@ -34488,7 +34488,7 @@
     ],
     "cve_description": "An issue was discovered in the ALFA Windows 10 driver 6.1316.1209 for AWUS036H. The Wi-Fi implementation does not verify the Message Integrity Check (authenticity) of fragmented TKIP frames. An adversary can abuse this to inject and possibly decrypt packets in WPA or WPA2 networks that support the TKIP data-confidentiality protocol.",
     "cve_published": "2021-05-11",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-26142",
@@ -34545,7 +34545,7 @@
     ],
     "cve_description": "An issue was discovered in the kernel in OpenBSD 6.6. The WEP, WPA, WPA2, and WPA3 implementations treat fragmented frames as full frames. An adversary can abuse this to inject arbitrary network packets, independent of the network configuration.",
     "cve_published": "2021-05-11",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-26143",
@@ -34602,7 +34602,7 @@
     ],
     "cve_description": "An issue was discovered in the ALFA Windows 10 driver 1030.36.604 for AWUS036ACH. The WEP, WPA, WPA2, and WPA3 implementations accept fragmented plaintext frames in a protected Wi-Fi network. An adversary can abuse this to inject arbitrary data frames independent of the network configuration.",
     "cve_published": "2021-05-11",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-26144",
@@ -34659,7 +34659,7 @@
     ],
     "cve_description": "An issue was discovered on Samsung Galaxy S3 i9305 4.4.4 devices. The WEP, WPA, WPA2, and WPA3 implementations accept plaintext A-MSDU frames as long as the first 8 bytes correspond to a valid RFC1042 (i.e., LLC/SNAP) header for EAPOL. An adversary can abuse this to inject arbitrary network packets independent of the network configuration.",
     "cve_published": "2021-05-11",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-26145",
@@ -34716,7 +34716,7 @@
     ],
     "cve_description": "An issue was discovered on Samsung Galaxy S3 i9305 4.4.4 devices. The WEP, WPA, WPA2, and WPA3 implementations accept second (or subsequent) broadcast fragments even when sent in plaintext and process them as full unfragmented frames. An adversary can abuse this to inject arbitrary network packets independent of the network configuration.",
     "cve_published": "2021-05-11",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-26146",
@@ -34765,7 +34765,7 @@
     ],
     "cve_description": "An issue was discovered on Samsung Galaxy S3 i9305 4.4.4 devices. The WPA, WPA2, and WPA3 implementations reassemble fragments with non-consecutive packet numbers. An adversary can abuse this to exfiltrate selected fragments. This vulnerability is exploitable when another device sends fragmented frames and the WEP, CCMP, or GCMP data-confidentiality protocol is used. Note that WEP is vulnerable to this attack by design.",
     "cve_published": "2021-05-11",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-26147",
@@ -34822,7 +34822,7 @@
     ],
     "cve_description": "An issue was discovered in the Linux kernel 5.8.9. The WEP, WPA, WPA2, and WPA3 implementations reassemble fragments even though some of them were sent in plaintext. This vulnerability can be abused to inject packets and/or exfiltrate selected fragments when another device sends fragmented frames and the WEP, CCMP, or GCMP data-confidentiality protocol is used.",
     "cve_published": "2021-05-11",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-27009",
@@ -34880,7 +34880,7 @@
     ],
     "cve_description": "A vulnerability has been identified in APOGEE PXC Compact (BACnet) (All versions < V3.5.5), APOGEE PXC Compact (P2 Ethernet) (All versions < V2.8.20), APOGEE PXC Modular (BACnet) (All versions < V3.5.5), APOGEE PXC Modular (P2 Ethernet) (All versions < V2.8.20), Nucleus NET (All versions < V5.2), Nucleus Source Code (Versions including affected DNS modules), TALON TC Compact (BACnet) (All versions < V3.5.5), TALON TC Modular (BACnet) (All versions < V3.5.5). The DNS domain name record decompression functionality does not properly validate the pointer offset values.",
     "cve_published": "2021-04-22",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-27213",
@@ -34930,7 +34930,7 @@
     ],
     "cve_description": "An issue was discovered in Ethernut Nut/OS 5.1. The code that generates Initial Sequence Numbers (ISNs) for TCP connections derives the ISN from an insufficiently random source. As a result, an attacker may be able to determine the ISN of current and future TCP connections and either hijack existing ones or spoof future ones. While the ISN generator seems to adhere to RFC 793 (where a global 32-bit counter is incremented roughly every 4 microseconds), proper ISN generation should aim to follow at least the specifications outlined in RFC 6528.",
     "cve_published": "2023-10-10",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-27630",
@@ -34980,7 +34980,7 @@
     ],
     "cve_description": "In Silicon Labs uC/TCP-IP 3.6.0, TCP ISNs are improperly random.",
     "cve_published": "2023-10-10",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-27631",
@@ -35029,7 +35029,7 @@
     ],
     "cve_description": "In Oryx CycloneTCP 1.9.6, TCP ISNs are improperly random.",
     "cve_published": "2023-10-10",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-27632",
@@ -35086,7 +35086,7 @@
     ],
     "cve_description": "In SIMATIC MV400 family versions prior to v7.0.6, the ISN generator is initialized with a constant value and has constant increments. An attacker could predict and hijack TCP sessions.",
     "cve_published": "2021-03-10",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-27633",
@@ -35135,7 +35135,7 @@
     ],
     "cve_description": "In FNET 4.6.3, TCP ISNs are improperly random.",
     "cve_published": "2023-10-10",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-27634",
@@ -35184,7 +35184,7 @@
     ],
     "cve_description": "In Contiki 4.5, TCP ISNs are improperly random.",
     "cve_published": "2023-10-10",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-27635",
@@ -35233,7 +35233,7 @@
     ],
     "cve_description": "In PicoTCP 1.7.0, TCP ISNs are improperly random.",
     "cve_published": "2023-10-10",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-27636",
@@ -35282,7 +35282,7 @@
     ],
     "cve_description": "In Microchip MPLAB Net 3.6.1, TCP ISNs are improperly random.",
     "cve_published": "2023-10-10",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-27736",
@@ -35339,7 +35339,7 @@
     ],
     "cve_description": "A vulnerability has been identified in APOGEE PXC Compact (BACnet) (All versions < V3.5.5), APOGEE PXC Compact (P2 Ethernet) (All versions < V2.8.20), APOGEE PXC Modular (BACnet) (All versions < V3.5.5), APOGEE PXC Modular (P2 Ethernet) (All versions < V2.8.20), Nucleus NET (All versions), Nucleus ReadyStart V3 (All versions < V2017.02.3), Nucleus ReadyStart V4 (All versions < V4.1.0), Nucleus Source Code (Versions including affected DNS modules), SIMOTICS CONNECT 400 (All versions < V0.5.0.0), TALON TC Compact (BACnet) (All versions < V3.5.5), TALON TC Modular (BACnet) (All versions < …",
     "cve_published": "2021-04-22",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-27737",
@@ -35396,7 +35396,7 @@
     ],
     "cve_description": "A vulnerability has been identified in APOGEE PXC Compact (BACnet) (All versions < V3.5.5), APOGEE PXC Compact (P2 Ethernet) (All versions < V2.8.20), APOGEE PXC Modular (BACnet) (All versions < V3.5.5), APOGEE PXC Modular (P2 Ethernet) (All versions < V2.8.20), Nucleus NET (All versions), Nucleus ReadyStart V3 (All versions < V2017.02.3), Nucleus ReadyStart V4 (All versions < V4.1.0), Nucleus Source Code (Versions including affected DNS modules), SIMOTICS CONNECT 400 (All versions < V0.5.0.0), TALON TC Compact (BACnet) (All versions < V3.5.5), TALON TC Modular (BACnet) (All versions < …",
     "cve_published": "2021-04-22",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-27738",
@@ -35453,7 +35453,7 @@
     ],
     "cve_description": "A vulnerability has been identified in APOGEE PXC Compact (BACnet) (All versions < V3.5.5), APOGEE PXC Compact (P2 Ethernet) (All versions < V2.8.20), APOGEE PXC Modular (BACnet) (All versions < V3.5.5), APOGEE PXC Modular (P2 Ethernet) (All versions < V2.8.20), Nucleus NET (All versions), Nucleus ReadyStart V3 (All versions < V2017.02.3), Nucleus ReadyStart V4 (All versions < V4.1.0), Nucleus Source Code (Versions including affected DNS modules), SIMOTICS CONNECT 400 (All versions < V0.5.0.0), TALON TC Compact (BACnet) (All versions < V3.5.5), TALON TC Modular (BACnet) (All versions < …",
     "cve_published": "2021-04-22",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-28007",
@@ -35510,7 +35510,7 @@
     ],
     "cve_description": "Exim 4 before 4.94.2 allows Execution with Unnecessary Privileges. Because Exim operates as root in the log directory (owned by a non-root user), a symlink or hard link attack allows overwriting critical root-owned files anywhere on the filesystem.",
     "cve_published": "2021-05-06",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-28008",
@@ -35567,7 +35567,7 @@
     ],
     "cve_description": "Exim 4 before 4.94.2 allows Execution with Unnecessary Privileges. Because Exim operates as root in the spool directory (owned by a non-root user), an attacker can write to a /var/spool/exim4/input spool header file, in which a crafted recipient address can indirectly lead to command execution.",
     "cve_published": "2021-05-06",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-28009",
@@ -35624,7 +35624,7 @@
     ],
     "cve_description": "Exim 4 before 4.94.2 allows Integer Overflow to Buffer Overflow because get_stdinput allows unbounded reads that are accompanied by unbounded increases in a certain size variable. NOTE: exploitation may be impractical because of the execution time needed to overflow (multiple days).",
     "cve_published": "2021-05-06",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-28010",
@@ -35681,7 +35681,7 @@
     ],
     "cve_description": "Exim 4 before 4.94.2 allows Out-of-bounds Write because the main function, while setuid root, copies the current working directory pathname into a buffer that is too small (on some common platforms).",
     "cve_published": "2021-05-06",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-28011",
@@ -35738,7 +35738,7 @@
     ],
     "cve_description": "Exim 4 before 4.94.2 allows Heap-based Buffer Overflow in queue_run via two sender options: -R and -S. This may cause privilege escalation from exim to root.",
     "cve_published": "2021-05-06",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-28012",
@@ -35795,7 +35795,7 @@
     ],
     "cve_description": "Exim 4 before 4.94.2 allows Exposure of File Descriptor to Unintended Control Sphere because rda_interpret uses a privileged pipe that lacks a close-on-exec flag.",
     "cve_published": "2021-05-06",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-28013",
@@ -35852,7 +35852,7 @@
     ],
     "cve_description": "Exim 4 before 4.94.2 allows Heap-based Buffer Overflow because it mishandles \"-F '.('\" on the command line, and thus may allow privilege escalation from any user to root. This occurs because of the interpretation of negative sizes in strncpy.",
     "cve_published": "2021-05-06",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-28014",
@@ -35909,7 +35909,7 @@
     ],
     "cve_description": "Exim 4 before 4.94.2 allows Execution with Unnecessary Privileges. The -oP option is available to the exim user, and allows a denial of service because root-owned files can be overwritten.",
     "cve_published": "2021-05-06",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-28015",
@@ -35966,7 +35966,7 @@
     ],
     "cve_description": "Exim 4 before 4.94.2 has Improper Neutralization of Line Delimiters. Local users can alter the behavior of root processes because a recipient address can have a newline character.",
     "cve_published": "2021-05-06",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-28016",
@@ -36023,7 +36023,7 @@
     ],
     "cve_description": "Exim 4 before 4.94.2 allows an off-by-two Out-of-bounds Write because \"-F ''\" is mishandled by parse_fix_phrase.",
     "cve_published": "2021-05-06",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-28017",
@@ -36081,7 +36081,7 @@
     ],
     "cve_description": "Exim 4 before 4.94.2 allows Integer Overflow to Buffer Overflow in receive_add_recipient via an e-mail message with fifty million recipients. NOTE: remote exploitation may be difficult because of resource consumption.",
     "cve_published": "2021-05-06",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-28018",
@@ -36138,7 +36138,7 @@
     ],
     "cve_description": "Exim 4 before 4.94.2 allows Use After Free in smtp_reset in certain situations that may be common for builds with OpenSSL.",
     "cve_published": "2021-05-06",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-28019",
@@ -36195,7 +36195,7 @@
     ],
     "cve_description": "Exim 4 before 4.94.2 has Improper Initialization that can lead to recursion-based stack consumption or other consequences. This occurs because use of certain getc functions is mishandled when a client uses BDAT instead of DATA.",
     "cve_published": "2021-05-06",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-28020",
@@ -36252,7 +36252,7 @@
     ],
     "cve_description": "Exim 4 before 4.92 allows Integer Overflow to Buffer Overflow, in which an unauthenticated remote attacker can execute arbitrary code by leveraging the mishandling of continuation lines during header-length restriction.",
     "cve_published": "2021-05-06",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-28021",
@@ -36309,7 +36309,7 @@
     ],
     "cve_description": "Exim 4 before 4.94.2 has Improper Neutralization of Line Delimiters. An authenticated remote SMTP client can insert newline characters into a spool file (which indirectly leads to remote code execution as root) via AUTH= in a MAIL FROM command.",
     "cve_published": "2021-05-06",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-28022",
@@ -36366,7 +36366,7 @@
     ],
     "cve_description": "Exim 4 before 4.94.2 has Improper Restriction of Write Operations within the Bounds of a Memory Buffer. This occurs when processing name=value pairs within MAIL FROM and RCPT TO commands.",
     "cve_published": "2021-05-06",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-28023",
@@ -36423,7 +36423,7 @@
     ],
     "cve_description": "Exim 4 before 4.94.2 allows Out-of-bounds Read. smtp_setup_msg may disclose sensitive information from process memory to an unauthenticated SMTP client.",
     "cve_published": "2021-05-06",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-28024",
@@ -36480,7 +36480,7 @@
     ],
     "cve_description": "Exim 4 before 4.94.2 allows Buffer Underwrite that may result in unauthenticated remote attackers executing arbitrary commands, because smtp_ungetc was only intended to push back characters, but can actually push back non-character error codes such as EOF.",
     "cve_published": "2021-05-06",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-28025",
@@ -36537,7 +36537,7 @@
     ],
     "cve_description": "Exim 4 before 4.94.2 allows Out-of-bounds Read because pdkim_finish_bodyhash does not validate the relationship between sig->bodyhash.len and b->bh.len; thus, a crafted DKIM-Signature header might lead to a leak of sensitive information from process memory.",
     "cve_published": "2021-05-06",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-28026",
@@ -36594,7 +36594,7 @@
     ],
     "cve_description": "Exim 4 before 4.94.2 has Improper Neutralization of Line Delimiters, relevant in non-default configurations that enable Delivery Status Notification (DSN). Certain uses of ORCPT= can place a newline into a spool header file, and indirectly allow unauthenticated remote attackers to execute arbitrary commands as root.",
     "cve_published": "2021-05-06",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-28041",
@@ -36657,7 +36657,7 @@
     ],
     "cve_description": "The SIP ALG implementation on NETGEAR Nighthawk R7000 1.0.9.64_10.2.64 devices allows remote attackers to communicate with arbitrary TCP and UDP services on a victim's intranet machine, if the victim visits an attacker-controlled web site with a modern browser, aka NAT Slipstreaming. This occurs because the ALG takes action based on an IP packet with an initial REGISTER substring in the TCP data, and the correct intranet IP address in the subsequent Via header, without properly considering that connection progress and fragmentation affect the meaning of the packet data.",
     "cve_published": "2020-11-01",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-28388",
@@ -36714,7 +36714,7 @@
     ],
     "cve_description": "A vulnerability has been identified in APOGEE PXC Compact (BACnet) (All versions < V3.5.5), APOGEE PXC Compact (P2 Ethernet) (All versions < V2.8.20), APOGEE PXC Modular (BACnet) (All versions < V3.5.5), APOGEE PXC Modular (P2 Ethernet) (All versions < V2.8.20), Nucleus NET (All versions < V5.2), Nucleus ReadyStart V3 (All versions < V2012.12), Nucleus Source Code (All versions), PLUSCONTROL 1st Gen (All versions), TALON TC Compact (BACnet) (All versions < V3.5.5), TALON TC Modular (BACnet) (All versions < V3.5.5).",
     "cve_published": "2021-02-09",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2020-28895",
