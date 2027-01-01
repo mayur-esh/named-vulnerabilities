@@ -1,9 +1,9 @@
 {
   "note": "Written by scripts/coverage.py after each name leads run.",
-  "checked_at": "2027-01-01T07:47:31Z",
+  "checked_at": "2027-01-01T16:55:30Z",
   "garden": {
-    "names": 1372,
-    "same_name": 1079,
+    "names": 1374,
+    "same_name": 1081,
     "other_name_same_cve": 9,
     "left_out_on_purpose": 278,
     "gaps": 6
@@ -104,7 +104,7 @@
     }
   ],
   "only_ours": {
-    "count": 58,
+    "count": 56,
     "names": [
       "ArcaneDoor",
       "BadCam",
@@ -116,7 +116,6 @@
       "CHIMERA-FW",
       "CHIMERA-HW",
       "CoDe16",
-      "d0wnp0ur",
       "DARKLANTERN",
       "DoubleQlik",
       "Drupalgeddon 2.0",
@@ -132,7 +131,6 @@
       "GDM2ROOT",
       "Gitea2shell",
       "Glass Cage",
-      "glib*hit",
       "Hot Potato",
       "IISplice",
       "Kroki2Shell",
@@ -167,8 +165,8 @@
     ]
   },
   "since_dated": {
-    "ours_first": 1,
-    "same_day": 4,
+    "ours_first": 2,
+    "same_day": 5,
     "garden_first": 11,
     "garden_first_days": [
       4,
@@ -183,14 +181,12 @@
       1,
       1
     ],
-    "ours_only": 12,
+    "ours_only": 10,
     "ours_only_names": [
-      "d0wnp0ur",
       "Escape2Shell",
       "FakeReply",
       "frag8",
       "Gitea2shell",
-      "glib*hit",
       "IISplice",
       "Kroki2Shell",
       "movabletype2shell",
@@ -200,7 +196,7 @@
     ]
   },
   "garden_last_30_days": {
-    "names": 31,
+    "names": 33,
     "missing": [
       "Skill Rotsquatting",
       "GPUScope",
