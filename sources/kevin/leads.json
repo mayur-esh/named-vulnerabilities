@@ -1,0 +1,4903 @@
+{
+  "note": "Written by scripts/kevin_leads.py. Leads from KEVin's adversaries and malwareFamiles fields (stored from AlienVault OTX), not findings: a lead goes into a row only when a person finds a source that ties it to the CVE. Add a name to dismissed.json to stop it coming back.",
+  "source": "https://kevin.gtfkd.com",
+  "checked_at": "2027-01-01T13:01:34Z",
+  "kev_cves_asked": 201,
+  "kev_cves_not_answered": [],
+  "leads": [
+    {
+      "cve": "CVE-2014-4114",
+      "names": [
+        "SandWorm"
+      ],
+      "kind": "adversary",
+      "name": "Dropping Elephant",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2014-4114",
+      "names": [
+        "SandWorm"
+      ],
+      "kind": "adversary",
+      "name": "OilRig",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2014-6271",
+      "names": [
+        "Shellshock"
+      ],
+      "kind": "adversary",
+      "name": "Sea Turtle",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2016-5195",
+      "names": [
+        "DirtyCow"
+      ],
+      "kind": "adversary",
+      "name": "Lazarus Group",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2016-5195",
+      "names": [
+        "DirtyCow"
+      ],
+      "kind": "adversary",
+      "name": "FinSpy",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2016-5195",
+      "names": [
+        "DirtyCow"
+      ],
+      "kind": "adversary",
+      "name": "Outlaw",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2016-5195",
+      "names": [
+        "DirtyCow"
+      ],
+      "kind": "adversary",
+      "name": "Anunak",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2016-5195",
+      "names": [
+        "DirtyCow"
+      ],
+      "kind": "malware",
+      "name": "Trojan.linux.sshbrute",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2016-5195",
+      "names": [
+        "DirtyCow"
+      ],
+      "kind": "malware",
+      "name": "Backdoor.sh.shellbot",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2016-5195",
+      "names": [
+        "DirtyCow"
+      ],
+      "kind": "malware",
+      "name": "Coinminer.linux",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2016-5195",
+      "names": [
+        "DirtyCow"
+      ],
+      "kind": "malware",
+      "name": "Trojan.sh.malxmr",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2017-0005",
+      "names": [
+        "EpMe"
+      ],
+      "kind": "adversary",
+      "name": "APT31",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2017-0005",
+      "names": [
+        "EpMe"
+      ],
+      "kind": "malware",
+      "name": "Danderspritz",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2017-0005",
+      "names": [
+        "EpMe"
+      ],
+      "kind": "malware",
+      "name": "Epmo",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2017-0144",
+      "names": [
+        "EternalBlue"
+      ],
+      "kind": "adversary",
+      "name": "Lazarus Group",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2017-0144",
+      "names": [
+        "EternalBlue"
+      ],
+      "kind": "adversary",
+      "name": "InvisiMole Group",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2017-0144",
+      "names": [
+        "EternalBlue"
+      ],
+      "kind": "adversary",
+      "name": "Bluenoroff",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2017-0144",
+      "names": [
+        "EternalBlue"
+      ],
+      "kind": "adversary",
+      "name": "Emissary Panda",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2017-0144",
+      "names": [
+        "EternalBlue"
+      ],
+      "kind": "adversary",
+      "name": "WannaCry",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2017-0144",
+      "names": [
+        "EternalBlue"
+      ],
+      "kind": "malware",
+      "name": "Ramnit",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2017-0144",
+      "names": [
+        "EternalBlue"
+      ],
+      "kind": "malware",
+      "name": "Lemonduck",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2017-0144",
+      "names": [
+        "EternalBlue"
+      ],
+      "kind": "malware",
+      "name": "Win64/invisimole",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2017-0144",
+      "names": [
+        "EternalBlue"
+      ],
+      "kind": "malware",
+      "name": "Rudeminer",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2017-0144",
+      "names": [
+        "EternalBlue"
+      ],
+      "kind": "malware",
+      "name": "Win32/invisimole",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2017-0144",
+      "names": [
+        "EternalBlue"
+      ],
+      "kind": "malware",
+      "name": "Lemoncat",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2017-0144",
+      "names": [
+        "EternalBlue"
+      ],
+      "kind": "malware",
+      "name": "Blacksquid",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2017-0144",
+      "names": [
+        "EternalBlue"
+      ],
+      "kind": "malware",
+      "name": "Msil/pterodo",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2017-0144",
+      "names": [
+        "EternalBlue"
+      ],
+      "kind": "malware",
+      "name": "Gozi isfb",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2017-0144",
+      "names": [
+        "EternalBlue"
+      ],
+      "kind": "malware",
+      "name": "Lolsnif",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2017-0144",
+      "names": [
+        "EternalBlue"
+      ],
+      "kind": "malware",
+      "name": "Lucifer",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2017-0144",
+      "names": [
+        "EternalBlue"
+      ],
+      "kind": "malware",
+      "name": "Ursnif - s0386",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2017-0144",
+      "names": [
+        "EternalBlue"
+      ],
+      "kind": "malware",
+      "name": "Invisimole - s0260",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2017-0145",
+      "names": [
+        "EternalRomance"
+      ],
+      "kind": "adversary",
+      "name": "Lazarus Group",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2017-0145",
+      "names": [
+        "EternalRomance"
+      ],
+      "kind": "malware",
+      "name": "Rudeminer",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2017-0145",
+      "names": [
+        "EternalRomance"
+      ],
+      "kind": "malware",
+      "name": "Blacksquid",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2017-0145",
+      "names": [
+        "EternalRomance"
+      ],
+      "kind": "malware",
+      "name": "Lucifer",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2017-7269",
+      "names": [
+        "ExplodingCan"
+      ],
+      "kind": "adversary",
+      "name": "Lazarus Group",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2017-7269",
+      "names": [
+        "ExplodingCan"
+      ],
+      "kind": "malware",
+      "name": "China chopper - s0020",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2017-7269",
+      "names": [
+        "ExplodingCan"
+      ],
+      "kind": "malware",
+      "name": "Earthworm",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2017-7269",
+      "names": [
+        "ExplodingCan"
+      ],
+      "kind": "malware",
+      "name": "Iisspy",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2017-7269",
+      "names": [
+        "ExplodingCan"
+      ],
+      "kind": "malware",
+      "name": "Moriya",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2017-7269",
+      "names": [
+        "ExplodingCan"
+      ],
+      "kind": "malware",
+      "name": "Bouncer",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2017-7269",
+      "names": [
+        "ExplodingCan"
+      ],
+      "kind": "malware",
+      "name": "Termite",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2017-7494",
+      "names": [
+        "SambaCry / EternalRed"
+      ],
+      "kind": "malware",
+      "name": "Qsnatch",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2017-8291",
+      "names": [
+        "ghostbutt"
+      ],
+      "kind": "adversary",
+      "name": "Kimsuki",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2017-8291",
+      "names": [
+        "ghostbutt"
+      ],
+      "kind": "adversary",
+      "name": "RedEyes",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2017-8291",
+      "names": [
+        "ghostbutt"
+      ],
+      "kind": "adversary",
+      "name": "APT37",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2017-8291",
+      "names": [
+        "ghostbutt"
+      ],
+      "kind": "adversary",
+      "name": "Lazarus",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2017-8291",
+      "names": [
+        "ghostbutt"
+      ],
+      "kind": "adversary",
+      "name": "Lazarus Group",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2017-8291",
+      "names": [
+        "ghostbutt"
+      ],
+      "kind": "malware",
+      "name": "M2rat",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2017-8291",
+      "names": [
+        "ghostbutt"
+      ],
+      "kind": "malware",
+      "name": "Crat",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2018-7600",
+      "names": [
+        "Drupalgeddon 2.0"
+      ],
+      "kind": "adversary",
+      "name": "Sea Turtle",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2018-7600",
+      "names": [
+        "Drupalgeddon 2.0"
+      ],
+      "kind": "malware",
+      "name": "Rudeminer",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2018-7600",
+      "names": [
+        "Drupalgeddon 2.0"
+      ],
+      "kind": "malware",
+      "name": "Blacksquid",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2018-7600",
+      "names": [
+        "Drupalgeddon 2.0"
+      ],
+      "kind": "malware",
+      "name": "Lucifer",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2019-0211",
+      "names": [
+        "CARPE (DIEM)"
+      ],
+      "kind": "adversary",
+      "name": "UNC2903",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2019-0211",
+      "names": [
+        "CARPE (DIEM)"
+      ],
+      "kind": "malware",
+      "name": "Unc2903",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2019-0708",
+      "names": [
+        "BlueKeep"
+      ],
+      "kind": "adversary",
+      "name": "InvisiMole Group",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2019-0708",
+      "names": [
+        "BlueKeep"
+      ],
+      "kind": "adversary",
+      "name": "Cyber-Partisans",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2019-0708",
+      "names": [
+        "BlueKeep"
+      ],
+      "kind": "malware",
+      "name": "Redeemer",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2019-0708",
+      "names": [
+        "BlueKeep"
+      ],
+      "kind": "malware",
+      "name": "Slapstick",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2019-0708",
+      "names": [
+        "BlueKeep"
+      ],
+      "kind": "malware",
+      "name": "Lemoncat",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2019-0708",
+      "names": [
+        "BlueKeep"
+      ],
+      "kind": "malware",
+      "name": "Ramnit",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2019-0708",
+      "names": [
+        "BlueKeep"
+      ],
+      "kind": "malware",
+      "name": "Win32/invisimole",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2019-0708",
+      "names": [
+        "BlueKeep"
+      ],
+      "kind": "malware",
+      "name": "Icedid",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2019-0708",
+      "names": [
+        "BlueKeep"
+      ],
+      "kind": "malware",
+      "name": "Mimikatz - s0002",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2019-0708",
+      "names": [
+        "BlueKeep"
+      ],
+      "kind": "malware",
+      "name": "Mirai",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2019-0708",
+      "names": [
+        "BlueKeep"
+      ],
+      "kind": "malware",
+      "name": "Beastmode",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2019-0708",
+      "names": [
+        "BlueKeep"
+      ],
+      "kind": "malware",
+      "name": "Lemonduck",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2019-0708",
+      "names": [
+        "BlueKeep"
+      ],
+      "kind": "malware",
+      "name": "Invisimole - s0260",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2019-0708",
+      "names": [
+        "BlueKeep"
+      ],
+      "kind": "malware",
+      "name": "Rollcoast",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2019-0708",
+      "names": [
+        "BlueKeep"
+      ],
+      "kind": "malware",
+      "name": "Msil/pterodo",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2019-0708",
+      "names": [
+        "BlueKeep"
+      ],
+      "kind": "malware",
+      "name": "Win64/invisimole",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2019-0708",
+      "names": [
+        "BlueKeep"
+      ],
+      "kind": "malware",
+      "name": "Lemonstick",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2019-0708",
+      "names": [
+        "BlueKeep"
+      ],
+      "kind": "malware",
+      "name": "Vohuk",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2019-0708",
+      "names": [
+        "BlueKeep"
+      ],
+      "kind": "malware",
+      "name": "Nyx",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2019-0708",
+      "names": [
+        "BlueKeep"
+      ],
+      "kind": "malware",
+      "name": "Oksolo",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2019-10149",
+      "names": [
+        "The Return of the WIZard"
+      ],
+      "kind": "adversary",
+      "name": "Berserk Bear",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2019-10149",
+      "names": [
+        "The Return of the WIZard"
+      ],
+      "kind": "adversary",
+      "name": "Sandworm",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2019-2215",
+      "names": [
+        "Bad Binder",
+        "Qu1ckR00t"
+      ],
+      "kind": "adversary",
+      "name": "SideWinder",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2019-2215",
+      "names": [
+        "Bad Binder",
+        "Qu1ckR00t"
+      ],
+      "kind": "adversary",
+      "name": "Outlaw",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2019-2215",
+      "names": [
+        "Bad Binder",
+        "Qu1ckR00t"
+      ],
+      "kind": "malware",
+      "name": "Coinminer.linux",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2019-2215",
+      "names": [
+        "Bad Binder",
+        "Qu1ckR00t"
+      ],
+      "kind": "malware",
+      "name": "Trojan.linux.sshbrute",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2019-2215",
+      "names": [
+        "Bad Binder",
+        "Qu1ckR00t"
+      ],
+      "kind": "malware",
+      "name": "Trojan.sh.malxmr",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2019-2215",
+      "names": [
+        "Bad Binder",
+        "Qu1ckR00t"
+      ],
+      "kind": "malware",
+      "name": "Backdoor.sh.shellbot",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2019-8605",
+      "names": [
+        "SockPuppet"
+      ],
+      "kind": "malware",
+      "name": "Lightspy",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2019-8605",
+      "names": [
+        "SockPuppet"
+      ],
+      "kind": "malware",
+      "name": "Dmsspy",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2020-1472",
+      "names": [
+        "Zerologon"
+      ],
+      "kind": "adversary",
+      "name": "Graphite",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2020-1472",
+      "names": [
+        "Zerologon"
+      ],
+      "kind": "adversary",
+      "name": "Cadet Blizzard",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2020-1472",
+      "names": [
+        "Zerologon"
+      ],
+      "kind": "adversary",
+      "name": "Cuba",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2020-1472",
+      "names": [
+        "Zerologon"
+      ],
+      "kind": "malware",
+      "name": "Colddraw",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2020-1472",
+      "names": [
+        "Zerologon"
+      ],
+      "kind": "malware",
+      "name": "Bughatch",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2020-1472",
+      "names": [
+        "Zerologon"
+      ],
+      "kind": "malware",
+      "name": "Cuba",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2020-1472",
+      "names": [
+        "Zerologon"
+      ],
+      "kind": "malware",
+      "name": "Pupykatz",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2020-1472",
+      "names": [
+        "Zerologon"
+      ],
+      "kind": "malware",
+      "name": "Ketrican",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2020-1472",
+      "names": [
+        "Zerologon"
+      ],
+      "kind": "malware",
+      "name": "Flea",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2020-1472",
+      "names": [
+        "Zerologon"
+      ],
+      "kind": "malware",
+      "name": "Fidel",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2020-1472",
+      "names": [
+        "Zerologon"
+      ],
+      "kind": "malware",
+      "name": "Cobalt strike",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2020-1472",
+      "names": [
+        "Zerologon"
+      ],
+      "kind": "malware",
+      "name": "Graphican",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2020-15415",
+      "names": [
+        "DRAY:BREAK"
+      ],
+      "kind": "malware",
+      "name": "Mirai",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2020-15415",
+      "names": [
+        "DRAY:BREAK"
+      ],
+      "kind": "malware",
+      "name": "V3g4",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2020-1938",
+      "names": [
+        "Ghostcat"
+      ],
+      "kind": "malware",
+      "name": "Bifrost",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2020-8515",
+      "names": [
+        "DRAY:BREAK"
+      ],
+      "kind": "malware",
+      "name": "V3g4",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2020-8515",
+      "names": [
+        "DRAY:BREAK"
+      ],
+      "kind": "malware",
+      "name": "Smargaft",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2020-8515",
+      "names": [
+        "DRAY:BREAK"
+      ],
+      "kind": "malware",
+      "name": "Hoaxcalls",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2020-8515",
+      "names": [
+        "DRAY:BREAK"
+      ],
+      "kind": "malware",
+      "name": "Gafgyt",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2020-8515",
+      "names": [
+        "DRAY:BREAK"
+      ],
+      "kind": "malware",
+      "name": "Mirai",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2020-8515",
+      "names": [
+        "DRAY:BREAK"
+      ],
+      "kind": "malware",
+      "name": "Bigviktor",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-1675",
+      "names": [
+        "PrintNightmare"
+      ],
+      "kind": "adversary",
+      "name": "Vice Society",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-1675",
+      "names": [
+        "PrintNightmare"
+      ],
+      "kind": "adversary",
+      "name": "You Dun",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-1675",
+      "names": [
+        "PrintNightmare"
+      ],
+      "kind": "adversary",
+      "name": "Magniber",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-1675",
+      "names": [
+        "PrintNightmare"
+      ],
+      "kind": "adversary",
+      "name": "Mustang Panda",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-1675",
+      "names": [
+        "PrintNightmare"
+      ],
+      "kind": "adversary",
+      "name": "Kimsuky",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-1675",
+      "names": [
+        "PrintNightmare"
+      ],
+      "kind": "malware",
+      "name": "C++ milum",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-1675",
+      "names": [
+        "PrintNightmare"
+      ],
+      "kind": "malware",
+      "name": "Hellokitty",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-1675",
+      "names": [
+        "PrintNightmare"
+      ],
+      "kind": "malware",
+      "name": "Wildpressure",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-1675",
+      "names": [
+        "PrintNightmare"
+      ],
+      "kind": "malware",
+      "name": "Zeppelin",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-1675",
+      "names": [
+        "PrintNightmare"
+      ],
+      "kind": "malware",
+      "name": "Mimikatz - s0002",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-1675",
+      "names": [
+        "PrintNightmare"
+      ],
+      "kind": "malware",
+      "name": "Whatreg",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-1675",
+      "names": [
+        "PrintNightmare"
+      ],
+      "kind": "malware",
+      "name": "Appleseed - s0622",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-1675",
+      "names": [
+        "PrintNightmare"
+      ],
+      "kind": "malware",
+      "name": "Vbscript",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-1675",
+      "names": [
+        "PrintNightmare"
+      ],
+      "kind": "malware",
+      "name": "Magniber",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-1675",
+      "names": [
+        "PrintNightmare"
+      ],
+      "kind": "malware",
+      "name": "Pebbledash",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-1675",
+      "names": [
+        "PrintNightmare"
+      ],
+      "kind": "malware",
+      "name": "Gapac",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-1675",
+      "names": [
+        "PrintNightmare"
+      ],
+      "kind": "malware",
+      "name": "Mobok",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-1675",
+      "names": [
+        "PrintNightmare"
+      ],
+      "kind": "malware",
+      "name": "Cobalt strike",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-1675",
+      "names": [
+        "PrintNightmare"
+      ],
+      "kind": "malware",
+      "name": "Nukesped",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-1675",
+      "names": [
+        "PrintNightmare"
+      ],
+      "kind": "malware",
+      "name": "Lockbit",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-1675",
+      "names": [
+        "PrintNightmare"
+      ],
+      "kind": "malware",
+      "name": "Triada",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-26855",
+      "names": [
+        "ProxyLogon"
+      ],
+      "kind": "adversary",
+      "name": "Manic Menagerie",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-26855",
+      "names": [
+        "ProxyLogon"
+      ],
+      "kind": "adversary",
+      "name": "TGR-STA-0043",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-26855",
+      "names": [
+        "ProxyLogon"
+      ],
+      "kind": "adversary",
+      "name": "Earth Estries",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-26855",
+      "names": [
+        "ProxyLogon"
+      ],
+      "kind": "adversary",
+      "name": "APT41",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-26855",
+      "names": [
+        "ProxyLogon"
+      ],
+      "kind": "malware",
+      "name": "Demodex",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-26855",
+      "names": [
+        "ProxyLogon"
+      ],
+      "kind": "malware",
+      "name": "Stealthmutant",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-26855",
+      "names": [
+        "ProxyLogon"
+      ],
+      "kind": "malware",
+      "name": "Cobalt strike - s0154",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-26855",
+      "names": [
+        "ProxyLogon"
+      ],
+      "kind": "malware",
+      "name": "Moudoor",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-26855",
+      "names": [
+        "ProxyLogon"
+      ],
+      "kind": "malware",
+      "name": "Mydoor",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-26855",
+      "names": [
+        "ProxyLogon"
+      ],
+      "kind": "malware",
+      "name": "Sweetspecter",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-26855",
+      "names": [
+        "ProxyLogon"
+      ],
+      "kind": "malware",
+      "name": "Manic menagerie",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-26855",
+      "names": [
+        "ProxyLogon"
+      ],
+      "kind": "malware",
+      "name": "Sparrowdoor",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-26855",
+      "names": [
+        "ProxyLogon"
+      ],
+      "kind": "malware",
+      "name": "Tunnelspecter",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-26855",
+      "names": [
+        "ProxyLogon"
+      ],
+      "kind": "malware",
+      "name": "Gh0st rat - s0032",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-26855",
+      "names": [
+        "ProxyLogon"
+      ],
+      "kind": "malware",
+      "name": "Ghostspider",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-26855",
+      "names": [
+        "ProxyLogon"
+      ],
+      "kind": "malware",
+      "name": "Crowdoor",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-26855",
+      "names": [
+        "ProxyLogon"
+      ],
+      "kind": "malware",
+      "name": "Snappybee",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-26855",
+      "names": [
+        "ProxyLogon"
+      ],
+      "kind": "malware",
+      "name": "Stealthvector",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-26855",
+      "names": [
+        "ProxyLogon"
+      ],
+      "kind": "malware",
+      "name": "Scramblecross",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-26855",
+      "names": [
+        "ProxyLogon"
+      ],
+      "kind": "malware",
+      "name": "Masol rat",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-27065",
+      "names": [
+        "ProxyLogon"
+      ],
+      "kind": "adversary",
+      "name": "Earth Estries",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-27065",
+      "names": [
+        "ProxyLogon"
+      ],
+      "kind": "malware",
+      "name": "Snappybee",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-27065",
+      "names": [
+        "ProxyLogon"
+      ],
+      "kind": "malware",
+      "name": "Sparrowdoor",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-27065",
+      "names": [
+        "ProxyLogon"
+      ],
+      "kind": "malware",
+      "name": "Crowdoor",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-27065",
+      "names": [
+        "ProxyLogon"
+      ],
+      "kind": "malware",
+      "name": "Masol rat",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-27065",
+      "names": [
+        "ProxyLogon"
+      ],
+      "kind": "malware",
+      "name": "Ghostspider",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-27065",
+      "names": [
+        "ProxyLogon"
+      ],
+      "kind": "malware",
+      "name": "Demodex",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-31196",
+      "names": [
+        "ProxyOracle"
+      ],
+      "kind": "adversary",
+      "name": "IRGC",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-31207",
+      "names": [
+        "ProxyShell"
+      ],
+      "kind": "adversary",
+      "name": "FIN7",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-31207",
+      "names": [
+        "ProxyShell"
+      ],
+      "kind": "adversary",
+      "name": "APT40",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-31207",
+      "names": [
+        "ProxyShell"
+      ],
+      "kind": "malware",
+      "name": "Sprysocks",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-31207",
+      "names": [
+        "ProxyShell"
+      ],
+      "kind": "malware",
+      "name": "Avneutralizer",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-31207",
+      "names": [
+        "ProxyShell"
+      ],
+      "kind": "malware",
+      "name": "Powertrash",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-31207",
+      "names": [
+        "ProxyShell"
+      ],
+      "kind": "malware",
+      "name": "Earth lusca",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-31207",
+      "names": [
+        "ProxyShell"
+      ],
+      "kind": "malware",
+      "name": "Derusbi",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-31207",
+      "names": [
+        "ProxyShell"
+      ],
+      "kind": "malware",
+      "name": "Diceloader",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-31207",
+      "names": [
+        "ProxyShell"
+      ],
+      "kind": "malware",
+      "name": "Windows",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-31207",
+      "names": [
+        "ProxyShell"
+      ],
+      "kind": "malware",
+      "name": "Cobalt strike",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-31207",
+      "names": [
+        "ProxyShell"
+      ],
+      "kind": "malware",
+      "name": "Trochilus",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-31207",
+      "names": [
+        "ProxyShell"
+      ],
+      "kind": "malware",
+      "name": "Redleaves",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-31207",
+      "names": [
+        "ProxyShell"
+      ],
+      "kind": "malware",
+      "name": "Core impact",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-3129",
+      "names": [
+        "LLMjacking"
+      ],
+      "kind": "adversary",
+      "name": "Kek Security",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-3129",
+      "names": [
+        "LLMjacking"
+      ],
+      "kind": "malware",
+      "name": "Angler",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-3129",
+      "names": [
+        "LLMjacking"
+      ],
+      "kind": "malware",
+      "name": "Kaiten",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-3129",
+      "names": [
+        "LLMjacking"
+      ],
+      "kind": "malware",
+      "name": "Necro",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-3129",
+      "names": [
+        "LLMjacking"
+      ],
+      "kind": "malware",
+      "name": "Freakout",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-3156",
+      "names": [
+        "Baron Samedit \\ pwnEDIT"
+      ],
+      "kind": "malware",
+      "name": "Whispergate",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-33766",
+      "names": [
+        "ProxyToken"
+      ],
+      "kind": "adversary",
+      "name": "Manic Menagerie",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-33766",
+      "names": [
+        "ProxyToken"
+      ],
+      "kind": "adversary",
+      "name": "IRGC",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-33766",
+      "names": [
+        "ProxyToken"
+      ],
+      "kind": "malware",
+      "name": "Manic menagerie",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-34473",
+      "names": [
+        "ProxyShell"
+      ],
+      "kind": "adversary",
+      "name": "FIN7",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-34473",
+      "names": [
+        "ProxyShell"
+      ],
+      "kind": "adversary",
+      "name": "APT40",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-34473",
+      "names": [
+        "ProxyShell"
+      ],
+      "kind": "adversary",
+      "name": "TGR-STA-0043",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-34473",
+      "names": [
+        "ProxyShell"
+      ],
+      "kind": "malware",
+      "name": "Trochilus",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-34473",
+      "names": [
+        "ProxyShell"
+      ],
+      "kind": "malware",
+      "name": "Sweetspecter",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-34473",
+      "names": [
+        "ProxyShell"
+      ],
+      "kind": "malware",
+      "name": "Redleaves",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-34473",
+      "names": [
+        "ProxyShell"
+      ],
+      "kind": "malware",
+      "name": "Mydoor",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-34473",
+      "names": [
+        "ProxyShell"
+      ],
+      "kind": "malware",
+      "name": "Sprysocks",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-34473",
+      "names": [
+        "ProxyShell"
+      ],
+      "kind": "malware",
+      "name": "Cobalt strike",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-34473",
+      "names": [
+        "ProxyShell"
+      ],
+      "kind": "malware",
+      "name": "Windows",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-34473",
+      "names": [
+        "ProxyShell"
+      ],
+      "kind": "malware",
+      "name": "Derusbi",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-34473",
+      "names": [
+        "ProxyShell"
+      ],
+      "kind": "malware",
+      "name": "Tunnelspecter",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-34473",
+      "names": [
+        "ProxyShell"
+      ],
+      "kind": "malware",
+      "name": "Gh0st rat - s0032",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-34473",
+      "names": [
+        "ProxyShell"
+      ],
+      "kind": "malware",
+      "name": "Earth lusca",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-34473",
+      "names": [
+        "ProxyShell"
+      ],
+      "kind": "malware",
+      "name": "Avneutralizer",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-34473",
+      "names": [
+        "ProxyShell"
+      ],
+      "kind": "malware",
+      "name": "Diceloader",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-34473",
+      "names": [
+        "ProxyShell"
+      ],
+      "kind": "malware",
+      "name": "Core impact",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-34473",
+      "names": [
+        "ProxyShell"
+      ],
+      "kind": "malware",
+      "name": "Moudoor",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-34473",
+      "names": [
+        "ProxyShell"
+      ],
+      "kind": "malware",
+      "name": "Powertrash",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-34523",
+      "names": [
+        "ProxyShell"
+      ],
+      "kind": "adversary",
+      "name": "APT40",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-34523",
+      "names": [
+        "ProxyShell"
+      ],
+      "kind": "adversary",
+      "name": "FIN7",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-34523",
+      "names": [
+        "ProxyShell"
+      ],
+      "kind": "malware",
+      "name": "Derusbi",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-34523",
+      "names": [
+        "ProxyShell"
+      ],
+      "kind": "malware",
+      "name": "Sprysocks",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-34523",
+      "names": [
+        "ProxyShell"
+      ],
+      "kind": "malware",
+      "name": "Trochilus",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-34523",
+      "names": [
+        "ProxyShell"
+      ],
+      "kind": "malware",
+      "name": "Diceloader",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-34523",
+      "names": [
+        "ProxyShell"
+      ],
+      "kind": "malware",
+      "name": "Windows",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-34523",
+      "names": [
+        "ProxyShell"
+      ],
+      "kind": "malware",
+      "name": "Cobalt strike",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-34523",
+      "names": [
+        "ProxyShell"
+      ],
+      "kind": "malware",
+      "name": "Redleaves",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-34523",
+      "names": [
+        "ProxyShell"
+      ],
+      "kind": "malware",
+      "name": "Powertrash",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-34523",
+      "names": [
+        "ProxyShell"
+      ],
+      "kind": "malware",
+      "name": "Avneutralizer",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-34523",
+      "names": [
+        "ProxyShell"
+      ],
+      "kind": "malware",
+      "name": "Earth lusca",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-34523",
+      "names": [
+        "ProxyShell"
+      ],
+      "kind": "malware",
+      "name": "Core impact",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-34527",
+      "names": [
+        "PrintNightmare"
+      ],
+      "kind": "adversary",
+      "name": "Black Basta",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-34527",
+      "names": [
+        "PrintNightmare"
+      ],
+      "kind": "malware",
+      "name": "Cobalt strike - s0154",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-34527",
+      "names": [
+        "PrintNightmare"
+      ],
+      "kind": "malware",
+      "name": "Ryuk",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-34527",
+      "names": [
+        "PrintNightmare"
+      ],
+      "kind": "malware",
+      "name": "Black basta - s1070",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-34527",
+      "names": [
+        "PrintNightmare"
+      ],
+      "kind": "malware",
+      "name": "Quackbot",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-34527",
+      "names": [
+        "PrintNightmare"
+      ],
+      "kind": "malware",
+      "name": "Conti",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-34527",
+      "names": [
+        "PrintNightmare"
+      ],
+      "kind": "malware",
+      "name": "Cobalt strike",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-34527",
+      "names": [
+        "PrintNightmare"
+      ],
+      "kind": "malware",
+      "name": "Systembc",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-34527",
+      "names": [
+        "PrintNightmare"
+      ],
+      "kind": "malware",
+      "name": "Avoslocker",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-34527",
+      "names": [
+        "PrintNightmare"
+      ],
+      "kind": "malware",
+      "name": "Mountlocker",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-34527",
+      "names": [
+        "PrintNightmare"
+      ],
+      "kind": "malware",
+      "name": "Avaddon",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-34527",
+      "names": [
+        "PrintNightmare"
+      ],
+      "kind": "malware",
+      "name": "Qbot",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-34527",
+      "names": [
+        "PrintNightmare"
+      ],
+      "kind": "malware",
+      "name": "Quantum",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-34527",
+      "names": [
+        "PrintNightmare"
+      ],
+      "kind": "malware",
+      "name": "Qakbot - s0650",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-34527",
+      "names": [
+        "PrintNightmare"
+      ],
+      "kind": "malware",
+      "name": "Bumblebee",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-34527",
+      "names": [
+        "PrintNightmare"
+      ],
+      "kind": "malware",
+      "name": "Trickbot",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-34527",
+      "names": [
+        "PrintNightmare"
+      ],
+      "kind": "malware",
+      "name": "Pinkslipbot",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-34527",
+      "names": [
+        "PrintNightmare"
+      ],
+      "kind": "malware",
+      "name": "Diavol",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-36942",
+      "names": [
+        "PetitPotam"
+      ],
+      "kind": "malware",
+      "name": "Lockfile",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-36942",
+      "names": [
+        "PetitPotam"
+      ],
+      "kind": "malware",
+      "name": "Lockbit",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-36942",
+      "names": [
+        "PetitPotam"
+      ],
+      "kind": "malware",
+      "name": "Conti",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-4034",
+      "names": [
+        "PwnKit"
+      ],
+      "kind": "adversary",
+      "name": "Cadet Blizzard",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-4034",
+      "names": [
+        "PwnKit"
+      ],
+      "kind": "adversary",
+      "name": "Earth Krahang",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-4034",
+      "names": [
+        "PwnKit"
+      ],
+      "kind": "malware",
+      "name": "Perfctl",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-4034",
+      "names": [
+        "PwnKit"
+      ],
+      "kind": "malware",
+      "name": "Korplug",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-4034",
+      "names": [
+        "PwnKit"
+      ],
+      "kind": "malware",
+      "name": "Thoper",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-4034",
+      "names": [
+        "PwnKit"
+      ],
+      "kind": "malware",
+      "name": "Coreshell - s0137",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-4034",
+      "names": [
+        "PwnKit"
+      ],
+      "kind": "malware",
+      "name": "Sofacy",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-4034",
+      "names": [
+        "PwnKit"
+      ],
+      "kind": "malware",
+      "name": "Shadowpad - s0596",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-4034",
+      "names": [
+        "PwnKit"
+      ],
+      "kind": "malware",
+      "name": "Cobalt strike - s0154",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-4034",
+      "names": [
+        "PwnKit"
+      ],
+      "kind": "malware",
+      "name": "Whispergate",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-4034",
+      "names": [
+        "PwnKit"
+      ],
+      "kind": "malware",
+      "name": "Plugx - s0013",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-4034",
+      "names": [
+        "PwnKit"
+      ],
+      "kind": "malware",
+      "name": "Destroyrat",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-4034",
+      "names": [
+        "PwnKit"
+      ],
+      "kind": "malware",
+      "name": "Poisonplug.shadow",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-4034",
+      "names": [
+        "PwnKit"
+      ],
+      "kind": "malware",
+      "name": "Sogu",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-4034",
+      "names": [
+        "PwnKit"
+      ],
+      "kind": "malware",
+      "name": "Kaba",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-4034",
+      "names": [
+        "PwnKit"
+      ],
+      "kind": "malware",
+      "name": "Tvt",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-4034",
+      "names": [
+        "PwnKit"
+      ],
+      "kind": "malware",
+      "name": "Sourface",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-4034",
+      "names": [
+        "PwnKit"
+      ],
+      "kind": "malware",
+      "name": "Xdealer",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-40449",
+      "names": [
+        "CallbackHell"
+      ],
+      "kind": "adversary",
+      "name": "IronHusky",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-40449",
+      "names": [
+        "CallbackHell"
+      ],
+      "kind": "malware",
+      "name": "Mysterysnail",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-42278",
+      "names": [
+        "Doller-ticket",
+        "noPac"
+      ],
+      "kind": "adversary",
+      "name": "Black Basta",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-42278",
+      "names": [
+        "Doller-ticket",
+        "noPac"
+      ],
+      "kind": "adversary",
+      "name": "FIN7",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-42278",
+      "names": [
+        "Doller-ticket",
+        "noPac"
+      ],
+      "kind": "adversary",
+      "name": "Conti",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-42278",
+      "names": [
+        "Doller-ticket",
+        "noPac"
+      ],
+      "kind": "malware",
+      "name": "Pinkslipbot",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-42278",
+      "names": [
+        "Doller-ticket",
+        "noPac"
+      ],
+      "kind": "malware",
+      "name": "Qakbot - s0650",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-42278",
+      "names": [
+        "Doller-ticket",
+        "noPac"
+      ],
+      "kind": "malware",
+      "name": "Qbot",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-42278",
+      "names": [
+        "Doller-ticket",
+        "noPac"
+      ],
+      "kind": "malware",
+      "name": "Cobalt strike - s0154",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-42278",
+      "names": [
+        "Doller-ticket",
+        "noPac"
+      ],
+      "kind": "malware",
+      "name": "Systembc",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-42278",
+      "names": [
+        "Doller-ticket",
+        "noPac"
+      ],
+      "kind": "malware",
+      "name": "Black basta",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-42278",
+      "names": [
+        "Doller-ticket",
+        "noPac"
+      ],
+      "kind": "malware",
+      "name": "Conti",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-42278",
+      "names": [
+        "Doller-ticket",
+        "noPac"
+      ],
+      "kind": "malware",
+      "name": "Quackbot",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-42278",
+      "names": [
+        "Doller-ticket",
+        "noPac"
+      ],
+      "kind": "malware",
+      "name": "Black basta - s1070",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-42287",
+      "names": [
+        "noPac"
+      ],
+      "kind": "adversary",
+      "name": "Black Basta",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-42287",
+      "names": [
+        "noPac"
+      ],
+      "kind": "adversary",
+      "name": "FIN7",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-42287",
+      "names": [
+        "noPac"
+      ],
+      "kind": "adversary",
+      "name": "Conti",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-42287",
+      "names": [
+        "noPac"
+      ],
+      "kind": "malware",
+      "name": "Quackbot",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-42287",
+      "names": [
+        "noPac"
+      ],
+      "kind": "malware",
+      "name": "Qakbot - s0650",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-42287",
+      "names": [
+        "noPac"
+      ],
+      "kind": "malware",
+      "name": "Conti",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-42287",
+      "names": [
+        "noPac"
+      ],
+      "kind": "malware",
+      "name": "Cobalt strike - s0154",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-42287",
+      "names": [
+        "noPac"
+      ],
+      "kind": "malware",
+      "name": "Black basta",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-42287",
+      "names": [
+        "noPac"
+      ],
+      "kind": "malware",
+      "name": "Black basta - s1070",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-42287",
+      "names": [
+        "noPac"
+      ],
+      "kind": "malware",
+      "name": "Pinkslipbot",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-42287",
+      "names": [
+        "noPac"
+      ],
+      "kind": "malware",
+      "name": "Qbot",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-42287",
+      "names": [
+        "noPac"
+      ],
+      "kind": "malware",
+      "name": "Systembc",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-44228",
+      "names": [
+        "Log4Shell"
+      ],
+      "kind": "adversary",
+      "name": "HeptaX",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-44228",
+      "names": [
+        "Log4Shell"
+      ],
+      "kind": "adversary",
+      "name": "DONOT",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-44228",
+      "names": [
+        "Log4Shell"
+      ],
+      "kind": "adversary",
+      "name": "APT40",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-44228",
+      "names": [
+        "Log4Shell"
+      ],
+      "kind": "adversary",
+      "name": "Onyx Sleet",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-44228",
+      "names": [
+        "Log4Shell"
+      ],
+      "kind": "adversary",
+      "name": "Stately Taurus",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-44228",
+      "names": [
+        "Log4Shell"
+      ],
+      "kind": "adversary",
+      "name": "Integrity Technology Group",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-44228",
+      "names": [
+        "Log4Shell"
+      ],
+      "kind": "malware",
+      "name": "Remcos rat",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-44228",
+      "names": [
+        "Log4Shell"
+      ],
+      "kind": "malware",
+      "name": "Validalpha",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-44228",
+      "names": [
+        "Log4Shell"
+      ],
+      "kind": "malware",
+      "name": "Mirai",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-44228",
+      "names": [
+        "Log4Shell"
+      ],
+      "kind": "malware",
+      "name": "Blankstealer",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-44228",
+      "names": [
+        "Log4Shell"
+      ],
+      "kind": "malware",
+      "name": "Smalltiger",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-44228",
+      "names": [
+        "Log4Shell"
+      ],
+      "kind": "malware",
+      "name": "Lighthand",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-44228",
+      "names": [
+        "Log4Shell"
+      ],
+      "kind": "malware",
+      "name": "Sliver",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-44228",
+      "names": [
+        "Log4Shell"
+      ],
+      "kind": "malware",
+      "name": "Latrodectus",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-44228",
+      "names": [
+        "Log4Shell"
+      ],
+      "kind": "malware",
+      "name": "Acr stealer",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-44228",
+      "names": [
+        "Log4Shell"
+      ],
+      "kind": "malware",
+      "name": "Tellyouthepass",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-44228",
+      "names": [
+        "Log4Shell"
+      ],
+      "kind": "malware",
+      "name": "Hackbrowserdata",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-44228",
+      "names": [
+        "Log4Shell"
+      ],
+      "kind": "malware",
+      "name": "Chromepass",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-44228",
+      "names": [
+        "Log4Shell"
+      ],
+      "kind": "malware",
+      "name": "Tigerrat",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-44228",
+      "names": [
+        "Log4Shell"
+      ],
+      "kind": "malware",
+      "name": "Lumma stealer",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-44228",
+      "names": [
+        "Log4Shell"
+      ],
+      "kind": "malware",
+      "name": "Dtrack - s0567",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-44228",
+      "names": [
+        "Log4Shell"
+      ],
+      "kind": "malware",
+      "name": "Dc rat",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-44228",
+      "names": [
+        "Log4Shell"
+      ],
+      "kind": "malware",
+      "name": "Amadey bot",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-45046",
+      "names": [
+        "Log4Shell"
+      ],
+      "kind": "adversary",
+      "name": "Cluster B",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-45046",
+      "names": [
+        "Log4Shell"
+      ],
+      "kind": "adversary",
+      "name": "IRGC",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-45046",
+      "names": [
+        "Log4Shell"
+      ],
+      "kind": "adversary",
+      "name": "MERCURY",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-45046",
+      "names": [
+        "Log4Shell"
+      ],
+      "kind": "malware",
+      "name": "Drokbk",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2021-45046",
+      "names": [
+        "Log4Shell"
+      ],
+      "kind": "malware",
+      "name": "Mercury",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2022-0185",
+      "names": [
+        "RetSpill"
+      ],
+      "kind": "malware",
+      "name": "Goreverse",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2022-0185",
+      "names": [
+        "RetSpill"
+      ],
+      "kind": "malware",
+      "name": "Snowlight",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2022-0847",
+      "names": [
+        "Dirty Pipe",
+        "DirtyCred"
+      ],
+      "kind": "adversary",
+      "name": "UTA0137",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2022-0847",
+      "names": [
+        "Dirty Pipe",
+        "DirtyCred"
+      ],
+      "kind": "malware",
+      "name": "Emotet",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2022-0847",
+      "names": [
+        "Dirty Pipe",
+        "DirtyCred"
+      ],
+      "kind": "malware",
+      "name": "Trickbot",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2022-0847",
+      "names": [
+        "Dirty Pipe",
+        "DirtyCred"
+      ],
+      "kind": "malware",
+      "name": "Disgomoji",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2022-0995",
+      "names": [
+        "PageJack",
+        "SLUBStick"
+      ],
+      "kind": "adversary",
+      "name": "UAT-10147",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2022-0995",
+      "names": [
+        "PageJack",
+        "SLUBStick"
+      ],
+      "kind": "malware",
+      "name": "Badiis",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2022-0995",
+      "names": [
+        "PageJack",
+        "SLUBStick"
+      ],
+      "kind": "malware",
+      "name": "Gh0stcringe",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2022-0995",
+      "names": [
+        "PageJack",
+        "SLUBStick"
+      ],
+      "kind": "malware",
+      "name": "Quasarrat",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2022-0995",
+      "names": [
+        "PageJack",
+        "SLUBStick"
+      ],
+      "kind": "malware",
+      "name": "Meterpreter",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2022-0995",
+      "names": [
+        "PageJack",
+        "SLUBStick"
+      ],
+      "kind": "malware",
+      "name": "Spectre",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2022-0995",
+      "names": [
+        "PageJack",
+        "SLUBStick"
+      ],
+      "kind": "malware",
+      "name": "Noodlerat",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2022-22963",
+      "names": [
+        "Spring4Shell"
+      ],
+      "kind": "malware",
+      "name": "Backdoor:linux/dofloo",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2022-22965",
+      "names": [
+        "Spring4Shell"
+      ],
+      "kind": "malware",
+      "name": "Zerobot",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2022-26923",
+      "names": [
+        "Certifried"
+      ],
+      "kind": "malware",
+      "name": "Update3.exe",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2022-26923",
+      "names": [
+        "Certifried"
+      ],
+      "kind": "malware",
+      "name": "Update6.exe",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2022-26923",
+      "names": [
+        "Certifried"
+      ],
+      "kind": "malware",
+      "name": "Antispam.exe",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2022-26923",
+      "names": [
+        "Certifried"
+      ],
+      "kind": "malware",
+      "name": "Update1.exe",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2022-26923",
+      "names": [
+        "Certifried"
+      ],
+      "kind": "malware",
+      "name": "Update7.ps1",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2022-26923",
+      "names": [
+        "Certifried"
+      ],
+      "kind": "malware",
+      "name": "Update8.exe",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2022-26923",
+      "names": [
+        "Certifried"
+      ],
+      "kind": "malware",
+      "name": "Update5.dll",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2022-26923",
+      "names": [
+        "Certifried"
+      ],
+      "kind": "malware",
+      "name": "Update4.exe",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2022-26923",
+      "names": [
+        "Certifried"
+      ],
+      "kind": "malware",
+      "name": "Update7.exe",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2022-26923",
+      "names": [
+        "Certifried"
+      ],
+      "kind": "malware",
+      "name": "Update2.dll",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2022-30190",
+      "names": [
+        "Follina"
+      ],
+      "kind": "adversary",
+      "name": "Ghostwriter",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2022-30190",
+      "names": [
+        "Follina"
+      ],
+      "kind": "adversary",
+      "name": "Shanya",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2022-30190",
+      "names": [
+        "Follina"
+      ],
+      "kind": "malware",
+      "name": "Stealc",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2022-30190",
+      "names": [
+        "Follina"
+      ],
+      "kind": "malware",
+      "name": "Bumblebee - s1039",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2022-30190",
+      "names": [
+        "Follina"
+      ],
+      "kind": "malware",
+      "name": "Chuchuka",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2022-30190",
+      "names": [
+        "Follina"
+      ],
+      "kind": "malware",
+      "name": "Crytox",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2022-30190",
+      "names": [
+        "Follina"
+      ],
+      "kind": "malware",
+      "name": "Medusa",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2022-30190",
+      "names": [
+        "Follina"
+      ],
+      "kind": "malware",
+      "name": "Cobalt strike - s0154",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2022-30190",
+      "names": [
+        "Follina"
+      ],
+      "kind": "malware",
+      "name": "Akira",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2022-30190",
+      "names": [
+        "Follina"
+      ],
+      "kind": "malware",
+      "name": "Lumma",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2022-30190",
+      "names": [
+        "Follina"
+      ],
+      "kind": "malware",
+      "name": "Castlerat",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2022-30190",
+      "names": [
+        "Follina"
+      ],
+      "kind": "malware",
+      "name": "Qilin",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2022-30190",
+      "names": [
+        "Follina"
+      ],
+      "kind": "malware",
+      "name": "Wht downloader",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2022-38028",
+      "names": [
+        "Nearest Neighbor Attack"
+      ],
+      "kind": "adversary",
+      "name": "BlueNoroff",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2022-38028",
+      "names": [
+        "Nearest Neighbor Attack"
+      ],
+      "kind": "adversary",
+      "name": "Secret Blizzard",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2022-38028",
+      "names": [
+        "Nearest Neighbor Attack"
+      ],
+      "kind": "malware",
+      "name": "Twodash",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2022-38028",
+      "names": [
+        "Nearest Neighbor Attack"
+      ],
+      "kind": "malware",
+      "name": "Wainscot",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2022-38028",
+      "names": [
+        "Nearest Neighbor Attack"
+      ],
+      "kind": "malware",
+      "name": "Crimsonrat",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2022-38028",
+      "names": [
+        "Nearest Neighbor Attack"
+      ],
+      "kind": "malware",
+      "name": "Growth",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2022-38028",
+      "names": [
+        "Nearest Neighbor Attack"
+      ],
+      "kind": "malware",
+      "name": "Minipocket",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2022-38028",
+      "names": [
+        "Nearest Neighbor Attack"
+      ],
+      "kind": "malware",
+      "name": "Tinyturla - s0668",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2022-38028",
+      "names": [
+        "Nearest Neighbor Attack"
+      ],
+      "kind": "malware",
+      "name": "Lessonone",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2022-38028",
+      "names": [
+        "Nearest Neighbor Attack"
+      ],
+      "kind": "malware",
+      "name": "Statuezy",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2022-41040",
+      "names": [
+        "ProxyNotShell"
+      ],
+      "kind": "adversary",
+      "name": "Cadet Blizzard",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2022-41040",
+      "names": [
+        "ProxyNotShell"
+      ],
+      "kind": "adversary",
+      "name": "Manic Menagerie",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2022-41040",
+      "names": [
+        "ProxyNotShell"
+      ],
+      "kind": "adversary",
+      "name": "Play",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2022-41040",
+      "names": [
+        "ProxyNotShell"
+      ],
+      "kind": "malware",
+      "name": "Grixba",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2022-41040",
+      "names": [
+        "ProxyNotShell"
+      ],
+      "kind": "malware",
+      "name": "Manic menagerie",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2022-41040",
+      "names": [
+        "ProxyNotShell"
+      ],
+      "kind": "malware",
+      "name": "Silverarrow",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2022-41040",
+      "names": [
+        "ProxyNotShell"
+      ],
+      "kind": "malware",
+      "name": "Systembc",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2022-41040",
+      "names": [
+        "ProxyNotShell"
+      ],
+      "kind": "malware",
+      "name": "Play",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2022-41080",
+      "names": [
+        "OWASSRF"
+      ],
+      "kind": "malware",
+      "name": "Silverarrow",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2022-41082",
+      "names": [
+        "OWASSRF",
+        "ProxyNotShell"
+      ],
+      "kind": "adversary",
+      "name": "Play",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2022-41082",
+      "names": [
+        "OWASSRF",
+        "ProxyNotShell"
+      ],
+      "kind": "malware",
+      "name": "Systembc",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2022-41082",
+      "names": [
+        "OWASSRF",
+        "ProxyNotShell"
+      ],
+      "kind": "malware",
+      "name": "Silverarrow",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2022-41082",
+      "names": [
+        "OWASSRF",
+        "ProxyNotShell"
+      ],
+      "kind": "malware",
+      "name": "Grixba",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2022-41082",
+      "names": [
+        "OWASSRF",
+        "ProxyNotShell"
+      ],
+      "kind": "malware",
+      "name": "Play",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2022-41091",
+      "names": [
+        "ZippyReads"
+      ],
+      "kind": "malware",
+      "name": "Qakbot",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2022-41091",
+      "names": [
+        "ZippyReads"
+      ],
+      "kind": "malware",
+      "name": "Black basta",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2023-27997",
+      "names": [
+        "XORtigate"
+      ],
+      "kind": "malware",
+      "name": "Apollo",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2023-27997",
+      "names": [
+        "XORtigate"
+      ],
+      "kind": "malware",
+      "name": "Tlschannelfix",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2023-27997",
+      "names": [
+        "XORtigate"
+      ],
+      "kind": "malware",
+      "name": "Poseidon",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2024-37085",
+      "names": [
+        "ESXith"
+      ],
+      "kind": "adversary",
+      "name": "Trial Recovery",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2024-37085",
+      "names": [
+        "ESXith"
+      ],
+      "kind": "malware",
+      "name": "Redalert",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2024-37085",
+      "names": [
+        "ESXith"
+      ],
+      "kind": "malware",
+      "name": "Lockbit",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2024-37085",
+      "names": [
+        "ESXith"
+      ],
+      "kind": "malware",
+      "name": "Meshagent",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2024-37085",
+      "names": [
+        "ESXith"
+      ],
+      "kind": "malware",
+      "name": "Babuk - s0638",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2024-37085",
+      "names": [
+        "ESXith"
+      ],
+      "kind": "malware",
+      "name": "Gwisinlocker",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2024-37085",
+      "names": [
+        "ESXith"
+      ],
+      "kind": "malware",
+      "name": "Vasa locker",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2024-37085",
+      "names": [
+        "ESXith"
+      ],
+      "kind": "malware",
+      "name": "Ligolo-ng",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2024-37085",
+      "names": [
+        "ESXith"
+      ],
+      "kind": "malware",
+      "name": "Avoslocker - s1053",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2024-37085",
+      "names": [
+        "ESXith"
+      ],
+      "kind": "malware",
+      "name": "Ransomhub",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2024-37085",
+      "names": [
+        "ESXith"
+      ],
+      "kind": "malware",
+      "name": "Hive",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2024-37085",
+      "names": [
+        "ESXith"
+      ],
+      "kind": "malware",
+      "name": "Conti - s0575",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2024-37085",
+      "names": [
+        "ESXith"
+      ],
+      "kind": "malware",
+      "name": "Babyk",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2024-37085",
+      "names": [
+        "ESXith"
+      ],
+      "kind": "malware",
+      "name": "Trigona",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2024-38475",
+      "names": [
+        "SonicBoom"
+      ],
+      "kind": "malware",
+      "name": "Xmrig",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2024-4577",
+      "names": [
+        "WorstFit"
+      ],
+      "kind": "adversary",
+      "name": "Storm-0940",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2025-22224",
+      "names": [
+        "ESXicape"
+      ],
+      "kind": "adversary",
+      "name": "Trial Recovery",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2025-22224",
+      "names": [
+        "ESXicape"
+      ],
+      "kind": "malware",
+      "name": "Lockbit",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2025-22224",
+      "names": [
+        "ESXicape"
+      ],
+      "kind": "malware",
+      "name": "Avoslocker - s1053",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2025-22224",
+      "names": [
+        "ESXicape"
+      ],
+      "kind": "malware",
+      "name": "Vasa locker",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2025-22224",
+      "names": [
+        "ESXicape"
+      ],
+      "kind": "malware",
+      "name": "Gwisinlocker",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2025-22224",
+      "names": [
+        "ESXicape"
+      ],
+      "kind": "malware",
+      "name": "Hive",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2025-22224",
+      "names": [
+        "ESXicape"
+      ],
+      "kind": "malware",
+      "name": "Ligolo-ng",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2025-22224",
+      "names": [
+        "ESXicape"
+      ],
+      "kind": "malware",
+      "name": "Ransomhub",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2025-22224",
+      "names": [
+        "ESXicape"
+      ],
+      "kind": "malware",
+      "name": "Conti - s0575",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2025-22224",
+      "names": [
+        "ESXicape"
+      ],
+      "kind": "malware",
+      "name": "Babyk",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2025-22224",
+      "names": [
+        "ESXicape"
+      ],
+      "kind": "malware",
+      "name": "Redalert",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2025-22224",
+      "names": [
+        "ESXicape"
+      ],
+      "kind": "malware",
+      "name": "Meshagent",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2025-22224",
+      "names": [
+        "ESXicape"
+      ],
+      "kind": "malware",
+      "name": "Trigona",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2025-22224",
+      "names": [
+        "ESXicape"
+      ],
+      "kind": "malware",
+      "name": "Babuk - s0638",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2025-22225",
+      "names": [
+        "ESXicape"
+      ],
+      "kind": "adversary",
+      "name": "Trial Recovery",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2025-22225",
+      "names": [
+        "ESXicape"
+      ],
+      "kind": "malware",
+      "name": "Babuk - s0638",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2025-22225",
+      "names": [
+        "ESXicape"
+      ],
+      "kind": "malware",
+      "name": "Ligolo-ng",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2025-22225",
+      "names": [
+        "ESXicape"
+      ],
+      "kind": "malware",
+      "name": "Meshagent",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2025-22225",
+      "names": [
+        "ESXicape"
+      ],
+      "kind": "malware",
+      "name": "Babyk",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2025-22225",
+      "names": [
+        "ESXicape"
+      ],
+      "kind": "malware",
+      "name": "Hive",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2025-22225",
+      "names": [
+        "ESXicape"
+      ],
+      "kind": "malware",
+      "name": "Vasa locker",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2025-22225",
+      "names": [
+        "ESXicape"
+      ],
+      "kind": "malware",
+      "name": "Conti - s0575",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2025-22225",
+      "names": [
+        "ESXicape"
+      ],
+      "kind": "malware",
+      "name": "Redalert",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2025-22225",
+      "names": [
+        "ESXicape"
+      ],
+      "kind": "malware",
+      "name": "Trigona",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2025-22225",
+      "names": [
+        "ESXicape"
+      ],
+      "kind": "malware",
+      "name": "Lockbit",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2025-22225",
+      "names": [
+        "ESXicape"
+      ],
+      "kind": "malware",
+      "name": "Ransomhub",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2025-22225",
+      "names": [
+        "ESXicape"
+      ],
+      "kind": "malware",
+      "name": "Gwisinlocker",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2025-22225",
+      "names": [
+        "ESXicape"
+      ],
+      "kind": "malware",
+      "name": "Avoslocker - s1053",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2025-24201",
+      "names": [
+        "Glass Cage"
+      ],
+      "kind": "adversary",
+      "name": "APT29",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2025-24201",
+      "names": [
+        "Glass Cage"
+      ],
+      "kind": "malware",
+      "name": "Darksword",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2025-24201",
+      "names": [
+        "Glass Cage"
+      ],
+      "kind": "malware",
+      "name": "Androsnitch",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2025-31277",
+      "names": [
+        "DarkSword"
+      ],
+      "kind": "adversary",
+      "name": "APT29",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2025-31277",
+      "names": [
+        "DarkSword"
+      ],
+      "kind": "malware",
+      "name": "Androsnitch",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2025-43510",
+      "names": [
+        "DarkSword"
+      ],
+      "kind": "adversary",
+      "name": "APT29",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2025-43510",
+      "names": [
+        "DarkSword"
+      ],
+      "kind": "malware",
+      "name": "Androsnitch",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2025-43520",
+      "names": [
+        "DarkSword"
+      ],
+      "kind": "adversary",
+      "name": "APT29",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2025-43520",
+      "names": [
+        "DarkSword"
+      ],
+      "kind": "malware",
+      "name": "Androsnitch",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2025-55182",
+      "names": [
+        "React2Shell"
+      ],
+      "kind": "adversary",
+      "name": "Storm-0940",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2025-55182",
+      "names": [
+        "React2Shell"
+      ],
+      "kind": "malware",
+      "name": "Toolkit v2",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2025-5777",
+      "names": [
+        "CitrixBleed 2"
+      ],
+      "kind": "malware",
+      "name": "Tlschannelfix",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2025-5777",
+      "names": [
+        "CitrixBleed 2"
+      ],
+      "kind": "malware",
+      "name": "Poseidon",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2025-5777",
+      "names": [
+        "CitrixBleed 2"
+      ],
+      "kind": "malware",
+      "name": "Apollo",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2025-8088",
+      "names": [
+        "GammaPhish"
+      ],
+      "kind": "adversary",
+      "name": "Turla",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2025-8088",
+      "names": [
+        "GammaPhish"
+      ],
+      "kind": "malware",
+      "name": "Frostymorph",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2025-8088",
+      "names": [
+        "GammaPhish"
+      ],
+      "kind": "malware",
+      "name": "K1morpher",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2025-8088",
+      "names": [
+        "GammaPhish"
+      ],
+      "kind": "malware",
+      "name": "Kazuar - s0265",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2025-8088",
+      "names": [
+        "GammaPhish"
+      ],
+      "kind": "malware",
+      "name": "Frostystash",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2025-8088",
+      "names": [
+        "GammaPhish"
+      ],
+      "kind": "malware",
+      "name": "Stockstay",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2025-8088",
+      "names": [
+        "GammaPhish"
+      ],
+      "kind": "malware",
+      "name": "Shadowwraith",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-105519",
+      "names": [
+        "IISplice"
+      ],
+      "kind": "malware",
+      "name": "Nemesiis",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-105519",
+      "names": [
+        "IISplice"
+      ],
+      "kind": "malware",
+      "name": "Sweetpotato",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-105519",
+      "names": [
+        "IISplice"
+      ],
+      "kind": "malware",
+      "name": "Meterpreter",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-105519",
+      "names": [
+        "IISplice"
+      ],
+      "kind": "malware",
+      "name": "Minermonitor",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-105519",
+      "names": [
+        "IISplice"
+      ],
+      "kind": "malware",
+      "name": "Artex",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-105519",
+      "names": [
+        "IISplice"
+      ],
+      "kind": "malware",
+      "name": "Winring0x64.sys",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-105519",
+      "names": [
+        "IISplice"
+      ],
+      "kind": "malware",
+      "name": "Etherhiding",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-105519",
+      "names": [
+        "IISplice"
+      ],
+      "kind": "malware",
+      "name": "Xmrig",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-105519",
+      "names": [
+        "IISplice"
+      ],
+      "kind": "malware",
+      "name": "Metasploit",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-109618",
+      "names": [
+        "PHP2Shell (PHPocalypse)"
+      ],
+      "kind": "adversary",
+      "name": "Void Arachne",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-109618",
+      "names": [
+        "PHP2Shell (PHPocalypse)"
+      ],
+      "kind": "adversary",
+      "name": "UTA0178",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-109618",
+      "names": [
+        "PHP2Shell (PHPocalypse)"
+      ],
+      "kind": "malware",
+      "name": "Destroy_v6",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-109618",
+      "names": [
+        "PHP2Shell (PHPocalypse)"
+      ],
+      "kind": "malware",
+      "name": "Shadowpad - s0596",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-109618",
+      "names": [
+        "PHP2Shell (PHPocalypse)"
+      ],
+      "kind": "malware",
+      "name": "Aoki",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-109618",
+      "names": [
+        "PHP2Shell (PHPocalypse)"
+      ],
+      "kind": "malware",
+      "name": "Chisel",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-109618",
+      "names": [
+        "PHP2Shell (PHPocalypse)"
+      ],
+      "kind": "malware",
+      "name": "Printspoofer",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-109618",
+      "names": [
+        "PHP2Shell (PHPocalypse)"
+      ],
+      "kind": "malware",
+      "name": "Bigmacho",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-109618",
+      "names": [
+        "PHP2Shell (PHPocalypse)"
+      ],
+      "kind": "malware",
+      "name": "Tsga",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-109618",
+      "names": [
+        "PHP2Shell (PHPocalypse)"
+      ],
+      "kind": "malware",
+      "name": "Venty",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-109618",
+      "names": [
+        "PHP2Shell (PHPocalypse)"
+      ],
+      "kind": "malware",
+      "name": "Agetha",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-109618",
+      "names": [
+        "PHP2Shell (PHPocalypse)"
+      ],
+      "kind": "malware",
+      "name": "Blackmamba",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-109618",
+      "names": [
+        "PHP2Shell (PHPocalypse)"
+      ],
+      "kind": "malware",
+      "name": "Tlschannelfix",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-109618",
+      "names": [
+        "PHP2Shell (PHPocalypse)"
+      ],
+      "kind": "malware",
+      "name": "Gh0strat",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-109618",
+      "names": [
+        "PHP2Shell (PHPocalypse)"
+      ],
+      "kind": "malware",
+      "name": "Filezilla",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-109618",
+      "names": [
+        "PHP2Shell (PHPocalypse)"
+      ],
+      "kind": "malware",
+      "name": "Poisonplug.shadow",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-109618",
+      "names": [
+        "PHP2Shell (PHPocalypse)"
+      ],
+      "kind": "malware",
+      "name": "Efspotato",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-109618",
+      "names": [
+        "PHP2Shell (PHPocalypse)"
+      ],
+      "kind": "malware",
+      "name": "Closedquorum",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-109618",
+      "names": [
+        "PHP2Shell (PHPocalypse)"
+      ],
+      "kind": "malware",
+      "name": "Tsproxy",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-109618",
+      "names": [
+        "PHP2Shell (PHPocalypse)"
+      ],
+      "kind": "malware",
+      "name": "Philikit",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-109618",
+      "names": [
+        "PHP2Shell (PHPocalypse)"
+      ],
+      "kind": "malware",
+      "name": "Spectral",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-109618",
+      "names": [
+        "PHP2Shell (PHPocalypse)"
+      ],
+      "kind": "malware",
+      "name": "Cobalt strike - s0154",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-109618",
+      "names": [
+        "PHP2Shell (PHPocalypse)"
+      ],
+      "kind": "malware",
+      "name": "Rubeus",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-109618",
+      "names": [
+        "PHP2Shell (PHPocalypse)"
+      ],
+      "kind": "malware",
+      "name": "Promptlock",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-109618",
+      "names": [
+        "PHP2Shell (PHPocalypse)"
+      ],
+      "kind": "malware",
+      "name": "Sweetpotato",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-109618",
+      "names": [
+        "PHP2Shell (PHPocalypse)"
+      ],
+      "kind": "malware",
+      "name": "Godpotato",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-109618",
+      "names": [
+        "PHP2Shell (PHPocalypse)"
+      ],
+      "kind": "malware",
+      "name": "Apollo",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-109618",
+      "names": [
+        "PHP2Shell (PHPocalypse)"
+      ],
+      "kind": "malware",
+      "name": "Promptsteal",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-109618",
+      "names": [
+        "PHP2Shell (PHPocalypse)"
+      ],
+      "kind": "malware",
+      "name": "Sacdaiku",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-109618",
+      "names": [
+        "PHP2Shell (PHPocalypse)"
+      ],
+      "kind": "malware",
+      "name": "Poseidon",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-109618",
+      "names": [
+        "PHP2Shell (PHPocalypse)"
+      ],
+      "kind": "malware",
+      "name": "Promptflux",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-109618",
+      "names": [
+        "PHP2Shell (PHPocalypse)"
+      ],
+      "kind": "malware",
+      "name": "Mimikatz",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-109618",
+      "names": [
+        "PHP2Shell (PHPocalypse)"
+      ],
+      "kind": "malware",
+      "name": "Wallstreet",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-109618",
+      "names": [
+        "PHP2Shell (PHPocalypse)"
+      ],
+      "kind": "malware",
+      "name": "Gogo",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-109619",
+      "names": [
+        "PHP2Shell (PHPocalypse)"
+      ],
+      "kind": "adversary",
+      "name": "UTA0178",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-109619",
+      "names": [
+        "PHP2Shell (PHPocalypse)"
+      ],
+      "kind": "adversary",
+      "name": "Void Arachne",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-109619",
+      "names": [
+        "PHP2Shell (PHPocalypse)"
+      ],
+      "kind": "malware",
+      "name": "Godpotato",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-109619",
+      "names": [
+        "PHP2Shell (PHPocalypse)"
+      ],
+      "kind": "malware",
+      "name": "Blackmamba",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-109619",
+      "names": [
+        "PHP2Shell (PHPocalypse)"
+      ],
+      "kind": "malware",
+      "name": "Spectral",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-109619",
+      "names": [
+        "PHP2Shell (PHPocalypse)"
+      ],
+      "kind": "malware",
+      "name": "Promptsteal",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-109619",
+      "names": [
+        "PHP2Shell (PHPocalypse)"
+      ],
+      "kind": "malware",
+      "name": "Poseidon",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-109619",
+      "names": [
+        "PHP2Shell (PHPocalypse)"
+      ],
+      "kind": "malware",
+      "name": "Tsga",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-109619",
+      "names": [
+        "PHP2Shell (PHPocalypse)"
+      ],
+      "kind": "malware",
+      "name": "Shadowpad - s0596",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-109619",
+      "names": [
+        "PHP2Shell (PHPocalypse)"
+      ],
+      "kind": "malware",
+      "name": "Printspoofer",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-109619",
+      "names": [
+        "PHP2Shell (PHPocalypse)"
+      ],
+      "kind": "malware",
+      "name": "Poisonplug.shadow",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-109619",
+      "names": [
+        "PHP2Shell (PHPocalypse)"
+      ],
+      "kind": "malware",
+      "name": "Bigmacho",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-109619",
+      "names": [
+        "PHP2Shell (PHPocalypse)"
+      ],
+      "kind": "malware",
+      "name": "Agetha",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-109619",
+      "names": [
+        "PHP2Shell (PHPocalypse)"
+      ],
+      "kind": "malware",
+      "name": "Gh0strat",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-109619",
+      "names": [
+        "PHP2Shell (PHPocalypse)"
+      ],
+      "kind": "malware",
+      "name": "Apollo",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-109619",
+      "names": [
+        "PHP2Shell (PHPocalypse)"
+      ],
+      "kind": "malware",
+      "name": "Chisel",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-109619",
+      "names": [
+        "PHP2Shell (PHPocalypse)"
+      ],
+      "kind": "malware",
+      "name": "Venty",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-109619",
+      "names": [
+        "PHP2Shell (PHPocalypse)"
+      ],
+      "kind": "malware",
+      "name": "Mimikatz",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-109619",
+      "names": [
+        "PHP2Shell (PHPocalypse)"
+      ],
+      "kind": "malware",
+      "name": "Sweetpotato",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-109619",
+      "names": [
+        "PHP2Shell (PHPocalypse)"
+      ],
+      "kind": "malware",
+      "name": "Cobalt strike - s0154",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-109619",
+      "names": [
+        "PHP2Shell (PHPocalypse)"
+      ],
+      "kind": "malware",
+      "name": "Destroy_v6",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-109619",
+      "names": [
+        "PHP2Shell (PHPocalypse)"
+      ],
+      "kind": "malware",
+      "name": "Aoki",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-109619",
+      "names": [
+        "PHP2Shell (PHPocalypse)"
+      ],
+      "kind": "malware",
+      "name": "Tsproxy",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-109619",
+      "names": [
+        "PHP2Shell (PHPocalypse)"
+      ],
+      "kind": "malware",
+      "name": "Tlschannelfix",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-109619",
+      "names": [
+        "PHP2Shell (PHPocalypse)"
+      ],
+      "kind": "malware",
+      "name": "Promptflux",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-109619",
+      "names": [
+        "PHP2Shell (PHPocalypse)"
+      ],
+      "kind": "malware",
+      "name": "Closedquorum",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-109619",
+      "names": [
+        "PHP2Shell (PHPocalypse)"
+      ],
+      "kind": "malware",
+      "name": "Sacdaiku",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-109619",
+      "names": [
+        "PHP2Shell (PHPocalypse)"
+      ],
+      "kind": "malware",
+      "name": "Efspotato",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-109619",
+      "names": [
+        "PHP2Shell (PHPocalypse)"
+      ],
+      "kind": "malware",
+      "name": "Wallstreet",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-109619",
+      "names": [
+        "PHP2Shell (PHPocalypse)"
+      ],
+      "kind": "malware",
+      "name": "Gogo",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-109619",
+      "names": [
+        "PHP2Shell (PHPocalypse)"
+      ],
+      "kind": "malware",
+      "name": "Filezilla",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-109619",
+      "names": [
+        "PHP2Shell (PHPocalypse)"
+      ],
+      "kind": "malware",
+      "name": "Philikit",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-109619",
+      "names": [
+        "PHP2Shell (PHPocalypse)"
+      ],
+      "kind": "malware",
+      "name": "Promptlock",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-109619",
+      "names": [
+        "PHP2Shell (PHPocalypse)"
+      ],
+      "kind": "malware",
+      "name": "Rubeus",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-132165",
+      "names": [
+        "Fail2Install"
+      ],
+      "kind": "malware",
+      "name": "Rctea",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-132165",
+      "names": [
+        "Fail2Install"
+      ],
+      "kind": "malware",
+      "name": "Aisuru",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-142748",
+      "names": [
+        "NemesIIS"
+      ],
+      "kind": "adversary",
+      "name": "Storm-0940",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-142748",
+      "names": [
+        "NemesIIS"
+      ],
+      "kind": "malware",
+      "name": "Printspoofer",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-142748",
+      "names": [
+        "NemesIIS"
+      ],
+      "kind": "malware",
+      "name": "Fileencryptor20",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-142748",
+      "names": [
+        "NemesIIS"
+      ],
+      "kind": "malware",
+      "name": "Sweetpotato",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-142748",
+      "names": [
+        "NemesIIS"
+      ],
+      "kind": "malware",
+      "name": "Iisniper",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-142748",
+      "names": [
+        "NemesIIS"
+      ],
+      "kind": "malware",
+      "name": "Mimikatz",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-142748",
+      "names": [
+        "NemesIIS"
+      ],
+      "kind": "malware",
+      "name": "Rubeus",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-142748",
+      "names": [
+        "NemesIIS"
+      ],
+      "kind": "malware",
+      "name": "Fleetagent v8",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-142748",
+      "names": [
+        "NemesIIS"
+      ],
+      "kind": "malware",
+      "name": "S4bi",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-142748",
+      "names": [
+        "NemesIIS"
+      ],
+      "kind": "malware",
+      "name": "Minermonitor",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-145705",
+      "names": [
+        "iis2bleed"
+      ],
+      "kind": "malware",
+      "name": "Xmrig",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-145705",
+      "names": [
+        "iis2bleed"
+      ],
+      "kind": "malware",
+      "name": "Netexec",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-145705",
+      "names": [
+        "iis2bleed"
+      ],
+      "kind": "malware",
+      "name": "Cobalt strike - s0154",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-145705",
+      "names": [
+        "iis2bleed"
+      ],
+      "kind": "malware",
+      "name": "Finalnimagent",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-145705",
+      "names": [
+        "iis2bleed"
+      ],
+      "kind": "malware",
+      "name": "Godpotato",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-160777",
+      "names": [
+        "Halo2Shell"
+      ],
+      "kind": "malware",
+      "name": "Xmrig",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-60137",
+      "names": [
+        "wp2shell"
+      ],
+      "kind": "adversary",
+      "name": "CyberXero",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-60137",
+      "names": [
+        "wp2shell"
+      ],
+      "kind": "malware",
+      "name": "Wso webshell",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-60137",
+      "names": [
+        "wp2shell"
+      ],
+      "kind": "malware",
+      "name": "Pentagi",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-60137",
+      "names": [
+        "wp2shell"
+      ],
+      "kind": "malware",
+      "name": "Cobalt strike - s0154",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-63030",
+      "names": [
+        "wp2shell"
+      ],
+      "kind": "adversary",
+      "name": "CyberXero",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-63030",
+      "names": [
+        "wp2shell"
+      ],
+      "kind": "adversary",
+      "name": "Storm-0940",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-63030",
+      "names": [
+        "wp2shell"
+      ],
+      "kind": "malware",
+      "name": "Pentagi",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-63030",
+      "names": [
+        "wp2shell"
+      ],
+      "kind": "malware",
+      "name": "Cobalt strike - s0154",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2026-63030",
+      "names": [
+        "wp2shell"
+      ],
+      "kind": "malware",
+      "name": "Wso webshell",
+      "first_seen": "2027-01-01"
+    }
+  ]
+}

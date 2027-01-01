@@ -1,6 +1,6 @@
 {
   "note": "Written by scripts/exploitation_evidence.py on every run.",
-  "checked_at": "2027-01-01T01:28:50Z",
+  "checked_at": "2027-01-01T12:59:15Z",
   "api": "https://vulnerability.circl.lu/api/kev/",
   "cves_asked": 1846,
   "entries_read": 526,

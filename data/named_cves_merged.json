@@ -8359,7 +8359,7 @@
     ],
     "cve_description": "Race condition in drivers/tty/n_hdlc.c in the Linux kernel through 4.10.1 allows local users to gain privileges or cause a denial of service (double free) by setting the HDLC line discipline.",
     "cve_published": "2017-03-07",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-3305",
@@ -8419,7 +8419,7 @@
     ],
     "cve_description": "Vulnerability in the MySQL Server component of Oracle MySQL (subcomponent: Server: C API). Supported versions that are affected are 5.5.55 and earlier and 5.6.35 and earlier. Difficult to exploit vulnerability allows low privileged attacker with network access via multiple protocols to compromise MySQL Server. Successful attacks of this vulnerability can result in unauthorized access to critical data or complete access to all MySQL Server accessible data. CVSS 3.0 Base Score 5.3 (Confidentiality impacts). CVSS Vector: (CVSS:3.0/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:N/A:N).",
     "cve_published": "2017-04-24",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-3622",
@@ -8479,7 +8479,7 @@
     ],
     "cve_description": "Vulnerability in the Solaris component of Oracle Sun Systems Products Suite (subcomponent: Common Desktop Environment (CDE)). The supported version that is affected is 10. Easily \"exploitable\" vulnerability allows low privileged attacker with logon to the infrastructure where Solaris executes to compromise Solaris. Successful attacks of this vulnerability can result in takeover of Solaris. Note: CVE-2017-3622 is assigned for the \"Extremeparr\". CVSS 3.0 Base Score 7.8 (Confidentiality, Integrity and Availability impacts). CVSS Vector: (CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H).",
     "cve_published": "2017-04-24",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-3623",
@@ -8539,7 +8539,7 @@
     ],
     "cve_description": "Vulnerability in the Solaris component of Oracle Sun Systems Products Suite (subcomponent: Kernel RPC). For supported versions that are affected see note. Easily \"exploitable\" vulnerability allows unauthenticated attacker with network access via multiple protocols to compromise Solaris. While the vulnerability is in Solaris, attacks may significantly impact additional products. Successful attacks of this vulnerability can result in takeover of Solaris. Note: CVE-2017-3623 is assigned for \"Ebbisland\".",
     "cve_published": "2017-04-24",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-5135",
@@ -8596,7 +8596,7 @@
     ],
     "cve_description": "Certain Technicolor devices have an SNMP access-control bypass, possibly involving an ISP customization in some cases. The Technicolor (formerly Cisco) DPC3928SL with firmware D3928SL-P15-13-A386-c3420r55105-160127a could be reached by any SNMP community string from the Internet; also, you can write in the MIB because it provides write properties, aka Stringbleed. NOTE: the string-bleed/StringBleed-CVE-2017-5135 GitHub repository is not a valid reference as of 2017-04-27; it contains Trojan horse code purported to exploit this vulnerability.",
     "cve_published": "2017-04-27",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-5565",
@@ -8653,7 +8653,7 @@
     ],
     "cve_description": "Code injection vulnerability in Trend Micro Maximum Security 11.0 (and earlier), Internet Security 11.0 (and earlier), and Antivirus+ Security 11.0 (and earlier) allows a local attacker to bypass a self-protection mechanism, inject arbitrary code, and take full control of any Trend Micro process via a \"DoubleAgent\" attack.",
     "cve_published": "2017-03-21",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-5566",
@@ -8710,7 +8710,7 @@
     ],
     "cve_description": "Code injection vulnerability in AVG Ultimate 17.1 (and earlier), AVG Internet Security 17.1 (and earlier), and AVG AntiVirus FREE 17.1 (and earlier) allows a local attacker to bypass a self-protection mechanism, inject arbitrary code, and take full control of any AVG process via a \"DoubleAgent\" attack.",
     "cve_published": "2017-03-21",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-5567",
@@ -8767,7 +8767,7 @@
     ],
     "cve_description": "Code injection vulnerability in Avast Premier 12.3 (and earlier), Internet Security 12.3 (and earlier), Pro Antivirus 12.3 (and earlier), and Free Antivirus 12.3 (and earlier) allows a local attacker to bypass a self-protection mechanism, inject arbitrary code, and take full control of any Avast process via a \"DoubleAgent\" attack.",
     "cve_published": "2017-03-21",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-5715",
@@ -8820,7 +8820,7 @@
     ],
     "cve_description": "Systems with microprocessors utilizing speculative execution and indirect branch prediction may allow unauthorized disclosure of information to an attacker with local user access via a side-channel analysis.",
     "cve_published": "2018-01-04",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-5753",
@@ -8873,7 +8873,7 @@
     ],
     "cve_description": "Systems with microprocessors utilizing speculative execution and branch prediction may allow unauthorized disclosure of information to an attacker with local user access via a side-channel analysis.",
     "cve_published": "2018-01-04",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-5754",
@@ -8926,7 +8926,7 @@
     ],
     "cve_description": "Systems with microprocessors utilizing speculative execution and indirect branch prediction may allow unauthorized disclosure of information to an attacker with local user access via a side-channel analysis of the data cache.",
     "cve_published": "2018-01-04",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-5925",
@@ -8983,7 +8983,7 @@
     ],
     "cve_description": "Page table walks conducted by the MMU during virtual to physical address translation leave a trace in the last level cache of modern Intel processors. By performing a side-channel attack on the MMU operations, it is possible to leak data and code pointers from JavaScript, breaking ASLR.",
     "cve_published": "2017-02-27",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-5926",
@@ -9040,7 +9040,7 @@
     ],
     "cve_description": "Page table walks conducted by the MMU during virtual to physical address translation leave a trace in the last level cache of modern AMD processors. By performing a side-channel attack on the MMU operations, it is possible to leak data and code pointers from JavaScript, breaking ASLR.",
     "cve_published": "2017-02-27",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-5927",
@@ -9097,7 +9097,7 @@
     ],
     "cve_description": "Page table walks conducted by the MMU during virtual to physical address translation leave a trace in the last level cache of modern ARM processors. By performing a side-channel attack on the MMU operations, it is possible to leak data and code pointers from JavaScript, breaking ASLR.",
     "cve_published": "2017-02-27",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-5928",
@@ -9154,7 +9154,7 @@
     ],
     "cve_description": "The W3C High Resolution Time API, as implemented in various web browsers, does not consider that memory-reference times can be measured by a performance.now \"Time to Tick\" approach even with the https://bugzilla.mozilla.org/show_bug.cgi?id=1167489#c9 protection mechanism in place, which makes it easier for remote attackers to conduct AnC attacks via crafted JavaScript code.",
     "cve_published": "2017-02-27",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-6168",
@@ -9212,7 +9212,7 @@
     ],
     "cve_description": "On BIG-IP versions 11.6.0-11.6.2 (fixed in 11.6.2 HF1), 12.0.0-12.1.2 HF1 (fixed in 12.1.2 HF2), or 13.0.0-13.0.0 HF2 (fixed in 13.0.0 HF3) a virtual server configured with a Client SSL profile may be vulnerable to an Adaptive Chosen Ciphertext attack (AKA Bleichenbacher attack) against RSA, which when exploited, may result in plaintext recovery of encrypted messages and/or a Man-in-the-middle (MiTM) attack, despite the attacker not having gained access to the server's private key itself, aka a ROBOT attack.",
     "cve_published": "2017-11-17",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-6186",
@@ -9269,7 +9269,7 @@
     ],
     "cve_description": "Code injection vulnerability in Bitdefender Total Security 12.0 (and earlier), Internet Security 12.0 (and earlier), and Antivirus Plus 12.0 (and earlier) allows a local attacker to bypass a self-protection mechanism, inject arbitrary code, and take full control of any Bitdefender process via a \"DoubleAgent\" attack.",
     "cve_published": "2017-03-21",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-6417",
@@ -9326,7 +9326,7 @@
     ],
     "cve_description": "Code injection vulnerability in Avira Total Security Suite 15.0 (and earlier), Optimization Suite 15.0 (and earlier), Internet Security Suite 15.0 (and earlier), and Free Security Suite 15.0 (and earlier) allows a local attacker to bypass a self-protection mechanism, inject arbitrary code, and take full control of any Avira process via a \"DoubleAgent\" attack.",
     "cve_published": "2017-03-21",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-7269",
@@ -9388,7 +9388,7 @@
     ],
     "cve_description": "Buffer overflow in the ScStoragePathFromUrl function in the WebDAV service in Internet Information Services (IIS) 6.0 in Microsoft Windows Server 2003 R2 allows remote attackers to execute arbitrary code via a long header beginning with \"If: <http://\" in a PROPFIND request, as exploited in the wild in July or August 2016.",
     "cve_published": "2017-03-27",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-7494",
@@ -9453,7 +9453,7 @@
     ],
     "cve_description": "Samba since version 3.5.0 and before 4.6.4, 4.5.10 and 4.4.14 is vulnerable to remote code execution vulnerability, allowing a malicious client to upload a shared library to a writable share, and then cause the server to load and execute it.",
     "cve_published": "2017-05-30",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-8291",
@@ -9515,7 +9515,7 @@
     ],
     "cve_description": "Artifex Ghostscript through 2017-04-26 allows -dSAFER bypass and remote command execution via .rsdparams type confusion with a \"/OutputFile (%pipe%\" substring in a crafted .eps document that is an input to the gs program, as exploited in the wild in April 2017.",
     "cve_published": "2017-04-27",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-8495",
@@ -9575,7 +9575,7 @@
     ],
     "cve_description": "Microsoft Windows 7 SP1, Windows Server 2008 SP2 and R2 SP1, Windows 8.1 and Windows RT 8.1, Windows Server 2012 and R2, Windows 10 Gold, 1511, 1607, and 1703, and Windows Server 2016 allows an attacker to bypass Extended Protection for Authentication when Kerberos fails to prevent tampering with the SNAME field during ticket exchange, aka \"Kerberos SNAME Security Feature Bypass Vulnerability\" or Orpheus' Lyre.",
     "cve_published": "2017-07-11",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-8628",
@@ -9635,7 +9635,7 @@
     ],
     "cve_description": "Microsoft Bluetooth Driver in Windows Server 2008 SP2, Windows 7 SP1, Windows 8.1, Windows RT 8.1, Windows 10 Gold, 1511, 1607, 1703 allows a spoofing vulnerability due to Microsoft's implementation of the Bluetooth stack, aka \"Microsoft Bluetooth Driver Spoofing Vulnerability\".",
     "cve_published": "2017-09-13",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-9417",
@@ -9692,7 +9692,7 @@
     ],
     "cve_description": "Broadcom BCM43xx Wi-Fi chips allow remote attackers to execute arbitrary code via unspecified vectors, aka the \"Broadpwn\" issue.",
     "cve_published": "2017-06-03",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-9765",
@@ -9750,7 +9750,7 @@
     ],
     "cve_description": "Integer overflow in the soap_get function in Genivia gSOAP 2.7.x and 2.8.x before 2.8.48, as used on Axis cameras and other devices, allows remote attackers to execute arbitrary code or cause a denial of service (stack-based buffer overflow and application crash) via a large XML document, aka Devil's Ivy. NOTE: the large document would be blocked by many common web-server configurations on general-purpose computers.",
     "cve_published": "2017-07-20",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-9798",
@@ -9811,7 +9811,7 @@
     ],
     "cve_description": "Apache httpd allows remote attackers to read secret data from process memory if the Limit directive can be set in a user's .htaccess file, or if httpd.conf has certain misconfigurations, aka Optionsbleed. This affects the Apache HTTP Server through 2.2.34 and 2.4.x through 2.4.27. The attacker sends an unauthenticated OPTIONS HTTP request when attempting to read secret data. This is a use-after-free issue and thus secret data is not always sent, and the specific data depends on many factors including configuration.",
     "cve_published": "2017-09-18",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-10266",
@@ -9871,7 +9871,7 @@
     ],
     "cve_description": "Vulnerability in the Oracle Tuxedo component of Oracle Fusion Middleware (subcomponent: Core). Supported versions that are affected are 11.1.1, 12.1.1, 12.1.3 and 12.2.2. Easily exploitable vulnerability allows unauthenticated attacker with network access via Jolt to compromise Oracle Tuxedo. Successful attacks of this vulnerability can result in unauthorized read access to a subset of Oracle Tuxedo accessible data. CVSS 3.0 Base Score 5.3 (Confidentiality impacts). CVSS Vector: (CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N).",
     "cve_published": "2017-11-14",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-10267",
@@ -9931,7 +9931,7 @@
     ],
     "cve_description": "Vulnerability in the Oracle Tuxedo component of Oracle Fusion Middleware (subcomponent: Core). Supported versions that are affected are 11.1.1, 12.1.1, 12.1.3 and 12.2.2. Easily exploitable vulnerability allows unauthenticated attacker with network access via Jolt to compromise Oracle Tuxedo. Successful attacks of this vulnerability can result in unauthorized access to critical data or complete access to all Oracle Tuxedo accessible data. CVSS 3.0 Base Score 7.5 (Confidentiality impacts). CVSS Vector: (CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N).",
     "cve_published": "2017-11-14",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-10269",
@@ -9991,7 +9991,7 @@
     ],
     "cve_description": "Vulnerability in the Oracle Tuxedo component of Oracle Fusion Middleware (subcomponent: Core). Supported versions that are affected are 11.1.1, 12.1.1, 12.1.3 and 12.2.2. Easily exploitable vulnerability allows unauthenticated attacker with network access via Jolt to compromise Oracle Tuxedo. While the vulnerability is in Oracle Tuxedo, attacks may significantly impact additional products.",
     "cve_published": "2017-11-14",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-10272",
@@ -10051,7 +10051,7 @@
     ],
     "cve_description": "Vulnerability in the Oracle Tuxedo component of Oracle Fusion Middleware (subcomponent: Core). Supported versions that are affected are 11.1.1, 12.1.1, 12.1.3 and 12.2.2. Easily exploitable vulnerability allows low privileged attacker with network access via Jolt to compromise Oracle Tuxedo. While the vulnerability is in Oracle Tuxedo, attacks may significantly impact additional products.",
     "cve_published": "2017-11-14",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-10278",
@@ -10111,7 +10111,7 @@
     ],
     "cve_description": "Vulnerability in the Oracle Tuxedo component of Oracle Fusion Middleware (subcomponent: Security). Supported versions that are affected are 11.1.1, 12.1.1, 12.1.3 and 12.2.2. Difficult to exploit vulnerability allows unauthenticated attacker with network access via Jolt to compromise Oracle Tuxedo.",
     "cve_published": "2017-11-14",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-10388",
@@ -10171,7 +10171,7 @@
     ],
     "cve_description": "Vulnerability in the Java SE, Java SE Embedded component of Oracle Java SE (subcomponent: Libraries). Supported versions that are affected are Java SE: 6u161, 7u151, 8u144 and 9; Java SE Embedded: 8u144. Difficult to exploit vulnerability allows unauthenticated attacker with network access via Kerberos to compromise Java SE, Java SE Embedded. Successful attacks require human interaction from a person other than the attacker. Successful attacks of this vulnerability can result in takeover of Java SE, Java SE Embedded. Note: Applies to the Java SE Kerberos client.",
     "cve_published": "2017-10-19",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-11103",
@@ -10228,7 +10228,7 @@
     ],
     "cve_description": "Heimdal before 7.4 allows remote attackers to impersonate services with Orpheus' Lyre attacks because it obtains service-principal names in a way that violates the Kerberos 5 protocol specification. In _krb5_extract_ticket() the KDC-REP service name must be obtained from the encrypted version stored in 'enc_part' instead of the unencrypted version stored in 'ticket'. Use of the unencrypted version provides an opportunity for successful server impersonation and other attacks.",
     "cve_published": "2017-07-13",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-11421",
@@ -10286,7 +10286,7 @@
     ],
     "cve_description": "gnome-exe-thumbnailer before 0.9.5 is prone to a VBScript Injection when generating thumbnails for MSI files, aka the \"Bad Taste\" issue. There is a local attack if the victim uses the GNOME Files file manager, and navigates to a directory containing a .msi file with VBScript code in its filename.",
     "cve_published": "2017-07-18",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-11830",
@@ -10346,7 +10346,7 @@
     ],
     "cve_description": "Device Guard in Windows 10 Gold, 1511, 1607, 1703, and 1709, Windows Server 2016, and Windows Server, version 1709 allows an attacker to make an unsigned file appear to be signed, due to a security feature bypass, aka \"Device Guard Security Feature Bypass Vulnerability\".",
     "cve_published": "2017-11-15",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-12373",
@@ -10406,7 +10406,7 @@
     ],
     "cve_description": "A vulnerability in the TLS protocol implementation of legacy Cisco ASA 5500 Series (ASA 5505, 5510, 5520, 5540, and 5550) devices could allow an unauthenticated, remote attacker to access sensitive information, aka a Return of Bleichenbacher's Oracle Threat (ROBOT) attack. An attacker could iteratively query a server running a vulnerable TLS stack implementation to perform cryptanalytic operations that may allow decryption of previously captured TLS sessions. Cisco Bug IDs: CSCvg97652.",
     "cve_published": "2017-12-15",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-13077",
@@ -10467,7 +10467,7 @@
     ],
     "cve_description": "Wi-Fi Protected Access (WPA and WPA2) allows reinstallation of the Pairwise Transient Key (PTK) Temporal Key (TK) during the four-way handshake, allowing an attacker within radio range to replay, decrypt, or spoof frames.",
     "cve_published": "2017-10-17",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-13078",
@@ -10527,7 +10527,7 @@
     ],
     "cve_description": "Wi-Fi Protected Access (WPA and WPA2) allows reinstallation of the Group Temporal Key (GTK) during the four-way handshake, allowing an attacker within radio range to replay frames from access points to clients.",
     "cve_published": "2017-10-17",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-13079",
@@ -10587,7 +10587,7 @@
     ],
     "cve_description": "Wi-Fi Protected Access (WPA and WPA2) that supports IEEE 802.11w allows reinstallation of the Integrity Group Temporal Key (IGTK) during the four-way handshake, allowing an attacker within radio range to spoof frames from access points to clients.",
     "cve_published": "2017-10-17",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-13080",
@@ -10647,7 +10647,7 @@
     ],
     "cve_description": "Wi-Fi Protected Access (WPA and WPA2) allows reinstallation of the Group Temporal Key (GTK) during the group key handshake, allowing an attacker within radio range to replay frames from access points to clients.",
     "cve_published": "2017-10-17",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-13081",
@@ -10707,7 +10707,7 @@
     ],
     "cve_description": "Wi-Fi Protected Access (WPA and WPA2) that supports IEEE 802.11w allows reinstallation of the Integrity Group Temporal Key (IGTK) during the group key handshake, allowing an attacker within radio range to spoof frames from access points to clients.",
     "cve_published": "2017-10-17",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-13082",
@@ -10767,7 +10767,7 @@
     ],
     "cve_description": "Wi-Fi Protected Access (WPA and WPA2) that supports IEEE 802.11r allows reinstallation of the Pairwise Transient Key (PTK) Temporal Key (TK) during the fast BSS transmission (FT) handshake, allowing an attacker within radio range to replay, decrypt, or spoof frames.",
     "cve_published": "2017-10-17",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-13084",
@@ -10827,7 +10827,7 @@
     ],
     "cve_description": "Wi-Fi Protected Access (WPA and WPA2) allows reinstallation of the Station-To-Station-Link (STSL) Transient Key (STK) during the PeerKey handshake, allowing an attacker within radio range to replay, decrypt, or spoof frames.",
     "cve_published": "2017-10-17",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-13086",
@@ -10887,7 +10887,7 @@
     ],
     "cve_description": "Wi-Fi Protected Access (WPA and WPA2) allows reinstallation of the Tunneled Direct-Link Setup (TDLS) Peer Key (TPK) during the TDLS handshake, allowing an attacker within radio range to replay, decrypt, or spoof frames.",
     "cve_published": "2017-10-17",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-13087",
@@ -10944,7 +10944,7 @@
     ],
     "cve_description": "Wi-Fi Protected Access (WPA and WPA2) that support 802.11v allows reinstallation of the Group Temporal Key (GTK) when processing a Wireless Network Management (WNM) Sleep Mode Response frame, allowing an attacker within radio range to replay frames from access points to clients.",
     "cve_published": "2017-10-17",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-13088",
@@ -11004,7 +11004,7 @@
     ],
     "cve_description": "Wi-Fi Protected Access (WPA and WPA2) that support 802.11v allows reinstallation of the Integrity Group Temporal Key (IGTK) when processing a Wireless Network Management (WNM) Sleep Mode Response frame, allowing an attacker within radio range to replay frames from access points to clients.",
     "cve_published": "2017-10-17",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-13098",
@@ -11057,7 +11057,7 @@
     ],
     "cve_description": "BouncyCastle TLS prior to version 1.0.3, when configured to use the JCE (Java Cryptography Extension) for cryptographic functions, provides a weak Bleichenbacher oracle when any TLS cipher suite using RSA key exchange is negotiated. An attacker can recover the private key from a vulnerable application. This vulnerability is referred to as \"ROBOT.\"",
     "cve_published": "2017-12-13",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-13099",
@@ -11110,7 +11110,7 @@
     ],
     "cve_description": "wolfSSL prior to version 3.12.2 provides a weak Bleichenbacher oracle when any TLS cipher suite using RSA key exchange is negotiated. An attacker can recover the private key from a vulnerable wolfSSL application. This vulnerability is referred to as \"ROBOT.\"",
     "cve_published": "2017-12-13",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-13156",
@@ -11170,7 +11170,7 @@
     ],
     "cve_description": "An elevation of privilege vulnerability in the Android system (art). Product: Android. Versions: 5.1.1, 6.0, 6.0.1, 7.0, 7.1.1, 7.1.2, 8.0. Android ID A-64211847.",
     "cve_published": "2017-12-06",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-14099",
@@ -11230,7 +11230,7 @@
     ],
     "cve_description": "In res/res_rtp_asterisk.c in Asterisk 11.x before 11.25.2, 13.x before 13.17.1, and 14.x before 14.6.1 and Certified Asterisk 11.x before 11.6-cert17 and 13.x before 13.13-cert5, unauthorized data disclosure (media takeover in the RTP stack) is possible with careful timing by an attacker. The \"strictrtp\" option in rtp.conf enables a feature of the RTP stack that learns the source address of media for a session and drops any packets that do not originate from the expected address. This option is enabled by default in Asterisk 11 and above.",
     "cve_published": "2017-09-02",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-14315",
@@ -11288,7 +11288,7 @@
     ],
     "cve_description": "In Apple iOS 7 through 9, due to a BlueBorne flaw in the implementation of LEAP (Low Energy Audio Protocol), a large audio command can be sent to a targeted device and lead to a heap overflow with attacker-controlled data. Since the audio commands sent via LEAP are not properly validated, an attacker can use this overflow to gain full control of the device through the relatively high privileges of the Bluetooth stack in iOS. The attack bypasses Bluetooth access control; however, the default \"Bluetooth On\" value must be present in Settings.",
     "cve_published": "2017-09-12",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-15361",
@@ -11345,7 +11345,7 @@
     ],
     "cve_description": "The Infineon RSA library 1.02.013 in Infineon Trusted Platform Module (TPM) firmware, such as versions before 0000000000000422 - 4.34, before 000000000000062b - 6.43, and before 0000000000008521 - 133.33, mishandles RSA key generation, which makes it easier for attackers to defeat various cryptographic protection mechanisms via targeted attacks, aka ROCA. Examples of affected technologies include BitLocker with TPM 1.2, YubiKey 4 (before 4.3.5) PGP key generation, and the Cached User Data encryption feature in Chrome OS.",
     "cve_published": "2017-10-16",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-15533",
@@ -11405,7 +11405,7 @@
     ],
     "cve_description": "Symantec SSL Visibility (SSLV) 3.8.4FC, 3.10 prior to 3.10.4.1, 3.11, and 3.12 prior to 3.12.2.1 are vulnerable to the Return of the Bleichenbacher Oracle Threat (ROBOT) attack. All affected SSLV versions act as weak oracles according the oracle classification used in the ROBOT research paper. A remote attacker, who has captured a pre-recorded SSL session inspected by SSLV, can establish multiple millions of crafted SSL connections to the target and obtain the session keys required to decrypt the pre-recorded SSL session.",
     "cve_published": "2018-05-17",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-17066",
@@ -11462,7 +11462,7 @@
     ],
     "cve_description": "The (1) i2pd before 2.17 and (2) kovri pre-alpha implementations of the I2P routing protocol do not properly handle Garlic DeliveryTypeTunnel packets, which allows remote attackers to obtain sensitive information from process memory via crafted packets that trigger a buffer over-read, as demonstrated by reading sensitive router memory, aka the GarlicRust bug.",
     "cve_published": "2017-12-05",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-17382",
@@ -11520,7 +11520,7 @@
     ],
     "cve_description": "Citrix NetScaler Application Delivery Controller (ADC) and NetScaler Gateway 10.5 before build 67.13, 11.0 before build 71.22, 11.1 before build 56.19, and 12.0 before build 53.22 might allow remote attackers to decrypt TLS ciphertext data by leveraging a Bleichenbacher RSA padding oracle, aka a ROBOT attack.",
     "cve_published": "2017-12-13",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-17427",
@@ -11578,7 +11578,7 @@
     ],
     "cve_description": "Radware Alteon devices with a firmware version between 31.0.0.0-31.0.3.0 are vulnerable to an adaptive-chosen ciphertext attack (\"Bleichenbacher attack\"). This allows an attacker to decrypt observed traffic that has been encrypted with the RSA cipher and to perform other private key operations.",
     "cve_published": "2017-12-13",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-17428",
@@ -11636,7 +11636,7 @@
     ],
     "cve_description": "Cavium Nitrox SSL, Nitrox V SSL, and TurboSSL software development kits (SDKs) allow remote attackers to decrypt TLS ciphertext data by leveraging a Bleichenbacher RSA padding oracle, aka a ROBOT attack.",
     "cve_published": "2018-03-05",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-17688",
@@ -11694,7 +11694,7 @@
     ],
     "cve_description": "The OpenPGP specification allows a Cipher Feedback Mode (CFB) malleability-gadget attack that can indirectly lead to plaintext exfiltration, aka EFAIL. NOTE: third parties report that this is a problem in applications that mishandle the Modification Detection Code (MDC) feature or accept an obsolete packet type, not a problem in the OpenPGP specification",
     "cve_published": "2018-05-16",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-17689",
@@ -11752,7 +11752,7 @@
     ],
     "cve_description": "The S/MIME specification allows a Cipher Block Chaining (CBC) malleability-gadget attack that can indirectly lead to plaintext exfiltration, aka EFAIL.",
     "cve_published": "2018-05-16",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-17841",
@@ -11809,7 +11809,7 @@
     ],
     "cve_description": "Palo Alto Networks PAN-OS 6.1, 7.1, and 8.0.x before 8.0.7, when an interface implements SSL decryption with RSA enabled or hosts a GlobalProtect portal or gateway, might allow remote attackers to decrypt TLS ciphertext data by leveraging a Bleichenbacher RSA padding oracle, aka a ROBOT attack.",
     "cve_published": "2018-01-10",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-18268",
@@ -11869,7 +11869,7 @@
     ],
     "cve_description": "Symantec IntelligenceCenter 3.3 is vulnerable to the Return of the Bleichenbacher Oracle Threat (ROBOT) attack. A remote attacker, who has captured a pre-recorded SSL session inspected by SSLV, can establish large numbers of crafted SSL connections to the target and obtain the session keys required to decrypt the pre-recorded SSL session.",
     "cve_published": "2018-05-17",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-18649",
@@ -11926,7 +11926,7 @@
     ],
     "cve_description": "An issue was discovered on Samsung mobile devices with N(7.x) software. An attacker can boot a device with root privileges because the bootloader for the Qualcomm MSM8998 chipset lacks an integrity check of the system image, aka the \"SamFAIL\" issue. The Samsung ID is SVE-2017-10465 (November 2017).",
     "cve_published": "2020-04-07",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-20149",
@@ -11988,7 +11988,7 @@
     ],
     "cve_description": "The Mikrotik RouterOS web server allows memory corruption in releases before Stable 6.38.5 and Long-term 6.37.5, aka Chimay-Red. A remote and unauthenticated user can trigger the vulnerability by sending a crafted HTTP request. An attacker can use this vulnerability to execute arbitrary code on the affected system, as exploited in the wild in mid-2017 and later.",
     "cve_published": "2022-10-15",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-1000250",
@@ -12274,7 +12274,7 @@
     ],
     "cve_description": "Todd Miller's sudo version 1.8.20 and earlier is vulnerable to an input validation (embedded spaces) in the get_process_ttyname() function resulting in information disclosure and command execution.",
     "cve_published": "2017-06-05",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2017-1000385",
@@ -12332,7 +12332,7 @@
     ],
     "cve_description": "The Erlang otp TLS server answers with different TLS alerts to different error types in the RSA PKCS #1 1.5 padding. This allows an attacker to decrypt content or sign messages with the server's private key (this is a variation of the Bleichenbacher attack).",
     "cve_published": "2017-12-12",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-0492",
@@ -12392,7 +12392,7 @@
     ],
     "cve_description": "Johnathan Nightingale beep through 1.3.4, if setuid, has a race condition that allows local privilege escalation.",
     "cve_published": "2018-04-03",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-0495",
@@ -12452,7 +12452,7 @@
     ],
     "cve_description": "Libgcrypt before 1.7.10 and 1.8.x before 1.8.3 allows a memory-cache side-channel attack on ECDSA signatures that can be mitigated through the use of blinding during the signing process in the _gcry_ecc_ecdsa_sign function in cipher/ecc-ecdsa.c, aka the Return Of the Hidden Number Problem or ROHNP. To discover an ECDSA key, the attacker needs access to either the local machine or a different virtual machine on the same physical host.",
     "cve_published": "2018-06-13",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-1111",
@@ -12506,7 +12506,7 @@
     ],
     "cve_description": "DHCP packages in Red Hat Enterprise Linux 6 and 7, Fedora 28, and earlier are vulnerable to a command injection flaw in the NetworkManager integration script included in the DHCP client. A malicious DHCP server, or an attacker on the local network able to spoof DHCP responses, could use this flaw to execute arbitrary commands with root privileges on systems using NetworkManager and configured to obtain network configuration using the DHCP protocol.",
     "cve_published": "2018-05-17",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-1149",
@@ -12566,7 +12566,7 @@
     ],
     "cve_description": "cgi_system in NUUO's NVRMini2 3.8.0 and below allows remote attackers to execute arbitrary code via crafted HTTP requests.",
     "cve_published": "2018-09-19",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-1150",
@@ -12626,7 +12626,7 @@
     ],
     "cve_description": "NUUO's NVRMini2 3.8.0 and below contains a backdoor that would allow an unauthenticated remote attacker to take over user accounts if the file /tmp/moses exists.",
     "cve_published": "2018-09-19",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-1261",
@@ -12686,7 +12686,7 @@
     ],
     "cve_description": "Spring-integration-zip versions prior to 1.0.1 exposes an arbitrary file write vulnerability, which can be achieved using a specially crafted zip archive (affects other archives as well, bzip2, tar, xz, war, cpio, 7z) that holds path traversal filenames. So when the filename gets concatenated to the target extraction directory, the final path ends up outside of the target folder.",
     "cve_published": "2018-05-11",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-1263",
@@ -12746,7 +12746,7 @@
     ],
     "cve_description": "Addresses partial fix in CVE-2018-1261. Pivotal spring-integration-zip, versions prior to 1.0.2, exposes an arbitrary file write vulnerability, that can be achieved using a specially crafted zip archive (affects other archives as well, bzip2, tar, xz, war, cpio, 7z), that holds path traversal filenames. So when the filename gets concatenated to the target extraction directory, the final path ends up outside of the target folder.",
     "cve_published": "2018-05-15",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-1388",
@@ -12806,7 +12806,7 @@
     ],
     "cve_description": "GSKit V7 may disclose side channel information via discrepancies between valid and invalid PKCS#1 padding. IBM X-Force ID: 138212.",
     "cve_published": "2018-02-07",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-3615",
@@ -12859,7 +12859,7 @@
     ],
     "cve_description": "Systems with microprocessors utilizing speculative execution and Intel software guard extensions (Intel SGX) may allow unauthorized disclosure of information residing in the L1 data cache from an enclave to an attacker with local user access via a side-channel analysis.",
     "cve_published": "2018-08-14",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-3620",
@@ -12912,7 +12912,7 @@
     ],
     "cve_description": "Systems with microprocessors utilizing speculative execution and address translations may allow unauthorized disclosure of information residing in the L1 data cache to an attacker with local user access via a terminal page fault and a side-channel analysis.",
     "cve_published": "2018-08-14",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-3646",
@@ -12965,7 +12965,7 @@
     ],
     "cve_description": "Systems with microprocessors utilizing speculative execution and address translations may allow unauthorized disclosure of information residing in the L1 data cache to an attacker with local user access with guest OS privilege via a terminal page fault and a side-channel analysis.",
     "cve_published": "2018-08-14",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-3665",
@@ -13025,7 +13025,7 @@
     ],
     "cve_description": "System software utilizing Lazy FP state restore technique on systems using Intel Core-based microprocessors may potentially allow a local process to infer data from another process through a speculative execution side channel.",
     "cve_published": "2018-06-21",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-4344",
@@ -13090,7 +13090,7 @@
     ],
     "cve_description": "A memory corruption issue was addressed with improved memory handling. This issue affected versions prior to iOS 12, macOS Mojave 10.14, tvOS 12, watchOS 5.",
     "cve_published": "2019-04-03",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-5390",
@@ -13151,7 +13151,7 @@
     ],
     "cve_description": "Linux kernel versions 4.9+ can be forced to make very expensive calls to tcp_collapse_ofo_queue() and tcp_prune_ofo_queue() for every incoming packet which can lead to a denial of service.",
     "cve_published": "2018-08-06",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-5391",
@@ -13212,7 +13212,7 @@
     ],
     "cve_description": "The Linux kernel, versions 3.9+, is vulnerable to a denial of service attack with low rates of specially modified packets targeting IP fragment re-assembly. An attacker may cause a denial of service condition by sending specially crafted IP fragments. Various vulnerabilities in IP fragmentation have been discovered and fixed over the years. The current vulnerability (CVE-2018-5391) became exploitable in the Linux kernel with the increase of the IP fragment reassembly queue size.",
     "cve_published": "2018-09-06",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-5407",
@@ -13273,7 +13273,7 @@
     ],
     "cve_description": "Simultaneous Multi-threading (SMT) in processors can enable local users to exploit software vulnerable to timing attacks via a side-channel timing attack on 'port contention'.",
     "cve_published": "2018-11-15",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-5762",
@@ -13330,7 +13330,7 @@
     ],
     "cve_description": "The TLS implementation in the TCP/IP networking module in Unisys ClearPath MCP systems with TCP-IP-SW 58.1 before 58.160, 59.1 before 059.1a.17 (IC #17), and 60.0 before 60.044 might allow remote attackers to decrypt TLS ciphertext data by leveraging a Bleichenbacher RSA padding oracle, aka a ROBOT attack.",
     "cve_published": "2018-02-26",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-5924",
@@ -14518,7 +14518,7 @@
     ],
     "cve_description": "A hardware vulnerability in GPU memory modules allows attackers to accelerate micro-architectural attacks through the use of the JavaScript WebGL API.",
     "cve_published": "2018-05-04",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-10299",
@@ -14588,7 +14588,7 @@
     ],
     "cve_description": "An integer overflow in the batchTransfer function of a smart contract implementation for Beauty Ecosystem Coin (BEC), the Ethereum ERC20 token used in the Beauty Chain economic system, allows attackers to accomplish an unauthorized increase of digital assets by providing two _receivers arguments in conjunction with a large _value argument, as exploited in the wild in April 2018, aka the \"batchOverflow\" issue.",
     "cve_published": "2018-04-23",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-10376",
@@ -14658,7 +14658,7 @@
     ],
     "cve_description": "An integer overflow in the transferProxy function of a smart contract implementation for SmartMesh (aka SMT), an Ethereum ERC20 token, allows attackers to accomplish an unauthorized increase of digital assets via crafted _fee and _value parameters, as exploited in the wild in April 2018, aka the \"proxyOverflow\" issue.",
     "cve_published": "2018-04-25",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-10468",
@@ -14732,7 +14732,7 @@
     ],
     "cve_description": "The transferFrom function of a smart contract implementation for Useless Ethereum Token (UET), an Ethereum ERC20 token, allows attackers to steal assets (e.g., transfer all victims' balances into their account) because certain computations involving _value are incorrect, as exploited in the wild starting in December 2017, aka the \"transferFlaw\" issue.",
     "cve_published": "2018-04-28",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-10705",
@@ -14789,7 +14789,7 @@
     ],
     "cve_description": "The Owned smart contract implementation for Aurora DAO (AURA), an Ethereum ERC20 token, allows attackers to acquire contract ownership because the setOwner function is declared as public. An attacker can then conduct a lockBalances() denial of service attack.",
     "cve_published": "2018-05-09",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-10706",
@@ -14846,7 +14846,7 @@
     ],
     "cve_description": "An integer overflow in the transferMulti function of a smart contract implementation for Social Chain (SCA), an Ethereum ERC20 token, allows attackers to accomplish an unauthorized increase of digital assets, aka the \"multiOverflow\" issue.",
     "cve_published": "2018-05-10",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-10860",
@@ -14898,7 +14898,7 @@
     ],
     "cve_description": "perl-archive-zip is vulnerable to a directory traversal in Archive::Zip. It was found that the Archive::Zip module did not properly sanitize paths while extracting zip files. An attacker able to provide a specially crafted archive for processing could use this flaw to write or overwrite arbitrary files in the context of the perl interpreter.",
     "cve_published": "2018-06-29",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-10886",
@@ -14936,7 +14936,7 @@
     "cwe_source": null,
     "checked_by": null,
     "cve_record_state": "REJECTED",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-11239",
@@ -15006,7 +15006,7 @@
     ],
     "cve_description": "An integer overflow in the _transfer function of a smart contract implementation for Hexagon (HXG), an Ethereum ERC20 token, allows attackers to accomplish an unauthorized increase of digital assets by providing a _to argument in conjunction with a large _value argument, as exploited in the wild in May 2018, aka the \"burnOverflow\" issue.",
     "cve_published": "2018-05-19",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-11446",
@@ -15063,7 +15063,7 @@
     ],
     "cve_description": "The buy function of a smart contract implementation for Gold Reward (GRX), an Ethereum ERC20 token, allows a potential trap that could be used to cause financial damage to the buyer because of overflow of the multiplication of its argument amount and a manipulable variable buyPrice, aka the \"tradeTrap\" issue.",
     "cve_published": "2018-06-25",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-11687",
@@ -15120,7 +15120,7 @@
     ],
     "cve_description": "An integer overflow in the distributeBTR function of a smart contract implementation for Bitcoin Red (BTCR), an Ethereum ERC20 token, allows the owner to accomplish an unauthorized increase of digital assets by providing a large address[] array, as exploited in the wild in May 2018, aka the \"ownerUnderflow\" issue.",
     "cve_published": "2018-08-15",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-11809",
@@ -15160,7 +15160,7 @@
     "cwe_source": null,
     "checked_by": null,
     "cve_record_state": "NOT_PUBLISHED",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-11809",
@@ -15200,7 +15200,7 @@
     "cwe_source": null,
     "checked_by": null,
     "cve_record_state": "NOT_PUBLISHED",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-11810",
@@ -15238,7 +15238,7 @@
     "cwe_source": null,
     "checked_by": null,
     "cve_record_state": "NOT_PUBLISHED",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-11811",
@@ -15276,7 +15276,7 @@
     "cwe_source": null,
     "checked_by": null,
     "cve_record_state": "NOT_PUBLISHED",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-11812",
@@ -15314,7 +15314,7 @@
     "cwe_source": null,
     "checked_by": null,
     "cve_record_state": "NOT_PUBLISHED",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-12018",
@@ -15371,7 +15371,7 @@
     ],
     "cve_description": "The GetBlockHeadersMsg handler in the LES protocol implementation in Go Ethereum (aka geth) before 1.8.11 may lead to an access violation because of an integer signedness error for the array index, which allows attackers to launch a Denial of Service attack by sending a packet with a -1 query.Skip value. The vulnerable remote node would be crashed by such an attack immediately, aka the EPoD (Ethereum Packet of Death) issue.",
     "cve_published": "2018-07-05",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-12036",
@@ -15428,7 +15428,7 @@
     ],
     "cve_description": "OWASP Dependency-Check before 3.2.0 allows attackers to write to arbitrary files via a crafted archive that holds directory traversal filenames.",
     "cve_published": "2018-06-07",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-12062",
@@ -15485,7 +15485,7 @@
     ],
     "cve_description": "The sell function of a smart contract implementation for SwftCoin (SWFTC), a tradable Ethereum ERC20 token, allows a potential trap that could be used to cause financial damage to the seller, because of overflow of the multiplication of its argument amount and a manipulable variable sellPrice, aka the \"tradeTrap\" issue.",
     "cve_published": "2018-06-25",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-12063",
@@ -15542,7 +15542,7 @@
     ],
     "cve_description": "The sell function of a smart contract implementation for Internet Node Token (INT), a tradable Ethereum ERC20 token, allows a potential trap that could be used to cause financial damage to the seller, because of overflow of the multiplication of its argument amount and a manipulable variable sellPrice, aka the \"tradeTrap\" issue.",
     "cve_published": "2018-06-25",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-12067",
@@ -15599,7 +15599,7 @@
     ],
     "cve_description": "The sell function of a smart contract implementation for Substratum (SUB), a tradable Ethereum ERC20 token, allows a potential trap that could be used to cause financial damage to the seller, because of overflow of the multiplication of its argument amount and a manipulable variable sellPrice, aka the \"tradeTrap\" issue.",
     "cve_published": "2018-06-25",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-12068",
@@ -15656,7 +15656,7 @@
     ],
     "cve_description": "The sell function of a smart contract implementation for Target Coin (TGT), a tradable Ethereum ERC20 token, allows a potential trap that could be used to cause financial damage to the seller, because of overflow of the multiplication of its argument amount and a manipulable variable sellPrice, aka the \"tradeTrap\" issue.",
     "cve_published": "2018-06-25",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-12070",
@@ -15713,7 +15713,7 @@
     ],
     "cve_description": "The sell function of a smart contract implementation for SEC, a tradable Ethereum ERC20 token, allows a potential trap that could be used to cause financial damage to the seller, because of overflow of the multiplication of its argument amount and a manipulable variable sellPrice, aka the \"tradeTrap\" issue.",
     "cve_published": "2018-06-25",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-12078",
@@ -15770,7 +15770,7 @@
     ],
     "cve_description": "The mintToken function of a smart contract implementation for PolyAI (AI), a tradable Ethereum ERC20 token, has no period constraint, which allows the owner to increase the total supply of the digital assets arbitrarily so as to make profits, aka the \"tradeTrap\" issue.",
     "cve_published": "2018-06-25",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-12079",
@@ -15827,7 +15827,7 @@
     ],
     "cve_description": "The mintToken function of a smart contract implementation for Substratum (SUB), a tradable Ethereum ERC20 token, has no period constraint, which allows the owner to increase the total supply of the digital assets arbitrarily so as to make profits, aka the \"tradeTrap\" issue.",
     "cve_published": "2018-06-25",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-12080",
@@ -15884,7 +15884,7 @@
     ],
     "cve_description": "The mintToken function of a smart contract implementation for Internet Node Token (INT), a tradable Ethereum ERC20 token, has no period constraint, which allows the owner to increase the total supply of the digital assets arbitrarily so as to make profits, aka the \"tradeTrap\" issue.",
     "cve_published": "2018-06-25",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-12081",
@@ -15941,7 +15941,7 @@
     ],
     "cve_description": "The mintToken function of a smart contract implementation for Target Coin (TGT), a tradable Ethereum ERC20 token, has no period constraint, which allows the owner to increase the total supply of the digital assets arbitrarily so as to make profits, aka the \"tradeTrap\" issue.",
     "cve_published": "2018-06-25",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-12082",
@@ -15998,7 +15998,7 @@
     ],
     "cve_description": "The mintToken function of a smart contract implementation for Fujinto (NTO), a tradable Ethereum ERC20 token, has no period constraint, which allows the owner to increase the total supply of the digital assets arbitrarily so as to make profits, aka the \"tradeTrap\" issue.",
     "cve_published": "2018-06-25",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-12083",
@@ -16055,7 +16055,7 @@
     ],
     "cve_description": "The mintToken function of a smart contract implementation for GOAL Bonanza (GOAL), a tradable Ethereum ERC20 token, has no period constraint, which allows the owner to increase the total supply of the digital assets arbitrarily so as to make profits, aka the \"tradeTrap\" issue.",
     "cve_published": "2018-06-25",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-12126",
@@ -16108,7 +16108,7 @@
     ],
     "cve_description": "Microarchitectural Store Buffer Data Sampling (MSBDS): Store buffers on some microprocessors utilizing speculative execution may allow an authenticated user to potentially enable information disclosure via a side channel with local access. A list of impacted products can be found here: https://www.intel.com/content/dam/www/public/us/en/documents/corporate-information/SA00233-microcode-update-guidance_05132019.pdf",
     "cve_published": "2019-05-30",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-12127",
@@ -16161,7 +16161,7 @@
     ],
     "cve_description": "Microarchitectural Load Port Data Sampling (MLPDS): Load ports on some microprocessors utilizing speculative execution may allow an authenticated user to potentially enable information disclosure via a side channel with local access. A list of impacted products can be found here: https://www.intel.com/content/dam/www/public/us/en/documents/corporate-information/SA00233-microcode-update-guidance_05132019.pdf",
     "cve_published": "2019-05-30",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-12130",
@@ -16215,7 +16215,7 @@
     ],
     "cve_description": "Microarchitectural Fill Buffer Data Sampling (MFBDS): Fill buffers on some microprocessors utilizing speculative execution may allow an authenticated user to potentially enable information disclosure via a side channel with local access. A list of impacted products can be found here: https://www.intel.com/content/dam/www/public/us/en/documents/corporate-information/SA00233-microcode-update-guidance_05132019.pdf",
     "cve_published": "2019-05-30",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-12130",
@@ -16270,7 +16270,7 @@
     ],
     "cve_description": "Microarchitectural Fill Buffer Data Sampling (MFBDS): Fill buffers on some microprocessors utilizing speculative execution may allow an authenticated user to potentially enable information disclosure via a side channel with local access. A list of impacted products can be found here: https://www.intel.com/content/dam/www/public/us/en/documents/corporate-information/SA00233-microcode-update-guidance_05132019.pdf",
     "cve_published": "2019-05-30",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-12207",
@@ -16331,7 +16331,7 @@
     ],
     "cve_description": "Improper invalidation for page table updates by a virtual guest operating system for multiple Intel(R) Processors may allow an authenticated user to potentially enable denial of service of the host system via local access.",
     "cve_published": "2019-11-14",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-12404",
@@ -16391,7 +16391,7 @@
     ],
     "cve_description": "A cached side channel attack during handshakes using RSA encryption could allow for the decryption of encrypted content. This is a variant of the Adaptive Chosen Ciphertext attack (AKA Bleichenbacher attack) and affects all NSS versions prior to NSS 3.41.",
     "cve_published": "2019-05-02",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-12433",
@@ -16448,7 +16448,7 @@
     ],
     "cve_description": "cryptlib through 3.4.4 allows a memory-cache side-channel attack on DSA and ECDSA signatures, aka the Return Of the Hidden Number Problem or ROHNP. To discover a key, the attacker needs access to either the local machine or a different virtual machine on the same physical host. NOTE: the vendor does not include side-channel attacks within its threat model",
     "cve_published": "2018-06-15",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-12434",
@@ -16505,7 +16505,7 @@
     ],
     "cve_description": "LibreSSL before 2.6.5 and 2.7.x before 2.7.4 allows a memory-cache side-channel attack on DSA and ECDSA signatures, aka the Return Of the Hidden Number Problem or ROHNP. To discover a key, the attacker needs access to either the local machine or a different virtual machine on the same physical host.",
     "cve_published": "2018-06-15",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-12435",
@@ -16562,7 +16562,7 @@
     ],
     "cve_description": "Botan 2.5.0 through 2.6.0 before 2.7.0 allows a memory-cache side-channel attack on ECDSA signatures, aka the Return Of the Hidden Number Problem or ROHNP, related to dsa/dsa.cpp, ec_group/ec_group.cpp, and ecdsa/ecdsa.cpp. To discover an ECDSA key, the attacker needs access to either the local machine or a different virtual machine on the same physical host.",
     "cve_published": "2018-06-15",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-12436",
@@ -16619,7 +16619,7 @@
     ],
     "cve_description": "wolfcrypt/src/ecc.c in wolfSSL before 3.15.1.patch allows a memory-cache side-channel attack on ECDSA signatures, aka the Return Of the Hidden Number Problem or ROHNP. To discover an ECDSA key, the attacker needs access to either the local machine or a different virtual machine on the same physical host.",
     "cve_published": "2018-06-15",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-12437",
@@ -16676,7 +16676,7 @@
     ],
     "cve_description": "LibTomCrypt through 1.18.1 allows a memory-cache side-channel attack on ECDSA signatures, aka the Return Of the Hidden Number Problem or ROHNP. To discover an ECDSA key, the attacker needs access to either the local machine or a different virtual machine on the same physical host.",
     "cve_published": "2018-06-15",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-12438",
@@ -16733,7 +16733,7 @@
     ],
     "cve_description": "The Elliptic Curve Cryptography library (aka sunec or libsunec) allows a memory-cache side-channel attack on ECDSA signatures, aka the Return Of the Hidden Number Problem or ROHNP. To discover an ECDSA key, the attacker needs access to either the local machine or a different virtual machine on the same physical host.",
     "cve_published": "2018-06-15",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-12439",
@@ -16790,7 +16790,7 @@
     ],
     "cve_description": "MatrixSSL through 3.9.5 Open allows a memory-cache side-channel attack on ECDSA signatures, aka the Return Of the Hidden Number Problem or ROHNP. To discover an ECDSA key, the attacker needs access to either the local machine or a different virtual machine on the same physical host.",
     "cve_published": "2018-06-15",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-12440",
@@ -16847,7 +16847,7 @@
     ],
     "cve_description": "BoringSSL through 2018-06-14 allows a memory-cache side-channel attack on DSA signatures, aka the Return Of the Hidden Number Problem or ROHNP. To discover a DSA key, the attacker needs access to either the local machine or a different virtual machine on the same physical host.",
     "cve_published": "2018-06-15",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-12702",
@@ -16904,7 +16904,7 @@
     ],
     "cve_description": "The approveAndCallcode function of a smart contract implementation for Globalvillage ecosystem (GVE), an Ethereum ERC20 token, allows attackers to steal assets (e.g., transfer the contract's balances into their account) because the callcode (i.e., _spender.call(_extraData)) is not verified, aka the \"evilReflex\" issue. NOTE: a PeckShield disclosure states \"some researchers have independently discussed the mechanism of such vulnerability.\"",
     "cve_published": "2018-06-25",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-12703",
@@ -16961,7 +16961,7 @@
     ],
     "cve_description": "The approveAndCallcode function of a smart contract implementation for Block 18 (18T), an tradable Ethereum ERC20 token, allows attackers to steal assets (e.g., transfer the contract's balances into their account) because the callcode (i.e., _spender.call(_extraData)) is not verified, aka the \"evilReflex\" issue. NOTE: a PeckShield disclosure states \"some researchers have independently discussed the mechanism of such vulnerability.\"",
     "cve_published": "2018-06-25",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-14634",
@@ -17027,7 +17027,7 @@
     ],
     "cve_description": "An integer overflow flaw was found in the Linux kernel's create_elf_tables() function. An unprivileged local user with access to SUID (or otherwise privileged) binary could use this flaw to escalate their privileges on the system. Kernel versions 2.6.x, 3.10.x and 4.14.x are believed to be vulnerable.",
     "cve_published": "2018-09-25",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-15442",
@@ -17079,7 +17079,7 @@
     ],
     "cve_description": "A vulnerability in the update service of Cisco Webex Meetings Desktop App for Windows could allow an authenticated, local attacker to execute arbitrary commands as a privileged user. The vulnerability is due to insufficient validation of user-supplied parameters. An attacker could exploit this vulnerability by invoking the update service command with a crafted argument. An exploit could allow the attacker to run arbitrary commands with SYSTEM user privileges.",
     "cve_published": "2018-10-24",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-16202",
@@ -17139,7 +17139,7 @@
     ],
     "cve_description": "Directory traversal vulnerability in cordova-plugin-ionic-webview versions prior to 2.2.0 (not including 2.0.0-beta.0, 2.0.0-beta.1, 2.0.0-beta.2, and 2.1.0-0) allows remote attackers to access arbitrary files via unspecified vectors.",
     "cve_published": "2019-01-09",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-16868",
@@ -17191,7 +17191,7 @@
     ],
     "cve_description": "A Bleichenbacher type side-channel based padding oracle attack was found in the way gnutls handles verification of RSA decrypted PKCS#1 v1.5 data. An attacker who is able to run process on the same physical core as the victim process, could use this to extract plaintext or in some cases downgrade any TLS connections to a vulnerable server.",
     "cve_published": "2018-12-03",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-16869",
@@ -17243,7 +17243,7 @@
     ],
     "cve_description": "A Bleichenbacher type side-channel based padding oracle attack was found in the way nettle handles endian conversion of RSA decrypted PKCS#1 v1.5 data. An attacker who is able to run a process on the same physical core as the victim process, could use this flaw extract plaintext or in some cases downgrade any TLS connections to a vulnerable server.",
     "cve_published": "2018-12-03",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-16870",
@@ -17303,7 +17303,7 @@
     ],
     "cve_description": "It was found that wolfssl before 3.15.7 is vulnerable to a new variant of the Bleichenbacher attack to perform downgrade attacks against TLS. This may lead to leakage of sensible data.",
     "cve_published": "2019-01-03",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-16986",
@@ -17361,7 +17361,7 @@
     ],
     "cve_description": "Texas Instruments BLE-STACK v2.2.1 for SimpleLink CC2640 and CC2650 devices allows remote attackers to execute arbitrary code via a malformed packet that triggers a buffer overflow.",
     "cve_published": "2018-11-06",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-18904",
@@ -17401,7 +17401,7 @@
     "cwe_source": null,
     "checked_by": null,
     "cve_record_state": "NOT_PUBLISHED",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-18904",
@@ -17441,7 +17441,7 @@
     "cwe_source": null,
     "checked_by": null,
     "cve_record_state": "NOT_PUBLISHED",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-18905",
@@ -17479,7 +17479,7 @@
     "cwe_source": null,
     "checked_by": null,
     "cve_record_state": "NOT_PUBLISHED",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-18906",
@@ -17517,7 +17517,7 @@
     "cwe_source": null,
     "checked_by": null,
     "cve_record_state": "NOT_PUBLISHED",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-19608",
@@ -17574,7 +17574,7 @@
     ],
     "cve_description": "Arm Mbed TLS before 2.14.1, before 2.7.8, and before 2.1.17 allows a local unprivileged attacker to recover the plaintext of RSA decryption, which is used in RSA-without-(EC)DH(E) cipher suites.",
     "cve_published": "2018-12-05",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-20346",
@@ -17632,7 +17632,7 @@
     ],
     "cve_description": "SQLite before 3.25.3, when the FTS3 extension is enabled, encounters an integer overflow (and resultant buffer overflow) for FTS3 queries that occur after crafted changes to FTS3 shadow tables, allowing remote attackers to execute arbitrary code by leveraging the ability to run arbitrary SQL statements (such as in certain WebSQL use cases), aka Magellan.",
     "cve_published": "2018-12-21",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-20505",
@@ -17689,7 +17689,7 @@
     ],
     "cve_description": "SQLite 3.25.2, when queries are run on a table with a malformed PRIMARY KEY, allows remote attackers to cause a denial of service (application crash) by leveraging the ability to run arbitrary SQL statements (such as in certain WebSQL use cases).",
     "cve_published": "2019-04-03",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-20506",
@@ -17746,7 +17746,7 @@
     ],
     "cve_description": "SQLite before 3.25.3, when the FTS3 extension is enabled, encounters an integer overflow (and resultant buffer overflow) for FTS3 queries in a \"merge\" operation that occurs after crafted changes to FTS3 shadow tables, allowing remote attackers to execute arbitrary code by leveraging the ability to run arbitrary SQL statements (such as in certain WebSQL use cases). This is a different vulnerability than CVE-2018-20346.",
     "cve_published": "2019-04-03",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-1000544",
@@ -17803,7 +17803,7 @@
     ],
     "cve_description": "rubyzip gem rubyzip version 1.2.1 and earlier contains a Directory Traversal vulnerability in Zip::File component that can result in write arbitrary files to the filesystem. This attack appear to be exploitable via If a site allows uploading of .zip files , an attacker can upload a malicious file that contains symlinks or files with absolute pathnames \"../\" to write arbitrary files to the filesystem..",
     "cve_published": "2018-06-26",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-1002102",
@@ -17855,7 +17855,7 @@
     ],
     "cve_description": "Improper validation of URL redirection in the Kubernetes API server in versions prior to v1.14.0 allows an attacker-controlled Kubelet to redirect API server requests from streaming endpoints to arbitrary hosts. Impacted API servers will follow the redirect as a GET request with client-certificate credentials for authenticating to the Kubelet.",
     "cve_published": "2019-12-05",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-1002200",
@@ -17915,7 +17915,7 @@
     ],
     "cve_description": "plexus-archiver before 3.6.0 is vulnerable to directory traversal, allowing attackers to write to arbitrary files via a ../ (dot dot slash) in an archive entry that is mishandled during extraction. This vulnerability is also known as 'Zip-Slip'.",
     "cve_published": "2018-07-25",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-1002201",
@@ -17975,7 +17975,7 @@
     ],
     "cve_description": "zt-zip before 1.13 is vulnerable to directory traversal, allowing attackers to write to arbitrary files via a ../ (dot dot slash) in a Zip archive entry that is mishandled during extraction. This vulnerability is also known as 'Zip-Slip'.",
     "cve_published": "2018-07-25",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-1002202",
@@ -18035,7 +18035,7 @@
     ],
     "cve_description": "zip4j before 1.3.3 is vulnerable to directory traversal, allowing attackers to write to arbitrary files via a ../ (dot dot slash) in a Zip archive entry that is mishandled during extraction. This vulnerability is also known as 'Zip-Slip'.",
     "cve_published": "2018-07-25",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-1002203",
@@ -18095,7 +18095,7 @@
     ],
     "cve_description": "unzipper npm library before 0.8.13 is vulnerable to directory traversal, allowing attackers to write to arbitrary files via a ../ (dot dot slash) in a Zip archive entry that is mishandled during extraction. This vulnerability is also known as 'Zip-Slip'.",
     "cve_published": "2018-07-25",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-1002204",
@@ -18155,7 +18155,7 @@
     ],
     "cve_description": "adm-zip npm library before 0.4.9 is vulnerable to directory traversal, allowing attackers to write to arbitrary files via a ../ (dot dot slash) in a Zip archive entry that is mishandled during extraction. This vulnerability is also known as 'Zip-Slip'.",
     "cve_published": "2018-07-25",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-1002205",
@@ -18207,7 +18207,7 @@
     ],
     "cve_description": "DotNetZip.Semvered before 1.11.0 is vulnerable to directory traversal, allowing attackers to write to arbitrary files via a ../ (dot dot slash) in a Zip archive entry that is mishandled during extraction. This vulnerability is also known as 'Zip-Slip'.",
     "cve_published": "2018-07-25",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-1002206",
@@ -18267,7 +18267,7 @@
     ],
     "cve_description": "SharpCompress before 0.21.0 is vulnerable to directory traversal, allowing attackers to write to arbitrary files via a ../ (dot dot slash) in a Zip archive entry that is mishandled during extraction. This vulnerability is also known as 'Zip-Slip'.",
     "cve_published": "2018-07-25",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-1002208",
@@ -18327,7 +18327,7 @@
     ],
     "cve_description": "SharpZipLib before 1.0 RC1 is vulnerable to directory traversal, allowing attackers to write to arbitrary files via a ../ (dot dot slash) in a Zip archive entry that is mishandled during extraction. This vulnerability is also known as 'Zip-Slip'.",
     "cve_published": "2018-07-25",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2018-1002209",
@@ -18387,7 +18387,7 @@
     ],
     "cve_description": "QuaZIP before 0.7.6 is vulnerable to directory traversal, allowing attackers to write to arbitrary files via a ../ (dot dot slash) in a Zip archive entry that is mishandled during extraction. This vulnerability is also known as 'Zip-Slip'.",
     "cve_published": "2018-07-25",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-01"
   },
   {
     "cve": "CVE-2019-0162",
