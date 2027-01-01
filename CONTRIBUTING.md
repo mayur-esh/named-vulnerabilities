@@ -31,6 +31,8 @@ python3 scripts/named_vulns.py kev
 
 `cvss`, `cve_products`, `cve_description`, `cve_published`, `cve_record_state` and `cve_record_checked` come from the CVE record in CVEProject/cvelistV5, written by `scripts/cve_records.py` in the same workflow. Do not edit them by hand. `cvss` holds the CNA's scores first, then ADP scores such as CISA-ADP, newest CVSS version first; NVD's primary score, from the fkie-cad/nvd-json-data-feeds mirror, is used only when the record has none. `cve_record_state` appears only on a row whose CVE ID was rejected (REJECTED) or has no published record (NOT_PUBLISHED); such a row needs a person to find the right CVE ID.
 
+`sources/kevin/leads.json` lists threat actor and malware names that KEVin (kevin.gtfkd.com) gives for a CISA KEV CVE and that no row of that CVE names yet. KEVin stores them from AlienVault OTX, where anyone can publish, and only its curated adversaries and malwareFamiles fields are read. A lead goes into `threat_actors` or `malware_or_tools` only with a source that ties it to the CVE. To stop a lead coming back, add its name to `sources/kevin/dismissed.json`.
+
 Rows whose `checked_by` says "Added automatically by the name leads workflow" were added by `.github/workflows/after-leads.yml` and are not reviewed yet. To take one out, delete it: `sources/name-leads/auto_added.json` keeps the name from coming back.
 
 ## How date_added is set
