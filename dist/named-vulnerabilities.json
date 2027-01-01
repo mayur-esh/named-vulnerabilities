@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "metadata": {
-    "data_as_of": "2026-12-31",
+    "data_as_of": "2027-01-01",
     "kev_catalog_version": "2026.12.31",
-    "kev_date_released": "2026-12-31T14:44:20.9052Z",
+    "kev_date_released": "2026-12-31T16:00:17.7836Z",
     "license": {
       "name": "CC BY-SA 4.0",
       "url": "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -83554,9 +83554,9 @@
       "reference_url": "https://www.huntress.com/blog/halo2shell-halopsa",
       "real_world_attack": null,
       "attack_notes": null,
-      "in_kev": false,
-      "kev_date_added": null,
-      "kev_ransomware": null,
+      "in_kev": true,
+      "kev_date_added": "2026-12-31",
+      "kev_ransomware": "Unknown",
       "exploitation_status": "exploited_in_wild",
       "threat_actors": [],
       "malware_or_tools": [],
