@@ -1,18 +1,14 @@
 {
-  "checked_at": "2027-01-01T07:45:53Z",
-  "cve_records_changed": 3,
-  "cve_records_read": 3,
+  "checked_at": "2027-01-01T16:54:48Z",
+  "cve_records_changed": 131,
+  "cve_records_read": 131,
   "cve_records_not_found": 0,
   "deltalog_reaches_last_scan": true,
-  "feeds_read": 28,
-  "feeds_failed": [
-    "securelist"
-  ],
-  "feed_errors": {
-    "securelist": "URLError: TimeoutError('timed out')"
-  },
+  "feeds_read": 29,
+  "feeds_failed": [],
+  "feed_errors": {},
   "new_or_changed_leads": 0,
   "leads_kept": 15,
   "leads_settled": [],
-  "run_url": "https://github.com/mayur-esh/named-vulnerabilities/actions/runs/53108713272"
+  "run_url": "https://github.com/mayur-esh/named-vulnerabilities/actions/runs/53169160736"
 }
