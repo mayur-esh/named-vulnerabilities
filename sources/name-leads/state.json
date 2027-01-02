@@ -355,6 +355,11 @@
       "first_seen": "2026-12-29T21:38:23Z",
       "source": "https://www.vulncheck.com/blog/vlogs_tutorial"
     },
+    "webkit": {
+      "name": "WebKit",
+      "first_seen": "2027-01-02T07:00:18Z",
+      "source": "https://infosec.exchange/@cloud/117890128420932562"
+    },
     "weechat": {
       "name": "WeeChat",
       "first_seen": "2026-12-31T23:52:13Z",
@@ -376,6 +381,6 @@
       "source": "https://github.com/4rthurAI/something2shell#xss2shell"
     }
   },
-  "cvelist_cursor": "2027-01-01T23:48:35.741Z",
-  "feeds_since": "2027-01-02T00:02:46Z"
+  "cvelist_cursor": "2027-01-02T06:25:59.476Z",
+  "feeds_since": "2027-01-02T07:00:18Z"
 }
