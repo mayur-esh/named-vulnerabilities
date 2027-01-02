@@ -1,14 +1,19 @@
 {
-  "checked_at": "2027-01-01T20:37:01Z",
-  "cve_records_changed": 83,
-  "cve_records_read": 83,
+  "checked_at": "2027-01-02T00:02:46Z",
+  "cve_records_changed": 35,
+  "cve_records_read": 35,
   "cve_records_not_found": 0,
   "deltalog_reaches_last_scan": true,
   "feeds_read": 29,
   "feeds_failed": [],
   "feed_errors": {},
   "new_or_changed_leads": 0,
-  "leads_kept": 15,
-  "leads_settled": [],
-  "run_url": "https://github.com/mayur-esh/named-vulnerabilities/actions/runs/53196168387"
+  "leads_kept": 14,
+  "leads_settled": [
+    {
+      "name": "WeeChat",
+      "why": "on the ignore list"
+    }
+  ],
+  "run_url": "https://github.com/mayur-esh/named-vulnerabilities/actions/runs/53220150573"
 }

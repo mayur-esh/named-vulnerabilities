@@ -1,27 +1,6 @@
 {
   "leads": [
     {
-      "key": "weechat",
-      "name": "WeeChat",
-      "status": "new_name",
-      "cves": [],
-      "first_seen": "2026-12-31T23:52:13Z",
-      "last_seen": "2026-12-31T23:52:13Z",
-      "sources": [
-        {
-          "kind": "mailing_list",
-          "source": "oss-security mailing list (seclists.org)",
-          "url": "https://seclists.org/oss-sec/2026/q4/1423",
-          "published": "2026-12-31T21:33:17Z",
-          "pattern": "title_name",
-          "evidence": "Fwd: Security vulnerabilities fixed in WeeChat 4.10.7",
-          "title": "Fwd: Security vulnerabilities fixed in WeeChat 4.10.7",
-          "found_at": "2026-12-31T23:52:13Z"
-        }
-      ],
-      "confidence": "low"
-    },
-    {
       "key": "vim4shell",
       "name": "Vim4Shell",
       "status": "new_name",
@@ -353,5 +332,5 @@
     }
   ],
   "note": "Leads for named vulnerabilities, found without Vulnerability Garden. A lead is not data: confirm the name and every CVE from the researcher's write-up or the vendor advisory before adding a row. News sites are leads only. Kept for 60 days after last seen.",
-  "generated_at": "2027-01-01T20:37:01Z"
+  "generated_at": "2027-01-02T00:02:46Z"
 }
