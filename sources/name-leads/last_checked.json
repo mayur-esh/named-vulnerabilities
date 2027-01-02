@@ -1,14 +1,14 @@
 {
-  "checked_at": "2027-01-02T07:00:18Z",
-  "cve_records_changed": 72,
-  "cve_records_read": 72,
+  "checked_at": "2027-01-02T07:19:47Z",
+  "cve_records_changed": 3,
+  "cve_records_read": 3,
   "cve_records_not_found": 0,
   "deltalog_reaches_last_scan": true,
   "feeds_read": 29,
   "feeds_failed": [],
   "feed_errors": {},
-  "new_or_changed_leads": 0,
-  "leads_kept": 14,
+  "new_or_changed_leads": 1,
+  "leads_kept": 15,
   "leads_settled": [],
-  "run_url": "https://github.com/mayur-esh/named-vulnerabilities/actions/runs/53263383459"
+  "run_url": "https://github.com/mayur-esh/named-vulnerabilities/actions/runs/53265378951"
 }

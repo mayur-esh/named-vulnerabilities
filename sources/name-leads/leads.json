@@ -1,6 +1,29 @@
 {
   "leads": [
     {
+      "key": "nginx2root",
+      "name": "NGINX2Root",
+      "status": "known_name_new_cve",
+      "cves": [
+        "CVE-2026-143534"
+      ],
+      "first_seen": "2027-01-02T07:19:47Z",
+      "last_seen": "2027-01-02T07:19:47Z",
+      "sources": [
+        {
+          "kind": "name_tracker",
+          "source": "x2shell.dev directory",
+          "url": "https://x2shell.dev/#nginx2root",
+          "published": "2026-11-18T00:00:00Z",
+          "pattern": "tracker_entry",
+          "evidence": "NGINX2Root: NGINX Core (HTTP/2, HTTP/3, Resolver & Mail Proxy Modules) + Linux Kernel SCTP (CVE-2026-113425, CVE-2026-121810, CVE-2026-123007, CVE-2026-123633, CVE-2026-123634, CVE-2026-143534); also called NGINX2Shell",
+          "title": "NGINX2Root: NGINX Core (HTTP/2, HTTP/3, Resolver & Mail Proxy Modules) + Linux Kernel SCTP",
+          "found_at": "2027-01-02T07:19:47Z"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
       "key": "vim4shell",
       "name": "Vim4Shell",
       "status": "new_name",
@@ -332,5 +355,5 @@
     }
   ],
   "note": "Leads for named vulnerabilities, found without Vulnerability Garden. A lead is not data: confirm the name and every CVE from the researcher's write-up or the vendor advisory before adding a row. News sites are leads only. Kept for 60 days after last seen.",
-  "generated_at": "2027-01-02T07:00:18Z"
+  "generated_at": "2027-01-02T07:19:47Z"
 }
