@@ -1,10 +1,19 @@
 {
   "note": "Written by scripts/kevin_leads.py. Leads from KEVin's adversaries and malwareFamiles fields (stored from AlienVault OTX), not findings: a lead goes into a row only when a person finds a source that ties it to the CVE. Add a name to dismissed.json to stop it coming back.",
   "source": "https://kevin.gtfkd.com",
-  "checked_at": "2027-01-01T22:24:23Z",
-  "kev_cves_asked": 201,
+  "checked_at": "2027-01-02T06:52:53Z",
+  "kev_cves_asked": 209,
   "kev_cves_not_answered": [],
   "leads": [
+    {
+      "cve": "CVE-2010-5326",
+      "names": [
+        "Detour"
+      ],
+      "kind": "adversary",
+      "name": "Elephant Beetle",
+      "first_seen": "2027-01-02"
+    },
     {
       "cve": "CVE-2014-4114",
       "names": [
@@ -328,6 +337,69 @@
       "kind": "malware",
       "name": "Lucifer",
       "first_seen": "2027-01-01"
+    },
+    {
+      "cve": "CVE-2017-5689",
+      "names": [
+        "Silent Bob is Silent"
+      ],
+      "kind": "malware",
+      "name": "Njrat - s0385",
+      "first_seen": "2027-01-02"
+    },
+    {
+      "cve": "CVE-2017-5689",
+      "names": [
+        "Silent Bob is Silent"
+      ],
+      "kind": "malware",
+      "name": "Remcos - s0332",
+      "first_seen": "2027-01-02"
+    },
+    {
+      "cve": "CVE-2017-5689",
+      "names": [
+        "Silent Bob is Silent"
+      ],
+      "kind": "malware",
+      "name": "Agent tesla - s0331",
+      "first_seen": "2027-01-02"
+    },
+    {
+      "cve": "CVE-2017-5689",
+      "names": [
+        "Silent Bob is Silent"
+      ],
+      "kind": "malware",
+      "name": "Trojan:msil/bladabindi",
+      "first_seen": "2027-01-02"
+    },
+    {
+      "cve": "CVE-2017-5689",
+      "names": [
+        "Silent Bob is Silent"
+      ],
+      "kind": "malware",
+      "name": "Hawkeye keylogger",
+      "first_seen": "2027-01-02"
+    },
+    {
+      "cve": "CVE-2017-5689",
+      "names": [
+        "Silent Bob is Silent"
+      ],
+      "kind": "malware",
+      "name": "Callerspy",
+      "first_seen": "2027-01-02"
+    },
+    {
+      "cve": "CVE-2017-5689",
+      "names": [
+        "Silent Bob is Silent"
+      ],
+      "kind": "malware",
+      "name": "Phoenix keylogger",
+      "first_seen": "2027-01-02"
     },
     {
       "cve": "CVE-2017-7269",

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "metadata": {
-    "data_as_of": "2027-01-01",
+    "data_as_of": "2027-01-02",
     "kev_catalog_version": "2026.12.31",
     "kev_date_released": "2026-12-31T16:00:17.7836Z",
     "license": {
@@ -86470,6 +86470,35 @@
         "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
       ],
       "exploitation_note": "In CISA KEV since 2022-08-18 (catalog 2026.12.31).",
+      "exploitation_catalogs": [
+        {
+          "catalog": "ENISA",
+          "exploited": true,
+          "status": "confirmed",
+          "first_seen": "2026-11-23",
+          "signals": [
+            "successful_exploitation"
+          ]
+        },
+        {
+          "catalog": "Previdian",
+          "exploited": true,
+          "status": "confirmed",
+          "first_seen": "2022-08-18",
+          "signals": [
+            "in_the_wild_attempts"
+          ]
+        },
+        {
+          "catalog": "Shadowserver",
+          "exploited": true,
+          "status": "confirmed",
+          "first_seen": "2024-03-19",
+          "signals": [
+            "in_the_wild_attempts"
+          ]
+        }
+      ],
       "cve_link_relation": null,
       "cve_link_sources": [
         "https://onapsis.com/blog/icmad-critical-vulnerabilities-sap-business-applications-require-immediate-attention",
@@ -87440,6 +87469,17 @@
         "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
       ],
       "exploitation_note": "In CISA KEV since 2021-11-03 (catalog 2026.12.31).",
+      "exploitation_catalogs": [
+        {
+          "catalog": "Previdian",
+          "exploited": true,
+          "status": "confirmed",
+          "first_seen": "2021-11-03",
+          "signals": [
+            "in_the_wild_attempts"
+          ]
+        }
+      ],
       "cve_link_relation": null,
       "cve_link_sources": [
         "https://xda-developers.com/mediatek-su-rootkit-exploit",
@@ -88005,6 +88045,17 @@
         "https://github.com/CVEProject/cvelistV5/blob/main/cves/2018/11xxx/CVE-2018-11329.json"
       ],
       "exploitation_note": "The CVE record says it was exploited in the wild (May 2018).",
+      "exploitation_catalogs": [
+        {
+          "catalog": "Previdian",
+          "exploited": true,
+          "status": "confirmed",
+          "first_seen": "2018-05-22",
+          "signals": [
+            "in_the_wild_attempts"
+          ]
+        }
+      ],
       "cve_link_relation": null,
       "cve_link_sources": [
         "https://peckshield.com/2018/05/21/ceoAnyone/",
@@ -88056,6 +88107,17 @@
         "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
       ],
       "exploitation_note": "In CISA KEV since 2022-04-13 (catalog 2026.12.31).",
+      "exploitation_catalogs": [
+        {
+          "catalog": "Previdian",
+          "exploited": true,
+          "status": "confirmed",
+          "first_seen": "2022-04-13",
+          "signals": [
+            "confirmed_compromise"
+          ]
+        }
+      ],
       "cve_link_relation": null,
       "cve_link_sources": [
         "https://securityweek.com/hacked-drupal-sites-deliver-miners-rats-scams",
@@ -88793,6 +88855,17 @@
         "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
       ],
       "exploitation_note": "In CISA KEV since 2022-01-28 (catalog 2026.12.31).",
+      "exploitation_catalogs": [
+        {
+          "catalog": "Previdian",
+          "exploited": true,
+          "status": "confirmed",
+          "first_seen": "2022-01-28",
+          "signals": [
+            "in_the_wild_attempts"
+          ]
+        }
+      ],
       "cve_link_relation": null,
       "cve_link_sources": [
         "https://www.embedi.com/files/white-papers/Silent-Bob-is-Silent.pdf",
@@ -88991,6 +89064,17 @@
         "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
       ],
       "exploitation_note": "In CISA KEV since 2022-05-24 (catalog 2026.12.31).",
+      "exploitation_catalogs": [
+        {
+          "catalog": "Previdian",
+          "exploited": true,
+          "status": "confirmed",
+          "first_seen": "2022-05-24",
+          "signals": [
+            "in_the_wild_attempts"
+          ]
+        }
+      ],
       "cve_link_relation": null,
       "cve_link_sources": [
         "https://blog.lookout.com/blog/2016/08/25/trident-pegasus/",
@@ -89036,6 +89120,17 @@
         "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
       ],
       "exploitation_note": "In CISA KEV since 2022-05-24 (catalog 2026.12.31).",
+      "exploitation_catalogs": [
+        {
+          "catalog": "Previdian",
+          "exploited": true,
+          "status": "confirmed",
+          "first_seen": "2022-05-24",
+          "signals": [
+            "in_the_wild_attempts"
+          ]
+        }
+      ],
       "cve_link_relation": null,
       "cve_link_sources": [
         "https://blog.lookout.com/blog/2016/08/25/trident-pegasus/",
@@ -89081,6 +89176,17 @@
         "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
       ],
       "exploitation_note": "In CISA KEV since 2022-05-24 (catalog 2026.12.31).",
+      "exploitation_catalogs": [
+        {
+          "catalog": "Previdian",
+          "exploited": true,
+          "status": "confirmed",
+          "first_seen": "2022-05-24",
+          "signals": [
+            "in_the_wild_attempts"
+          ]
+        }
+      ],
       "cve_link_relation": null,
       "cve_link_sources": [
         "https://blog.lookout.com/blog/2016/08/25/trident-pegasus/",
@@ -89745,6 +89851,17 @@
         "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
       ],
       "exploitation_note": "In CISA KEV since 2021-11-03 (catalog 2026.12.31).",
+      "exploitation_catalogs": [
+        {
+          "catalog": "Previdian",
+          "exploited": true,
+          "status": "confirmed",
+          "first_seen": "2021-11-03",
+          "signals": [
+            "in_the_wild_attempts"
+          ]
+        }
+      ],
       "cve_link_relation": null,
       "cve_link_sources": [
         "http://www.onapsis.com/research/publications/sap-security-in-depth-vol4-the-invoker-servlet-a-dangerous-detour-into-sap-java-solutions",

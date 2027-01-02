@@ -26213,7 +26213,7 @@
     ],
     "cve_description": "A vulnerability in the Cisco Discovery Protocol implementation for the Cisco Video Surveillance 8000 Series IP Cameras could allow an unauthenticated, adjacent attacker to execute code remotely or cause a reload of an affected IP Camera. The vulnerability is due to missing checks when processing Cisco Discovery Protocol messages. An attacker could exploit this vulnerability by sending a malicious Cisco Discovery Protocol packet to the targeted IP Camera.",
     "cve_published": "2020-02-05",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2020-3111",
@@ -26266,7 +26266,7 @@
     ],
     "cve_description": "A vulnerability in the Cisco Discovery Protocol implementation for the Cisco IP Phone could allow an unauthenticated, adjacent attacker to remotely execute code with root privileges or cause a reload of an affected IP phone. The vulnerability is due to missing checks when processing Cisco Discovery Protocol messages. An attacker could exploit this vulnerability by sending a crafted Cisco Discovery Protocol packet to the targeted IP phone.",
     "cve_published": "2020-02-05",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2020-3118",
@@ -26332,7 +26332,7 @@
     ],
     "cve_description": "A vulnerability in the Cisco Discovery Protocol implementation for Cisco IOS XR Software could allow an unauthenticated, adjacent attacker to execute arbitrary code or cause a reload on an affected device. The vulnerability is due to improper validation of string input from certain fields in Cisco Discovery Protocol messages. An attacker could exploit this vulnerability by sending a malicious Cisco Discovery Protocol packet to an affected device.",
     "cve_published": "2020-02-05",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2020-3119",
@@ -26385,7 +26385,7 @@
     ],
     "cve_description": "A vulnerability in the Cisco Discovery Protocol implementation for Cisco NX-OS Software could allow an unauthenticated, adjacent attacker to execute arbitrary code or cause a reload on an affected device. The vulnerability exists because the Cisco Discovery Protocol parser does not properly validate input for certain fields in a Cisco Discovery Protocol message. An attacker could exploit this vulnerability by sending a malicious Cisco Discovery Protocol packet to an affected device.",
     "cve_published": "2020-02-05",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2020-3120",
@@ -26438,7 +26438,7 @@
     ],
     "cve_description": "A vulnerability in the Cisco Discovery Protocol implementation for Cisco FXOS Software, Cisco IOS XR Software, and Cisco NX-OS Software could allow an unauthenticated, adjacent attacker to cause a reload of an affected device, resulting in a denial of service (DoS) condition. The vulnerability is due to a missing check when the affected software processes Cisco Discovery Protocol messages. An attacker could exploit this vulnerability by sending a malicious Cisco Discovery Protocol packet to an affected device.",
     "cve_published": "2020-02-05",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2020-3883",
@@ -26501,7 +26501,7 @@
     ],
     "cve_description": "This issue was addressed with improved checks. This issue is fixed in iOS 13.4 and iPadOS 13.4, macOS Catalina 10.15.4, tvOS 13.4, watchOS 6.2. An application may be able to use arbitrary entitlements.",
     "cve_published": "2020-04-01",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2020-5401",
@@ -26553,7 +26553,7 @@
     ],
     "cve_description": "Cloud Foundry Routing Release, versions prior to 0.197.0, contains GoRouter, which allows malicious clients to send invalid headers, causing caching layers to reject subsequent legitimate clients trying to access the app.",
     "cve_published": "2020-02-27",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2020-5929",
@@ -26614,7 +26614,7 @@
     ],
     "cve_description": "In versions 13.0.0-13.0.0 HF2, 12.1.0-12.1.2 HF1, and 11.6.1-11.6.2, BIG-IP platforms with Cavium Nitrox SSL hardware acceleration cards, a Virtual Server configured with a Client SSL profile, and using Anonymous (ADH) or Ephemeral (DHE) Diffie-Hellman key exchange and Single DH use option not enabled in the options list may be vulnerable to crafted SSL/TLS Handshakes that may result with a PMS (Pre-Master Secret) that starts in a 0 byte and may lead to a recovery of plaintext messages as BIG-IP TLS/SSL ADH/DHE sends different error messages acting as an oracle.",
     "cve_published": "2020-09-25",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2020-6287",
@@ -26689,7 +26689,7 @@
     ],
     "cve_description": "SAP NetWeaver AS JAVA (LM Configuration Wizard), versions - 7.30, 7.31, 7.40, 7.50, does not perform an authentication check which allows an attacker without prior authentication to execute configuration tasks to perform critical actions against the SAP Java system, including the ability to create an administrative user, and therefore compromising Confidentiality, Integrity and Availability of the system, leading to Missing Authentication Check.",
     "cve_published": "2020-07-14",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2020-6418",
@@ -26755,7 +26755,7 @@
     ],
     "cve_description": "Type confusion in V8 in Google Chrome prior to 80.0.3987.122 allowed a remote attacker to potentially exploit heap corruption via a crafted HTML page.",
     "cve_published": "2020-02-27",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2020-6557",
@@ -26815,7 +26815,7 @@
     ],
     "cve_description": "Inappropriate implementation in networking in Google Chrome prior to 86.0.4240.75 allowed a remote attacker to perform domain spoofing via a crafted HTML page.",
     "cve_published": "2020-11-03",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2020-7205",
@@ -26880,7 +26880,7 @@
     ],
     "cve_description": "A potential security vulnerability has been identified in HPE Intelligent Provisioning, Service Pack for ProLiant, and HPE Scripting ToolKit. The vulnerability could be locally exploited to allow arbitrary code execution during the boot process. **Note:** This vulnerability is related to using insmod in GRUB2 in the specific impacted HPE product and HPE is addressing this issue. HPE has made the following software updates and mitigation information to resolve the vulnerability in Intelligent Provisioning, Service Pack for ProLiant, and HPE Scripting ToolKit.",
     "cve_published": "2020-07-30",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2020-7461",
@@ -26941,7 +26941,7 @@
     ],
     "cve_description": "In FreeBSD 12.1-STABLE before r365010, 11.4-STABLE before r365011, 12.1-RELEASE before p9, 11.4-RELEASE before p3, and 11.3-RELEASE before p13, dhclient(8) fails to handle certain malformed input related to handling of DHCP option 119 resulting a heap overflow. The heap overflow could in principle be exploited to achieve remote code execution. The affected process runs with reduced privileges in a Capsicum sandbox, limiting the immediate impact of an exploit.",
     "cve_published": "2021-03-26",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2020-7664",
@@ -26993,7 +26993,7 @@
     ],
     "cve_description": "In all versions of the package github.com/unknwon/cae/zip, the ExtractTo function doesn't securely escape file paths in zip archives which include leading or non-leading \"..\". This allows an attacker to add or replace files system-wide.",
     "cve_published": "2020-06-17",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2020-7668",
@@ -27045,7 +27045,7 @@
     ],
     "cve_description": "In all versions of the package github.com/unknwon/cae/tz, the ExtractTo function doesn't securely escape file paths in zip archives which include leading or non-leading \"..\". This allows an attacker to add or replace files system-wide.",
     "cve_published": "2020-06-17",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2020-7960",
@@ -27083,7 +27083,7 @@
     "cwe_source": null,
     "checked_by": null,
     "cve_record_state": "NOT_PUBLISHED",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2020-8257",
@@ -27144,7 +27144,7 @@
     ],
     "cve_description": "Improper privilege management on services run by Citrix Gateway Plug-in for Windows, versions before and including 13.0-61.48 and 12.1-58.15, lead to privilege escalation attacks",
     "cve_published": "2020-12-14",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2020-8258",
@@ -27205,7 +27205,7 @@
     ],
     "cve_description": "Improper privilege management on services run by Citrix Gateway Plug-in for Windows, versions before and including 13.0-61.48 and 12.1-58.15, allows an attacker to modify arbitrary files.",
     "cve_published": "2020-12-14",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2020-8515",
@@ -27285,7 +27285,7 @@
     ],
     "cve_description": "DrayTek Vigor2960 1.3.1_Beta, Vigor3900 1.4.4_Beta, and Vigor300B 1.3.3_Beta, 1.4.2.1_Beta, and 1.4.4_Beta devices allow remote code execution as root (without authentication) via shell metacharacters to the cgi-bin/mainfunction.cgi URI. This issue has been fixed in Vigor3900/2960/300B v1.5.1.",
     "cve_published": "2020-02-01",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2020-8539",
@@ -27345,7 +27345,7 @@
     ],
     "cve_description": "Kia Motors Head Unit with Software version: SOP.003.30.18.0703, SOP.005.7.181019, and SOP.007.1.191209 may allow an attacker to inject unauthorized commands, by executing the micomd executable deamon, to trigger unintended functionalities. In addition, this executable may be used by an attacker to inject commands to generate CAN frames that are sent into the M-CAN bus (Multimedia CAN bus) of the vehicle.",
     "cve_published": "2020-12-01",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2020-8616",
@@ -27397,7 +27397,7 @@
     ],
     "cve_description": "A malicious actor who intentionally exploits this lack of effective limitation on the number of fetches performed when processing referrals can, through the use of specially crafted referrals, cause a recursing server to issue a very large number of fetches in an attempt to process the referral.",
     "cve_published": "2020-05-19",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2020-8694",
@@ -27458,7 +27458,7 @@
     ],
     "cve_description": "Insufficient access control in the Linux kernel driver for some Intel(R) Processors may allow an authenticated user to potentially enable information disclosure via local access.",
     "cve_published": "2020-11-12",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2020-8695",
@@ -27519,7 +27519,7 @@
     ],
     "cve_description": "Observable discrepancy in the RAPL interface for some Intel(R) Processors may allow a privileged user to potentially enable information disclosure via local access.",
     "cve_published": "2020-11-12",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2020-8705",
@@ -27579,7 +27579,7 @@
     ],
     "cve_description": "Insecure default initialization of resource in Intel(R) Boot Guard in Intel(R) CSME versions before 11.8.80, 11.12.80, 11.22.80, 12.0.70, 13.0.40, 13.30.10, 14.0.45 and 14.5.25, Intel(R) TXE versions before 3.1.80 and 4.0.30, Intel(R) SPS versions before E5_04.01.04.400, E3_04.01.04.200, SoC-X_04.00.04.200 and SoC-A_04.00.04.300 may allow an unauthenticated user to potentially enable escalation of privileges via physical access.",
     "cve_published": "2020-11-12",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2020-9592",
@@ -27640,7 +27640,7 @@
     ],
     "cve_description": "Adobe Acrobat and Reader versions 2020.006.20042 and earlier, 2017.011.30166 and earlier, 2017.011.30166 and earlier, and 2015.006.30518 and earlier have a security bypass vulnerability. Successful exploitation could lead to security feature bypass.",
     "cve_published": "2020-06-25",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2020-9596",
@@ -27701,7 +27701,7 @@
     ],
     "cve_description": "Adobe Acrobat and Reader versions 2020.006.20042 and earlier, 2017.011.30166 and earlier, 2017.011.30166 and earlier, and 2015.006.30518 and earlier have a security bypass vulnerability. Successful exploitation could lead to security feature bypass.",
     "cve_published": "2020-06-25",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2020-9854",
@@ -27764,7 +27764,7 @@
     ],
     "cve_description": "A logic issue was addressed with improved validation. This issue is fixed in iOS 13.5 and iPadOS 13.5, macOS Catalina 10.15.5, tvOS 13.4.5. An application may be able to gain elevated privileges.",
     "cve_published": "2020-10-22",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2020-10061",
@@ -36763,7 +36763,7 @@
     ],
     "cve_description": "In Wind River VxWorks, memory allocator has a possible overflow in calculating the memory block's size to be allocated by calloc(). As a result, the actual memory allocated is smaller than the buffer size specified by the arguments, leading to memory corruption.",
     "cve_published": "2021-02-03",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2020-29530",
@@ -36801,7 +36801,7 @@
     "cwe_source": null,
     "checked_by": null,
     "cve_record_state": "NOT_PUBLISHED",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2020-29531",
@@ -36839,7 +36839,7 @@
     "cwe_source": null,
     "checked_by": null,
     "cve_record_state": "NOT_PUBLISHED",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2020-29532",
@@ -36877,7 +36877,7 @@
     "cwe_source": null,
     "checked_by": null,
     "cve_record_state": "NOT_PUBLISHED",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2020-29533",
@@ -36915,7 +36915,7 @@
     "cwe_source": null,
     "checked_by": null,
     "cve_record_state": "NOT_PUBLISHED",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2020-29661",
@@ -36972,7 +36972,7 @@
     ],
     "cve_description": "A locking issue was discovered in the tty subsystem of the Linux kernel through 5.9.13. drivers/tty/tty_jobctrl.c allows a use-after-free attack against TIOCSPGRP, aka CID-54ffccbf053b.",
     "cve_published": "2020-12-09",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2020-35198",
@@ -37024,7 +37024,7 @@
     ],
     "cve_description": "An issue was discovered in Wind River VxWorks 7. The memory allocator has a possible integer overflow in calculating a memory block's size to be allocated by cacheDmaMalloc()/cacheArchDmaMalloc()/mmap64(). As a result, the actual memory allocated is smaller than the buffer size specified by the arguments, leading to memory corruption.",
     "cve_published": "2021-05-12",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2020-35683",
@@ -37081,7 +37081,7 @@
     ],
     "cve_description": "An issue was discovered in HCC Nichestack 3.0. The code that parses ICMP packets relies on an unchecked value of the IP payload size (extracted from the IP header) to compute the ICMP checksum. When the IP payload size is set to be smaller than the size of the IP header, the ICMP checksum computation function may read out of bounds, causing a Denial-of-Service.",
     "cve_published": "2021-08-19",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2020-35684",
@@ -37138,7 +37138,7 @@
     ],
     "cve_description": "An issue was discovered in HCC Nichestack 3.0. The code that parses TCP packets relies on an unchecked value of the IP payload size (extracted from the IP header) to compute the length of the TCP payload within the TCP checksum computation function. When the IP payload size is set to be smaller than the size of the IP header, the TCP checksum computation function may read out of bounds (a low-impact write-out-of-bounds is also possible).",
     "cve_published": "2021-08-19",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2020-35685",
@@ -37195,7 +37195,7 @@
     ],
     "cve_description": "An issue was discovered in HCC Nichestack 3.0. The code that generates Initial Sequence Numbers (ISNs) for TCP connections derives the ISN from an insufficiently random source. As a result, an attacker may be able to determine the ISN of current and future TCP connections and either hijack existing ones or spoof future ones. (Proper ISN generation should aim to follow at least the specifications outlined in RFC 6528.)",
     "cve_published": "2021-08-19",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-0186",
@@ -37256,7 +37256,7 @@
     ],
     "cve_description": "Improper input validation in the Intel(R) SGX SDK applications compiled for SGX2 enabled processors may allow a privileged user to potentially escalation of privilege via local access.",
     "cve_published": "2021-11-17",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-0515",
@@ -37316,7 +37316,7 @@
     ],
     "cve_description": "In Factory::CreateStrictFunctionMap of factory.cc, there is a possible out of bounds write due to an incorrect bounds check. This could lead to remote code execution in an unprivileged process with no additional execution privileges needed. User interaction is not needed for exploitation.Product: AndroidVersions: Android-9 Android-10 Android-11 Android-8.1Android ID: A-167389063",
     "cve_published": "2021-07-14",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-0674",
@@ -37376,7 +37376,7 @@
     ],
     "cve_description": "In alac decoder, there is a possible out of bounds read due to an incorrect bounds check. This could lead to local information disclosure with no additional execution privileges needed. User interaction is not needed for exploitation. Patch ID: ALPS06064258; Issue ID: ALPS06064237.",
     "cve_published": "2021-12-17",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-0675",
@@ -37436,7 +37436,7 @@
     ],
     "cve_description": "In alac decoder, there is a possible out of bounds write due to an incorrect bounds check. This could lead to local escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation. Patch ID: ALPS06064258; Issue ID: ALPS06064258.",
     "cve_published": "2021-12-15",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-0691",
@@ -37496,7 +37496,7 @@
     ],
     "cve_description": "In the SELinux policy configured in system_app.te, there is a possible way for system_app to gain code execution in other processes due to an overly-permissive SELinux policy. This could lead to local escalation of privilege with System execution privileges needed. User interaction is not needed for exploitation.Product: AndroidVersions: Android-11Android ID: A-188554048",
     "cve_published": "2021-10-06",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-0929",
@@ -37556,7 +37556,7 @@
     ],
     "cve_description": "In ion_dma_buf_end_cpu_access and related functions of ion.c, there is a possible way to corrupt memory due to a use after free. This could lead to local escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation.Product: AndroidVersions: Android kernelAndroid ID: A-187527909References: Upstream kernel",
     "cve_published": "2021-12-15",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-1521",
@@ -37608,7 +37608,7 @@
     ],
     "cve_description": "A vulnerability in the Cisco Discovery Protocol implementation for Cisco Video Surveillance 8000 Series IP Cameras could allow an unauthenticated, adjacent attacker to cause an affected IP camera to reload. This vulnerability is due to missing checks when processing Cisco Discovery Protocol messages. An attacker could exploit this vulnerability by sending a malicious Cisco Discovery Protocol packet to an affected IP camera. A successful exploit could allow the attacker to cause the affected IP camera to reload unexpectedly, resulting in a denial of service (DoS) condition.",
     "cve_published": "2021-05-06",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-1616",
@@ -37666,7 +37666,7 @@
     ],
     "cve_description": "A vulnerability in the H.323 application level gateway (ALG) used by the Network Address Translation (NAT) feature of Cisco IOS XE Software could allow an unauthenticated, remote attacker to bypass the ALG. This vulnerability is due to insufficient data validation of traffic that is traversing the ALG. An attacker could exploit this vulnerability by sending crafted traffic to a targeted device. A successful exploit could allow the attacker to bypass the ALG and open connections that should not be allowed to a remote device located behind the ALG.",
     "cve_published": "2021-09-23",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-1675",
@@ -37737,7 +37737,7 @@
     ],
     "cve_description": "Windows Print Spooler Remote Code Execution Vulnerability",
     "cve_published": "2021-06-08",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-1748",
@@ -37800,7 +37800,7 @@
     ],
     "cve_description": "A validation issue was addressed with improved input sanitization. This issue is fixed in tvOS 14.4, watchOS 7.3, iOS 14.4 and iPadOS 14.4. Processing a maliciously crafted URL may lead to arbitrary javascript code execution.",
     "cve_published": "2021-04-02",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-1799",
@@ -37861,7 +37861,7 @@
     ],
     "cve_description": "A port redirection issue was addressed with additional port validation. This issue is fixed in macOS Big Sur 11.2, Security Update 2021-001 Catalina, Security Update 2021-001 Mojave, tvOS 14.4, watchOS 7.3, iOS 14.4 and iPadOS 14.4, Safari 14.0.3. A malicious website may be able to access restricted ports on arbitrary servers.",
     "cve_published": "2021-04-02",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-1864",
@@ -37924,7 +37924,7 @@
     ],
     "cve_description": "A use after free issue was addressed with improved memory management. This issue is fixed in iOS 14.5 and iPadOS 14.5, watchOS 7.4, tvOS 14.5. An attacker with JavaScript execution may be able to execute arbitrary code.",
     "cve_published": "2021-09-08",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-1905",
@@ -37989,7 +37989,7 @@
     ],
     "cve_description": "Possible use after free due to improper handling of memory mapping of multiple processes simultaneously. in Snapdragon Auto, Snapdragon Compute, Snapdragon Connectivity, Snapdragon Consumer IOT, Snapdragon Industrial IOT, Snapdragon Mobile, Snapdragon Voice & Music, Snapdragon Wearables",
     "cve_published": "2021-05-07",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-1906",
@@ -38054,7 +38054,7 @@
     ],
     "cve_description": "Improper handling of address deregistration on failure can lead to new GPU address allocation failure. in Snapdragon Auto, Snapdragon Compute, Snapdragon Connectivity, Snapdragon Consumer IOT, Snapdragon Industrial IOT, Snapdragon Mobile, Snapdragon Voice & Music, Snapdragon Wearables",
     "cve_published": "2021-05-07",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-3129",
@@ -38134,7 +38134,7 @@
     ],
     "cve_description": "Ignition before 2.5.2, as used in Laravel and other products, allows unauthenticated remote attackers to execute arbitrary code because of insecure usage of file_get_contents() and file_put_contents(). This is exploitable on sites using debug mode with Laravel before 8.4.2.",
     "cve_published": "2021-01-12",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-3156",
@@ -38197,7 +38197,7 @@
     ],
     "cve_description": "Sudo before 1.9.5p2 contains an off-by-one error that can result in a heap-based buffer overflow, which allows privilege escalation to root via \"sudoedit -s\" and a command-line argument that ends with a single backslash character.",
     "cve_published": "2021-01-26",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-3420",
@@ -39113,7 +39113,7 @@
     ],
     "cve_description": "A flaw in the processing of received ICMP errors (ICMP fragment needed and ICMP redirect) in the Linux kernel functionality was found to allow the ability to quickly scan open UDP ports. This flaw allows an off-path remote user to effectively bypass the source port UDP randomization. The highest threat from this vulnerability is to confidentiality and possibly integrity, because software that relies on UDP source port randomization are indirectly affected as well.",
     "cve_published": "2022-02-18",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-22015",
@@ -39173,7 +39173,7 @@
     ],
     "cve_description": "The vCenter Server contains multiple local privilege escalation vulnerabilities due to improper permissions of files and directories. An authenticated local user with non-administrative privilege may exploit these issues to elevate their privileges to root on vCenter Server Appliance.",
     "cve_published": "2021-09-23",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-22156",
@@ -39226,7 +39226,7 @@
     ],
     "cve_description": "An integer overflow vulnerability in the calloc() function of the C runtime library of affected versions of BlackBerry® QNX Software Development Platform (SDP) version(s) 6.5.0SP1 and earlier, QNX OS for Medical 1.1 and earlier, and QNX OS for Safety 1.0.1 and earlier that could allow an attacker to potentially perform a denial of service or execute arbitrary code.",
     "cve_published": "2021-08-17",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-22636",
@@ -39282,7 +39282,7 @@
     ],
     "cve_description": "Texas Instruments TI-RTOS, when configured to use HeapMem heap(default), malloc returns a valid pointer to a small buffer on extremely large values, which can trigger an integer overflow vulnerability in 'HeapMem_allocUnprotected' and result in code execution.",
     "cve_published": "2023-11-20",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-22680",
@@ -39334,7 +39334,7 @@
     ],
     "cve_description": "NXP MQX Versions 5.1 and prior are vulnerable to integer overflow in mem_alloc, _lwmem_alloc and _partition functions. This unverified memory assignment can lead to arbitrary memory allocation, resulting in unexpected behavior such as a crash or a remote code injection/execution.",
     "cve_published": "2022-05-03",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-22684",
@@ -39394,7 +39394,7 @@
     ],
     "cve_description": "Tizen RT RTOS version 3.0.GBB is vulnerable to integer wrap-around in functions_calloc and mm_zalloc. This improper memory assignment can lead to arbitrary memory allocation, resulting in unexpected behavior such as a crash",
     "cve_published": "2021-08-31",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-22779",
@@ -39447,7 +39447,7 @@
     ],
     "cve_description": "Authentication Bypass by Spoofing vulnerability exists in EcoStruxure Control Expert (all versions prior to V15.0 SP1, including all versions of Unity Pro), EcoStruxure Control Expert V15.0 SP1, EcoStruxure Process Expert (all versions, including all versions of EcoStruxure Hybrid DCS), SCADAPack RemoteConnect for x70 (all versions), Modicon M580 CPU (all versions - part numbers BMEP* and BMEH*), Modicon M340 CPU (all versions - part numbers BMXP34*), that could cause unauthorized access in read and write mode to the controller by spoofing the Modbus communication between the engineering …",
     "cve_published": "2021-07-14",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-23243",
@@ -39507,7 +39507,7 @@
     ],
     "cve_description": "In Oppo's battery application, the third-party SDK provides the function of loading a third-party Provider, which can be used.",
     "cve_published": "2021-09-27",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-23961",
@@ -39567,7 +39567,7 @@
     ],
     "cve_description": "Further techniques that built on the slipstream research combined with a malicious webpage could have exposed both an internal network's hosts as well as services running on the user's local machine. This vulnerability affects Firefox < 85.",
     "cve_published": "2021-02-26",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-24086",
@@ -39625,7 +39625,7 @@
     ],
     "cve_description": "Windows TCP/IP Denial of Service Vulnerability",
     "cve_published": "2021-02-25",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-24348",
@@ -39686,7 +39686,7 @@
     ],
     "cve_description": "The menu delete functionality of the Side Menu – add fixed side buttons WordPress plugin before 3.1.5, available to Administrator users takes the did GET parameter and uses it into an SQL statement without proper sanitisation, validation or escaping, therefore leading to a SQL Injection issue",
     "cve_published": "2021-06-14",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-25220",
@@ -39738,7 +39738,7 @@
     ],
     "cve_description": "BIND 9.11.0 -> 9.11.36 9.12.0 -> 9.16.26 9.17.0 -> 9.18.0 BIND Supported Preview Editions: 9.11.4-S1 -> 9.11.36-S1 9.16.8-S1 -> 9.16.26-S1 Versions of BIND 9 earlier than those shown - back to 9.1.0, including Supported Preview Editions - are also believed to be affected but have not been tested as they are EOL. The cache could become poisoned with incorrect records leading to queries being made to the wrong servers, which might also result in false information being returned to clients.",
     "cve_published": "2022-03-23",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-25450",
@@ -39790,7 +39790,7 @@
     ],
     "cve_description": "Path traversal vulnerability in FactoryAirCommnadManger prior to SMR Sep-2021 Release 1 allows attackers to write file as system uid via remote socket.",
     "cve_published": "2021-09-09",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-25485",
@@ -39842,7 +39842,7 @@
     ],
     "cve_description": "Path traversal vulnerability in FactoryAirCommnadManger prior to SMR Oct-2021 Release 1 allows attackers to write file as system UID via BT remote socket.",
     "cve_published": "2021-10-06",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-25677",
@@ -39900,7 +39900,7 @@
     ],
     "cve_description": "A vulnerability has been identified in APOGEE PXC Compact (BACnet) (All versions < V3.5.5), APOGEE PXC Compact (P2 Ethernet) (All versions < V2.8.20), APOGEE PXC Modular (BACnet) (All versions < V3.5.5), APOGEE PXC Modular (P2 Ethernet) (All versions < V2.8.20), Nucleus NET (All versions), Nucleus ReadyStart V3 (All versions < V2017.02.3), Nucleus ReadyStart V3 (All versions < V2017.02.4), Nucleus ReadyStart V4 (All versions < V4.1.0), Nucleus Source Code (Versions including affected DNS modules), SIMOTICS CONNECT 400 (All versions < V0.5.0.0), SIMOTICS CONNECT 400 (All versions >= V0.5.0.0 < …",
     "cve_published": "2021-04-22",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-26414",
@@ -39957,7 +39957,7 @@
     ],
     "cve_description": "Windows DCOM Server Security Feature Bypass",
     "cve_published": "2021-06-08",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-26461",
@@ -40017,7 +40017,7 @@
     ],
     "cve_description": "Apache Nuttx Versions prior to 10.1.0 are vulnerable to integer wrap-around in functions malloc, realloc and memalign. This improper memory assignment can lead to arbitrary memory allocation, resulting in unexpected behavior such as a crash or a remote code injection/execution.",
     "cve_published": "2021-06-21",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-26675",
@@ -40077,7 +40077,7 @@
     ],
     "cve_description": "A stack-based buffer overflow in dnsproxy in ConnMan before 1.39 could be used by network adjacent attackers to execute code.",
     "cve_published": "2021-02-09",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-26676",
@@ -40137,7 +40137,7 @@
     ],
     "cve_description": "gdhcp in ConnMan before 1.39 could be used by network-adjacent attackers to leak sensitive stack information, allowing further exploitation of bugs in gdhcp.",
     "cve_published": "2021-02-09",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-26706",
@@ -40194,7 +40194,7 @@
     ],
     "cve_description": "An issue was discovered in lib_mem.c in Micrium uC/OS uC/LIB 1.38.x and 1.39.00. The following memory allocation functions do not check for integer overflow when allocating a pool whose size exceeds the address space: Mem_PoolCreate, Mem_DynPoolCreate, and Mem_DynPoolCreateHW. Because these functions use multiplication to calculate the pool sizes, the operation may cause an integer overflow if the arguments are large enough. The resulting memory pool will be smaller than expected and may be exploited by an attacker.",
     "cve_published": "2022-01-24",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-26708",
@@ -40251,7 +40251,7 @@
     ],
     "cve_description": "A local privilege escalation was discovered in the Linux kernel before 5.10.13. Multiple race conditions in the AF_VSOCK implementation are caused by wrong locking in net/vmw_vsock/af_vsock.c. The race conditions were implicitly introduced in the commits that added VSOCK multi-transport support.",
     "cve_published": "2021-02-05",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-26855",
@@ -40332,7 +40332,7 @@
     ],
     "cve_description": "Microsoft Exchange Server Remote Code Execution Vulnerability",
     "cve_published": "2021-03-02",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-27065",
@@ -40403,7 +40403,7 @@
     ],
     "cve_description": "Microsoft Exchange Server Remote Code Execution Vulnerability",
     "cve_published": "2021-03-02",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-27216",
@@ -40460,7 +40460,7 @@
     ],
     "cve_description": "Exim 4 before 4.94.2 has Execution with Unnecessary Privileges. By leveraging a delete_pid_file race condition, a local user can delete arbitrary files as root. This involves the -oP and -oPX options.",
     "cve_published": "2021-05-06",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-27411",
@@ -40512,7 +40512,7 @@
     ],
     "cve_description": "Micrium OS Versions 5.10.1 and prior are vulnerable to integer wrap-around in functions Mem_DynPoolCreate, Mem_DynPoolCreateHW and Mem_PoolCreate. This unverified memory assignment can lead to arbitrary memory allocation, resulting in unexpected behavior such as very small blocks of memory being allocated instead of very large ones.",
     "cve_published": "2022-05-03",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-27417",
@@ -40564,7 +40564,7 @@
     ],
     "cve_description": "eCosCentric eCosPro RTOS Versions 2.0.1 through 4.5.3 are vulnerable to integer wraparound in function calloc (an implementation of malloc). The unverified memory assignment can lead to arbitrary memory allocation, resulting in a heap-based buffer overflow.",
     "cve_published": "2022-05-03",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-27419",
@@ -40616,7 +40616,7 @@
     ],
     "cve_description": "uClibc-ng versions prior to 1.0.37 are vulnerable to integer wrap-around in functions malloc-simple. This improper memory assignment can lead to arbitrary memory allocation, resulting in unexpected behavior such as a crash or a remote code injection/execution.",
     "cve_published": "2022-05-03",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-27421",
@@ -40668,7 +40668,7 @@
     ],
     "cve_description": "NXP MCUXpresso SDK versions prior to 2.8.2 are vulnerable to integer overflow in SDK_Malloc function, which could allow to access memory locations outside the bounds of a specified array, leading to unexpected behavior such segmentation fault when assigning a particular block of memory from the heap via malloc.",
     "cve_published": "2022-05-03",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-27425",
@@ -40720,7 +40720,7 @@
     ],
     "cve_description": "Cesanta Software Mongoose-OS v2.17.0 is vulnerable to integer wrap-around in function mm_malloc. This improper memory assignment can lead to arbitrary memory allocation, resulting in unexpected behavior such as a crash or a remote code injection/execution.",
     "cve_published": "2022-05-03",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-27427",
@@ -40772,7 +40772,7 @@
     ],
     "cve_description": "RIOT OS version 2020.01.1 is vulnerable to integer wrap-around in its implementation of calloc function, which can lead to arbitrary memory allocation, resulting in unexpected behavior such as a crash or a remote code injection/execution.",
     "cve_published": "2022-05-03",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-27429",
@@ -40828,7 +40828,7 @@
     ],
     "cve_description": "Texas Instruments TI-RTOS returns a valid pointer to a small buffer on extremely large values. This can trigger an integer overflow vulnerability in 'HeapTrack_alloc' and result in code execution.",
     "cve_published": "2023-11-20",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-27431",
@@ -40880,7 +40880,7 @@
     ],
     "cve_description": "ARM CMSIS RTOS2 versions prior to 2.1.3 are vulnerable to integer wrap-around inosRtxMemoryAlloc (local malloc equivalent) function, which can lead to arbitrary memory allocation, resulting in unexpected behavior such as a crash or injected code execution.",
     "cve_published": "2022-05-03",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-27433",
@@ -40932,7 +40932,7 @@
     ],
     "cve_description": "ARM mbed-ualloc memory library version 1.3.0 is vulnerable to integer wrap-around in function mbed_krbs, which can lead to arbitrary memory allocation, resulting in unexpected behavior such as a crash or a remote code injection/execution.",
     "cve_published": "2022-05-03",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-27435",
@@ -40984,7 +40984,7 @@
     ],
     "cve_description": "ARM mbed product Version 6.3.0 is vulnerable to integer wrap-around in malloc_wrapper function, which can lead to arbitrary memory allocation, resulting in unexpected behavior such as a crash or a remote code injection/execution.",
     "cve_published": "2022-05-03",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-27439",
@@ -41036,7 +41036,7 @@
     ],
     "cve_description": "TencentOS-tiny version 3.1.0 is vulnerable to integer wrap-around in function 'tos_mmheap_alloc incorrect calculation of effective memory allocation size. This improper memory assignment can lead to arbitrary memory allocation, resulting in unexpected behavior such as a crash or a remote code injection/execution.",
     "cve_published": "2022-05-03",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-27471",
@@ -41088,7 +41088,7 @@
     ],
     "cve_description": "The parsing mechanism that processes certain file types does not provide input sanitization for file paths. This may allow an attacker to craft malicious files that, when opened by Rockwell Automation Connected Components Workbench v12.00.00 and prior, can traverse the file system. If successfully exploited, an attacker could overwrite existing files and create additional files with the same permissions of the Connected Components Workbench software. User interaction is required for this exploit to be successful.",
     "cve_published": "2022-03-23",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-27473",
@@ -41140,7 +41140,7 @@
     ],
     "cve_description": "Rockwell Automation Connected Components Workbench v12.00.00 and prior does not sanitize paths specified within the .ccwarc archive file during extraction. This type of vulnerability is also commonly referred to as a Zip Slip. A local, authenticated attacker can create a malicious .ccwarc archive file that, when opened by Connected Components Workbench, will allow the attacker to gain the privileges of the software. If the software is running at SYSTEM level, the attacker will gain admin level privileges. User interaction is required for this exploit to be successful.",
     "cve_published": "2022-03-23",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-27475",
@@ -41192,7 +41192,7 @@
     ],
     "cve_description": "Rockwell Automation Connected Components Workbench v12.00.00 and prior does not limit the objects that can be deserialized. This vulnerability allows attackers to craft a malicious serialized object that, if opened by a local user in Connected Components Workbench, may result in remote code execution. This vulnerability requires user interaction to be successfully exploited.",
     "cve_published": "2022-03-23",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-27502",
@@ -41248,7 +41248,7 @@
     ],
     "cve_description": "Texas Instruments TI-RTOS, when configured to use HeapMem heap(default), malloc returns a valid pointer to a small buffer on extremely large values, which can trigger an integer overflow vulnerability in 'HeapMem_allocUnprotected' and result in code execution.",
     "cve_published": "2023-11-21",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-27504",
@@ -41304,7 +41304,7 @@
     ],
     "cve_description": "Texas Instruments devices running FREERTOS, malloc returns a valid pointer to a small buffer on extremely large values, which can trigger an integer overflow vulnerability in 'malloc' for FreeRTOS, resulting in code execution.",
     "cve_published": "2023-11-21",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-27565",
@@ -41361,7 +41361,7 @@
     ],
     "cve_description": "The web server in InterNiche NicheStack through 4.0.1 allows remote attackers to cause a denial of service (infinite loop and networking outage) via an unexpected valid HTTP request such as OPTIONS. This occurs because the HTTP request handler enters a miscoded wbs_loop() debugger hook.",
     "cve_published": "2021-08-19",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-27569",
@@ -41419,7 +41419,7 @@
     ],
     "cve_description": "An issue was discovered in Emote Remote Mouse through 4.0.0.0. Attackers can maximize or minimize the window of a running process by sending the process name in a crafted packet. This information is sent in cleartext and is not protected by any authentication logic.",
     "cve_published": "2021-05-07",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-27570",
@@ -41477,7 +41477,7 @@
     ],
     "cve_description": "An issue was discovered in Emote Remote Mouse through 3.015. Attackers can close any running process by sending the process name in a specially crafted packet. This information is sent in cleartext and is not protected by any authentication logic.",
     "cve_published": "2021-05-07",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-27571",
@@ -41535,7 +41535,7 @@
     ],
     "cve_description": "An issue was discovered in Emote Remote Mouse through 4.0.0.0. Attackers can retrieve recently used and running applications, their icons, and their file paths. This information is sent in cleartext and is not protected by any authentication logic.",
     "cve_published": "2021-05-07",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-27572",
@@ -41593,7 +41593,7 @@
     ],
     "cve_description": "An issue was discovered in Emote Remote Mouse through 4.0.0.0. Authentication Bypass can occur via Packet Replay. Remote unauthenticated users can execute arbitrary code via crafted UDP packets even when passwords are set.",
     "cve_published": "2021-05-07",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-27573",
@@ -41651,7 +41651,7 @@
     ],
     "cve_description": "An issue was discovered in Emote Remote Mouse through 4.0.0.0. Remote unauthenticated users can execute arbitrary code via crafted UDP packets with no prior authorization or authentication.",
     "cve_published": "2021-05-07",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-27574",
@@ -41709,7 +41709,7 @@
     ],
     "cve_description": "An issue was discovered in Emote Remote Mouse through 4.0.0.0. It uses cleartext HTTP to check, and request, updates. Thus, attackers can machine-in-the-middle a victim to download a malicious binary in place of the real update, with no SSL errors or warnings.",
     "cve_published": "2021-05-07",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-28135",
@@ -41767,7 +41767,7 @@
     ],
     "cve_description": "The Bluetooth Classic implementation in Espressif ESP-IDF 4.4 and earlier does not properly handle the reception of continuous unsolicited LMP responses, allowing attackers in radio range to trigger a denial of service (crash) in ESP32 by flooding the target device with LMP Feature Response data.",
     "cve_published": "2021-09-07",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-28136",
@@ -41824,7 +41824,7 @@
     ],
     "cve_description": "The Bluetooth Classic implementation in Espressif ESP-IDF 4.4 and earlier does not properly handle the reception of multiple LMP IO Capability Request packets during the pairing process, allowing attackers in radio range to trigger memory corruption (and consequently a crash) in ESP32 via a replayed (duplicated) LMP packet.",
     "cve_published": "2021-09-07",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-28139",
@@ -41881,7 +41881,7 @@
     ],
     "cve_description": "The Bluetooth Classic implementation in Espressif ESP-IDF 4.4 and earlier does not properly restrict the Feature Page upon reception of an LMP Feature Response Extended packet, allowing attackers in radio range to trigger arbitrary code execution in ESP32 via a crafted Extended Features bitfield payload.",
     "cve_published": "2021-09-07",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-28155",
@@ -41938,7 +41938,7 @@
     ],
     "cve_description": "The Bluetooth Classic implementation on JBL TUNE500BT devices does not properly handle the reception of continuous unsolicited LMP responses, allowing attackers in radio range to trigger a denial of service and shutdown a device by flooding the target device with LMP Feature Response data.",
     "cve_published": "2021-09-07",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-28316",
@@ -41995,7 +41995,7 @@
     ],
     "cve_description": "Windows WLAN AutoConfig Service Security Feature Bypass Vulnerability",
     "cve_published": "2021-04-13",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-28500",
@@ -42047,7 +42047,7 @@
     ],
     "cve_description": "An issue has recently been discovered in Arista EOS where the incorrect use of EOS's AAA API’s by the OpenConfig and TerminAttr agents could result in unrestricted access to the device for local users with nopassword configuration.",
     "cve_published": "2022-01-14",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-30348",
@@ -42099,7 +42099,7 @@
     ],
     "cve_description": "Improper validation of LLM utility timers availability can lead to denial of service in Snapdragon Auto, Snapdragon Compute, Snapdragon Connectivity, Snapdragon Consumer Electronics Connectivity, Snapdragon Consumer IOT, Snapdragon Industrial IOT, Snapdragon Mobile, Snapdragon Voice & Music",
     "cve_published": "2022-01-03",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-30351",
@@ -42151,7 +42151,7 @@
     ],
     "cve_description": "An out of bound memory access can occur due to improper validation of number of frames being passed during music playback in Snapdragon Auto, Snapdragon Compute, Snapdragon Connectivity, Snapdragon Consumer IOT, Snapdragon Industrial IOT, Snapdragon Mobile, Snapdragon Voice & Music, Snapdragon Wearables, Snapdragon Wired Infrastructure and Networking",
     "cve_published": "2022-01-03",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-30636",
@@ -42208,7 +42208,7 @@
     ],
     "cve_description": "In MediaTek LinkIt SDK before 4.6.1, there is a possible memory corruption due to an integer overflow during mishandled memory allocation by pvPortCalloc and pvPortRealloc.",
     "cve_published": "2022-01-24",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-30747",
@@ -42247,7 +42247,7 @@
     "cwe_source": null,
     "checked_by": null,
     "cve_record_state": "NOT_PUBLISHED",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-30800",
@@ -42307,7 +42307,7 @@
     ],
     "cve_description": "This issue was addressed with improved checks. This issue is fixed in iOS 14.7. Joining a malicious Wi-Fi network may result in a denial of service or arbitrary code execution.",
     "cve_published": "2021-09-08",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-30860",
@@ -42376,7 +42376,7 @@
     ],
     "cve_description": "An integer overflow was addressed with improved input validation. This issue is fixed in Security Update 2021-005 Catalina, iOS 14.8 and iPadOS 14.8, macOS Big Sur 11.6, watchOS 7.6.2. Processing a maliciously crafted PDF may lead to arbitrary code execution. Apple is aware of a report that this issue may have been actively exploited.",
     "cve_published": "2021-08-24",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-30892",
@@ -42437,7 +42437,7 @@
     ],
     "cve_description": "An inherited permissions issue was addressed with additional restrictions. This issue is fixed in macOS Monterey 12.0.1, Security Update 2021-007 Catalina, macOS Big Sur 11.6.1. A malicious application may be able to modify protected parts of the file system.",
     "cve_published": "2021-08-24",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-30970",
@@ -42498,7 +42498,7 @@
     ],
     "cve_description": "A logic issue was addressed with improved state management. This issue is fixed in macOS Monterey 12.1, macOS Big Sur 11.6.2. A malicious application may be able to bypass Privacy preferences.",
     "cve_published": "2021-08-24",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-31195",
@@ -42555,7 +42555,7 @@
     ],
     "cve_description": "Microsoft Exchange Server Remote Code Execution Vulnerability",
     "cve_published": "2021-05-11",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-31196",
@@ -42625,7 +42625,7 @@
     ],
     "cve_description": "Microsoft Exchange Server Remote Code Execution Vulnerability",
     "cve_published": "2021-07-14",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-31207",
@@ -42696,7 +42696,7 @@
     ],
     "cve_description": "Microsoft Exchange Server Security Feature Bypass Vulnerability",
     "cve_published": "2021-05-11",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-31226",
@@ -42754,7 +42754,7 @@
     ],
     "cve_description": "An issue was discovered in HCC embedded InterNiche 4.0.1. A potential heap buffer overflow exists in the code that parses the HTTP POST request, due to lack of size validation. This vulnerability requires the attacker to send a crafted HTTP POST request with a URI longer than 50 bytes. This leads to a heap overflow in wbs_post() via an strcpy() call.",
     "cve_published": "2021-08-19",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-31227",
@@ -42811,7 +42811,7 @@
     ],
     "cve_description": "An issue was discovered in HCC embedded InterNiche 4.0.1. A potential heap buffer overflow exists in the code that parses the HTTP POST request, due to an incorrect signed integer comparison. This vulnerability requires the attacker to send a malformed HTTP packet with a negative Content-Length, which bypasses the size checks and results in a large heap overflow in the wbs_multidata buffer copy.",
     "cve_published": "2021-08-19",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-31228",
@@ -42868,7 +42868,7 @@
     ],
     "cve_description": "An issue was discovered in HCC embedded InterNiche 4.0.1. This vulnerability allows the attacker to predict a DNS query's source port in order to send forged DNS response packets that will be accepted as valid answers to the DNS client's requests (without sniffing the specific request). Data is predictable because it is based on the time of day, and has too few bits.",
     "cve_published": "2021-08-19",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-31344",
@@ -42932,7 +42932,7 @@
     ],
     "cve_description": "A vulnerability has been identified in Capital Embedded AR Classic 431-422 (All versions), Capital Embedded AR Classic R20-11 (All versions < V2303), PLUSCONTROL 1st Gen (All versions), SIMOTICS CONNECT 400 (All versions < V0.5.0.0), SIMOTICS CONNECT 400 (All versions < V1.0.0.0). ICMP echo packets with fake IP options allow sending ICMP echo reply messages to arbitrary hosts on the network. (FSMD-2021-0004)",
     "cve_published": "2021-11-09",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-31345",
@@ -42986,7 +42986,7 @@
     ],
     "cve_description": "A vulnerability has been identified in Capital Embedded AR Classic 431-422 (All versions), Capital Embedded AR Classic R20-11 (All versions < V2303), PLUSCONTROL 1st Gen (All versions). The total length of an UDP payload (set in the IP header) is unchecked. This may lead to various side effects, including Information Leak and Denial-of-Service conditions, depending on a user-defined applications that runs on top of the UDP protocol. (FSMD-2021-0006)",
     "cve_published": "2021-11-09",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-31346",
@@ -43041,7 +43041,7 @@
     ],
     "cve_description": "A vulnerability has been identified in Capital Embedded AR Classic 431-422 (All versions), Capital Embedded AR Classic R20-11 (All versions < V2303), PLUSCONTROL 1st Gen (All versions), SIMOTICS CONNECT 400 (All versions < V0.5.0.0), SIMOTICS CONNECT 400 (All versions < V1.0.0.0). The total length of an ICMP payload (set in the IP header) is unchecked. This may lead to various side effects, including Information Leak and Denial-of-Service conditions, depending on the network buffer organization in memory. (FSMD-2021-0007)",
     "cve_published": "2021-11-09",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-31400",
@@ -43098,7 +43098,7 @@
     ],
     "cve_description": "An issue was discovered in tcp_pulloutofband() in tcp_in.c in HCC embedded InterNiche 4.0.1. The TCP out-of-band urgent-data processing function invokes a panic function if the pointer to the end of the out-of-band data points outside of the TCP segment's data. If the panic function hadn't a trap invocation removed, it will enter an infinite loop and therefore cause DoS (continuous loop or a device reset).",
     "cve_published": "2021-08-19",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-31401",
@@ -43155,7 +43155,7 @@
     ],
     "cve_description": "An issue was discovered in tcp_rcv() in nptcp.c in HCC embedded InterNiche 4.0.1. The TCP header processing code doesn't sanitize the value of the IP total length field (header length + data length). With a crafted IP packet, an integer overflow occurs whenever the value of the IP data length is calculated by subtracting the length of the header from the total length of the IP packet.",
     "cve_published": "2021-08-19",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-31571",
@@ -43212,7 +43212,7 @@
     ],
     "cve_description": "The kernel in Amazon Web Services FreeRTOS before 10.4.3 has an integer overflow in queue.c for queue creation.",
     "cve_published": "2021-04-22",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-31572",
@@ -43269,7 +43269,7 @@
     ],
     "cve_description": "The kernel in Amazon Web Services FreeRTOS before 10.4.3 has an integer overflow in stream_buffer.c for a stream buffer.",
     "cve_published": "2021-04-22",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-31609",
@@ -43326,7 +43326,7 @@
     ],
     "cve_description": "The Bluetooth Classic implementation in Silicon Labs iWRAP 6.3.0 and earlier does not properly handle the reception of an oversized LMP packet greater than 17 bytes, allowing attackers in radio range to trigger a crash in WT32i via a crafted LMP packet.",
     "cve_published": "2021-09-07",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-31610",
@@ -43383,7 +43383,7 @@
     ],
     "cve_description": "The Bluetooth Classic implementation on AB32VG1 devices does not properly handle the reception of continuous unsolicited LMP responses, allowing attackers in radio range to trigger a denial of service (either restart or deadlock the device) by flooding a device with LMP_AU_rand data.",
     "cve_published": "2021-09-07",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-31611",
@@ -43440,7 +43440,7 @@
     ],
     "cve_description": "The Bluetooth Classic implementation on Zhuhai Jieli AC690X and AC692X devices does not properly handle an out-of-order LMP Setup procedure that is followed by a malformed LMP packet, allowing attackers in radio range to deadlock a device via a crafted LMP packet. The user needs to manually reboot the device to restore communication.",
     "cve_published": "2021-09-07",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-31612",
@@ -43497,7 +43497,7 @@
     ],
     "cve_description": "The Bluetooth Classic implementation on Zhuhai Jieli AC690X devices does not properly handle the reception of an oversized LMP packet greater than 17 bytes during the LMP auto rate procedure, allowing attackers in radio range to trigger a deadlock via a crafted LMP packet.",
     "cve_published": "2021-09-07",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-31613",
@@ -43554,7 +43554,7 @@
     ],
     "cve_description": "The Bluetooth Classic implementation on Zhuhai Jieli AC690X and AC692X devices does not properly handle the reception of a truncated LMP packet during the LMP auto rate procedure, allowing attackers in radio range to immediately crash (and restart) a device via a crafted LMP packet.",
     "cve_published": "2021-09-07",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-31717",
@@ -43592,7 +43592,7 @@
     "cwe_source": null,
     "checked_by": null,
     "cve_record_state": "NOT_PUBLISHED",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-31785",
@@ -43649,7 +43649,7 @@
     ],
     "cve_description": "The Bluetooth Classic implementation on Actions ATS2815 and ATS2819 chipsets does not properly handle the reception of multiple LMP_host_connection_req packets, allowing attackers in radio range to trigger a denial of service (deadlock) of the device via crafted LMP packets. Manual user intervention is required to restart the device and restore Bluetooth communication.",
     "cve_published": "2021-09-07",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-31786",
@@ -43706,7 +43706,7 @@
     ],
     "cve_description": "The Bluetooth Classic Audio implementation on Actions ATS2815 and ATS2819 devices does not properly handle a connection attempt from a host with the same BDAddress as the current connected BT host, allowing attackers to trigger a disconnection and deadlock of the device by connecting with a forged BDAddress that matches the original connected host.",
     "cve_published": "2021-09-07",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-31881",
@@ -43759,7 +43759,7 @@
     ],
     "cve_description": "A vulnerability has been identified in Capital Embedded AR Classic 431-422 (All versions), Capital Embedded AR Classic R20-11 (All versions < V2303). When processing a DHCP OFFER message, the DHCP client application does not validate the length of the Vendor option(s), leading to Denial-of-Service conditions. (FSMD-2021-0008)",
     "cve_published": "2021-11-09",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-31882",
@@ -43812,7 +43812,7 @@
     ],
     "cve_description": "A vulnerability has been identified in Capital Embedded AR Classic 431-422 (All versions), Capital Embedded AR Classic R20-11 (All versions < V2303). The DHCP client application does not validate the length of the Domain Name Server IP option(s) (0x06) when processing DHCP ACK packets. This may lead to Denial-of-Service conditions. (FSMD-2021-0011)",
     "cve_published": "2021-11-09",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-31883",
@@ -43865,7 +43865,7 @@
     ],
     "cve_description": "A vulnerability has been identified in Capital Embedded AR Classic 431-422 (All versions), Capital Embedded AR Classic R20-11 (All versions < V2303). When processing a DHCP ACK message, the DHCP client application does not validate the length of the Vendor option(s), leading to Denial-of-Service conditions. (FSMD-2021-0013)",
     "cve_published": "2021-11-09",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-31884",
@@ -43930,7 +43930,7 @@
     ],
     "cve_description": "A vulnerability has been identified in APOGEE MBC (PPC) (BACnet) (All versions), APOGEE MBC (PPC) (P2 Ethernet) (All versions), APOGEE MEC (PPC) (BACnet) (All versions), APOGEE MEC (PPC) (P2 Ethernet) (All versions), APOGEE PXC Compact (BACnet) (All versions < V3.5.4), APOGEE PXC Compact (P2 Ethernet) (All versions < V2.8.19), APOGEE PXC Modular (BACnet) (All versions < V3.5.4), APOGEE PXC Modular (P2 Ethernet) (All versions < V2.8.19), Capital VSTAR (All versions with enabled Ethernet options), Desigo PXC00-E.D (All versions >= V2.3 and < V6.30.016), Desigo PXC00-U (All versions >= V2.3 and …",
     "cve_published": "2021-11-09",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-31885",
@@ -43995,7 +43995,7 @@
     ],
     "cve_description": "A vulnerability has been identified in APOGEE MBC (PPC) (BACnet) (All versions), APOGEE MBC (PPC) (P2 Ethernet) (All versions), APOGEE MEC (PPC) (BACnet) (All versions), APOGEE MEC (PPC) (P2 Ethernet) (All versions), APOGEE PXC Compact (BACnet) (All versions < V3.5.4), APOGEE PXC Compact (P2 Ethernet) (All versions < V2.8.19), APOGEE PXC Modular (BACnet) (All versions < V3.5.4), APOGEE PXC Modular (P2 Ethernet) (All versions < V2.8.19), Desigo PXC00-E.D (All versions >= V2.3 and < V6.30.016), Desigo PXC00-U (All versions >= V2.3 and < V6.30.016), Desigo PXC001-E.D (All versions >= V2.3 and < …",
     "cve_published": "2021-11-09",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-31886",
@@ -44061,7 +44061,7 @@
     ],
     "cve_description": "A vulnerability has been identified in APOGEE MBC (PPC) (BACnet) (All versions), APOGEE MBC (PPC) (P2 Ethernet) (All versions), APOGEE MEC (PPC) (BACnet) (All versions), APOGEE MEC (PPC) (P2 Ethernet) (All versions), APOGEE PXC Compact (BACnet) (All versions < V3.5.4), APOGEE PXC Compact (P2 Ethernet) (All versions < V2.8.19), APOGEE PXC Modular (BACnet) (All versions < V3.5.4), APOGEE PXC Modular (P2 Ethernet) (All versions < V2.8.19), Desigo PXC00-E.D (All versions >= V2.3 and < V6.30.016), Desigo PXC00-U (All versions >= V2.3 and < V6.30.016), Desigo PXC001-E.D (All versions >= V2.3 and < …",
     "cve_published": "2021-11-09",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-31887",
@@ -44126,7 +44126,7 @@
     ],
     "cve_description": "A vulnerability has been identified in APOGEE MBC (PPC) (BACnet) (All versions), APOGEE MBC (PPC) (P2 Ethernet) (All versions), APOGEE MEC (PPC) (BACnet) (All versions), APOGEE MEC (PPC) (P2 Ethernet) (All versions), APOGEE PXC Compact (BACnet) (All versions < V3.5.4), APOGEE PXC Compact (P2 Ethernet) (All versions < V2.8.19), APOGEE PXC Modular (BACnet) (All versions < V3.5.4), APOGEE PXC Modular (P2 Ethernet) (All versions < V2.8.19), Desigo PXC00-E.D (All versions >= V2.3 and < V6.30.016), Desigo PXC00-U (All versions >= V2.3 and < V6.30.016), Desigo PXC001-E.D (All versions >= V2.3 and < …",
     "cve_published": "2021-11-09",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-31888",
@@ -44191,7 +44191,7 @@
     ],
     "cve_description": "A vulnerability has been identified in APOGEE MBC (PPC) (BACnet) (All versions), APOGEE MBC (PPC) (P2 Ethernet) (All versions), APOGEE MEC (PPC) (BACnet) (All versions), APOGEE MEC (PPC) (P2 Ethernet) (All versions), APOGEE PXC Compact (BACnet) (All versions < V3.5.4), APOGEE PXC Compact (P2 Ethernet) (All versions < V2.8.19), APOGEE PXC Modular (BACnet) (All versions < V3.5.4), APOGEE PXC Modular (P2 Ethernet) (All versions < V2.8.19), Desigo PXC00-E.D (All versions >= V2.3 and < V6.30.016), Desigo PXC00-U (All versions >= V2.3 and < V6.30.016), Desigo PXC001-E.D (All versions >= V2.3 and < …",
     "cve_published": "2021-11-09",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-31889",
@@ -44246,7 +44246,7 @@
     ],
     "cve_description": "A vulnerability has been identified in Capital Embedded AR Classic 431-422 (All versions), Capital Embedded AR Classic R20-11 (All versions < V2303), PLUSCONTROL 1st Gen (All versions), SIMOTICS CONNECT 400 (All versions < V0.5.0.0). Malformed TCP packets with a corrupted SACK option leads to Information Leaks and Denial-of-Service conditions. (FSMD-2021-0015)",
     "cve_published": "2021-11-09",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-31890",
@@ -44301,7 +44301,7 @@
     ],
     "cve_description": "A vulnerability has been identified in Capital Embedded AR Classic 431-422 (All versions), Capital Embedded AR Classic R20-11 (All versions < V2303), PLUSCONTROL 1st Gen (All versions), SIMOTICS CONNECT 400 (All versions < V0.5.0.0), SIMOTICS CONNECT 400 (All versions < V1.0.0.0). The total length of an TCP payload (set in the IP header) is unchecked. This may lead to various side effects, including Information Leak and Denial-of-Service conditions, depending on the network buffer organization in memory. (FSMD-2021-0017)",
     "cve_published": "2021-11-09",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-31971",
@@ -44359,7 +44359,7 @@
     ],
     "cve_description": "Windows HTML Platforms Security Feature Bypass Vulnerability",
     "cve_published": "2021-06-08",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-33139",
@@ -44411,7 +44411,7 @@
     ],
     "cve_description": "Improper conditions check in firmware for some Intel(R) Wireless Bluetooth(R) and Killer(TM) Bluetooth(R) products before version 22.100 may allow an authenticated user to potentially enable denial of service via adjacent access.",
     "cve_published": "2022-02-09",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-33155",
@@ -44463,7 +44463,7 @@
     ],
     "cve_description": "Improper input validation in firmware for some Intel(R) Wireless Bluetooth(R) and Killer(TM) Bluetooth(R) products before version 22.100 may allow an authenticated user to potentially enable denial of service via adjacent access.",
     "cve_published": "2022-02-09",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-33766",
@@ -44533,7 +44533,7 @@
     ],
     "cve_description": "Microsoft Exchange Server Information Disclosure Vulnerability",
     "cve_published": "2021-07-14",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-33767",
@@ -44586,7 +44586,7 @@
     ],
     "cve_description": "Open Enclave SDK Elevation of Privilege Vulnerability",
     "cve_published": "2021-07-14",
-    "cve_record_checked": "2026-12-31"
+    "cve_record_checked": "2027-01-02"
   },
   {
     "cve": "CVE-2021-33768",
@@ -110297,7 +110297,36 @@
     ],
     "cve_description": "SAP NetWeaver Application Server ABAP, SAP NetWeaver Application Server Java, ABAP Platform, SAP Content Server 7.53 and SAP Web Dispatcher are vulnerable for request smuggling and request concatenation. An unauthenticated attacker can prepend a victim's request with arbitrary data. This way, the attacker can execute functions impersonating the victim or poison intermediary Web caches. A successful attack could result in complete compromise of Confidentiality, Integrity and Availability of the system.",
     "cve_published": "2022-02-09",
-    "cve_record_checked": "2027-01-01"
+    "cve_record_checked": "2027-01-01",
+    "exploitation_catalogs": [
+      {
+        "catalog": "ENISA",
+        "exploited": true,
+        "status": "confirmed",
+        "first_seen": "2026-11-23",
+        "signals": [
+          "successful_exploitation"
+        ]
+      },
+      {
+        "catalog": "Previdian",
+        "exploited": true,
+        "status": "confirmed",
+        "first_seen": "2022-08-18",
+        "signals": [
+          "in_the_wild_attempts"
+        ]
+      },
+      {
+        "catalog": "Shadowserver",
+        "exploited": true,
+        "status": "confirmed",
+        "first_seen": "2024-03-19",
+        "signals": [
+          "in_the_wild_attempts"
+        ]
+      }
+    ]
   },
   {
     "cve": "CVE-2022-22533",
@@ -111512,7 +111541,18 @@
     ],
     "cve_description": "In the ioctl handlers of the Mediatek Command Queue driver, there is a possible out of bounds write due to insufficient input sanitization and missing SELinux restrictions. This could lead to local escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation.Product: AndroidVersions: Android kernelAndroid ID: A-147882143References: M-ALPS04356754",
     "cve_published": "2020-03-10",
-    "cve_record_checked": "2027-01-01"
+    "cve_record_checked": "2027-01-01",
+    "exploitation_catalogs": [
+      {
+        "catalog": "Previdian",
+        "exploited": true,
+        "status": "confirmed",
+        "first_seen": "2021-11-03",
+        "signals": [
+          "in_the_wild_attempts"
+        ]
+      }
+    ]
   },
   {
     "cve": "CVE-2019-25076",
@@ -112235,7 +112275,18 @@
     ],
     "cve_description": "The DrugDealer function of a smart contract implementation for Ether Cartel, an Ethereum game, allows attackers to take over the contract's ownership, aka ceoAnyone. After that, all the digital assets (including Ether balance and tokens) might be manipulated by the attackers, as exploited in the wild in May 2018.",
     "cve_published": "2018-05-22",
-    "cve_record_checked": "2027-01-01"
+    "cve_record_checked": "2027-01-01",
+    "exploitation_catalogs": [
+      {
+        "catalog": "Previdian",
+        "exploited": true,
+        "status": "confirmed",
+        "first_seen": "2018-05-22",
+        "signals": [
+          "in_the_wild_attempts"
+        ]
+      }
+    ]
   },
   {
     "cve": "CVE-2018-7602",
@@ -112297,7 +112348,18 @@
     ],
     "cve_description": "A remote code execution vulnerability exists within multiple subsystems of Drupal 7.x and 8.x. This potentially allows attackers to exploit multiple attack vectors on a Drupal site, which could result in the site being compromised. This vulnerability is related to Drupal core - Highly critical - Remote Code Execution - SA-CORE-2018-002. Both SA-CORE-2018-002 and this vulnerability are being exploited in the wild.",
     "cve_published": "2018-07-19",
-    "cve_record_checked": "2027-01-01"
+    "cve_record_checked": "2027-01-01",
+    "exploitation_catalogs": [
+      {
+        "catalog": "Previdian",
+        "exploited": true,
+        "status": "confirmed",
+        "first_seen": "2022-04-13",
+        "signals": [
+          "confirmed_compromise"
+        ]
+      }
+    ]
   },
   {
     "cve": "CVE-2018-5383",
@@ -113229,7 +113291,18 @@
     ],
     "cve_description": "An unprivileged network attacker could gain system privileges to provisioned Intel manageability SKUs: Intel Active Management Technology (AMT) and Intel Standard Manageability (ISM). An unprivileged local attacker could provision manageability features gaining unprivileged network or local system privileges on Intel manageability SKUs: Intel Active Management Technology (AMT), Intel Standard Manageability (ISM), and Intel Small Business Technology (SBT).",
     "cve_published": "2017-05-02",
-    "cve_record_checked": "2027-01-01"
+    "cve_record_checked": "2027-01-01",
+    "exploitation_catalogs": [
+      {
+        "catalog": "Previdian",
+        "exploited": true,
+        "status": "confirmed",
+        "first_seen": "2022-01-28",
+        "signals": [
+          "in_the_wild_attempts"
+        ]
+      }
+    ]
   },
   {
     "cve": "CVE-2017-3765",
@@ -113475,7 +113548,18 @@
     ],
     "cve_description": "WebKit in Apple iOS before 9.3.5 allows remote attackers to execute arbitrary code or cause a denial of service (memory corruption) via a crafted web site.",
     "cve_published": "2016-08-25",
-    "cve_record_checked": "2027-01-01"
+    "cve_record_checked": "2027-01-01",
+    "exploitation_catalogs": [
+      {
+        "catalog": "Previdian",
+        "exploited": true,
+        "status": "confirmed",
+        "first_seen": "2022-05-24",
+        "signals": [
+          "in_the_wild_attempts"
+        ]
+      }
+    ]
   },
   {
     "cve": "CVE-2016-4656",
@@ -113533,7 +113617,18 @@
     ],
     "cve_description": "The kernel in Apple iOS before 9.3.5 allows attackers to execute arbitrary code in a privileged context or cause a denial of service (memory corruption) via a crafted app.",
     "cve_published": "2016-08-25",
-    "cve_record_checked": "2027-01-01"
+    "cve_record_checked": "2027-01-01",
+    "exploitation_catalogs": [
+      {
+        "catalog": "Previdian",
+        "exploited": true,
+        "status": "confirmed",
+        "first_seen": "2022-05-24",
+        "signals": [
+          "in_the_wild_attempts"
+        ]
+      }
+    ]
   },
   {
     "cve": "CVE-2016-4655",
@@ -113589,7 +113684,18 @@
     ],
     "cve_description": "The kernel in Apple iOS before 9.3.5 allows attackers to obtain sensitive information from memory via a crafted app.",
     "cve_published": "2016-08-25",
-    "cve_record_checked": "2027-01-01"
+    "cve_record_checked": "2027-01-01",
+    "exploitation_catalogs": [
+      {
+        "catalog": "Previdian",
+        "exploited": true,
+        "status": "confirmed",
+        "first_seen": "2022-05-24",
+        "signals": [
+          "in_the_wild_attempts"
+        ]
+      }
+    ]
   },
   {
     "cve": "CVE-2016-0702",
@@ -114463,7 +114569,18 @@
     ],
     "cve_description": "The Invoker Servlet on SAP NetWeaver Application Server Java platforms, possibly before 7.3, does not require authentication, which allows remote attackers to execute arbitrary code via an HTTP or HTTPS request, as exploited in the wild in 2013 through 2016, aka a \"Detour\" attack.",
     "cve_published": "2016-05-13",
-    "cve_record_checked": "2027-01-01"
+    "cve_record_checked": "2027-01-01",
+    "exploitation_catalogs": [
+      {
+        "catalog": "Previdian",
+        "exploited": true,
+        "status": "confirmed",
+        "first_seen": "2021-11-03",
+        "signals": [
+          "in_the_wild_attempts"
+        ]
+      }
+    ]
   },
   {
     "cve": "CVE-2009-3555",
